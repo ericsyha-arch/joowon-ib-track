@@ -9,3 +9,5 @@
 데이터는 스냅샷입니다. 원본은 Pickle 앱의 「주원이 IB 트랙」 미니앱이며, 갱신은 그쪽에서 이루어집니다.
 
 - 배포 주소: https://ericsyha-arch.github.io/joowon-ib-track/
+
+<!-- 배포 확인용: 2026-12-06T05:28:06Z -->
