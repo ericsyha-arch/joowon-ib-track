@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
 <title>주원이 IB 트랙</title>
 <style>
   :root{
@@ -1312,6 +1313,11 @@
         switchTab('track'); renderSubjChips(); renderSumLines(); renderTracks();
         var el=document.getElementById('subj-'+state.subject);
         if(el) setTimeout(function(){ el.scrollIntoView({block:'start'}); },30);
+        return;
+      }
+      if((t=e.target.closest('a[href^="http"]'))){
+        var w=window.open(t.href, '_blank', 'noopener');
+        if(w){ e.preventDefault(); }
         return;
       }
     });
