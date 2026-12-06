@@ -764,6 +764,8 @@
       'Order: ① School Rubric → ② IB Official → ③ Khan · YouTube → ④ Practice Drills'
     );
     document.getElementById('q').placeholder = T('코멘트에서 찾기 (예: variable)', 'Search comments (e.g. variable)');
+    var so = document.getElementById('signOutBtn');
+    if(so) so.textContent = T('로그아웃', 'Sign out');
     var arch = document.getElementById('archiveBadge');
     var acnt = (DATA && DATA.archive && DATA.archive.count) || 96;
     if(arch) arch.textContent = T('🔖 아카이브 인사이트 '+acnt+'건 연동 ↗', '🔖 Archive Insights ('+acnt+') ↗');
