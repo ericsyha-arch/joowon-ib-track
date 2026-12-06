@@ -449,9 +449,51 @@
     .tr-flow{font-size:20px}
     .tr-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
   }
+  /* ── 가족 로그인 게이트 / 실시간 동기화 ── */
+  body.locked .wrap{display:none}
+  .gate{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;
+        background:var(--bg);padding:24px}
+  .gate[hidden]{display:none}
+  .gate-card{background:var(--card);border:1px solid var(--line);border-radius:22px;
+        box-shadow:0 12px 40px rgba(20,25,40,.10);max-width:420px;width:100%;padding:34px 26px;text-align:center}
+  .gate-ico{font-size:44px;line-height:1}
+  .gate-card h2{margin:14px 0 6px;font-size:22px;letter-spacing:-.3px;color:var(--ink)}
+  .gate-card .gate-sub{margin:0 0 22px;color:var(--ink2);font-size:14px;line-height:1.55}
+  .gate-btn{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;
+        background:#fff;color:#1f1f1f;border:1px solid #d3d6dd;border-radius:12px;
+        padding:13px 16px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit}
+  .gate-btn:hover{border-color:#b9bec9;box-shadow:0 2px 8px rgba(20,25,40,.08)}
+  .gate-btn:disabled{opacity:.6;cursor:default}
+  .gate-btn svg{width:18px;height:18px;flex:0 0 auto}
+  .gate-note{margin:16px 0 0;font-size:12.5px;line-height:1.6;color:var(--ink2);word-break:break-all}
+  .gate-note.err{color:var(--bad);background:var(--bad-bg);border-radius:10px;padding:10px 12px}
+  .gate-foot{margin:18px 0 0;font-size:11.5px;color:var(--ink3);line-height:1.6}
+  .sync-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 0;font-size:11.5px;color:var(--ink3)}
+  .sync-row[hidden]{display:none}
+  .sync-dot{width:8px;height:8px;border-radius:50%;background:#c2c6cf;flex:0 0 auto}
+  .sync-dot.live{background:#22a366;box-shadow:0 0 0 3px rgba(34,163,102,.16)}
+  .sync-dot.conn{background:#e0a422;box-shadow:0 0 0 3px rgba(224,164,34,.16)}
+  .sync-dot.off{background:#c2412f;box-shadow:0 0 0 3px rgba(194,65,47,.16)}
+  .sync-mail{color:var(--ink2);word-break:break-all}
+  .sync-out{margin-left:auto;background:transparent;border:1px solid var(--line);color:var(--ink2);
+        border-radius:999px;padding:5px 11px;font-size:11.5px;cursor:pointer;font-family:inherit}
+  .sync-out:hover{border-color:var(--ink3);color:var(--ink)}
 </style>
 </head>
-<body>
+<body class="locked">
+<div class="gate" id="authGate">
+  <div class="gate-card">
+    <div class="gate-ico">🔐</div>
+    <h2>주원이 IB 트랙</h2>
+    <p class="gate-sub">가족 전용 페이지입니다.<br>허용된 Google 계정으로 로그인해 주세요.</p>
+    <button type="button" class="gate-btn" id="gateSignIn">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.6l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.8 6.1C12.3 13.4 17.6 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.6c0-1.6-.1-2.8-.4-4.1H24v8.4h12.5c-.3 2.1-1.6 5.2-4.6 7.3l7.6 5.9c4.5-4.2 6.6-10.3 6.6-17.5z"/><path fill="#FBBC05" d="M10.4 28.7c-.5-1.5-.8-3.1-.8-4.7s.3-3.2.8-4.7l-7.8-6.1C1 16.4 0 20.1 0 24s1 7.6 2.6 10.8l7.8-6.1z"/><path fill="#34A853" d="M24 48c6.2 0 11.4-2 15.2-5.6l-7.6-5.9c-2 1.4-4.7 2.4-7.6 2.4-6.4 0-11.7-3.9-13.6-9.4l-7.8 6.1C6.5 42.6 14.6 48 24 48z"/></svg>
+      <span id="gateBtnText">Google 계정으로 로그인</span>
+    </button>
+    <p class="gate-note" id="gateNote" hidden></p>
+    <p class="gate-foot">가족 계정으로만 열람할 수 있습니다.<br>보완 학습 체크 상태가 PC·휴대폰 사이에 실시간으로 공유됩니다.</p>
+  </div>
+</div>
 <div class="wrap">
   <header class="top">
     <div class="brand-row">
@@ -483,6 +525,12 @@
       <button id="tabFeed" data-tab="feed">성적 카드</button>
     </div>
     <p class="order" id="hdrOrder">기준 서열: ① 학교 루브릭 → ② IB 공식 → ③ 개념·유튜브 → ④ 아카이브 기출·문제뱅크</p>
+    <div class="sync-row" id="syncRow" hidden>
+      <span class="sync-dot" id="syncDot"></span>
+      <span id="syncText">실시간 동기화 연결 중…</span>
+      <span class="sync-mail" id="syncMail"></span>
+      <button type="button" class="sync-out" id="signOutBtn">로그아웃</button>
+    </div>
   </header>
 
   <main id="trackView">
@@ -530,6 +578,26 @@
   </footer>
 </div>
 
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-database-compat.js"></script>
+<script>
+  // 진단용: 페이지에서 올라온 JS 오류를 모아 둔다(화면·전송 없음).
+  window.__errs = [];
+  window.addEventListener('error', function(e){ window.__errs.push('err: ' + (e && e.message)); });
+  window.addEventListener('unhandledrejection', function(e){
+    window.__errs.push('rej: ' + (e && e.reason && (e.reason.message || e.reason.code) || e.reason));
+  });
+  window.FIREBASE_CONFIG = {
+    apiKey: "AIzaSyBGo6fqsIkgwxRoLMEsaw2hkZ5hTK0dUrs",
+    authDomain: "joowon-ib-track.firebaseapp.com",
+    databaseURL: "https://joowon-ib-track-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "joowon-ib-track",
+    storageBucket: "joowon-ib-track.firebasestorage.app",
+    messagingSenderId: "666289860878",
+    appId: "1:666289860878:web:2af45d26102e76dd1f675f"
+  };
+</script>
 <script>
 (function(){
   var DATA = window.initialData || null;
@@ -541,7 +609,13 @@
     });
   }
   function get(k,d){ try{ var v=LS.getItem(k); return v===null?d:v; }catch(e){ return d; } }
-  function set(k,v){ try{ LS.setItem(k,v); }catch(e){} }
+  function set(k,v){
+    try{ LS.setItem(k,v); }catch(e){}
+    // 보완 학습 완료(done:)·열람(seen:) 상태는 Firebase Realtime DB로도 보낸다.
+    if(typeof FB==='undefined' || !FB || !FB.ready || FB.applying) return;
+    if(k.indexOf('done:')===0) fbPush('done', k.slice(5), v);
+    else if(k.indexOf('seen:')===0) fbPush('seen', k.slice(5), v);
+  }
 
   var SUBJ = {science:'과학', math:'수학', iands:'I&S', english:'영어', other:'기타'};
   function scoreClass(n){ if(n==null) return 'n'; if(n>=7) return 'g'; if(n>=5) return 'm'; return 'b'; }
@@ -1817,6 +1891,186 @@
     if(!DATA || before!==after){ DATA=next; safeBoot(); }
   }).catch(function(){ if(!DATA) safeBoot(); });
   loadDrills();
+
+  /* ═════════════ 🔐 Firebase 로그인 게이트 + 실시간 동기화 ═════════════ */
+  var FB_CFG = window.FIREBASE_CONFIG || null;
+  var ALLOWED_EMAILS = ['eric.syha@gmail.com','baekgujuju@gmail.com','bogo7582@gmail.com','delee0924@gmail.com'];
+  var FB = { auth:null, db:null, user:null, ready:false, applying:false, migrated:false, dir:null };
+  var gateEl = document.getElementById('authGate');
+  var gateNoteEl = document.getElementById('gateNote');
+  var gateBtnEl = document.getElementById('gateSignIn');
+  var gateBtnText = document.getElementById('gateBtnText');
+  var syncRowEl = document.getElementById('syncRow');
+  var syncDotEl = document.getElementById('syncDot');
+  var syncTextEl = document.getElementById('syncText');
+  var syncMailEl = document.getElementById('syncMail');
+
+  function gateNote(msg, isErr){
+    if(!gateNoteEl) return;
+    if(!msg){ gateNoteEl.hidden = true; gateNoteEl.textContent = ''; return; }
+    gateNoteEl.hidden = false;
+    gateNoteEl.innerHTML = msg;
+    gateNoteEl.className = 'gate-note' + (isErr ? ' err' : '');
+  }
+  function showGate(msg, isErr){
+    document.body.classList.add('locked');
+    if(gateEl) gateEl.hidden = false;
+    gateNote(msg || '', !!isErr);
+  }
+  function hideGate(){
+    if(gateEl) gateEl.hidden = true;
+    document.body.classList.remove('locked');
+  }
+  function setSync(kind, text){
+    if(!syncRowEl) return;
+    if(kind==='hidden'){ syncRowEl.hidden = true; return; }
+    syncRowEl.hidden = false;
+    syncDotEl.className = 'sync-dot ' + (kind==='live' ? 'live' : kind==='off' ? 'off' : 'conn');
+    syncTextEl.textContent = text;
+  }
+  function rerenderAll(){
+    try{
+      renderSummary(); renderSumLines(); renderSubjChips(); renderTracks(); renderFeed();
+      if(state.tab==='trend') renderTrend();
+    }catch(e){}
+  }
+  function fbPush(kind, id, val){
+    try{
+      FB.dir.child(kind).child(id).set(val);
+      FB.dir.child('meta').update({ updated: firebase.database.ServerValue.TIMESTAMP, by: (FB.user && FB.user.email) || '' });
+    }catch(e){}
+  }
+  function applyRemote(v){
+    v = v || {};
+    FB.applying = true;
+    try{
+      var rm = [];
+      for(var i=LS.length-1;i>=0;i--){ var k=LS.key(i); if(k && (k.indexOf('done:')===0 || k.indexOf('seen:')===0)) rm.push(k); }
+      rm.forEach(function(k){ try{ LS.removeItem(k); }catch(e){} });
+      var d = v.done || {}, s = v.seen || {};
+      Object.keys(d).forEach(function(id){ try{ LS.setItem('done:'+id, String(d[id])); }catch(e){} });
+      Object.keys(s).forEach(function(id){ try{ LS.setItem('seen:'+id, String(s[id])); }catch(e){} });
+    }catch(e){}
+    FB.applying = false;
+    rerenderAll();
+  }
+  function startSync(){
+    if(FB.ready){ setSync('live','🟢 실시간 동기화'); return; }
+    try{
+      FB.dir = FB.db.ref('state/shared');
+      FB.ready = true;
+      syncMailEl.textContent = FB.user ? FB.user.email : '';
+      setSync('conn','실시간 동기화 연결 중…');
+      FB.db.ref('.info/connected').on('value', function(s){
+        if(!FB.ready) return;
+        setSync(s.val() ? 'live' : 'off', s.val() ? '🟢 실시간 동기화' : '🔴 오프라인 — 연결 대기');
+      });
+      FB.dir.on('value', function(snap){
+        var v = snap.val();
+        if(!FB.migrated && !v){
+          // 서버에 아직 상태가 없으면 이 기기의 기존 체크 상태를 올려서 시작한다.
+          FB.migrated = true;
+          var up = {};
+          try{
+            for(var i=0;i<LS.length;i++){
+              var k = LS.key(i); if(!k) continue;
+              if(k.indexOf('done:')===0) up['done/'+k.slice(5)] = LS.getItem(k);
+              else if(k.indexOf('seen:')===0) up['seen/'+k.slice(5)] = LS.getItem(k);
+            }
+          }catch(e){}
+          if(Object.keys(up).length){ try{ FB.dir.update(up); return; }catch(e){} }
+          return;
+        }
+        FB.migrated = true;
+        applyRemote(v);
+      }, function(err){
+        setSync('off','⚠️ 동기화 오류: ' + ((err && err.message) || '권한 없음'));
+      });
+    }catch(e){
+      setSync('off','⚠️ 동기화를 시작하지 못했습니다');
+    }
+  }
+  function stopSync(){
+    try{ if(FB.dir) FB.dir.off(); }catch(e){}
+    FB.dir = null; FB.ready = false; FB.migrated = false;
+    if(syncRowEl) syncRowEl.hidden = true;
+  }
+  function handleAuthErr(err){
+    var c = (err && err.code) || '', m = (err && err.message) || String(err || '');
+    var msg = '로그인 중 문제가 발생했습니다.' + (c ? '<br><b>' + esc(c) + '</b>' : '') + '<br>' + esc(m);
+    if(c==='auth/unauthorized-domain') msg = '이 도메인이 Firebase 승인 도메인에 없습니다.<br><b>' + esc(c) + '</b>';
+    else if(c==='auth/popup-closed-by-user') msg = '로그인 창이 닫혔습니다. 다시 시도해 주세요.';
+    else if(c==='auth/network-request-failed') msg = '네트워크 오류로 로그인하지 못했습니다. 연결을 확인해 주세요.';
+    if(gateBtnEl) gateBtnEl.disabled = false;
+    if(gateBtnText) gateBtnText.textContent = 'Google 계정으로 로그인';
+    showGate(msg, true);
+  }
+  function signIn(){
+    if(!FB.auth){ gateNote('Firebase를 불러오지 못했습니다. 페이지를 새로고침해 주세요.', true); return; }
+    gateNote('');
+    gateBtnEl.disabled = true;
+    gateBtnText.textContent = '로그인 창을 여는 중…';
+    var p = new firebase.auth.GoogleAuthProvider();
+    p.setCustomParameters({ prompt:'select_account' });
+    FB.auth.signInWithPopup(p).then(function(){
+      gateBtnEl.disabled = false; gateBtnText.textContent = 'Google 계정으로 로그인';
+    }).catch(function(err){
+      var c = (err && err.code) || '';
+      gateBtnEl.disabled = false; gateBtnText.textContent = 'Google 계정으로 로그인';
+      // 모바일·인앱 브라우저에서 팝업이 막히면 리디렉션 방식으로 폴백
+      if(c==='auth/popup-blocked' || c==='auth/cancelled-popup-request' || c==='auth/operation-not-supported-in-this-environment'){
+        gateNote('팝업이 차단되어 리디렉션 방식으로 진행합니다…');
+        FB.auth.signInWithRedirect(p).catch(handleAuthErr);
+        return;
+      }
+      handleAuthErr(err);
+    });
+  }
+  function initFirebase(){
+    if(!FB_CFG || typeof firebase === 'undefined'){
+      showGate('Firebase 스크립트를 불러오지 못했습니다.<br>네트워크를 확인한 뒤 새로고침해 주세요.', true);
+      return;
+    }
+    try{
+      try{ firebase.app(); }catch(e){ firebase.initializeApp(FB_CFG); }
+      FB.auth = firebase.auth();
+      FB.db = firebase.database();
+    }catch(e){
+      showGate('Firebase 초기화에 실패했습니다.<br>' + esc((e && e.message) || e), true);
+      return;
+    }
+    if(gateBtnEl) gateBtnEl.addEventListener('click', signIn);
+    var outBtn = document.getElementById('signOutBtn');
+    if(outBtn) outBtn.addEventListener('click', function(){
+      stopSync();
+      if(FB.auth) FB.auth.signOut().then(function(){
+        showGate('로그아웃되었습니다. 가족 계정으로 다시 로그인해 주세요.');
+      });
+    });
+    FB.auth.getRedirectResult().catch(function(err){
+      var c = (err && err.code) || '';
+      if(c && c !== 'auth/no-auth-event') handleAuthErr(err);
+    });
+    FB.auth.onAuthStateChanged(function(u){
+      var email = u && u.email ? String(u.email).toLowerCase() : '';
+      if(u && ALLOWED_EMAILS.indexOf(email) >= 0){
+        FB.user = u;
+        hideGate();
+        startSync();
+      } else if(u){
+        FB.user = null;
+        stopSync();
+        showGate('허용되지 않은 계정입니다:<br><b>' + esc(u.email || '') + '</b><br>가족 계정으로 다시 로그인해 주세요.', true);
+        FB.auth.signOut();
+      } else {
+        FB.user = null;
+        stopSync();
+        showGate('가족 전용 페이지입니다. 허용된 Google 계정으로 로그인해 주세요.');
+      }
+    });
+  }
+
+  initFirebase();
 })();
 </script>
 <div id="link-bank" hidden>
