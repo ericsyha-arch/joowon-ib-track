@@ -1315,6 +1315,11 @@
         if(el) setTimeout(function(){ el.scrollIntoView({block:'start'}); },30);
         return;
       }
+      if((t=e.target.closest('a[href^="http"]'))){
+        e.preventDefault();
+        window.open(t.href, '_blank', 'noopener');
+        return;
+      }
     });
   }
 
