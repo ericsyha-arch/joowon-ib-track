@@ -56,6 +56,26 @@
     --orb3: #0d9488;
   }
 
+  /* ── Theme B-Light: Ice Aurora (Light pair for Deep Aurora) ── */
+  body[data-variant="b-light"] {
+    --bg-base: #e7eefc;
+    --ink: #0f172a;
+    --ink2: #334155;
+    --ink3: #64748b;
+    --glass-bg: rgba(255, 255, 255, 0.42);
+    --glass-bg-strong: rgba(255, 255, 255, 0.64);
+    --glass-border: rgba(255, 255, 255, 0.85);
+    --glass-shadow: 0 16px 40px rgba(30, 58, 138, 0.14), inset 0 1.5px 1.5px rgba(255,255,255,0.95);
+    --pill-bg: rgba(255, 255, 255, 0.72);
+    --pill-ink: #1d4ed8;
+    --accent: #2563eb;
+    --warn: #dc2626;
+    --warn-bg: rgba(254, 226, 226, 0.72);
+    --orb1: #60a5fa;
+    --orb2: #a78bfa;
+    --orb3: #34d399;
+  }
+
   /* ── Theme C: Subject Prism Tint (Color-Tinted Glass) ── */
   body[data-variant="c"] {
     --bg-base: #f4f2fb;
@@ -321,6 +341,7 @@
           </div>
         </div>
         <div class="mini-toggles">
+          <button class="pill-btn" id="modeToggle" type="button" title="라이트/다크 전환">🌙 다크</button>
           <button class="pill-btn" type="button">KOR</button>
         </div>
       </div>
@@ -450,15 +471,32 @@
   </div>
 
 <script>
-  // 시안 전환
+  // 시안 전환 + B 라이트/다크 토글
   const vBtns = document.querySelectorAll('.variant-btn');
+  const modeBtn = document.getElementById('modeToggle');
+  let bLight = false;
   function setVariant(v) {
-    document.body.setAttribute('data-variant', v);
-    vBtns.forEach(b => b.classList.toggle('on', b.dataset.v === v));
+    if (v === 'b-light') {
+      document.body.setAttribute('data-variant', 'b-light');
+      vBtns.forEach(b => b.classList.toggle('on', b.dataset.v === 'b'));
+      modeBtn.textContent = '☀️ 라이트';
+      bLight = true;
+    } else {
+      document.body.setAttribute('data-variant', v);
+      vBtns.forEach(b => b.classList.toggle('on', b.dataset.v === v));
+      if (v === 'b') { modeBtn.textContent = '🌙 다크'; bLight = false; }
+      else { modeBtn.textContent = '☀️ 라이트'; bLight = true; }
+    }
   }
-  vBtns.forEach(b => b.addEventListener('click', () => setVariant(b.dataset.v)));
+  vBtns.forEach(b => b.addEventListener('click', () => {
+    bLight = false;
+    setVariant(b.dataset.v);
+  }));
+  modeBtn.addEventListener('click', () => {
+    setVariant(bLight ? 'b' : 'b-light');
+  });
   const qv = new URLSearchParams(location.search).get('v');
-  if (qv && ['a','b','c'].includes(qv)) setVariant(qv);
+  if (qv && ['a','b','c','b-light'].includes(qv)) setVariant(qv);
 
   // 물방울 렌즈 탭 이동
   const lens = document.getElementById('tabLens');
