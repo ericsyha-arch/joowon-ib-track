@@ -61,7 +61,7 @@
     border-radius:999px;padding:7px 12px;font:inherit;font-size:12.5px;font-weight:600;cursor:pointer}
   .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
   .chip.needs{margin-left:auto}
-  .chip.needs.on{background:var(--bad);border-color:var(--bad);color:#fff}
+  .chip.needs.on{background:var(--solid-bad);border-color:var(--solid-bad);color:#fff}
   /* ── per-subject subtle palette ── */
   :root{
     --sk-science-bg:#eefaf4; --sk-science-bd:#bce5d0; --sk-science-fg:#157a4c;
@@ -91,11 +91,11 @@
   .chip[data-sk="iands"]:not(.on){background:var(--sk-iands-bg);border-color:var(--sk-iands-bd);color:var(--sk-iands-fg)}
   .chip[data-sk="english"]:not(.on){background:var(--sk-english-bg);border-color:var(--sk-english-bd);color:var(--sk-english-fg)}
   .chip[data-sk="other"]:not(.on){background:var(--sk-other-bg);border-color:var(--sk-other-bd);color:var(--sk-other-fg)}
-  .chip[data-sk="science"].on{background:var(--sk-science-fg);border-color:var(--sk-science-fg);color:#fff}
-  .chip[data-sk="math"].on{background:var(--sk-math-fg);border-color:var(--sk-math-fg);color:#fff}
-  .chip[data-sk="iands"].on{background:var(--sk-iands-fg);border-color:var(--sk-iands-fg);color:#fff}
-  .chip[data-sk="english"].on{background:var(--sk-english-fg);border-color:var(--sk-english-fg);color:#fff}
-  .chip[data-sk="other"].on{background:var(--sk-other-fg);border-color:var(--sk-other-fg);color:#fff}
+  .chip[data-sk="science"].on{background:var(--sk-science-fg);border-color:var(--sk-science-fg);color:var(--on-solid)}
+  .chip[data-sk="math"].on{background:var(--sk-math-fg);border-color:var(--sk-math-fg);color:var(--on-solid)}
+  .chip[data-sk="iands"].on{background:var(--sk-iands-fg);border-color:var(--sk-iands-fg);color:var(--on-solid)}
+  .chip[data-sk="english"].on{background:var(--sk-english-fg);border-color:var(--sk-english-fg);color:var(--on-solid)}
+  .chip[data-sk="other"].on{background:var(--sk-other-fg);border-color:var(--sk-other-fg);color:var(--on-solid)}
   .track[data-sk="science"]{background:linear-gradient(180deg,var(--sk-science-bg) 0%,var(--card) 120px);border-color:var(--sk-science-bd)}
   .track[data-sk="math"]{background:linear-gradient(180deg,var(--sk-math-bg) 0%,var(--card) 120px);border-color:var(--sk-math-bd)}
   .track[data-sk="iands"]{background:linear-gradient(180deg,var(--sk-iands-bg) 0%,var(--card) 120px);border-color:var(--sk-iands-bd)}
@@ -265,6 +265,7 @@
   .search{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);
     border-radius:12px;padding:8px 11px;margin:2px 0 10px}
   .search input{flex:1;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:13px}
+  .search input::placeholder{color:var(--ink3);opacity:1}
   .search .mag{color:var(--ink3);font-size:13px}
   .trend{display:grid;grid-template-columns:1fr;gap:6px;margin:8px 0 2px}
   .trow{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--bg)}
@@ -275,8 +276,8 @@
   .delta{font-size:11px;font-weight:700;border-radius:6px;padding:1px 6px}
   .delta.up{color:var(--good);background:var(--good-bg)}
   .delta.down{color:var(--bad);background:var(--bad-bg)}
-  .delta.same{color:var(--ink3);background:var(--line)}
-  .delta.first{color:var(--ink3);background:var(--line)}
+  .delta.same{color:var(--ink3);background:var(--bg)}
+  .delta.first{color:var(--ink3);background:var(--bg)}
   .fb{border:1px solid var(--line);border-radius:12px;padding:9px 10px;margin-bottom:6px;background:var(--card)}
   .fb .fhead{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:10.5px;color:var(--ink3)}
   .fb .fassign{font-size:12.5px;font-weight:700;margin:2px 0 3px}
@@ -327,7 +328,7 @@
   .done-btn .chkbox{width:20px;height:20px;border:2px solid var(--good);border-radius:5px;display:inline-flex;
     align-items:center;justify-content:center;font-size:14px;line-height:1;flex-shrink:0;background:transparent}
   .done-btn.on{border-color:var(--line);background:var(--bg);color:var(--ink2)}
-  .done-btn.on .chkbox{border-color:var(--good);background:var(--good);color:#fff}
+  .done-btn.on .chkbox{border-color:var(--good);background:var(--good);color:var(--on-solid)}
   details.done-archive{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--bg);padding:10px 12px}
   details.done-archive>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:6px;
     font-size:12.5px;font-weight:800;color:var(--good)}
@@ -342,7 +343,7 @@
   .done-undo{margin-top:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink2);border-radius:8px;
     padding:4px 9px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}
   .new-badge{display:inline-flex;align-items:center;padding:2px 7px;border-radius:999px;
-    background:#ef4444;color:#fff;font-size:10px;font-weight:800;letter-spacing:.3px}
+    background:var(--solid-bad);color:#fff;font-size:10px;font-weight:800;letter-spacing:.3px}
   .brand-row{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
   .hdr-ctrls{display:inline-flex;align-items:center;gap:6px;flex-shrink:0}
   .lang-toggle,.theme-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;background:var(--card);padding:2px;flex-shrink:0}
@@ -368,7 +369,7 @@
   .tr-flabel{font-size:10.5px;font-weight:800;color:var(--ink3);letter-spacing:.04em;margin:10px 2px 0}
   .tr-flabel:first-child{margin-top:0}
   .chips.tr-chips{padding:4px 0 6px;margin:0}
-  .chip.tr-empty{opacity:.5;border-style:dashed;font-weight:600}
+  .chip.tr-empty{opacity:1;color:var(--ink3);border-style:dashed;font-weight:600}
   .chart-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 12px 8px;margin:0 0 12px}
   .chart-head{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;margin:0}
   .chart-head h2{font-size:14.5px;font-weight:800;margin:0;letter-spacing:-.01em}
@@ -491,25 +492,27 @@
     /* ── Ice Aurora (라이트) ── */
     --bg:#e7eefc;
     --card:rgba(255,255,255,.55);
-    --ink:#0f172a; --ink2:#334155; --ink3:#64748b;
+    --ink:#0f172a; --ink2:#334155; --ink3:#556070;
     --line:rgba(100,120,160,.20);
-    --accent:#2563eb; --accent-soft:rgba(37,99,235,.10);
-    --good:#0f8a5f; --good-bg:rgba(16,185,129,.14);
-    --mid:#a16207;  --mid-bg:rgba(245,158,11,.17);
-    --bad:#dc2626;  --bad-bg:rgba(239,68,68,.14);
-    --ib:#4f46e5;   --ib-bg:rgba(99,102,241,.12);
-    --arch:#0d7a75; --arch-bg:rgba(13,148,136,.12);
+    --accent:#1d4ed8; --accent-soft:rgba(37,99,235,.10);
+    --good:#0a6b48; --good-bg:rgba(16,185,129,.14);
+    --mid:#855000;  --mid-bg:rgba(245,158,11,.17);
+    --bad:#b21f16;  --bad-bg:rgba(239,68,68,.14);
+    --ib:#4338ca;   --ib-bg:rgba(99,102,241,.12);
+    --arch:#0b6d68; --arch-bg:rgba(13,148,136,.12);
+    /* 채워진 버튼·배지 안의 글자색(밝은 테마: 흰 글자, 어두운 테마: 진한 잉크) */
+    --on-solid:#ffffff; --solid-bad:#b21f16;
     --glass-border:rgba(255,255,255,.85);
     --glass-shadow:0 16px 40px rgba(30,58,138,.13), inset 0 1.5px 1.5px rgba(255,255,255,.95);
     --glass-sheen:rgba(255,255,255,.55);
     --lens-bg:rgba(255,255,255,.74);
     --orb1:#60a5fa; --orb2:#a78bfa; --orb3:#34d399; --orb-op:.48;
 
-    --sk-science-bg:rgba(16,185,129,.13); --sk-science-bd:rgba(16,185,129,.30); --sk-science-fg:#0f7a52;
+    --sk-science-bg:rgba(16,185,129,.13); --sk-science-bd:rgba(16,185,129,.30); --sk-science-fg:#0d6f4b;
     --sk-math-bg:rgba(59,130,246,.13);    --sk-math-bd:rgba(59,130,246,.30);    --sk-math-fg:#1d4ed8;
-    --sk-iands-bg:rgba(245,158,11,.15);   --sk-iands-bd:rgba(245,158,11,.32);   --sk-iands-fg:#a16207;
+    --sk-iands-bg:rgba(245,158,11,.15);   --sk-iands-bd:rgba(245,158,11,.32);   --sk-iands-fg:#855000;
     --sk-english-bg:rgba(139,92,246,.13); --sk-english-bd:rgba(139,92,246,.30); --sk-english-fg:#6d28d9;
-    --sk-other-bg:rgba(236,72,153,.12);   --sk-other-bd:rgba(236,72,153,.28);   --sk-other-fg:#be185d;
+    --sk-other-bg:rgba(236,72,153,.12);   --sk-other-bd:rgba(236,72,153,.28);   --sk-other-fg:#a5144f;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
@@ -524,6 +527,7 @@
       --bad:#fca5a5;  --bad-bg:rgba(239,68,68,.22);
       --ib:#c4b5fd;   --ib-bg:rgba(124,58,237,.22);
       --arch:#5eead4; --arch-bg:rgba(13,148,136,.20);
+      --on-solid:#0b1220; --solid-bad:#b91c1c;
       --glass-border:rgba(255,255,255,.20);
       --glass-shadow:0 18px 44px rgba(0,0,0,.48), inset 0 1px 1px rgba(255,255,255,.26);
       --glass-sheen:rgba(255,255,255,.28);
@@ -549,6 +553,7 @@
     --bad:#fca5a5;  --bad-bg:rgba(239,68,68,.22);
     --ib:#c4b5fd;   --ib-bg:rgba(124,58,237,.22);
     --arch:#5eead4; --arch-bg:rgba(13,148,136,.20);
+    --on-solid:#0b1220; --solid-bad:#b91c1c;
     --glass-border:rgba(255,255,255,.20);
     --glass-shadow:0 18px 44px rgba(0,0,0,.48), inset 0 1px 1px rgba(255,255,255,.26);
     --glass-sheen:rgba(255,255,255,.28);
@@ -646,6 +651,15 @@
   .chip{box-shadow:0 6px 16px rgba(30,58,138,.08), inset 0 1px 1px rgba(255,255,255,.7);
     transition:transform .35s var(--spring), background .3s var(--ease), color .3s var(--ease)}
   .chips .chip{background:var(--card);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  /* 유리 배경 규칙이 .chip.on 의 배경을 덮어쓰지 않도록 선택자를 하나 더 준다(화이트·다크 공통) */
+  .chips .chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+  .chips .chip.needs.on{background:var(--solid-bad);border-color:var(--solid-bad);color:#fff}
+  /* 과목 칩 활성 상태는 과목 색을 유지한다(유리 배경 규칙보다 우선) */
+  .chips .chip[data-sk="science"].on{background:var(--sk-science-fg);border-color:var(--sk-science-fg);color:var(--on-solid)}
+  .chips .chip[data-sk="math"].on{background:var(--sk-math-fg);border-color:var(--sk-math-fg);color:var(--on-solid)}
+  .chips .chip[data-sk="iands"].on{background:var(--sk-iands-fg);border-color:var(--sk-iands-fg);color:var(--on-solid)}
+  .chips .chip[data-sk="english"].on{background:var(--sk-english-fg);border-color:var(--sk-english-fg);color:var(--on-solid)}
+  .chips .chip[data-sk="other"].on{background:var(--sk-other-fg);border-color:var(--sk-other-fg);color:var(--on-solid)}
 
   /* ── 눌림 스프링 ── */
   .card:active,.stat:active,.focus-card:active,.chip:active,.tr-lg:active,
