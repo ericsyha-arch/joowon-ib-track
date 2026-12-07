@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>주원이 IB 트랙 · Liquid Glass 시안 3종</title>
+<style>
+  @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+  :root {
+    --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --font: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; min-height: 100%; font-family: var(--font); overflow-x: hidden; }
+
+  /* ── Theme A: Aqua Daylight (Apple Weather / iOS White Glass) ── */
+  body[data-variant="a"] {
+    --bg-base: #eef4ff;
+    --ink: #111827;
+    --ink2: #4b5563;
+    --ink3: #6b7280;
+    --glass-bg: rgba(255, 255, 255, 0.56);
+    --glass-bg-strong: rgba(255, 255, 255, 0.74);
+    --glass-border: rgba(255, 255, 255, 0.78);
+    --glass-shadow: 0 12px 36px rgba(31, 61, 130, 0.10), inset 0 1px 1px rgba(255,255,255,0.95);
+    --pill-bg: rgba(255, 255, 255, 0.78);
+    --pill-ink: #1d4ed8;
+    --accent: #2563eb;
+    --warn: #dc2626;
+    --warn-bg: rgba(254, 226, 226, 0.72);
+    --orb1: #93c5fd;
+    --orb2: #c4b5fd;
+    --orb3: #6ee7b7;
+  }
+
+  /* ── Theme B: Deep Aurora (Dark Smoked Glass & Specular Prism) ── */
+  body[data-variant="b"] {
+    --bg-base: #070b14;
+    --ink: #f8fafc;
+    --ink2: #cbd5e1;
+    --ink3: #94a3b8;
+    --glass-bg: rgba(22, 30, 48, 0.52);
+    --glass-bg-strong: rgba(30, 41, 66, 0.68);
+    --glass-border: rgba(255, 255, 255, 0.22);
+    --glass-shadow: 0 18px 44px rgba(0, 0, 0, 0.48), inset 0 1px 1px rgba(255,255,255,0.28);
+    --pill-bg: rgba(255, 255, 255, 0.16);
+    --pill-ink: #93c5fd;
+    --accent: #60a5fa;
+    --warn: #fca5a5;
+    --warn-bg: rgba(153, 27, 27, 0.45);
+    --orb1: #2563eb;
+    --orb2: #7c3aed;
+    --orb3: #0d9488;
+  }
+
+  /* ── Theme C: Subject Prism Tint (Color-Tinted Glass) ── */
+  body[data-variant="c"] {
+    --bg-base: #f4f2fb;
+    --ink: #18181b;
+    --ink2: #3f3f46;
+    --ink3: #71717a;
+    --glass-bg: rgba(255, 255, 255, 0.44);
+    --glass-bg-strong: rgba(255, 255, 255, 0.66);
+    --glass-border: rgba(255, 255, 255, 0.72);
+    --glass-shadow: 0 14px 36px rgba(79, 45, 160, 0.12), inset 0 1.5px 1.5px rgba(255,255,255,0.92);
+    --pill-bg: linear-gradient(135deg, rgba(99,102,241,0.22), rgba(236,72,153,0.18));
+    --pill-ink: #4338ca;
+    --accent: #4f46e5;
+    --warn: #e11d48;
+    --warn-bg: rgba(255, 228, 230, 0.72);
+    --orb1: #a5b4fc;
+    --orb2: #f9a8d4;
+    --orb3: #fde68a;
+  }
+
+  body {
+    background: var(--bg-base);
+    color: var(--ink);
+    transition: background 0.5s var(--ease), color 0.4s var(--ease);
+    padding-bottom: calc(36px + env(safe-area-inset-bottom));
+  }
+
+  /* ── Animated Mesh Background for Real Refraction Visibility ── */
+  .mesh-bg {
+    position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none;
+  }
+  .orb {
+    position: absolute; border-radius: 50%; filter: blur(54px); opacity: 0.72;
+    animation: floatOrb 16s ease-in-out infinite alternate;
+  }
+  .orb.o1 { width: 320px; height: 320px; top: -60px; left: -60px; background: var(--orb1); }
+  .orb.o2 { width: 300px; height: 300px; top: 210px; right: -80px; background: var(--orb2); animation-delay: -5s; }
+  .orb.o3 { width: 280px; height: 280px; bottom: -40px; left: 15%; background: var(--orb3); animation-delay: -10s; }
+  @keyframes floatOrb {
+    0% { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(26px, 34px) scale(1.12); }
+  }
+
+  /* ── Glass Surface Core ── */
+  .glass {
+    position: relative;
+    background: var(--glass-bg);
+    backdrop-filter: blur(22px) saturate(185%);
+    -webkit-backdrop-filter: blur(22px) saturate(185%);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    border-radius: 22px;
+    overflow: hidden;
+    transition: transform 0.45s var(--spring), box-shadow 0.35s var(--ease), background 0.4s var(--ease);
+  }
+  /* Dynamic Specular Rim Highlight */
+  .glass::before {
+    content: "";
+    position: absolute; inset: 0; border-radius: inherit; padding: 1px;
+    background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 0%), rgba(255,255,255,0.85), transparent 65%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor; mask-composite: exclude;
+    pointer-events: none;
+  }
+  .glass-press:active {
+    transform: scale(0.975);
+  }
+
+  .wrap {
+    position: relative; z-index: 1;
+    max-width: 440px; margin: 0 auto; padding: 12px 14px 28px;
+  }
+
+  /* ── Variant Switcher Bar ── */
+  .variant-bar {
+    display: flex; align-items: center; gap: 4px; padding: 4px;
+    border-radius: 999px; margin-bottom: 14px;
+    background: var(--glass-bg-strong);
+    backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  }
+  .variant-btn {
+    flex: 1; border: 0; background: transparent; color: var(--ink2);
+    font: inherit; font-size: 11.5px; font-weight: 700;
+    padding: 8px 6px; border-radius: 999px; cursor: pointer;
+    transition: all 0.35s var(--spring);
+  }
+  .variant-btn.on {
+    background: var(--ink); color: var(--bg-base);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+    transform: scale(1.02);
+  }
+
+  /* ── Header ── */
+  .header-card {
+    padding: 16px 16px 14px; margin-bottom: 12px;
+  }
+  .header-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand-ico {
+    width: 40px; height: 40px; border-radius: 14px;
+    display: grid; place-items: center; font-size: 20px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.7), rgba(255,255,255,0.2));
+    border: 1px solid var(--glass-border);
+    box-shadow: inset 0 1px 2px rgba(255,255,255,0.8);
+  }
+  body[data-variant="b"] .brand-ico {
+    background: linear-gradient(135deg, rgba(96,165,250,0.3), rgba(124,58,237,0.25));
+  }
+  .brand h1 { font-size: 18px; font-weight: 800; margin: 0; letter-spacing: -0.02em; }
+  .brand p { font-size: 11.5px; color: var(--ink3); margin: 2px 0 0; }
+  .mini-toggles { display: flex; gap: 6px; }
+  .pill-btn {
+    border: 1px solid var(--glass-border); background: var(--glass-bg-strong);
+    color: var(--ink2); font: inherit; font-size: 11px; font-weight: 700;
+    padding: 6px 10px; border-radius: 999px; cursor: pointer;
+    transition: transform 0.3s var(--spring);
+  }
+  .pill-btn:active { transform: scale(0.92); }
+  .meta-pills { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+  .meta-pill {
+    font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+    background: rgba(99, 102, 241, 0.14); color: var(--accent);
+    border: 1px solid rgba(99, 102, 241, 0.22);
+  }
+  .meta-pill.teal {
+    background: rgba(13, 148, 136, 0.14); color: #0f766e;
+    border-color: rgba(13, 148, 136, 0.24);
+  }
+  body[data-variant="b"] .meta-pill.teal { color: #5eead4; }
+
+  /* ── Liquid Lens Tabs ── */
+  .liquid-tabs {
+    position: relative; display: grid; grid-template-columns: repeat(3, 1fr);
+    padding: 5px; border-radius: 18px; margin-bottom: 12px;
+  }
+  .tab-lens {
+    position: absolute; top: 5px; left: 5px;
+    width: calc((100% - 10px) / 3); height: calc(100% - 10px);
+    border-radius: 13px;
+    background: var(--pill-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08), inset 0 1px 1px rgba(255,255,255,0.8);
+    transition: transform 0.5s var(--spring);
+    pointer-events: none;
+  }
+  .tab-btn {
+    position: relative; z-index: 1; border: 0; background: transparent;
+    color: var(--ink2); font: inherit; font-size: 12.5px; font-weight: 700;
+    padding: 9px 4px; cursor: pointer; transition: color 0.25s, transform 0.35s var(--spring);
+  }
+  .tab-btn.on { color: var(--pill-ink); transform: scale(1.04); }
+
+  /* ── 3-Column KPI Glass Cards ── */
+  .kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-bottom: 12px; }
+  .kpi {
+    padding: 13px 8px; text-align: center; border-radius: 20px;
+  }
+  .kpi .val { font-size: 22px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+  .kpi .lbl { font-size: 11px; color: var(--ink3); margin-top: 4px; font-weight: 600; }
+  .kpi.warn .val { color: var(--warn); }
+
+  /* ── Heatmap Card ── */
+  .section-card { padding: 15px; margin-bottom: 12px; }
+  .sec-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+  .sec-title { font-size: 14px; font-weight: 800; margin: 0; letter-spacing: -0.01em; }
+  .sec-sub { font-size: 11px; color: var(--ink3); }
+
+  .hm-table { width: 100%; border-collapse: separate; border-spacing: 5px; }
+  .hm-table th { font-size: 11px; color: var(--ink3); font-weight: 700; padding-bottom: 2px; }
+  .hm-subj { font-size: 12px; font-weight: 700; color: var(--ink); text-align: left; padding-right: 4px; white-space: nowrap; }
+  .hm-cell {
+    height: 30px; border-radius: 10px; text-align: center; font-size: 11.5px; font-weight: 700;
+    border: 1px solid rgba(255,255,255,0.45);
+    backdrop-filter: blur(8px);
+    transition: transform 0.35s var(--spring);
+  }
+  .hm-cell:active { transform: scale(1.12); }
+  .lv-good { background: rgba(16, 185, 129, 0.24); color: #047857; }
+  .lv-mid  { background: rgba(245, 158, 11, 0.24); color: #b45309; }
+  .lv-low  { background: rgba(239, 68, 68, 0.24); color: #b91c1c; }
+  .lv-none { background: rgba(148, 163, 184, 0.14); color: var(--ink3); border-color: transparent; }
+  body[data-variant="b"] .lv-good { color: #6ee7b7; background: rgba(16, 185, 129, 0.22); border-color: rgba(110,231,183,0.25); }
+  body[data-variant="b"] .lv-mid  { color: #fcd34d; background: rgba(245, 158, 11, 0.22); border-color: rgba(252,211,77,0.25); }
+  body[data-variant="b"] .lv-low  { color: #fca5a5; background: rgba(239, 68, 68, 0.24); border-color: rgba(252,165,165,0.25); }
+
+  /* ── Subject Cards ── */
+  .subj-list { display: flex; flex-direction: column; gap: 10px; }
+  .subj-card {
+    padding: 14px 15px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    cursor: pointer;
+  }
+  body[data-variant="c"] .subj-card[data-sk="science"] {
+    background: linear-gradient(135deg, rgba(16,185,129,0.20), rgba(255,255,255,0.52));
+    border-color: rgba(16,185,129,0.38);
+  }
+  body[data-variant="c"] .subj-card[data-sk="math"] {
+    background: linear-gradient(135deg, rgba(59,130,246,0.20), rgba(255,255,255,0.52));
+    border-color: rgba(59,130,246,0.38);
+  }
+  body[data-variant="c"] .subj-card[data-sk="iands"] {
+    background: linear-gradient(135deg, rgba(245,158,11,0.20), rgba(255,255,255,0.52));
+    border-color: rgba(245,158,11,0.38);
+  }
+  body[data-variant="c"] .subj-card[data-sk="english"] {
+    background: linear-gradient(135deg, rgba(139,92,246,0.20), rgba(255,255,255,0.52));
+    border-color: rgba(139,92,246,0.38);
+  }
+
+  .subj-left { display: flex; align-items: center; gap: 11px; min-width: 0; }
+  .subj-dot {
+    width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center;
+    font-size: 16px; flex-shrink: 0;
+    border: 1px solid rgba(255,255,255,0.5);
+  }
+  .dot-sci { background: rgba(16,185,129,0.2); }
+  .dot-mat { background: rgba(59,130,246,0.2); }
+  .dot-ins { background: rgba(245,158,11,0.2); }
+  .dot-eng { background: rgba(139,92,246,0.2); }
+  .subj-name { font-size: 14.5px; font-weight: 800; margin: 0; }
+  .subj-desc { font-size: 11.5px; color: var(--ink2); margin: 2px 0 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 215px; }
+
+  .need-badge {
+    flex-shrink: 0; font-size: 11.5px; font-weight: 800; padding: 5px 10px; border-radius: 999px;
+    background: var(--warn-bg); color: var(--warn);
+    border: 1px solid rgba(239,68,68,0.25);
+  }
+  .ok-badge {
+    flex-shrink: 0; font-size: 11.5px; font-weight: 700; padding: 5px 10px; border-radius: 999px;
+    background: rgba(16,185,129,0.16); color: #059669;
+  }
+  body[data-variant="b"] .ok-badge { color: #6ee7b7; }
+
+  .caption-note {
+    text-align: center; font-size: 11px; color: var(--ink3); margin-top: 14px;
+  }
+</style>
+</head>
+<body data-variant="a">
+  <div class="mesh-bg">
+    <div class="orb o1"></div>
+    <div class="orb o2"></div>
+    <div class="orb o3"></div>
+  </div>
+
+  <div class="wrap">
+    <!-- 시안 전환 바 -->
+    <div class="variant-bar" role="tablist" aria-label="Liquid Glass 시안 선택">
+      <button class="variant-btn on" data-v="a">A. 데이라이트</button>
+      <button class="variant-btn" data-v="b">B. 딥 오로라</button>
+      <button class="variant-btn" data-v="c">C. 프리즘 틴트</button>
+    </div>
+
+    <!-- 헤더 유리 카드 -->
+    <section class="glass header-card">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-ico">🎓</div>
+          <div>
+            <h1>주원이 IB 트랙</h1>
+            <p>SFS G6 · MYP Year 1 · 성적·교사 피드백</p>
+          </div>
+        </div>
+        <div class="mini-toggles">
+          <button class="pill-btn" type="button">KOR</button>
+        </div>
+      </div>
+      <div class="meta-pills">
+        <span class="meta-pill teal">📚 개인 Archive 연결</span>
+        <span class="meta-pill">📘 IB 공식 실라버스 축</span>
+      </div>
+    </section>
+
+    <!-- 물방울 렌즈 탭 -->
+    <nav class="glass liquid-tabs" aria-label="메인 탭">
+      <div class="tab-lens" id="tabLens"></div>
+      <button class="tab-btn on" data-idx="0" type="button">첫 화면</button>
+      <button class="tab-btn" data-idx="1" type="button">과목별 트랙</button>
+      <button class="tab-btn" data-idx="2" type="button">📊 성적 추이</button>
+    </nav>
+
+    <!-- 3단 KPI -->
+    <section class="kpi-grid">
+      <div class="glass glass-press kpi warn">
+        <div class="val">5</div>
+        <div class="lbl">보완 필요</div>
+      </div>
+      <div class="glass glass-press kpi">
+        <div class="val">14</div>
+        <div class="lbl">전체 과제</div>
+      </div>
+      <div class="glass glass-press kpi">
+        <div class="val">5.2<span style="font-size:13px;font-weight:600;opacity:.6">/8</span></div>
+        <div class="lbl">평균 루브릭</div>
+      </div>
+    </section>
+
+    <!-- Criterion A~D 히트맵 -->
+    <section class="glass section-card">
+      <div class="sec-head">
+        <h2 class="sec-title">과목 × Criterion 한눈에 보기</h2>
+        <span class="sec-sub">MYP 8점 기준</span>
+      </div>
+      <table class="hm-table">
+        <thead>
+          <tr>
+            <th>과목</th><th>A</th><th>B</th><th>C</th><th>D</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="hm-subj">🔬 Science</td>
+            <td class="hm-cell lv-good">5</td>
+            <td class="hm-cell lv-mid">서술</td>
+            <td class="hm-cell lv-low">4</td>
+            <td class="hm-cell lv-none">-</td>
+          </tr>
+          <tr>
+            <td class="hm-subj">📐 Math</td>
+            <td class="hm-cell lv-good">6</td>
+            <td class="hm-cell lv-none">-</td>
+            <td class="hm-cell lv-low">4</td>
+            <td class="hm-cell lv-low">4</td>
+          </tr>
+          <tr>
+            <td class="hm-subj">🌍 I &amp; S</td>
+            <td class="hm-cell lv-good">6</td>
+            <td class="hm-cell lv-mid">5</td>
+            <td class="hm-cell lv-mid">5</td>
+            <td class="hm-cell lv-none">예정</td>
+          </tr>
+          <tr>
+            <td class="hm-subj">📖 English</td>
+            <td class="hm-cell lv-good">6</td>
+            <td class="hm-cell lv-good">6</td>
+            <td class="hm-cell lv-none">-</td>
+            <td class="hm-cell lv-none">-</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 과목별 카드 -->
+    <section class="subj-list">
+      <div class="glass glass-press subj-card" data-sk="science">
+        <div class="subj-left">
+          <div class="subj-dot dot-sci">🔬</div>
+          <div>
+            <div class="subj-name">MYP Science</div>
+            <div class="subj-desc">Unit 1 · Criteria C 실험 오차 분석 보완</div>
+          </div>
+        </div>
+        <span class="need-badge">보완 2건</span>
+      </div>
+
+      <div class="glass glass-press subj-card" data-sk="math">
+        <div class="subj-left">
+          <div class="subj-dot dot-mat">📐</div>
+          <div>
+            <div class="subj-name">MYP Math</div>
+            <div class="subj-desc">Unit 1 · C/D 실생활 정당화 표현 연습</div>
+          </div>
+        </div>
+        <span class="need-badge">보완 2건</span>
+      </div>
+
+      <div class="glass glass-press subj-card" data-sk="iands">
+        <div class="subj-left">
+          <div class="subj-dot dot-ins">🌍</div>
+          <div>
+            <div class="subj-name">I &amp; S</div>
+            <div class="subj-desc">12/18 Criterion D 노트테이킹 대비</div>
+          </div>
+        </div>
+        <span class="need-badge">보완 1건</span>
+      </div>
+
+      <div class="glass glass-press subj-card" data-sk="english">
+        <div class="subj-left">
+          <div class="subj-dot dot-eng">📖</div>
+          <div>
+            <div class="subj-name">L &amp; L English</div>
+            <div class="subj-desc">모든 루브릭 안정권 · 심화 독해 유지</div>
+          </div>
+        </div>
+        <span class="ok-badge">양호</span>
+      </div>
+    </section>
+
+    <div class="caption-note">Liquid Glass UI 시안 테스트 · 상단 버튼으로 A/B/C 전환 가능</div>
+  </div>
+
+<script>
+  // 시안 전환
+  const vBtns = document.querySelectorAll('.variant-btn');
+  function setVariant(v) {
+    document.body.setAttribute('data-variant', v);
+    vBtns.forEach(b => b.classList.toggle('on', b.dataset.v === v));
+  }
+  vBtns.forEach(b => b.addEventListener('click', () => setVariant(b.dataset.v)));
+  const qv = new URLSearchParams(location.search).get('v');
+  if (qv && ['a','b','c'].includes(qv)) setVariant(qv);
+
+  // 물방울 렌즈 탭 이동
+  const lens = document.getElementById('tabLens');
+  const tBtns = document.querySelectorAll('.tab-btn');
+  tBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const idx = Number(btn.dataset.idx);
+      tBtns.forEach(x => x.classList.remove('on'));
+      btn.classList.add('on');
+      lens.style.transform = `translateX(${idx * 100}%)`;
+    });
+  });
+
+  // 동적 스펙큘러 하이라이트 (포인터/터치 위치 추적)
+  document.addEventListener('pointermove', e => {
+    document.querySelectorAll('.glass').forEach(el => {
+      const r = el.getBoundingClientRect();
+      el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  }, { passive: true });
+</script>
+</body>
+</html>
