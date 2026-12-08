@@ -1606,18 +1606,21 @@
   function isHomeScreen(){
     return state.tab==='track' && state.subject==='all' && !state.needsOnly && !(state.q||'').trim();
   }
+  function prepInDetail(){
+    return state.tab==='prep' && (prepState.subj!=='all' || prepState.needOnly || !!(prepState.q||'').trim());
+  }
   function renderFab(){
     var b=document.getElementById('fabBack');
     if(!b) return;
     if(isHomeScreen()){ b.hidden=true; document.body.classList.remove('has-fab'); return; }
-    var prepDetail = (state.tab==='prep' && prepState.subj!=='all');
+    var prepDetail = prepInDetail();
     b.hidden=false;
     document.body.classList.add('has-fab');
     b.setAttribute('data-fab', prepDetail? 'prepsubj' : 'home');
     b.textContent = prepDetail? T('← 예습 과목 목록으로','← Prep Subjects') : T('← 첫 화면으로','← Home');
   }
   function goHome(){
-    if(state.tab==='prep' && prepState.subj!=='all'){
+    if(prepInDetail()){
       prepState.subj='all'; prepState.q=''; prepState.needOnly=false;
       var pqi=document.getElementById('prepQ'); if(pqi) pqi.value='';
       renderPrep(); window.scrollTo({top:0,behavior:'smooth'}); return;
