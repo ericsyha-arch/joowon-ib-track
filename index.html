@@ -1105,6 +1105,10 @@
     document.getElementById('tabTrack').textContent = T('실라버스 트랙', 'Syllabus Track');
     document.getElementById('tabTrend').textContent = T('📊 성적 추이', '📊 Trends');
     document.getElementById('tabPrepLbl').textContent = T('📚 예습 과정', '📚 Chapter Prep');
+    var ofb=document.getElementById('openFeedBtn');
+    if(ofb) ofb.textContent = T('📋 성적 카드 전체 목록 보기', '📋 All Score Cards');
+    var fhb=document.getElementById('feedHomeBtn');
+    if(fhb) fhb.textContent = T('← 실라버스 트랙으로', '← Back to Syllabus Track');
     document.getElementById('hdrOrder').textContent = T(
       '기준 서열: ① 학교 루브릭 → ② IB 공식 → ③ 개념·유튜브 → ④ 아카이브 기출·문제뱅크',
       'Order: ① School Rubric → ② IB Official → ③ Khan · YouTube → ④ Practice Drills'
@@ -1945,6 +1949,8 @@
         '<div class="p-grid" style="margin-top:8px">'+doneList.map(prepCardHTML).join('')+'</div></details>'
       : '';
     var sn=document.getElementById('prepSrcnote');
+    var pq=document.getElementById('prepQ');
+    if(pq) pq.placeholder=T('단원명·개념·영문 키워드 검색 (예: photosynthesis, area)','Search chapters or keywords (e.g. photosynthesis, area)');
     if(sn) sn.textContent=T(
       '학교 이메일·구글 클래스룸에서 새 단원·공부 챕터가 포착되면 이 탭에 예습 카드가 추가됩니다 · 데이터 '+PREP_DATA.updated,
       'New units and study chapters found in school email and Google Classroom are added here · data '+PREP_DATA.updated);
