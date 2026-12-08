@@ -638,7 +638,7 @@
     transition:transform .5s var(--spring), background .4s var(--ease);
   }
   .tabs:has(#tabTrend.on) .tab-lens{transform:translateX(calc(100% + 6px))}
-  .tabs:has(#tabFeed.on)  .tab-lens{transform:translateX(calc(200% + 12px))}
+  .tabs:has(#tabPrep.on)  .tab-lens{transform:translateX(calc(200% + 12px))}
 
   /* ── KPI · 히트맵 · 과목/과제 카드 ── */
   .summary{gap:9px}
@@ -698,6 +698,117 @@
     #hdrTitle,h1{white-space:nowrap}
     .hdr-ctrls{margin-left:auto}
   }
+
+  /* ══════════════════════════════════════════════════════════════════════
+     📚 예습 과정 (Chapter Prep) — 새 챕터 선행·예습 트랙
+     기존 Liquid Glass 표면·과목 팔레트 변수를 그대로 쓰고, 클래스만 p- 로 둔다.
+     ══════════════════════════════════════════════════════════════════════ */
+  .stat.ok .n{color:var(--good)}
+  .p-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px}
+  .p-sec{background:var(--card);border:1px solid var(--glass-border);border-radius:20px;
+    padding:13px 14px 12px;margin:0 0 12px;box-shadow:var(--glass-shadow);
+    -webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);
+    position:relative}
+  .p-sec[data-sk="science"]{border-color:var(--sk-science-bd);background:linear-gradient(180deg,var(--sk-science-bg) 0%,var(--card) 120px)}
+  .p-sec[data-sk="math"]{border-color:var(--sk-math-bd);background:linear-gradient(180deg,var(--sk-math-bg) 0%,var(--card) 120px)}
+  .p-sec[data-sk="iands"]{border-color:var(--sk-iands-bd);background:linear-gradient(180deg,var(--sk-iands-bg) 0%,var(--card) 120px)}
+  .p-sec[data-sk="english"]{border-color:var(--sk-english-bd);background:linear-gradient(180deg,var(--sk-english-bg) 0%,var(--card) 120px)}
+  .p-sec[data-sk="other"]{border-color:var(--sk-other-bd);background:linear-gradient(180deg,var(--sk-other-bg) 0%,var(--card) 120px)}
+  .p-sec-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .p-sec-head h2{font-size:16.5px;font-weight:800;margin:0;letter-spacing:-.01em}
+  .p-sec-cnt{margin-left:auto;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;
+    background:var(--bad-bg);color:var(--bad)}
+  .p-sec-cnt.ok{background:var(--good-bg);color:var(--good)}
+  .p-card{background:var(--card);border:1px solid var(--glass-border);border-radius:18px;
+    padding:12px 13px;box-shadow:var(--glass-shadow);position:relative;overflow:hidden;
+    transition:transform .45s var(--spring), box-shadow .35s var(--ease),
+               background .4s var(--ease), border-color .4s var(--ease)}
+  .p-card[data-sk="science"]{border-color:var(--sk-science-bd)}
+  .p-card[data-sk="math"]{border-color:var(--sk-math-bd)}
+  .p-card[data-sk="iands"]{border-color:var(--sk-iands-bd)}
+  .p-card[data-sk="english"]{border-color:var(--sk-english-bd)}
+  .p-card[data-sk="other"]{border-color:var(--sk-other-bd)}
+  .p-card:active{transform:scale(.985)}
+  .p-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;cursor:pointer}
+  .p-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:5px}
+  .p-title{font-size:15px;font-weight:800;margin:2px 0 0;letter-spacing:-.01em;line-height:1.38}
+  .p-sub{font-size:12px;color:var(--ink2);margin:3px 0 0}
+  .p-chev{font-size:11px;color:var(--ink3);padding:4px 6px;flex-shrink:0;transition:transform .25s var(--ease)}
+  .p-card.open .p-chev{transform:rotate(180deg)}
+  .p-body{display:none;margin-top:12px;padding-top:11px;border-top:1px dashed var(--line)}
+  .p-card.open .p-body{display:block}
+  .p-sec-box{margin-bottom:12px}
+  .p-lbl{font-size:11.5px;font-weight:800;color:var(--ink2);margin:0 0 6px;display:flex;align-items:center;gap:5px}
+  .p-ctx{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:9px 11px;
+    font-size:12.5px;color:var(--ink);line-height:1.55}
+  .p-vocab{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+  .p-vocab span{font-size:11px;background:var(--accent-soft);color:var(--accent);
+    padding:3px 8px;border-radius:8px;font-weight:700}
+  .p-links{display:flex;flex-direction:column;gap:5px}
+  a.p-link{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;text-decoration:none;
+    color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;
+    padding:8px 10px;font-size:12px;font-weight:700;line-height:1.4;
+    transition:transform .2s var(--spring), border-color .2s var(--ease)}
+  a.p-link:hover{border-color:var(--accent)}
+  a.p-link.khan{border-color:var(--sk-science-bd);background:var(--sk-science-bg);color:var(--sk-science-fg)}
+  a.p-link.yt{border-color:#e89b96;background:#fff1f0;color:#b92b27}
+  :root[data-theme="dark"] a.p-link.yt{border-color:#692c2e;background:#2b1517;color:#ff948e}
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) a.p-link.yt{border-color:#692c2e;background:#2b1517;color:#ff948e}
+  }
+  a.p-link small{display:block;font-size:10.5px;color:var(--ink3);font-weight:600;margin-top:1px;line-height:1.45}
+  a.p-link .p-ext{font-size:11px;font-weight:800;flex-shrink:0;opacity:.85}
+  details.p-qwrap{background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:8px 10px}
+  details.p-qwrap>summary{cursor:pointer;list-style:none;font-size:12px;font-weight:800;color:var(--ib)}
+  details.p-qwrap>summary::-webkit-details-marker{display:none}
+  .p-q{margin-top:9px;padding-top:8px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.5}
+  .p-q:first-of-type{border-top:0;padding-top:2px}
+  .p-qk{font-size:11.5px;color:var(--ink3);margin-top:2px}
+  details.p-awrap{margin-top:6px;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:6px 9px}
+  details.p-awrap>summary{font-size:11.5px;font-weight:700;color:var(--good);cursor:pointer;list-style:none}
+  details.p-awrap>summary::-webkit-details-marker{display:none}
+  .p-ans{font-size:12px;color:var(--ink2);margin-top:5px;line-height:1.55}
+  .p-ans b{color:var(--good);font-weight:800}
+  .p-ans u{text-decoration-thickness:2px;text-underline-offset:2px}
+  .p-ko{margin-top:4px;color:var(--ink)}
+  .p-done-row{display:flex;justify-content:flex-end;margin-top:10px}
+  .p-done{border:1px solid var(--good);background:var(--good-bg);color:var(--good);font:inherit;
+    font-size:12px;font-weight:800;padding:7px 13px;border-radius:999px;cursor:pointer;
+    transition:transform .3s var(--spring)}
+  .p-done:active{transform:scale(.96)}
+  .p-done.undo{border-color:var(--line);background:var(--bg);color:var(--ink2)}
+  .p-empty{font-size:12px;color:var(--ink3);padding:8px 2px;margin:0}
+  /* 탭 우상단 미열람 신규 표시 */
+  .tabs button .tab-new{position:absolute;top:0;right:3px;font-size:9.5px;font-weight:800;
+    font-style:italic;line-height:1;letter-spacing:.3px;color:var(--bad);pointer-events:none;
+    text-shadow:0 0 6px var(--bg)}
+  /* 어느 탭도 선택되지 않은 화면(성적 카드 전체 목록)에서는 렌즈를 감춘다 */
+  .tab-lens{transition:transform .5s var(--spring), background .4s var(--ease), opacity .3s var(--ease)}
+  .tabs:not(:has(#tabTrack.on)):not(:has(#tabTrend.on)):not(:has(#tabPrep.on)) .tab-lens{opacity:0}
+  .p-card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+    background:radial-gradient(220px circle at var(--mx,50%) var(--my,-80px), var(--glass-sheen), transparent 62%);
+    opacity:0;transition:opacity .35s var(--ease);mix-blend-mode:screen}
+  .p-card.lg-spec::after{opacity:.42}
+  :root[data-theme="dark"] .p-card.lg-spec::after{opacity:.55}
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) .p-card.lg-spec::after{opacity:.55}
+  }
+  .footlink{border:0;background:transparent;color:var(--accent);font:inherit;font-size:11px;
+    font-weight:800;text-decoration:underline;text-underline-offset:2px;cursor:pointer;padding:8px 4px 0;line-height:1}
+  @media (min-width:760px){
+    .p-grid{grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+    .p-sec-head h2{font-size:20px}
+    .p-sec-cnt{font-size:13.5px}
+    .p-title{font-size:17px}
+    .p-sub,.p-ctx,.p-q,.p-ans,a.p-link{font-size:14.5px}
+    .p-lbl{font-size:14px}
+    .p-vocab span{font-size:13px}
+    a.p-link small,.p-qk{font-size:13px}
+    details.p-qwrap>summary,details.p-awrap>summary,.p-done{font-size:14px}
+    .p-empty{font-size:14px}
+    .footlink{font-size:14px}
+    .stat.ok .n{font-size:27px}
+  }
 </style>
 </head>
 <body class="locked">
@@ -746,7 +857,7 @@
 
       <button id="tabTrack" class="on" data-tab="track">실라버스 트랙</button>
       <button id="tabTrend" data-tab="trend">📊 성적 추이</button>
-      <button id="tabFeed" data-tab="feed">성적 카드</button>
+      <button id="tabPrep" data-tab="prep"><span id="tabPrepLbl">📚 예습 과정</span><span class="tab-new" id="tabPrepNew" hidden>new</span></button>
     </div>
     <p class="order" id="hdrOrder">기준 서열: ① 학교 루브릭 → ② IB 공식 → ③ 개념·유튜브 → ④ 아카이브 기출·문제뱅크</p>
     <div class="sync-row" id="syncRow" hidden>
@@ -769,6 +880,16 @@
   <main id="feedView" hidden>
     <div class="chips" id="chips"></div>
     <div id="cards"></div>
+    <button type="button" class="back-home-btn" id="feedHomeBtn">← 실라버스 트랙으로</button>
+  </main>
+
+  <main id="prepView" hidden>
+    <section class="summary" id="prepSummary"></section>
+    <div class="search"><span class="mag">🔍</span><input id="prepQ" type="search" placeholder="단원명·개념·영문 키워드 검색 (예: photosynthesis, area)" autocomplete="off"></div>
+    <div class="chips" id="prepChips"></div>
+    <div id="prepContent"></div>
+    <div id="prepDoneWrap"></div>
+    <p class="srcnote" id="prepSrcnote"></p>
   </main>
 
   <main id="trendView" hidden>
@@ -799,6 +920,7 @@
   <footer>
     교사 코멘트·점수는 ManageBac 메일 원문 그대로입니다.<br>
     IB 기준 정의: IB MYP Subject Brief (ibo.org 공개 자료) · 아카이브: baekgujuju Archive v2
+    <br><button type="button" class="footlink" id="openFeedBtn">📋 성적 카드 전체 목록 보기</button>
   </footer>
 </div>
 
@@ -982,7 +1104,7 @@
     document.getElementById('ibAxisBadge').textContent = T('IB 공식 기준 축', 'IB Official Rubric Axis');
     document.getElementById('tabTrack').textContent = T('실라버스 트랙', 'Syllabus Track');
     document.getElementById('tabTrend').textContent = T('📊 성적 추이', '📊 Trends');
-    document.getElementById('tabFeed').textContent = T('성적 카드', 'Score Feed');
+    document.getElementById('tabPrepLbl').textContent = T('📚 예습 과정', '📚 Chapter Prep');
     document.getElementById('hdrOrder').textContent = T(
       '기준 서열: ① 학교 루브릭 → ② IB 공식 → ③ 개념·유튜브 → ④ 아카이브 기출·문제뱅크',
       'Order: ① School Rubric → ② IB Official → ③ Khan · YouTube → ④ Practice Drills'
@@ -1460,15 +1582,395 @@
       '<div class="card"><div class="empty">'+T('조건에 맞는 피드백이 없습니다.','No matching feedback.')+'</div></div>';
   }
 
+
+  /* ═════════════ 📚 예습 과정 (Chapter Prep) — 새 챕터 선행·예습 트랙 ═════════════ */
+  var PREP_DATA = {
+    updated: "2026-12-08 12:40 KST",
+    subjects: [
+      { key:"science", ko:"과학 · MYP Science [4]", en:"Science · MYP [4]" },
+      { key:"iands",   ko:"I&S · 역사/사회 [4]",   en:"I&S · Individuals & Societies [4]" },
+      { key:"math",    ko:"수학 · MYP Math [6]",   en:"Math · MYP [6]" },
+      { key:"other",   ko:"드라마 · Drama 6",      en:"Drama 6" }
+    ],
+    chapters: [
+      {
+        id: "sci-crit-d-20261208",
+        sk: "science",
+        date: "2026-12-08",
+        isNew: true,
+        title_ko: "Criterion D: 과학이 세상과 환경에 미치는 영향 성찰 (광합성 & 식물 변인)",
+        title_en: "Criterion D: Reflecting on the Impacts of Science (Photosynthesis & Plant Variables)",
+        sub_ko: "수업 도입: The Farmer's Dilemma · 온실 광합성 변인 조절",
+        sub_en: "Class intro: The Farmer's Dilemma · Greenhouse photosynthesis variables",
+        ctx_ko: "12/8(화) Ms. Teather 선생님 수업에서 Criterion D(과학이 사회·윤리·환경에 미치는 영향 평가) 단원이 새로 시작되었습니다. 온실에서 식물의 광합성 조건(빛·물·이산화탄소)을 조절할 때 생기는 딜레마('The Farmer's Dilemma')를 탐구하며, 향후 수행평가로 이어질 가능성이 높습니다.",
+        ctx_en: "Started Dec 8 in Ms. Teather's class: Criterion D (Reflecting on the Impacts of Science). Explored 'The Farmer's Dilemma' and how controlling greenhouse variables affects photosynthesis, crop yield, environment, and ethics.",
+        vocab: [
+          "Photosynthesis (광합성)", "Chloroplast / Chlorophyll (엽록체 / 엽록소)",
+          "Independent vs. Dependent Variable (독립·종속 변인)", "Limiting Factor (제한 요인)",
+          "Ethical / Environmental Impact (윤리적·환경적 영향)"
+        ],
+        khan: [
+          {
+            title_ko: "Khan Academy · 중등 생물학 (Middle School Biology)",
+            title_en: "Khan Academy · Middle School Biology",
+            desc_ko: "Matter and energy in organisms 단원 — 광합성 입력(CO₂·물·빛)과 산출(포도당·산소)",
+            desc_en: "Unit: Matter and energy in organisms — inputs & outputs of photosynthesis",
+            url: "https://www.khanacademy.org/science/ms-biology"
+          },
+          {
+            title_ko: "Khan Academy · 과학적 탐구와 변인 통제",
+            title_en: "Khan Academy · The Scientific Method & Variables",
+            desc_ko: "실험에서 독립변인·종속변인·통제변인을 구분해 과학적 결론을 내리는 법",
+            desc_en: "How to isolate independent, dependent, and controlled variables",
+            url: "https://www.khanacademy.org/science/biology/intro-to-biology/science-of-biology/a/the-science-of-biology"
+          }
+        ],
+        youtube: [
+          {
+            title_ko: "Photosynthesis in organisms (Khan Academy, 약 4분)",
+            title_en: "Photosynthesis in organisms (Khan Academy, ~4m)",
+            desc_ko: "토마토 식물 'Planty'를 통해 광합성 원리와 엽록소 역할을 쉽게 설명",
+            desc_en: "Clear middle-school visual explanation of photosynthesis using a tomato plant",
+            url: "https://www.youtube.com/watch?v=_BLShUdXbN4"
+          },
+          {
+            title_ko: "Nature of Science (Amoeba Sisters, 약 8분)",
+            title_en: "Nature of Science (Amoeba Sisters, ~8m)",
+            desc_ko: "실험 변인(DRY MIX)과 과학적 근거가 사회에 적용되는 원리 정리",
+            desc_en: "Variables (DRY MIX), control groups, and evidence-based scientific thinking",
+            url: "https://www.youtube.com/watch?v=3nAETHZTObk"
+          },
+          {
+            title_ko: "The Scientific Method (Crash Course Biology #2)",
+            title_en: "The Scientific Method (Crash Course Biology #2)",
+            desc_ko: "가설 검증과 반복 실험의 중요성을 빠르게 훑는 영문 영상",
+            desc_en: "Fast-paced overview of hypothesis testing and scientific inquiry",
+            url: "https://www.youtube.com/watch?v=xOLcZMw0hd4"
+          }
+        ],
+        questions: [
+          {
+            q_en: "In a greenhouse experiment ('The Farmer's Dilemma'), if you increase light intensity while keeping water constant, what is the independent variable and what are two potential environmental/economic impacts?",
+            q_ko: "(예습 체크: 독립변인이 무엇인지, 그리고 온실 난방/조명 증가가 환경·경제에 미치는 양면 영향을 짚어보세요)",
+            a_en: "<b>Independent variable:</b> Light intensity. <b>Impacts:</b> (1) <u>Positive</u>: Faster photosynthesis & higher crop yield. (2) <u>Negative</u>: Higher electricity cost and carbon footprint from artificial grow lights.",
+            a_ko: "독립변인은 '빛의 세기'입니다. 긍정적 영향(작물 생산량 증가)과 부정적 영향(전력 비용·탄소 배출 증가)을 함께 서술하면 Criterion D 핵심을 정확히 짚는 답안이 됩니다."
+          }
+        ]
+      },
+      {
+        id: "iands-crit-d-20261208",
+        sk: "iands",
+        date: "2026-12-08",
+        isNew: true,
+        title_ko: "Criterion D: 역사적 자료조사 & 사료 노트테이킹 (마감 12/18)",
+        title_en: "Criterion D: Historical Research & Source Note-Taking (Due Dec 18)",
+        sub_ko: "12/8 자료조사 숙제 · NoodleTools & Mrs. Seewald 사료 검색법",
+        sub_en: "Dec 8 Research HW · NoodleTools & Library Databases",
+        ctx_ko: "12/8(화) Ms. Bigwood 선생님 수업에서 12/18 마감인 'Criterion D: Historical Research Note Taking Sheet' 준비를 위한 자료조사 숙제가 나왔습니다. 도서관 DB·웹사이트·서적에서 1차/2차 사료를 찾고 NoodleTools로 출처를 정리해야 합니다.",
+        ctx_en: "Assigned Dec 8 by Ms. Bigwood to prepare for the Dec 18 Criterion D Note-Taking Sheet. Find primary/secondary sources via Library databases and cite them properly in NoodleTools.",
+        vocab: [
+          "Primary Source (1차 사료: 당시 기록·사진·편지)", "Secondary Source (2차 사료: 후대 역사가의 분석)",
+          "OPVL (Origin, Purpose, Value, Limitation)", "Citation / Bibliography (출처 인용 / 참고문헌)",
+          "Bias & Perspective (편향과 관점)"
+        ],
+        khan: [
+          {
+            title_ko: "Khan Academy · 세계사 사료 탐구 (World History)",
+            title_en: "Khan Academy · World History & Historical Inquiry",
+            desc_ko: "사료를 읽고 맥락화(Contextualization)하며 근거를 세우는 역사적 사고법",
+            desc_en: "Sourcing, contextualization, and evidence-based historical reasoning",
+            url: "https://www.khanacademy.org/humanities/world-history"
+          }
+        ],
+        youtube: [
+          {
+            title_ko: "How to read a document (Khan Academy, 약 7분)",
+            title_en: "How to read a document (Khan Academy, ~7m)",
+            desc_ko: "1차 사료와 2차 사료의 차이, 그리고 사료를 비판적으로 읽는 핵심 질문",
+            desc_en: "Difference between primary and secondary sources and how historians read documents",
+            url: "https://www.youtube.com/watch?v=Q4kxgMH46mY"
+          },
+          {
+            title_ko: "Primary vs. Secondary Sources (Khan Academy)",
+            title_en: "Similarities & differences: primary and secondary sources (Khan Academy)",
+            desc_ko: "1893 시카고 박람회 편지(1차)와 현대 논문(2차)을 비교해 관점 차이를 분석",
+            desc_en: "Compares an 1893 firsthand letter with a modern article to show perspective & bias",
+            url: "https://www.youtube.com/watch?v=uwjKRjIfxhE"
+          },
+          {
+            title_ko: "Using Primary & Secondary Sources (OSLIS)",
+            title_en: "Using Primary & Secondary Sources (OSLIS)",
+            desc_ko: "중학생 눈높이에서 연구 과제에 1·2차 사료를 언제 어떻게 쓰는지 정리",
+            desc_en: "Middle-school guide on when to use primary vs. secondary sources in research",
+            url: "https://www.youtube.com/watch?v=dU8Tr6JChqY"
+          }
+        ],
+        questions: [
+          {
+            q_en: "Why should a historian combine both primary and secondary sources instead of relying on only one letter or diary?",
+            q_ko: "(예습 체크: 1차 사료의 생생함과 한계, 2차 사료의 넓은 맥락을 연결해 보세요)",
+            a_en: "A <b>primary source</b> gives <u>firsthand perspective</u> from the time period but reflects only one person's limited view or bias. A <b>secondary source</b> synthesizes multiple sources to provide <u>broader historical context</u>.",
+            a_ko: "1차 사료는 당시의 생생한 1인칭 증언이지만 한 개인의 시선·편향에 갇힐 수 있고, 2차 사료는 여러 자료를 종합해 넓은 역사적 맥락을 제공합니다."
+          }
+        ]
+      },
+      {
+        id: "math-unit2-area-20261207",
+        sk: "math",
+        date: "2026-12-07",
+        isNew: false,
+        title_ko: "Unit 2: 다각형·복합 도형의 넓이 (Criterion A)",
+        title_en: "Unit 2: Area of Polygons & Composite Shapes (Criterion A)",
+        sub_ko: "12/7 수업: Shapes Additional Practice pp.21–30 · Simple→Unfamiliar 단계",
+        sub_en: "Dec 7 Class: Shapes Additional Practice pp.21–30 · Simple to Unfamiliar",
+        ctx_ko: "12/7(월) Ms. Teather 선생님 수학 수업에서 Criterion A(지식과 이해) 단원으로 도형의 넓이를 단순(Simple)→복잡(Complex)→도전(Challenging)→낯선(Unfamiliar) 문제 단계로 연습 중입니다. 오는 12/15 평가 대비가 필요합니다.",
+        ctx_en: "Dec 7 math lesson focused on Criterion A area problems ranging from simple to unfamiliar shapes, preparing for upcoming Unit 2 assessment.",
+        vocab: [
+          "Composite Figure (복합 도형)", "Decompose / Rearrange (분해 / 재배열)",
+          "Parallelogram (평행사변형: b×h)", "Trapezoid (사다리꼴: ½(b₁+b₂)h)",
+          "Perpendicular Height (수직 높이)"
+        ],
+        khan: [
+          {
+            title_ko: "Khan Academy · 6학년 기하 (6th Grade Geometry)",
+            title_en: "Khan Academy · 6th Grade Geometry",
+            desc_ko: "평행사변형·삼각형·복합 도형 넓이 개념 영상과 인터랙티브 연습문제",
+            desc_en: "Area of parallelograms, triangles, and composite figures with practice",
+            url: "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-geometry-topic"
+          }
+        ],
+        youtube: [
+          {
+            title_ko: "Finding area by breaking up the shape (Khan Academy)",
+            title_en: "Finding area by breaking up the shape (Khan Academy)",
+            desc_ko: "복잡한 다각형을 직사각형·삼각형으로 쪼개 넓이를 구하는 핵심 풀이",
+            desc_en: "Step-by-step decomposition of irregular polygons into rectangles and triangles",
+            url: "https://www.youtube.com/watch?v=loAA3TCNAvU"
+          },
+          {
+            title_ko: "Area of Composite Figures (Lesson 9.3)",
+            title_en: "Area of Composite Figures (Lesson 9.3)",
+            desc_ko: "쪼개서 더하기(Add) 방법과 전체에서 빼기(Subtract) 두 가지 전략 비교",
+            desc_en: "Compares decomposing/adding vs. enclosing/subtracting strategies",
+            url: "https://www.youtube.com/watch?v=rP3tOJdiprY"
+          }
+        ],
+        questions: [
+          {
+            q_en: "What are the TWO main strategies to find the area of an L-shaped or irregular composite polygon?",
+            q_ko: "(예습 체크: 도형을 나누는 법 vs 큰 사각형에서 빼는 법 두 가지를 떠올려 보세요)",
+            a_en: "1) <b>Decompose & Add:</b> Split the shape into non-overlapping rectangles/triangles and add their areas. 2) <b>Enclose & Subtract:</b> Draw a larger rectangle around it and subtract the missing cut-out region.",
+            a_ko: "① 겹치지 않는 직사각형·삼각형으로 쪼개서 더하기 ② 전체를 감싸는 큰 직사각형 넓이에서 빈 부분을 빼기. Unfamiliar 문제에서는 ②번이 훨씬 빠를 때가 많습니다."
+          }
+        ]
+      },
+      {
+        id: "drama-improv-20261207",
+        sk: "other",
+        date: "2026-12-07",
+        isNew: false,
+        title_ko: "Crit A: 즉흥극 탐구 (Improv Investigation, 루브릭 16점)",
+        title_en: "Crit A: Improv Investigation (Rubric /16)",
+        sub_ko: "12/7 신규 수행평가 · 즉흥극의 규칙·기술 및 역사적 영향",
+        sub_en: "Dec 7 Assessment · Rules, skills, and historical influences of improv",
+        ctx_ko: "12/7(월) Drama 6(Ms. Yaniw)에서 새 단원 수행평가(Ai+Aii 총 16점)가 열렸습니다. 즉흥극(Improvisation)의 핵심 규칙과 기술을 정리하고 슬라이드를 완성해야 합니다.",
+        ctx_en: "Opened Dec 7 in Drama 6 (16-pt rubric). Investigate improvisation rules, stage skills, and historical influences in assigned Google Slides.",
+        vocab: [
+          "Improvisation (즉흥극)", "Yes, And… (수용과 확장 규칙)",
+          "Blocking / Denying (장면 흐름 막기 — 피해야 할 행동)", "Stage Presence & Focus (무대 집중력)"
+        ],
+        khan: [],
+        youtube: [
+          {
+            title_ko: "Rules of Improvisation (10가지 핵심 규칙)",
+            title_en: "Rules of Improvisation (10 Core Rules)",
+            desc_ko: "상대방 아이디어를 막지 않는 'Yes, And' 등 즉흥극의 10가지 원칙",
+            desc_en: "10 essential rules including Don't block, Yes-And, and keeping focus clear",
+            url: "https://www.youtube.com/watch?v=StESLTnGyHM"
+          },
+          {
+            title_ko: "Drama Props Activity & 'Yes, And' (Able ARTS Work)",
+            title_en: "Drama Props Activity & 'Yes, And' (Able ARTS Work)",
+            desc_ko: "중학생 눈높이에서 'Yes, And'와 소품 활용 즉흥 연기를 시연",
+            desc_en: "Clear demonstration of 'Yes, And' and transforming props spontaneously",
+            url: "https://www.youtube.com/watch?v=dTbXCp6ZBxE"
+          }
+        ],
+        questions: [
+          {
+            q_en: "Why is 'blocking' (saying 'No, that's not true') considered the #1 mistake in improv, and how does 'Yes, And' fix it?",
+            q_ko: "(예습 체크: 상대의 설정을 부정하면 장면이 왜 멈추는지 'Yes, And'와 비교해 보세요)",
+            a_en: "<b>Blocking</b> rejects your partner's reality and stops the story dead. <b>'Yes, And'</b> <u>accepts</u> the partner's offer ('Yes') and <u>adds new information</u> ('And') so the scene keeps moving forward.",
+            a_ko: "Blocking은 상대가 만든 상황을 부정해 장면을 멈춰버리게 합니다. 반면 'Yes, And'는 상대의 제안을 받아들이고(Yes) 새 정보를 더해(And) 이야기를 계속 이어갑니다."
+          }
+        ]
+      }
+    ]
+  };
+  var PREP_TODO_KEY='prep_done:', PREP_SEEN_KEY='prep_seen:';
+  var prepState={ subj:'all', needOnly:false, q:'', open:{} };
+  function prepDone(id){ return get(PREP_TODO_KEY+id,'0')==='1'; }
+  function prepSetDone(id,v){ set(PREP_TODO_KEY+id, v?'1':'0'); }
+  function prepSeen(id){ return get(PREP_SEEN_KEY+id,'0')==='1'; }
+  function prepMarkSeen(id){ set(PREP_SEEN_KEY+id,'1'); }
+  function prepSubjObj(sk){
+    var hit=null;
+    PREP_DATA.subjects.forEach(function(s){ if(s.key===sk) hit=s; });
+    return hit;
+  }
+  function prepLabel(sk){
+    var s=prepSubjObj(sk);
+    if(!s) return subjName(sk, sk);
+    return isEn()? s.en : s.ko;
+  }
+  function prepShort(sk){
+    var s=prepSubjObj(sk);
+    var t=s? (isEn()? s.en : s.ko) : subjName(sk, sk);
+    return String(t).split(' · ')[0];
+  }
+  /* 모범답안 HTML은 우리가 쓴 <b>·<u> 만 되살리고 나머지는 이스케이프한다. */
+  function prepRich(s){
+    return esc(s||'').replace(/&lt;(\/?)(b|u|strong)&gt;/gi, '<$1$2>');
+  }
+  function prepMatches(c){
+    if(prepState.subj!=='all' && c.sk!==prepState.subj) return false;
+    if(prepState.needOnly && prepDone(c.id)) return false;
+    var q=(prepState.q||'').trim().toLowerCase();
+    if(!q) return true;
+    var hay=[c.title_ko,c.title_en,c.sub_ko,c.sub_en,c.ctx_ko,c.ctx_en].concat(c.vocab||[]).join(' ').toLowerCase();
+    return hay.indexOf(q)>=0;
+  }
+  function prepLinkHTML(r, kind){
+    var title=isEn()? r.title_en : r.title_ko;
+    var desc=isEn()? r.desc_en : r.desc_ko;
+    var cls=(kind==='yt')?'yt':'khan';
+    var ext=(kind==='yt')?'▶ ↗':'↗';
+    return '<a class="p-link '+cls+'" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+
+      '<span>'+esc(title)+(desc? '<small>'+esc(desc)+'</small>':'')+'</span>'+
+      '<span class="p-ext">'+ext+'</span></a>';
+  }
+  function prepCardHTML(c){
+    var done=prepDone(c.id);
+    var unseen=c.isNew && !prepSeen(c.id) && !done;
+    var open=!!prepState.open[c.id];
+    var title=isEn()? c.title_en : c.title_ko;
+    var sub=isEn()? c.sub_en : c.sub_ko;
+    var ctx=isEn()? c.ctx_en : c.ctx_ko;
+    var vocab=(c.vocab||[]).map(function(v){ return '<span>'+esc(v)+'</span>'; }).join('');
+    var khan=(c.khan||[]).map(function(r){ return prepLinkHTML(r,'khan'); }).join('') ||
+      '<div class="p-ctx" style="font-size:11.5px">'+
+      T('이 단원은 아래 영문 유튜브·개념 설명 중심으로 예습합니다.','Focus on the video and concept notes below.')+'</div>';
+    var yt=(c.youtube||[]).map(function(r){ return prepLinkHTML(r,'yt'); }).join('');
+    var qh='';
+    if((c.questions||[]).length){
+      qh='<details class="p-qwrap"><summary>💡 '+
+        T('예습 확인 질문 ('+c.questions.length+'문항) · 눌러서 풀기','Check Questions ('+c.questions.length+') · Tap to open')+
+        '</summary>'+ c.questions.map(function(q,i){
+          return '<div class="p-q"><div><b>Q'+(i+1)+'.</b> '+esc(q.q_en)+'</div>'+
+            ((!isEn() && q.q_ko)? '<div class="p-qk">'+esc(q.q_ko)+'</div>' : '')+
+            '<details class="p-awrap"><summary>▶ '+T('모범 답안 보기','Show Model Answer')+'</summary>'+
+            '<div class="p-ans">'+prepRich(q.a_en)+
+              ((!isEn() && q.a_ko)? '<div class="p-ko">'+esc(q.a_ko)+'</div>' : '')+
+            '</div></details></div>';
+        }).join('')+'</details>';
+    }
+    return '<article class="p-card'+(open?' open':'')+'" data-sk="'+esc(c.sk)+'" data-pcard="'+esc(c.id)+'">'+
+      '<div class="p-card-top" data-ptoggle="'+esc(c.id)+'">'+
+        '<div><div class="p-meta">'+
+          '<span class="subject-pill" data-sk="'+esc(c.sk)+'">'+esc(prepLabel(c.sk))+'</span>'+
+          (unseen? '<span class="new-badge">NEW</span>':'')+
+          '<span class="date">'+esc(fmtDate(c.date))+'</span>'+
+        '</div>'+
+        '<h3 class="p-title">'+esc(title)+'</h3>'+
+        '<p class="p-sub">'+esc(sub)+'</p></div>'+
+        '<span class="p-chev">▼</span>'+
+      '</div>'+
+      '<div class="p-body">'+
+        '<div class="p-sec-box"><div class="p-lbl">📌 '+T('단원 배경 & 핵심 어휘','Context & Key Vocabulary')+'</div>'+
+          '<div class="p-ctx">'+esc(ctx)+'<div class="p-vocab">'+vocab+'</div></div></div>'+
+        '<div class="p-sec-box"><div class="p-lbl">🟢 '+T('1. 칸 아카데미','1. Khan Academy')+'</div>'+
+          '<div class="p-links">'+khan+'</div></div>'+
+        '<div class="p-sec-box"><div class="p-lbl">🔴 '+T('2. 영문 유튜브 예습 영상','2. YouTube Prep Videos')+'</div>'+
+          '<div class="p-links">'+yt+'</div></div>'+
+        qh+
+        '<div class="p-done-row"><button type="button" class="p-done'+(done?' undo':'')+'" data-pdone="'+esc(c.id)+'">'+
+          (done? T('↩ 예습 대기로 되돌리기','↩ Mark as To-Prep') : T('✅ 예습 완료 체크하기','✅ Mark Prep Complete'))+
+        '</button></div>'+
+      '</div></article>';
+  }
+  function renderPrep(){
+    if(!document.getElementById('prepView')) return;
+    var all=PREP_DATA.chapters;
+    var todo=all.filter(function(c){ return !prepDone(c.id); }).length;
+    var doneN=all.length-todo;
+    var sum=document.getElementById('prepSummary');
+    if(sum) sum.innerHTML=
+      '<div class="stat"><div class="n">'+all.length+T('개','')+'</div><div class="t">'+T('전체 챕터','Total Chapters')+'</div></div>'+
+      '<div class="stat warn"><div class="n">'+todo+T('개','')+'</div><div class="t">'+T('예습 필요','To Prep')+'</div></div>'+
+      '<div class="stat ok"><div class="n">'+doneN+T('개','')+'</div><div class="t">'+T('예습 완료','Completed')+'</div></div>';
+    var chips=document.getElementById('prepChips');
+    if(chips) chips.innerHTML=
+      '<button type="button" class="chip'+(prepState.subj==='all'?' on':'')+'" data-psk="all">'+T('전체','All')+'</button>'+
+      PREP_DATA.subjects.map(function(s){
+        return '<button type="button" class="chip'+(prepState.subj===s.key?' on':'')+'" data-psk="'+esc(s.key)+'" data-sk="'+esc(s.key)+'">'+esc(prepShort(s.key))+'</button>';
+      }).join('')+
+      '<button type="button" class="chip needs'+(prepState.needOnly?' on':'')+'" data-pneed="1">'+T('예습 필요만','To Prep Only')+'</button>';
+    var active=all.filter(function(c){ return !prepDone(c.id) && prepMatches(c); });
+    var doneList=all.filter(function(c){ return prepDone(c.id) && prepMatches(c); });
+    var q=(prepState.q||'').trim();
+    var html='';
+    if(prepState.subj==='all' && !q && !prepState.needOnly){
+      PREP_DATA.subjects.forEach(function(s){
+        var list=active.filter(function(c){ return c.sk===s.key; });
+        var cnt=all.filter(function(c){ return c.sk===s.key && !prepDone(c.id); }).length;
+        html+='<section class="p-sec" data-sk="'+esc(s.key)+'">'+
+          '<div class="p-sec-head"><h2>'+esc(prepLabel(s.key))+'</h2>'+
+            '<span class="p-sec-cnt'+(cnt===0?' ok':'')+'">'+T('예습 '+cnt+'건','To Prep '+cnt)+'</span></div>'+
+          (list.length
+            ? '<div class="p-grid">'+list.map(prepCardHTML).join('')+'</div>'
+            : '<p class="p-empty">'+T('현재 대기 중인 새 챕터가 없습니다.','No pending chapters.')+'</p>')+
+        '</section>';
+      });
+    }else{
+      html = active.length
+        ? '<div class="p-grid">'+active.map(prepCardHTML).join('')+'</div>'
+        : '<div class="p-sec"><p class="p-empty">'+T('조건에 맞는 예습 챕터가 없습니다.','No matching chapters.')+'</p></div>';
+    }
+    var host=document.getElementById('prepContent');
+    if(host) host.innerHTML=html;
+    var dw=document.getElementById('prepDoneWrap');
+    if(dw) dw.innerHTML = doneList.length
+      ? '<details class="done-archive"><summary><span class="caret">▶</span>✅ '+T('예습 완료 목록','Completed Prep')+
+        ' <span class="hint">'+doneList.length+T('건','')+'</span></summary>'+
+        '<div class="p-grid" style="margin-top:8px">'+doneList.map(prepCardHTML).join('')+'</div></details>'
+      : '';
+    var sn=document.getElementById('prepSrcnote');
+    if(sn) sn.textContent=T(
+      '학교 이메일·구글 클래스룸에서 새 단원·공부 챕터가 포착되면 이 탭에 예습 카드가 추가됩니다 · 데이터 '+PREP_DATA.updated,
+      'New units and study chapters found in school email and Google Classroom are added here · data '+PREP_DATA.updated);
+    renderTabNew();
+  }
+  /* 신규 챕터가 아직 확인·완료되지 않았으면 탭 우상단에 기울인 빨간 new 를 띄운다. */
+  function prepNewCount(){
+    return PREP_DATA.chapters.filter(function(c){ return c.isNew && !prepSeen(c.id) && !prepDone(c.id); }).length;
+  }
+  function renderTabNew(){
+    var el=document.getElementById('tabPrepNew');
+    if(!el) return;
+    el.hidden = prepNewCount()===0;
+  }
+
   function switchTab(tab){
     state.tab=tab; set('tab',tab);
     document.getElementById('tabTrack').classList.toggle('on', tab==='track');
     document.getElementById('tabTrend').classList.toggle('on', tab==='trend');
-    document.getElementById('tabFeed').classList.toggle('on', tab==='feed');
+    document.getElementById('tabPrep').classList.toggle('on', tab==='prep');
     document.getElementById('trackView').hidden = tab!=='track';
     document.getElementById('feedView').hidden = tab!=='feed';
+    document.getElementById('prepView').hidden = tab!=='prep';
     document.getElementById('trendView').hidden = tab!=='trend';
     if(tab==='trend') renderTrend();
+    if(tab==='prep') renderPrep();
   }
 
   var bound=false;
@@ -1479,7 +1981,7 @@
       var t;
       if((t=e.target.closest('[data-lang]'))){
         state.lang=t.getAttribute('data-lang'); set('lang',state.lang);
-        renderChrome(); renderSummary(); renderSubjChips(); renderSumLines(); renderTracks(); renderFeed(); renderTrend();
+        renderChrome(); renderSummary(); renderSubjChips(); renderSumLines(); renderTracks(); renderFeed(); renderTrend(); renderPrep();
         return;
       }
       if((t=e.target.closest('#themeToggle button'))){
@@ -1505,6 +2007,26 @@
       if(e.target.closest('#needsChip')){ state.needsOnly=!state.needsOnly; set('needsOnly',state.needsOnly?'1':'0'); renderFeed(); return; }
       if(e.target.closest('#tabTrack')){ switchTab('track'); return; }
       if(e.target.closest('#tabTrend')){ switchTab('trend'); return; }
+      if(e.target.closest('#tabPrep')){ switchTab('prep'); return; }
+      if(e.target.closest('#openFeedBtn')){ switchTab('feed'); renderFeed(); window.scrollTo({top:0,behavior:'smooth'}); return; }
+      if(e.target.closest('#feedHomeBtn')){ switchTab('track'); window.scrollTo({top:0,behavior:'smooth'}); return; }
+      if((t=e.target.closest('[data-pdone]'))){
+        var pid=t.getAttribute('data-pdone');
+        prepSetDone(pid, !prepDone(pid)); prepState.open[pid]=true; renderPrep(); return;
+      }
+      if((t=e.target.closest('[data-ptoggle]'))){
+        var kid=t.getAttribute('data-ptoggle');
+        prepState.open[kid]=!prepState.open[kid];
+        var pc=t.closest('.p-card'); if(pc) pc.classList.toggle('open', !!prepState.open[kid]);
+        if(prepState.open[kid] && !prepSeen(kid)){
+          prepMarkSeen(kid);
+          var nb=t.querySelector('.new-badge'); if(nb) nb.remove();
+          renderTabNew();
+        }
+        return;
+      }
+      if((t=e.target.closest('[data-psk]'))){ prepState.subj=t.getAttribute('data-psk'); renderPrep(); return; }
+      if(e.target.closest('[data-pneed]')){ prepState.needOnly=!prepState.needOnly; renderPrep(); return; }
       if(e.target.closest('#tabFeed')){ switchTab('feed'); return; }
       if((t=e.target.closest('[data-tr-grade]'))){ trState.grade=t.getAttribute('data-tr-grade'); trState.term='all'; trState.sel=null; renderTrend(); window.scrollTo({top:0,behavior:'smooth'}); return; }
       if((t=e.target.closest('[data-tr-term]'))){ trState.term=t.getAttribute('data-tr-term'); trState.sel=null; renderTrend(); return; }
@@ -2067,7 +2589,9 @@
   }
 
   document.addEventListener('input', function(e){
-    if(e.target && e.target.id==='q'){ state.q=e.target.value; set('q',state.q); applySearch(); }
+    if(!e.target) return;
+    if(e.target.id==='q'){ state.q=e.target.value; set('q',state.q); applySearch(); }
+    else if(e.target.id==='prepQ'){ prepState.q=e.target.value; renderPrep(); }
   });
 
   function applyTheme(th){
@@ -2079,9 +2603,9 @@
   }
   function boot(){
     try{ applyTheme(sessionStorage.getItem('ib_theme')); }catch(err){ applyTheme(null); }
-    renderChrome(); renderSummary(); renderSumLines(); renderSubjChips(); renderTracks(); renderFeed(); bind();
+    renderChrome(); renderSummary(); renderSumLines(); renderSubjChips(); renderTracks(); renderFeed(); renderPrep(); bind();
     var qi=document.getElementById('q'); if(qi) qi.value=state.q||'';
-    switchTab(state.tab==='feed'?'feed':'track');
+    switchTab(state.tab==='prep'?'prep':(state.tab==='trend'?'trend':'track'));
     var u=document.getElementById('updated'); if(u) u.textContent=updatedText();
   }
 
@@ -2161,7 +2685,7 @@
   }
   function rerenderAll(){
     try{
-      renderSummary(); renderSumLines(); renderSubjChips(); renderTracks(); renderFeed();
+      renderSummary(); renderSumLines(); renderSubjChips(); renderTracks(); renderFeed(); renderPrep();
       if(state.tab==='trend') renderTrend();
     }catch(e){}
   }
@@ -2361,11 +2885,22 @@
   <a href="https://sfs.managebac.com/parent/classes/13042917/tasks/48797994?child=15212442">ManageBac</a>
   <a href="https://sfs.managebac.com/parent/classes/13042917/tasks/48798003?child=15212442">ManageBac</a>
   <a href="https://sfs.managebac.com/parent/classes/13069519/tasks/49620208?child=15212442">ManageBac</a>
+  <a href="https://www.khanacademy.org/humanities/world-history">Khan Academy World History</a>
+  <a href="https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-geometry-topic">Khan Academy 6th Grade Geometry</a>
+  <a href="https://www.youtube.com/watch?v=_BLShUdXbN4">YouTube Photosynthesis in organisms</a>
+  <a href="https://www.youtube.com/watch?v=xOLcZMw0hd4">YouTube The Scientific Method</a>
+  <a href="https://www.youtube.com/watch?v=Q4kxgMH46mY">YouTube How to read a document</a>
+  <a href="https://www.youtube.com/watch?v=uwjKRjIfxhE">YouTube Primary vs Secondary Sources</a>
+  <a href="https://www.youtube.com/watch?v=dU8Tr6JChqY">YouTube Using Primary and Secondary Sources</a>
+  <a href="https://www.youtube.com/watch?v=loAA3TCNAvU">YouTube Finding area by breaking up the shape</a>
+  <a href="https://www.youtube.com/watch?v=rP3tOJdiprY">YouTube Area of Composite Figures</a>
+  <a href="https://www.youtube.com/watch?v=StESLTnGyHM">YouTube Rules of Improvisation</a>
+  <a href="https://www.youtube.com/watch?v=dTbXCp6ZBxE">YouTube Drama Props Yes And</a>
 </div>
 <script>
 /* ── Liquid Glass: 포인터를 따라오는 스펙큘러 림 하이라이트 ── */
 (function(){
-  var SEL='.card,.stat,.hm-card,.chart-card,.focus-card,.sumline,.track,.fb,.search,.gate-card,.done-item';
+  var SEL='.card,.stat,.hm-card,.chart-card,.focus-card,.sumline,.track,.fb,.search,.gate-card,.done-item,.p-card';
   var prev=null, raf=0, lastE=null;
   function clear(){ if(prev){ prev.classList.remove('lg-spec'); prev=null; } }
   function paint(){
