@@ -815,6 +815,7 @@
   .p-undo{margin-left:auto;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:999px;
     font:inherit;font-size:11px;font-weight:800;padding:3px 9px;cursor:pointer;line-height:1.2}
   .p-undo:active{transform:scale(.96)}
+  .p-card.open .p-undo{display:none} /* 펼치면 본문 아래 되돌리기 버튼만 남긴다 */
   /* 완료 아카이브로 옮겨졌을 때 잠깐 강조 */
   @keyframes pFlash{0%{box-shadow:0 0 0 0 var(--good)}30%{box-shadow:0 0 0 4px var(--good-bg)}100%{box-shadow:0 0 0 0 transparent}}
   .p-flash{animation:pFlash 1.3s var(--ease)}
