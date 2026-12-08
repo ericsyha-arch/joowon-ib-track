@@ -772,12 +772,53 @@
   .p-ans u{text-decoration-thickness:2px;text-underline-offset:2px}
   .p-ko{margin-top:4px;color:var(--ink)}
   .p-done-row{display:flex;justify-content:flex-end;margin-top:10px}
-  .p-done{border:1px solid var(--good);background:var(--good-bg);color:var(--good);font:inherit;
-    font-size:12px;font-weight:800;padding:7px 13px;border-radius:999px;cursor:pointer;
-    transition:transform .3s var(--spring)}
+  /* 완료 체크: 실라버스 트랙과 같은 20×20 빈 사각 체크박스 — 체크 전에는 비어 있고, 누르면 ✓ 가 찍힌다 */
+  .p-done{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--good);
+    background:var(--good-bg);color:var(--good);font:inherit;
+    font-size:12px;font-weight:800;padding:8px 14px;border-radius:999px;cursor:pointer;
+    transition:transform .3s var(--spring),background .3s var(--ease),border-color .3s var(--ease)}
+  .p-done .chkbox{width:20px;height:20px;border:2px solid var(--good);border-radius:5px;
+    display:inline-flex;align-items:center;justify-content:center;font-size:14px;line-height:1;
+    flex-shrink:0;background:transparent;transition:background .25s var(--ease)}
   .p-done:active{transform:scale(.96)}
-  .p-done.undo{border-color:var(--line);background:var(--bg);color:var(--ink2)}
+  .p-done.on{border-color:var(--line);background:var(--bg);color:var(--ink2)}
+  .p-done.on .chkbox{border-color:var(--good);background:var(--good);color:var(--on-solid)}
   .p-empty{font-size:12px;color:var(--ink3);padding:8px 2px;margin:0}
+  /* 우하단 플로팅 뒤로가기: 공통 유리 표면 규칙(position:relative)보다 강하게 고정한다 */
+  #fabBack{position:fixed;right:16px;bottom:calc(72px + env(safe-area-inset-bottom));z-index:60}
+  /* 플로터가 떠 있는 화면은 맨 끝 내용이 버튼에 가리지 않게 아래 여백을 더 준다 */
+  body.has-fab{padding-bottom:calc(132px + env(safe-area-inset-bottom))}
+  /* ── 예습 첫 화면: 과목 카드 5개(과학 → 수학 → 영어 → I&S → 기타 고정 순서) ── */
+  .p-subj-list{display:grid;grid-template-columns:1fr;gap:9px;margin-top:8px}
+  .p-subj{display:flex;align-items:center;gap:11px;width:100%;text-align:left;font:inherit;cursor:pointer;
+    background:var(--card);border:1px solid var(--glass-border);border-left:5px solid var(--line);
+    border-radius:18px;padding:12px 13px;box-shadow:var(--glass-shadow);
+    transition:transform .35s var(--spring), border-color .3s var(--ease)}
+  .p-subj:active{transform:scale(.985)}
+  .p-subj[data-sk="science"]{border-left-color:var(--sk-science-fg)}
+  .p-subj[data-sk="math"]{border-left-color:var(--sk-math-fg)}
+  .p-subj[data-sk="english"]{border-left-color:var(--sk-english-fg)}
+  .p-subj[data-sk="iands"]{border-left-color:var(--sk-iands-fg)}
+  .p-subj[data-sk="other"]{border-left-color:var(--sk-other-fg)}
+  .p-subj .ps-ico{font-size:20px;line-height:1;flex:0 0 auto}
+  .p-subj .ps-main{min-width:0;flex:1 1 auto;display:flex;flex-direction:column;gap:2px}
+  .p-subj .ps-name{font-size:15px;font-weight:800;letter-spacing:-.01em;color:var(--ink)}
+  .p-subj .ps-meta{font-size:11.5px;color:var(--ink3);font-weight:600}
+  .p-subj .ps-badge{flex:0 0 auto;font-size:11.5px;font-weight:800;padding:4px 10px;border-radius:999px;
+    background:var(--bad-bg);color:var(--bad);letter-spacing:.2px;white-space:nowrap}
+  .p-subj .ps-badge.ok{background:var(--good-bg);color:var(--good)}
+  .p-subj .ps-badge.zero{background:var(--bg);color:var(--ink3);border:1px solid var(--line);font-weight:700}
+  .p-subj .ps-chev{flex:0 0 auto;color:var(--ink3);font-size:16px;font-weight:800;line-height:1}
+  .p-back-subj{border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:999px;
+    font:inherit;font-size:11.5px;font-weight:800;padding:5px 11px;cursor:pointer;white-space:nowrap}
+  /* 완료 카드(접힌 채로 들어 있어도) 바로 되돌리기 */
+  .p-undo{margin-left:auto;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:999px;
+    font:inherit;font-size:11px;font-weight:800;padding:3px 9px;cursor:pointer;line-height:1.2}
+  .p-undo:active{transform:scale(.96)}
+  /* 완료 아카이브로 옮겨졌을 때 잠깐 강조 */
+  @keyframes pFlash{0%{box-shadow:0 0 0 0 var(--good)}30%{box-shadow:0 0 0 4px var(--good-bg)}100%{box-shadow:0 0 0 0 transparent}}
+  .p-flash{animation:pFlash 1.3s var(--ease)}
+  @media (prefers-reduced-motion: reduce){ .p-flash{animation:none} }
   /* 탭 우상단 미열람 신규 표시 */
   .tabs button .tab-new{position:absolute;top:0;right:3px;font-size:9.5px;font-weight:800;
     font-style:italic;line-height:1;letter-spacing:.3px;color:var(--bad);pointer-events:none;
@@ -797,6 +838,7 @@
     font-weight:800;text-decoration:underline;text-underline-offset:2px;cursor:pointer;padding:8px 4px 0;line-height:1}
   @media (min-width:760px){
     .p-grid{grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+    .p-subj-list{grid-template-columns:1fr 1fr}
     .p-sec-head h2{font-size:20px}
     .p-sec-cnt{font-size:13.5px}
     .p-title{font-size:17px}
@@ -880,7 +922,6 @@
   <main id="feedView" hidden>
     <div class="chips" id="chips"></div>
     <div id="cards"></div>
-    <button type="button" class="back-home-btn" id="feedHomeBtn">← 실라버스 트랙으로</button>
   </main>
 
   <main id="prepView" hidden>
@@ -923,6 +964,9 @@
     <br><button type="button" class="footlink" id="openFeedBtn">📋 성적 카드 전체 목록 보기</button>
   </footer>
 </div>
+
+<!-- 첫 화면(실라버스 트랙 기본)을 뺀 모든 화면에서 보이는 우하단 뒤로가기 플로팅 버튼 -->
+<button type="button" class="back-home-btn" id="fabBack" data-fab="home" hidden>← 첫 화면으로</button>
 
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
@@ -1542,9 +1586,8 @@
     if(state.subject==='all' && !q && !state.showAllTracks){
       document.getElementById('tracks').innerHTML='<button class="all-tracks-btn" id="openAllTracks">'+T('과목별 전체 트랙 열기 ▾','Show All Subject Tracks ▾')+'</button>';
     }else{
-      var backBtn = state.subject!=='all'? '<button class="back-home-btn" id="backHomeBtn">'+T('← 첫 화면으로','← Home')+'</button>' : '';
       var list=subjects().filter(function(s){ return state.subject==='all' || s.key===state.subject; });
-      document.getElementById('tracks').innerHTML=backBtn+(list.map(subjectTrack).join('') ||
+      document.getElementById('tracks').innerHTML=(list.map(subjectTrack).join('') ||
         '<div class="card"><div class="empty">'+(DATA&&DATA.empty_note?esc(DATA.empty_note):T('자료를 불러오지 못했습니다','Failed to load data'))+'</div></div>');
       applySearch();
     }
@@ -1554,6 +1597,41 @@
       '수집 범위 '+(m.range_start||'2026-08-01')+' ~ 오늘 · ManageBac 성적 메일 '+(m.mails||0)+'건 · 점수 기록 '+(m.scored||0)+'건 · 코멘트 기록 '+records().length+'행',
       'Range '+(m.range_start||'2026-08-01')+' – Today · '+(m.mails||0)+' ManageBac mails · '+(m.scored||0)+' scored · '+records().length+' records'
     );
+    renderFab();
+  }
+
+  /* ═════════════ 우하단 뒤로가기 플로팅 버튼 ═════════════
+     첫 화면(실라버스 트랙 기본: tab=track · 과목 전체 · 검색·필터 없음)만 빼고
+     어떤 화면에서든 반드시 떠 있다. 예습 과목 상세에서는 한 단계 위(과목 목록)로. */
+  function isHomeScreen(){
+    return state.tab==='track' && state.subject==='all' && !state.needsOnly && !(state.q||'').trim();
+  }
+  function renderFab(){
+    var b=document.getElementById('fabBack');
+    if(!b) return;
+    if(isHomeScreen()){ b.hidden=true; document.body.classList.remove('has-fab'); return; }
+    var prepDetail = (state.tab==='prep' && prepState.subj!=='all');
+    b.hidden=false;
+    document.body.classList.add('has-fab');
+    b.setAttribute('data-fab', prepDetail? 'prepsubj' : 'home');
+    b.textContent = prepDetail? T('← 예습 과목 목록으로','← Prep Subjects') : T('← 첫 화면으로','← Home');
+  }
+  function goHome(){
+    if(state.tab==='prep' && prepState.subj!=='all'){
+      prepState.subj='all'; prepState.q=''; prepState.needOnly=false;
+      var pqi=document.getElementById('prepQ'); if(pqi) pqi.value='';
+      renderPrep(); window.scrollTo({top:0,behavior:'smooth'}); return;
+    }
+    state.tab='track'; set('tab','track');
+    state.subject='all'; state.showAllTracks=false; state.needsOnly=false; state.q='';
+    set('needsOnly','0'); set('q','');
+    openNodes={};
+    prepState.subj='all'; prepState.needOnly=false; prepState.q=''; prepState.open={}; prepState.openDone={};
+    var qi=document.getElementById('q'); if(qi) qi.value='';
+    var pqi2=document.getElementById('prepQ'); if(pqi2) pqi2.value='';
+    switchTab('track');
+    renderSummary(); renderSubjChips(); renderSumLines(); renderTracks(); renderFeed(); renderPrep();
+    window.scrollTo({top:0,behavior:'smooth'});
   }
 
   function applySearch(){
@@ -1591,10 +1669,11 @@
   var PREP_DATA = {
     updated: "2026-12-08 12:40 KST",
     subjects: [
-      { key:"science", ko:"과학 · MYP Science [4]", en:"Science · MYP [4]" },
-      { key:"iands",   ko:"I&S · 역사/사회 [4]",   en:"I&S · Individuals & Societies [4]" },
-      { key:"math",    ko:"수학 · MYP Math [6]",   en:"Math · MYP [6]" },
-      { key:"other",   ko:"드라마 · Drama 6",      en:"Drama 6" }
+      { key:"science", ko:"과학 · MYP Science [4]", en:"Science · MYP [4]", ico:"🔬" },
+      { key:"math",    ko:"수학 · MYP Math [6]",   en:"Math · MYP [6]",   ico:"📐" },
+      { key:"english", ko:"영어 · MYP English [4]", en:"English · MYP [4]", ico:"📖" },
+      { key:"iands",   ko:"I&S · 역사/사회 [4]",   en:"I&S · Individuals & Societies [4]", ico:"🌍" },
+      { key:"other",   ko:"드라마 · Drama 6",      en:"Drama 6", ico:"🎭" }
     ],
     chapters: [
       {
@@ -1812,7 +1891,16 @@
     ]
   };
   var PREP_TODO_KEY='prep_done:', PREP_SEEN_KEY='prep_seen:';
-  var prepState={ subj:'all', needOnly:false, q:'', open:{} };
+  var prepState={ subj:'all', needOnly:false, q:'', open:{}, openDone:{} };
+  /* 과목 순서는 과학 → 수학 → 영어 → I&S → 기타로 항상 고정한다(빈 과목도 자리를 지킨다). */
+  var PREP_SUBJ_ORDER=['science','math','english','iands','other'];
+  function prepSubjects(){
+    var by={};
+    (PREP_DATA.subjects||[]).forEach(function(s){ by[s.key]=s; });
+    return PREP_SUBJ_ORDER.map(function(k){
+      return by[k] || { key:k, ko:subjName(k,k), en:(SUBJ_EN[k]||k), ico:'' };
+    });
+  }
   function prepDone(id){ return get(PREP_TODO_KEY+id,'0')==='1'; }
   function prepSetDone(id,v){ set(PREP_TODO_KEY+id, v?'1':'0'); }
   function prepSeen(id){ return get(PREP_SEEN_KEY+id,'0')==='1'; }
@@ -1878,12 +1966,13 @@
             '</div></details></div>';
         }).join('')+'</details>';
     }
-    return '<article class="p-card'+(open?' open':'')+'" data-sk="'+esc(c.sk)+'" data-pcard="'+esc(c.id)+'">'+
+    return '<article class="p-card'+(open?' open':'')+'" id="pcard-'+esc(c.id)+'" data-sk="'+esc(c.sk)+'" data-pcard="'+esc(c.id)+'">'+
       '<div class="p-card-top" data-ptoggle="'+esc(c.id)+'">'+
         '<div><div class="p-meta">'+
           '<span class="subject-pill" data-sk="'+esc(c.sk)+'">'+esc(prepLabel(c.sk))+'</span>'+
           (unseen? '<span class="new-badge">NEW</span>':'')+
           '<span class="date">'+esc(fmtDate(c.date))+'</span>'+
+          (done? '<button type="button" class="p-undo" data-pdone="'+esc(c.id)+'">↩ '+T('되돌리기','Undo')+'</button>':'')+
         '</div>'+
         '<h3 class="p-title">'+esc(title)+'</h3>'+
         '<p class="p-sub">'+esc(sub)+'</p></div>'+
@@ -1897,10 +1986,42 @@
         '<div class="p-sec-box"><div class="p-lbl">🔴 '+T('2. 영문 유튜브 예습 영상','2. YouTube Prep Videos')+'</div>'+
           '<div class="p-links">'+yt+'</div></div>'+
         qh+
-        '<div class="p-done-row"><button type="button" class="p-done'+(done?' undo':'')+'" data-pdone="'+esc(c.id)+'">'+
-          (done? T('↩ 예습 대기로 되돌리기','↩ Mark as To-Prep') : T('✅ 예습 완료 체크하기','✅ Mark Prep Complete'))+
+        '<div class="p-done-row"><button type="button" class="p-done'+(done?' on':'')+'" data-pdone="'+esc(c.id)+'">'+
+          '<span class="chkbox">'+(done?'✓':'')+'</span>'+
+          '<span>'+(done? T('↩ 예습 대기로 되돌리기','↩ Mark as To-Prep') : T('예습 완료 체크하기','Mark Prep Complete'))+'</span>'+
         '</button></div>'+
       '</div></article>';
+  }
+  function prepStat(sk){
+    var list=PREP_DATA.chapters.filter(function(c){ return c.sk===sk; });
+    var done=list.filter(function(c){ return prepDone(c.id); }).length;
+    return { total:list.length, done:done, todo:list.length-done };
+  }
+  /* 예습 첫 화면의 과목 카드: 오른쪽에 할 예습 건수(NEW N) 또는 완료/0건 */
+  function prepSubjCardHTML(s){
+    var st=prepStat(s.key);
+    var full=isEn()? s.en : s.ko;
+    var tail=String(full||'').split(' · ').slice(1).join(' · ');
+    var meta=(tail? tail+' · ':'')+(st.total
+      ? T('완료 '+st.done+' / 전체 '+st.total, 'Done '+st.done+' / '+st.total)
+      : T('등록된 챕터 없음','No chapters yet'));
+    var badge = st.todo>0
+      ? '<span class="ps-badge">NEW '+st.todo+'</span>'
+      : (st.done>0 ? '<span class="ps-badge ok">'+T('완료','Done')+'</span>'
+                   : '<span class="ps-badge zero">'+T('0건','0')+'</span>');
+    return '<button type="button" class="p-subj" data-psk="'+esc(s.key)+'" data-sk="'+esc(s.key)+'">'+
+      '<span class="ps-ico">'+esc(s.ico||'•')+'</span>'+
+      '<span class="ps-main"><span class="ps-name">'+esc(prepShort(s.key))+'</span>'+
+        '<span class="ps-meta">'+esc(meta)+'</span></span>'+
+      badge+'<span class="ps-chev">›</span></button>';
+  }
+  /* 그 과목 안의 완료 아카이브 — 완료 체크한 챕터가 여기로 모인다 */
+  function prepDoneArchiveHTML(sk, list){
+    var open=!!prepState.openDone[sk];
+    return '<details class="done-archive"'+(open?' open':'')+' id="prepDone-'+esc(sk)+'" data-pdone-arch="'+esc(sk)+'">'+
+      '<summary><span class="caret">▶</span>✅ '+T('완료된 예습 과정','Completed Prep')+
+      ' <span class="hint">'+list.length+T('건','')+'</span></summary>'+
+      '<div class="p-grid" style="margin-top:8px">'+list.map(prepCardHTML).join('')+'</div></details>';
   }
   function renderPrep(){
     if(!document.getElementById('prepView')) return;
@@ -1915,39 +2036,49 @@
     var chips=document.getElementById('prepChips');
     if(chips) chips.innerHTML=
       '<button type="button" class="chip'+(prepState.subj==='all'?' on':'')+'" data-psk="all">'+T('전체','All')+'</button>'+
-      PREP_DATA.subjects.map(function(s){
+      prepSubjects().map(function(s){
         return '<button type="button" class="chip'+(prepState.subj===s.key?' on':'')+'" data-psk="'+esc(s.key)+'" data-sk="'+esc(s.key)+'">'+esc(prepShort(s.key))+'</button>';
       }).join('')+
       '<button type="button" class="chip needs'+(prepState.needOnly?' on':'')+'" data-pneed="1">'+T('예습 필요만','To Prep Only')+'</button>';
-    var active=all.filter(function(c){ return !prepDone(c.id) && prepMatches(c); });
-    var doneList=all.filter(function(c){ return prepDone(c.id) && prepMatches(c); });
     var q=(prepState.q||'').trim();
+    var filtered=!!q || prepState.needOnly;
+    var home=prepState.subj==='all' && !filtered;
     var html='';
-    if(prepState.subj==='all' && !q && !prepState.needOnly){
-      PREP_DATA.subjects.forEach(function(s){
-        var list=active.filter(function(c){ return c.sk===s.key; });
-        var cnt=all.filter(function(c){ return c.sk===s.key && !prepDone(c.id); }).length;
+    if(home){
+      /* ③ 첫 화면은 챕터를 펼치지 않고 과목 카드 5개만 — 카드를 누르면 그 과목 안으로 */
+      html='<section class="p-sec"><div class="p-sec-head"><h2>'+T('과목별 예습 과정','Prep by Subject')+'</h2>'+
+          '<span class="p-sec-cnt'+(todo===0?' ok':'')+'">'+T('예습 '+todo+'건','To Prep '+todo)+'</span></div>'+
+        '<p class="p-empty" style="margin-top:4px">'+T('과목 카드를 누르면 그 과목의 예습 챕터가 펼쳐집니다.','Tap a subject to open its prep chapters.')+'</p>'+
+        '<div class="p-subj-list">'+prepSubjects().map(prepSubjCardHTML).join('')+'</div></section>';
+    }else{
+      prepSubjects().forEach(function(s){
+        if(prepState.subj!=='all' && s.key!==prepState.subj) return;
+        var mine=all.filter(function(c){ return c.sk===s.key; });
+        var act=mine.filter(function(c){ return !prepDone(c.id) && prepMatches(c); });
+        var doneMine=mine.filter(function(c){ return prepDone(c.id) && prepMatches(c); });
+        if(prepState.subj==='all' && !act.length && !doneMine.length) return;
         html+='<section class="p-sec" data-sk="'+esc(s.key)+'">'+
-          '<div class="p-sec-head"><h2>'+esc(prepLabel(s.key))+'</h2>'+
-            '<span class="p-sec-cnt'+(cnt===0?' ok':'')+'">'+T('예습 '+cnt+'건','To Prep '+cnt)+'</span></div>'+
-          (list.length
-            ? '<div class="p-grid">'+list.map(prepCardHTML).join('')+'</div>'
+          '<div class="p-sec-head"><h2>'+esc(prepState.subj==='all'? prepShort(s.key) : prepLabel(s.key))+'</h2>'+
+            '<span class="p-sec-cnt'+(act.length===0?' ok':'')+'">'+
+              (act.length? T('예습 '+act.length+'건','To Prep '+act.length) : T('예습 완료','All done'))+'</span>'+
+            (prepState.subj==='all'
+              ? '<button type="button" class="p-back-subj" data-psk="'+esc(s.key)+'">'+T('과목 안으로 ›','Open ›')+'</button>'
+              : '')+
+          '</div>'+
+          (act.length
+            ? '<div class="p-grid">'+act.map(prepCardHTML).join('')+'</div>'
             : '<p class="p-empty">'+T('현재 대기 중인 새 챕터가 없습니다.','No pending chapters.')+'</p>')+
+          /* ④ 완료한 예습은 페이지 맨 아래가 아니라 그 과목 안의 접힘 아카이브로 모인다 */
+          (doneMine.length? prepDoneArchiveHTML(s.key, doneMine) : '')+
         '</section>';
       });
-    }else{
-      html = active.length
-        ? '<div class="p-grid">'+active.map(prepCardHTML).join('')+'</div>'
-        : '<div class="p-sec"><p class="p-empty">'+T('조건에 맞는 예습 챕터가 없습니다.','No matching chapters.')+'</p></div>';
+      if(!html) html='<div class="p-sec"><p class="p-empty">'+T('조건에 맞는 예습 챕터가 없습니다.','No matching chapters.')+'</p></div>';
     }
     var host=document.getElementById('prepContent');
     if(host) host.innerHTML=html;
+    /* 완료분은 과목 안 아카이브로 옮겼으므로 페이지 맨 아래 전역 완료 목록은 비워 둔다 */
     var dw=document.getElementById('prepDoneWrap');
-    if(dw) dw.innerHTML = doneList.length
-      ? '<details class="done-archive"><summary><span class="caret">▶</span>✅ '+T('예습 완료 목록','Completed Prep')+
-        ' <span class="hint">'+doneList.length+T('건','')+'</span></summary>'+
-        '<div class="p-grid" style="margin-top:8px">'+doneList.map(prepCardHTML).join('')+'</div></details>'
-      : '';
+    if(dw) dw.innerHTML='';
     var sn=document.getElementById('prepSrcnote');
     var pq=document.getElementById('prepQ');
     if(pq) pq.placeholder=T('단원명·개념·영문 키워드 검색 (예: photosynthesis, area)','Search chapters or keywords (e.g. photosynthesis, area)');
@@ -1955,6 +2086,7 @@
       '학교 이메일·구글 클래스룸에서 새 단원·공부 챕터가 포착되면 이 탭에 예습 카드가 추가됩니다 · 데이터 '+PREP_DATA.updated,
       'New units and study chapters found in school email and Google Classroom are added here · data '+PREP_DATA.updated);
     renderTabNew();
+    renderFab();
   }
   /* 신규 챕터가 아직 확인·완료되지 않았으면 탭 우상단에 기울인 빨간 new 를 띄운다. */
   function prepNewCount(){
@@ -1977,6 +2109,7 @@
     document.getElementById('trendView').hidden = tab!=='trend';
     if(tab==='trend') renderTrend();
     if(tab==='prep') renderPrep();
+    renderFab();
   }
 
   var bound=false;
@@ -2001,7 +2134,7 @@
         renderSubjChips(); renderSumLines(); renderTracks(); return;
       }
       if(e.target.closest('#openAllTracks')){ state.showAllTracks=true; renderTracks(); return; }
-      if(e.target.closest('#backHomeBtn')){ state.subject='all'; state.showAllTracks=false; openNodes={}; renderSummary(); renderSubjChips(); renderSumLines(); renderTracks(); window.scrollTo({top:0,behavior:'smooth'}); return; }
+      if(e.target.closest('#fabBack')){ goHome(); return; }
       if((t=e.target.closest('[data-toggle-done]'))){
         var cid=t.getAttribute('data-toggle-done');
         set('done:'+cid, isDone(cid)?'0':'1');
@@ -2015,10 +2148,30 @@
       if(e.target.closest('#tabTrend')){ switchTab('trend'); return; }
       if(e.target.closest('#tabPrep')){ switchTab('prep'); return; }
       if(e.target.closest('#openFeedBtn')){ switchTab('feed'); renderFeed(); window.scrollTo({top:0,behavior:'smooth'}); return; }
-      if(e.target.closest('#feedHomeBtn')){ switchTab('track'); window.scrollTo({top:0,behavior:'smooth'}); return; }
       if((t=e.target.closest('[data-pdone]'))){
         var pid=t.getAttribute('data-pdone');
-        prepSetDone(pid, !prepDone(pid)); prepState.open[pid]=true; renderPrep(); return;
+        var wasDone=prepDone(pid);
+        prepSetDone(pid, !wasDone);
+        var sk=null;
+        for(var ci=0;ci<PREP_DATA.chapters.length;ci++){ if(PREP_DATA.chapters[ci].id===pid){ sk=PREP_DATA.chapters[ci].sk; break; } }
+        if(!sk) sk=prepState.subj;
+        if(!wasDone){
+          /* ④ 완료하면 그 과목 안의 '✅ 완료된 예습 과정' 아카이브를 펼쳐 그쪽으로 이동한다 */
+          prepState.openDone[sk]=true; prepState.open[pid]=false;
+        }else{
+          /* 되돌리면 대기 목록에 펼쳐진 채로 돌아온다 */
+          prepState.open[pid]=true;
+        }
+        renderPrep();
+        var target=document.getElementById(!wasDone? ('prepDone-'+sk) : ('pcard-'+pid));
+        if(target){
+          if(target.scrollIntoView) target.scrollIntoView({block: !wasDone? 'start':'center', behavior:'smooth'});
+          if(!wasDone){
+            target.classList.add('p-flash');
+            setTimeout(function(){ target.classList.remove('p-flash'); }, 1500);
+          }
+        }
+        return;
       }
       if((t=e.target.closest('[data-ptoggle]'))){
         var kid=t.getAttribute('data-ptoggle');
@@ -2596,9 +2749,16 @@
 
   document.addEventListener('input', function(e){
     if(!e.target) return;
-    if(e.target.id==='q'){ state.q=e.target.value; set('q',state.q); applySearch(); }
+    if(e.target.id==='q'){ state.q=e.target.value; set('q',state.q); applySearch(); renderFab(); }
     else if(e.target.id==='prepQ'){ prepState.q=e.target.value; renderPrep(); }
   });
+  /* 사용자가 완료 아카이브를 직접 열고 닫은 상태를 기억한다(다시 그릴 때 유지) */
+  document.addEventListener('toggle', function(e){
+    var el=e.target;
+    if(el && el.getAttribute && el.getAttribute('data-pdone-arch')){
+      prepState.openDone[el.getAttribute('data-pdone-arch')]=!!el.open;
+    }
+  }, true);
 
   function applyTheme(th){
     if(th==='light'||th==='dark') document.documentElement.setAttribute('data-theme', th);
