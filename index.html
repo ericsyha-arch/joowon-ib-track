@@ -266,6 +266,7 @@
   .wk-steps div{display:flex;gap:7px;font-size:11px;color:var(--ink2);line-height:1.45;
     background:var(--card);border:1px solid var(--line);border-radius:9px;padding:5px 8px}
   .wk-steps b{flex:0 0 auto;color:var(--ink)}
+  .wk-korder{font-size:10.5px;color:var(--ink2);margin:7px 0 0;line-height:1.55}
   .wk-verify{font-size:10.5px;color:var(--ink3);margin:8px 0 0;line-height:1.55}
   @media (min-width:760px){
     details.wk-sec>summary{font-size:16px}
@@ -274,7 +275,7 @@
     svg.wsvg{height:94px}
     table.wk-table{font-size:13.5px} table.wk-table th{font-size:11px} table.wk-table td.wpic b{font-size:16px}
     .wk-why h4{font-size:13px} .wk-why li{font-size:13.5px} .wk-why .wk-kosay{font-size:12.5px}
-    .wk-steps div{font-size:13.5px} .wk-verify,.wk-grow,.wk-legend{font-size:12.5px} .wk-pill{font-size:12.5px}
+    .wk-steps div{font-size:13.5px} .wk-verify,.wk-grow,.wk-legend,.wk-korder{font-size:12.5px} .wk-pill{font-size:12.5px}
   }
   details.sec{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
   details.sec>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:6px;
@@ -1573,6 +1574,7 @@
         table+
         ((w.why||[]).length? '<div class="wk-why"><h4>'+esc(w.why_title||'')+'</h4><ul>'+why+'</ul>'+koSay+'</div>':'')+
         (order? '<div class="wk-steps">'+order+'</div>':'')+
+        ((!isEn() && (ko.order||[]).length)? '<p class="wk-korder">'+esc(ko.order.join(' → '))+'</p>':'')+
         (w.verify && w.verify.note? '<p class="wk-verify">'+esc(w.verify.note)+
           ((!isEn() && ko.verify)? ' · '+esc(ko.verify):'')+'</p>':'')+
       '</div></details>';
@@ -3039,7 +3041,7 @@
 
   function safeBoot(){
     if(!DATA) DATA={cards:[],subjects:[],archive:{count:0},empty_note:'자료를 불러오지 못했습니다'};
-    try{ applyDrills(); boot(); }catch(e){}
+    try{ applyDrills(); applyWorked(); boot(); }catch(e){}
   }
 
   // 맞춤 연습문제는 api/load(64KB 상한) 밖에서 따로 받아 카드에 붙인다.
