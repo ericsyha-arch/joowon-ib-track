@@ -211,6 +211,71 @@
   details.drill-ans .ans{margin-top:6px;font-size:11.5px;color:var(--ink2);white-space:pre-line;line-height:1.5}
   details.drill-ans .ans strong{color:var(--good);font-weight:800}
   details.drill-ans .ans u{text-decoration-thickness:2px;text-underline-offset:2px}
+  /* ── 🧩 도해형 보충 예시(Worked Example) ── */
+  details.wk-sec{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--card);
+    padding:10px 12px 2px}
+  details.wk-sec>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:7px;flex-wrap:wrap;
+    font-size:13px;font-weight:800;color:var(--ink)}
+  details.wk-sec>summary::-webkit-details-marker{display:none}
+  details.wk-sec>summary .caret{transition:transform .15s;color:var(--ink3);font-size:10px}
+  details.wk-sec[open]>summary .caret{transform:rotate(90deg)}
+  details.wk-sec>summary .hint{margin-left:auto;font-size:11px;font-weight:600;color:var(--ink3)}
+  .wk-pill{font-size:10.5px;font-weight:800;color:var(--good);background:var(--good-bg);border-radius:999px;padding:2px 8px}
+  .wk-body{padding:9px 0 11px}
+  .wk-sub{font-size:10.5px;color:var(--ink3);margin:0 0 7px;line-height:1.45}
+  .wk-lead{font-size:12px;color:var(--ink);line-height:1.55;margin:0 0 9px}
+  .wk-kolead{font-size:11px;color:var(--ink2);line-height:1.55;margin:-4px 0 9px}
+  .wk-legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:10px;color:var(--ink3);margin:0 0 4px}
+  .wk-legend i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:4px}
+  .wk-legend i.wd{background:var(--wood)}
+  .wk-legend i.sh{background:var(--accent)}
+  .wk-drow{display:grid;grid-template-columns:62px 1fr;align-items:center;gap:8px;
+    border-top:1px dashed var(--line);padding:5px 0}
+  .wk-body>.wk-drow:first-of-type{border-top:0}
+  .wk-dlab{font-size:11px;font-weight:800;color:var(--ink)}
+  .wk-dlab span{display:block;font-size:14px;line-height:1.2;font-weight:800;color:var(--accent);letter-spacing:-.02em}
+  .wk-dlab small{display:block;font-size:9.5px;font-weight:600;color:var(--ink3)}
+  .wk-dsvg{min-width:0}
+  svg.wsvg{display:block;height:72px;width:auto;max-width:100%}
+  svg.wsvg line{stroke:var(--wood);stroke-width:3.2;stroke-linecap:round}
+  svg.wsvg line.wshared{stroke:var(--accent);stroke-width:3.6}
+  .wk-grow{font-size:10.5px;font-weight:700;color:var(--ink3);margin:7px 0 10px}
+  .wk-tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.wk-table{width:100%;border-collapse:collapse;font-size:10.5px;table-layout:fixed}
+  table.wk-table col.c1{width:24%} table.wk-table col.c2{width:21%}
+  table.wk-table col.c3{width:29%} table.wk-table col.c4{width:26%}
+  table.wk-table th{font-size:9px;letter-spacing:.02em;text-transform:uppercase;color:var(--ink3);
+    font-weight:800;text-align:left;padding:3px 4px;border-bottom:1px solid var(--line);line-height:1.25}
+  table.wk-table td{padding:5px 4px;border-bottom:1px dashed var(--line);color:var(--ink2);
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  table.wk-table td.wstep{font-weight:800;color:var(--ink)}
+  table.wk-table td.wpic b{font-size:13.5px;color:var(--ink);letter-spacing:-.02em}
+  table.wk-table td.ok{color:var(--good);font-weight:700}
+  table.wk-table td.bad{color:var(--bad);font-weight:700}
+  table.wk-table td.mut{color:var(--ink3);font-size:9.5px}
+  table.wk-table tr.wverify td{background:var(--accent-soft);border-bottom:0}
+  table.wk-table tr:last-child td:first-child{border-radius:8px 0 0 8px}
+  table.wk-table tr:last-child td:last-child{border-radius:0 8px 8px 0}
+  .wk-why{margin:10px 0 0;border:1px solid var(--line);border-radius:12px;background:var(--accent-soft);padding:8px 10px}
+  .wk-why h4{margin:0 0 5px;font-size:11px;font-weight:800;color:var(--accent);line-height:1.4}
+  .wk-why ul{margin:0;padding-left:15px}
+  .wk-why li{font-size:11px;color:var(--ink2);line-height:1.5;margin:3px 0}
+  .wk-why .wk-kosay{margin:6px 0 0;padding-top:6px;border-top:1px dashed var(--line);
+    font-size:10.5px;color:var(--ink2);line-height:1.55}
+  .wk-steps{display:grid;gap:4px;margin:10px 0 0}
+  .wk-steps div{display:flex;gap:7px;font-size:11px;color:var(--ink2);line-height:1.45;
+    background:var(--card);border:1px solid var(--line);border-radius:9px;padding:5px 8px}
+  .wk-steps b{flex:0 0 auto;color:var(--ink)}
+  .wk-verify{font-size:10.5px;color:var(--ink3);margin:8px 0 0;line-height:1.55}
+  @media (min-width:760px){
+    details.wk-sec>summary{font-size:16px}
+    .wk-lead{font-size:14.5px} .wk-kolead{font-size:13px} .wk-sub{font-size:12.5px}
+    .wk-dlab{font-size:13px} .wk-dlab span{font-size:17px} .wk-dlab small{font-size:11.5px}
+    svg.wsvg{height:94px}
+    table.wk-table{font-size:13.5px} table.wk-table th{font-size:11px} table.wk-table td.wpic b{font-size:16px}
+    .wk-why h4{font-size:13px} .wk-why li{font-size:13.5px} .wk-why .wk-kosay{font-size:12.5px}
+    .wk-steps div{font-size:13.5px} .wk-verify,.wk-grow,.wk-legend{font-size:12.5px} .wk-pill{font-size:12.5px}
+  }
   details.sec{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
   details.sec>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:6px;
     font-size:13.5px;font-weight:800;color:var(--ink)}
@@ -507,6 +572,7 @@
     --glass-sheen:rgba(255,255,255,.55);
     --lens-bg:rgba(255,255,255,.74);
     --orb1:#60a5fa; --orb2:#a78bfa; --orb3:#34d399; --orb-op:.48;
+    --wood:#b07a2e;
 
     --sk-science-bg:rgba(16,185,129,.13); --sk-science-bd:rgba(16,185,129,.30); --sk-science-fg:#0d6f4b;
     --sk-math-bg:rgba(59,130,246,.13);    --sk-math-bd:rgba(59,130,246,.30);    --sk-math-fg:#1d4ed8;
@@ -533,6 +599,7 @@
       --glass-sheen:rgba(255,255,255,.28);
       --lens-bg:rgba(255,255,255,.16);
       --orb1:#2563eb; --orb2:#7c3aed; --orb3:#0d9488; --orb-op:.72;
+      --wood:#d9a35a;
 
       --sk-science-bg:rgba(16,185,129,.20); --sk-science-bd:rgba(110,231,183,.28); --sk-science-fg:#6ee7b7;
       --sk-math-bg:rgba(59,130,246,.20);    --sk-math-bd:rgba(147,197,253,.28);    --sk-math-fg:#93c5fd;
@@ -559,6 +626,7 @@
     --glass-sheen:rgba(255,255,255,.28);
     --lens-bg:rgba(255,255,255,.16);
     --orb1:#2563eb; --orb2:#7c3aed; --orb3:#0d9488; --orb-op:.72;
+    --wood:#d9a35a;
 
     --sk-science-bg:rgba(16,185,129,.20); --sk-science-bd:rgba(110,231,183,.28); --sk-science-fg:#6ee7b7;
     --sk-math-bg:rgba(59,130,246,.20);    --sk-math-bd:rgba(147,197,253,.28);    --sk-math-fg:#93c5fd;
@@ -1443,6 +1511,73 @@
     return html+'</div>';
   }
 
+  /* ── 🧩 도해형 보충 예시 — 성냥개비 집(5n + 1) ── */
+  function toothpickSVG(n){
+    var u=26, pad=9, top=22, bot=46, roof=15;
+    var W=n*u+pad*2, H=bot+6, seg=[], seen={};
+    function add(x1,y1,x2,y2,shared){
+      var k=x1+','+y1+','+x2+','+y2;
+      if(seen[k]) return; seen[k]=1;
+      seg.push('<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'"'+(shared?' class="wshared"':'')+'/>');
+    }
+    for(var i=0;i<n;i++){
+      var x0=pad+i*u, x1=x0+u, apex=x0+u/2;
+      add(x0,bot,x1,bot,false);
+      add(x0,top,x1,top,false);
+      add(x0,top,apex,top-roof,false);
+      add(apex,top-roof,x1,top,false);
+      add(x0,top,x0,bot,i>0);
+      add(x1,top,x1,bot,i<n-1);
+    }
+    return '<svg class="wsvg" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMinYMid meet" role="img" aria-label="'+
+      esc('Step '+n+' — '+n+(n>1?' toothpick houses':' toothpick house'))+'"><g fill="none">'+seg.join('')+'</g></svg>';
+  }
+
+  function workedHTML(c, open){
+    var w=c.worked; if(!w || !(w.rows||[]).length) return '';
+    var ko=w.ko||{}, R=w.rules||[], good=R[0]||{}, bad=R[1]||{}, sw=w.step_word||'Step';
+    var diag=(w.rows||[]).map(function(r){
+      return '<div class="wk-drow"><div class="wk-dlab">'+esc(sw)+' '+esc(r.n)+
+        '<span>'+esc(r.count)+'</span><small>'+esc(w.unit||'')+'</small></div>'+
+        '<div class="wk-dsvg">'+toothpickSVG(r.n)+'</div></div>';
+    }).join('');
+    function cmp(t){ return String(t==null?'':t).replace(/\s*\+\s*/g,'+'); }
+    var rows=(w.rows||[]).map(function(r){
+      return '<tr><td class="wstep">'+esc(sw)+' '+esc(r.n)+'</td><td class="wpic"><b>'+esc(r.count)+'</b></td>'+
+        '<td class="'+(r.good_ok?'ok':'bad')+'">'+esc(cmp(r.good))+(r.good_ok?' ✓':' ✗')+'</td>'+
+        '<td class="'+(r.bad_ok?'ok':'bad')+'">'+esc(cmp(r.bad))+(r.bad_ok?' ✓':' ✗')+'</td></tr>';
+    }).join('');
+    if(w.verify) rows+='<tr class="wverify"><td class="wstep">'+esc(sw)+' '+esc(w.verify.n)+'</td>'+
+      '<td class="mut">'+esc(w.not_drawn||'')+'</td><td class="ok">'+esc(cmp(w.verify.good))+'</td><td class="mut">—</td></tr>';
+    var table='<div class="wk-tablewrap"><table class="wk-table"><colgroup><col class="c1"><col class="c2">'+
+      '<col class="c3"><col class="c4"></colgroup><thead><tr><th>'+esc(sw)+'</th><th>'+
+      esc(w.col_picture||'')+'</th><th>'+esc(good.expr||'')+'</th><th>'+esc(bad.expr||'')+'</th></tr></thead><tbody>'+
+      rows+'</tbody></table></div>';
+    var why=(w.why||[]).map(function(t){ return '<li>'+esc(t)+'</li>'; }).join('');
+    var koSay=(!isEn() && (ko.why||[]).length)? '<p class="wk-kosay">'+esc(ko.why.join(' '))+'</p>' : '';
+    var marks=['①','②','③','④'];
+    var order=(w.order||[]).map(function(t,i){
+      return '<div><b>'+(marks[i]||'•')+'</b><span>'+esc(t)+'</span></div>';
+    }).join('');
+    var legend=w.legend? '<div class="wk-legend"><span><i class="wd"></i>'+esc(w.legend.stick||'')+'</span>'+
+      '<span><i class="sh"></i>'+esc(w.legend.shared||'')+'</span></div>' : '';
+    return '<details class="wk-sec"'+(open?' open':'')+'><summary><span class="caret">▶</span>🧩 '+esc(w.title||'Worked Example')+
+        '<span class="wk-pill">'+esc(good.expr||'')+'</span>'+
+        '<span class="hint">'+T('도해·비교표 ▾','diagram + table ▾')+'</span></summary>'+
+      '<div class="wk-body">'+
+        (w.sub? '<p class="wk-sub">'+esc(w.sub)+'</p>':'')+
+        (w.lead? '<p class="wk-lead">'+esc(w.lead)+'</p>':'')+
+        ((!isEn() && ko.lead)? '<p class="wk-kolead">'+esc(ko.lead)+'</p>':'')+
+        legend+diag+
+        (w.grow? '<p class="wk-grow">'+esc(w.grow)+'</p>':'')+
+        table+
+        ((w.why||[]).length? '<div class="wk-why"><h4>'+esc(w.why_title||'')+'</h4><ul>'+why+'</ul>'+koSay+'</div>':'')+
+        (order? '<div class="wk-steps">'+order+'</div>':'')+
+        (w.verify && w.verify.note? '<p class="wk-verify">'+esc(w.verify.note)+
+          ((!isEn() && ko.verify)? ' · '+esc(ko.verify):'')+'</p>':'')+
+      '</div></details>';
+  }
+
   function cardBody(c, withHead){
     return (withHead? '<div class="chead">'+
         '<button class="subject-pill" data-goto="'+esc(c.subject_key)+'" data-sk="'+esc(c.subject_key)+'">'+esc(subjName(c.subject_key, c.subject))+' ›</button>'+
@@ -1454,7 +1589,7 @@
       ((!isEn() && c.ko&&(c.ko.what||c.ko.next))? '<div class="ko"><div class="lbl">한국어 해설'+(c.ko_generic?' · 기준별 일반 안내':'')+'</div>'+
         (c.ko.what?'<p>'+esc(c.ko.what)+'</p>':'')+
         (c.ko.next?'<p class="next"><b>다음에 할 일</b> '+esc(c.ko.next)+'</p>':'')+'</div>':'')+
-      quickLinksHTML(c) + ibSection(c) + schoolRow(c);
+      workedHTML(c, !withHead) + quickLinksHTML(c) + ibSection(c) + schoolRow(c);
   }
 
   function cardHTML(c){
@@ -2917,10 +3052,21 @@
       if(l && l.length) c.drills=l;
     });
   }
+  // 도해형 보충 예시(Worked Example)도 같이 받아 과제명으로 카드에 붙인다.
+  var WORKED=null;
+  function applyWorked(){
+    if(!WORKED) return;
+    cards().forEach(function(c){
+      var w=WORKED[normKey(c.assignment)];
+      if(w) c.worked=w;
+    });
+  }
   function loadDrills(){
     fetch('drills.json',{cache:'no-store'}).then(function(r){ return r.json(); }).then(function(d){
-      if(!d || !d.drills) return;
-      DRILLS=d.drills; applyDrills();
+      var changed=false;
+      if(d && d.drills){ DRILLS=d.drills; applyDrills(); changed=true; }
+      if(d && d.worked){ WORKED=d.worked; applyWorked(); changed=true; }
+      if(!changed) return;
       renderSummary(); renderSumLines(); renderTracks(); renderFeed();
     }).catch(function(){});
   }
