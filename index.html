@@ -867,7 +867,7 @@
       <span id="gateBtnText">Google 계정으로 로그인</span>
     </button>
     <p class="gate-note" id="gateNote" hidden></p>
-    <p class="gate-foot">가족 계정으로만 열람할 수 있습니다.<br>보완 학습 체크 상태가 PC·휴대폰 사이에 실시간으로 공유됩니다.</p>
+    <p class="gate-foot">가족 계정으로만 열람할 수 있습니다.<br>보완 학습·예습 과정 체크 상태가 PC·휴대폰 사이에 실시간으로 공유됩니다.</p>
   </div>
 </div>
 <div class="wrap">
@@ -993,6 +993,19 @@
 (function(){
   var DATA = window.initialData || null;
   var LS = window.localStorage;
+  /* Firebase Realtime DB(state/shared)로 실시간 공유하는 상태 버킷 — localStorage 키 접두사와 1:1로 맞춘다.
+     성적 보완: done:(완료 체크) · seen:(펼쳐 봄)  /  📚 예습 과정: prep_done:(예습 완료) · prep_seen:(펼쳐 봄) */
+  var SYNC_BUCKETS = [
+    { name:'done',      prefix:'done:' },
+    { name:'seen',      prefix:'seen:' },
+    { name:'prep_done', prefix:'prep_done:' },
+    { name:'prep_seen', prefix:'prep_seen:' }
+  ];
+  function bucketOf(k){
+    if(!k) return null;
+    for(var i=0;i<SYNC_BUCKETS.length;i++){ if(k.indexOf(SYNC_BUCKETS[i].prefix)===0) return SYNC_BUCKETS[i]; }
+    return null;
+  }
 
   function esc(s){
     return String(s==null?'':s).replace(/[&<>"']/g,function(c){
@@ -1002,10 +1015,11 @@
   function get(k,d){ try{ var v=LS.getItem(k); return v===null?d:v; }catch(e){ return d; } }
   function set(k,v){
     try{ LS.setItem(k,v); }catch(e){}
-    // 보완 학습 완료(done:)·열람(seen:) 상태는 Firebase Realtime DB로도 보낸다.
+    // 보완 학습 완료(done:)·열람(seen:)과 예습 과정 완료(prep_done:)·열람(prep_seen:) 상태는
+    // Firebase Realtime DB(state/shared)로도 보내 다른 기기·가족 계정 화면에 즉시 반영한다.
     if(typeof FB==='undefined' || !FB || !FB.ready || FB.applying) return;
-    if(k.indexOf('done:')===0) fbPush('done', k.slice(5), v);
-    else if(k.indexOf('seen:')===0) fbPush('seen', k.slice(5), v);
+    var b = bucketOf(k);
+    if(b) fbPush(b.name, k.slice(b.prefix.length), v);
   }
 
   var SUBJ = {science:'과학', math:'수학', iands:'I&S', english:'영어', other:'기타'};
@@ -2974,16 +2988,37 @@
       FB.dir.child('meta').update({ updated: firebase.database.ServerValue.TIMESTAMP, by: (FB.user && FB.user.email) || '' });
     }catch(e){}
   }
+  /* 서버 상태가 이 기기의 localStorage와 이미 같으면 다시 그리지 않는다.
+     내가 누른 체크가 서버를 거쳐 되돌아올 때 화면(스크롤·펼침·과목 이동)이 한 번 더 튀는 것을 막는다. */
+  function remoteMatchesLocal(v){
+    var localN = 0, ok = true;
+    try{
+      for(var i=0;i<LS.length;i++){
+        var k = LS.key(i); if(!k) continue;
+        var b = bucketOf(k); if(!b) continue;
+        localN++;
+        var srv = (v && v[b.name]) || {};
+        var id = k.slice(b.prefix.length);
+        if(srv[id]==null || String(srv[id])!==LS.getItem(k)){ ok = false; break; }
+      }
+    }catch(e){ ok = false; }
+    if(!ok) return false;
+    var srvN = 0;
+    SYNC_BUCKETS.forEach(function(b){ srvN += Object.keys((v && v[b.name]) || {}).length; });
+    return srvN===localN;
+  }
   function applyRemote(v){
     v = v || {};
+    if(remoteMatchesLocal(v)) return;
     FB.applying = true;
     try{
       var rm = [];
-      for(var i=LS.length-1;i>=0;i--){ var k=LS.key(i); if(k && (k.indexOf('done:')===0 || k.indexOf('seen:')===0)) rm.push(k); }
+      for(var i=LS.length-1;i>=0;i--){ var k=LS.key(i); if(bucketOf(k)) rm.push(k); }
       rm.forEach(function(k){ try{ LS.removeItem(k); }catch(e){} });
-      var d = v.done || {}, s = v.seen || {};
-      Object.keys(d).forEach(function(id){ try{ LS.setItem('done:'+id, String(d[id])); }catch(e){} });
-      Object.keys(s).forEach(function(id){ try{ LS.setItem('seen:'+id, String(s[id])); }catch(e){} });
+      SYNC_BUCKETS.forEach(function(b){
+        var src = v[b.name] || {};
+        Object.keys(src).forEach(function(id){ try{ LS.setItem(b.prefix+id, String(src[id])); }catch(e){} });
+      });
     }catch(e){}
     FB.applying = false;
     rerenderAll();
@@ -3001,21 +3036,22 @@
       });
       FB.dir.on('value', function(snap){
         var v = snap.val();
-        if(!FB.migrated && !v){
-          // 서버에 아직 상태가 없으면 이 기기의 기존 체크 상태를 올려서 시작한다.
+        if(!FB.migrated){
+          /* 첫 스냅숏: 이 기기의 기존 localStorage 체크 상태 중 서버에 아직 없는 것을 먼저 올린다.
+             (첫 접속 마이그레이션 + 이번에 새로 붙은 예습 과정 버킷의 기존 체크 승계) */
           FB.migrated = true;
           var up = {};
           try{
             for(var i=0;i<LS.length;i++){
               var k = LS.key(i); if(!k) continue;
-              if(k.indexOf('done:')===0) up['done/'+k.slice(5)] = LS.getItem(k);
-              else if(k.indexOf('seen:')===0) up['seen/'+k.slice(5)] = LS.getItem(k);
+              var b = bucketOf(k); if(!b) continue;
+              if(LS.getItem(k)!=='1') continue;   // 서버에 없는 '완료·열람(1)'만 올린다 — 0은 없는 것과 같다
+              var srv = (v && v[b.name]) || {};
+              if(srv[k.slice(b.prefix.length)]==null) up[b.name+'/'+k.slice(b.prefix.length)] = '1';
             }
           }catch(e){}
           if(Object.keys(up).length){ try{ FB.dir.update(up); return; }catch(e){} }
-          return;
         }
-        FB.migrated = true;
         applyRemote(v);
       }, function(err){
         setSync('off','⚠️ 동기화 오류: ' + ((err && err.message) || '권한 없음'));
