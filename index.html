@@ -921,6 +921,44 @@
     .footlink{font-size:14px}
     .stat.ok .n{font-size:27px}
   }
+
+  /* ══════════════════════════════════════════════════════════════════════
+     PC(≥760px) 글씨 보정 — 화면에서는 9~11.5px로 남아 있던 잔글씨를
+     12~13.5px 이상으로 올린다(모바일 레이아웃은 그대로).
+     ══════════════════════════════════════════════════════════════════════ */
+  @media (min-width:760px){
+    .tabs button .tab-new{font-size:12px}
+    span.caret,details.wk-sec>summary .caret,details.sec>summary .caret,
+    details.drill-wrap>summary .caret,details.drill-ans>summary .caret{font-size:12px}
+    /* 🧩 Worked Example */
+    .wk-lead{font-size:15px}
+    .wk-kolead{font-size:14px}
+    .wk-sub{font-size:13.5px}
+    details.wk-sec>summary .hint{font-size:13.5px}
+    .wk-pill{font-size:13px}
+    .wk-legend,.wk-grow{font-size:13.5px}
+    .wk-dlab{font-size:14px}
+    .wk-dlab span{font-size:19px}
+    .wk-dlab small{font-size:13px}
+    table.wk-table{font-size:14.5px}
+    table.wk-table th{font-size:12.5px}
+    table.wk-table td.wpic b{font-size:17px}
+    table.wk-table td.mut{font-size:12.5px}
+    .wk-why h4{font-size:13.5px}
+    .wk-why li{font-size:14.5px}
+    .wk-why .wk-kosay{font-size:13.5px}
+    .wk-steps div{font-size:14.5px}
+    .wk-korder,.wk-verify{font-size:13.5px}
+    svg.wsvg{height:112px}
+    /* 연습문제 드릴 */
+    .drill-q,details.drill-ans .ans{font-size:14.5px}
+    details.drill-ans>summary{font-size:13.5px}
+    details.drill-wrap>summary .hint{font-size:13px}
+    /* 예습 과정·성적 추이 보조 글씨 */
+    .p-subj .ps-meta,.p-subj .ps-badge{font-size:13px}
+    .tr-pname{font-size:13.5px}
+    .tr-note,.tr-flabel,.chart-sub{font-size:13.5px}
+  }
 </style>
 </head>
 <body class="locked">
@@ -2688,7 +2726,7 @@
     var h= wide? 320 : 240;
     var padL=(wide?38:28), padR=(wide?18:14), padT=16, padB=58;
     var pw=Math.max(80,w-padL-padR), ph=h-padT-padB;
-    var F1=(9.5*S), F2=(10.5*S), R=(4.2*S), RS=(8*S), RH=(13*S), DM=(4*S);
+    var F1=(10.5*S), F2=(11.5*S), R=(4.2*S), RS=(8*S), RH=(13*S), DM=(4*S);
     function xOf(i){ return n<=1? padL+pw/2 : padL + i*pw/(n-1); }
     function yOf(v){ return padT + (8-v)/7*ph; }
     var g=[];
@@ -2839,7 +2877,7 @@
     var h= wide? 270 : 200;
     var padL=(wide?32:24), padR=(wide?12:8), padT=(wide?24:20), padB=(wide?(48):40);
     var pw=Math.max(60,w-padL-padR), ph=h-padT-padB;
-    var F1=(9*S), F2=(10.5*S), F3=(8.5*S);
+    var F1=(10*S), F2=(11.5*S), F3=(9.5*S);
     function yOf(v){ return padT+(8-v)/8*ph; }
     var out=[];
     [2,4,6,8].forEach(function(v){
@@ -2891,7 +2929,7 @@
     var h= wide? 250 : 190;
     var padL=(wide?32:24), padR=(wide?12:8), padT=(wide?22:18), padB=(wide?36:30);
     var pw=Math.max(60,w-padL-padR), ph=h-padT-padB;
-    var F1=(9*S), F2=(10.5*S), F3=(8*S);
+    var F1=(10*S), F2=(11.5*S), F3=(9.5*S);
     function yOf(v){ return padT+(8-v)/8*ph; }
     var out=[];
     [2,4,6,8].forEach(function(v){
