@@ -1350,12 +1350,16 @@
   }
 
   function renderSummary(){
-    var all=cards(), recs=records();
+    var all=cards(), recs=records(), m=(DATA&&DATA.meta)||{};
     var scored=recs.filter(function(r){ return typeof r.score==='number'; });
-    var avg = scored.length? (scored.reduce(function(a,b){return a+b.score;},0)/scored.length).toFixed(1)+' / 8' : '—';
+    /* 기록 원장(catalog.json)이 아직 오지 않았으면 서버가 센 값(meta)으로 같은 숫자를 그린다. */
+    var n = scored.length || m.scored || 0;
+    var sum = scored.length? scored.reduce(function(a,b){return a+b.score;},0) : (m.score_sum||0);
+    var total = recs.length || m.records || 0;
+    var avg = n? (sum/n).toFixed(1)+' / 8' : '—';
     var needs=all.filter(isActiveNeed).length;
     document.getElementById('summary').innerHTML =
-      '<div class="stat"><div class="n">'+recs.length+T('건','')+'</div><div class="t">'+T('전체 기록','Records')+'</div></div>'+
+      '<div class="stat"><div class="n">'+total+T('건','')+'</div><div class="t">'+T('전체 기록','Records')+'</div></div>'+
       '<div class="stat"><div class="n" style="color:var(--good)">'+avg+'</div><div class="t">'+T('평균 수준','Avg Level')+'</div></div>'+
       '<div class="stat warn"><div class="n">'+needs+T('건','')+'</div><div class="t">'+T('보완 필요','Needs Focus')+'</div></div>';
   }
@@ -1366,6 +1370,9 @@
       var last=pts[pts.length-1].score;
       return {text:String(last), cls:scoreClass(last)};
     }
+    /* 기록 원장이 오기 전에는 data.json이 보낸 최근 점수(DATA.heat)로 같은 칸을 채운다. */
+    var hm =(DATA&&DATA.heat&&DATA.heat[sk])||null;
+    if(hm && typeof hm[L]==='number'){ var hs=hm[L]; return {text:String(hs), cls:scoreClass(hs)}; }
     var hasNeeds = cards().some(function(c){
       return c.subject_key===sk && c.needs && (
         (c.crit_letters||[]).indexOf(L)>=0 ||
@@ -1841,8 +1848,8 @@
     var m=(DATA&&DATA.meta)||{};
     var sn=document.getElementById('srcnote');
     if(sn) sn.textContent=T(
-      '수집 범위 '+(m.range_start||'2026-08-01')+' ~ 오늘 · ManageBac 성적 메일 '+(m.mails||0)+'건 · 점수 기록 '+(m.scored||0)+'건 · 코멘트 기록 '+records().length+'행',
-      'Range '+(m.range_start||'2026-08-01')+' – Today · '+(m.mails||0)+' ManageBac mails · '+(m.scored||0)+' scored · '+records().length+' records'
+      '수집 범위 '+(m.range_start||'2026-08-01')+' ~ 오늘 · ManageBac 성적 메일 '+(m.mails||0)+'건 · 점수 기록 '+(m.scored||0)+'건 · 코멘트 기록 '+(records().length||m.records||0)+'행',
+      'Range '+(m.range_start||'2026-08-01')+' – Today · '+(m.mails||0)+' ManageBac mails · '+(m.scored||0)+' scored · '+(records().length||m.records||0)+' records'
     );
     renderFab();
   }
@@ -3664,13 +3671,22 @@
     try{ var raw=LS.getItem(SNAP_KEY); if(!raw) return null; var o=JSON.parse(raw);
       if(!o || o.version!==SNAP_VER || !o.cards) return null; return o; }catch(e){ return null; }
   }
+  /* 연습문제·도해는 매번 drills.json으로 다시 붙이므로 스냅샷에는 넣지 않는다(용량·비교 안정성). */
+  function snapCards(list){
+    return (list||[]).map(function(c){
+      var o={}; for(var k in c){ if(k==='drills'||k==='worked') continue; o[k]=c[k]; } return o;
+    });
+  }
   function saveSnap(p){
     var prev=loadSnap();
-    var same = prev && JSON.stringify(prev.cards)===JSON.stringify(p.cards||[]) &&
-               JSON.stringify(prev.subjects)===JSON.stringify(p.subjects||[]);
+    var cards=snapCards(p.cards);
+    var same = prev && JSON.stringify(prev.cards)===JSON.stringify(cards) &&
+               JSON.stringify(prev.subjects)===JSON.stringify(p.subjects||[]) &&
+               JSON.stringify(prev.records||[])===JSON.stringify(p.records||[]);
     if(same) return prev;
-    var snap={version:SNAP_VER, updated:new Date().toISOString(), cards:p.cards||[], subjects:p.subjects||[],
-              records:p.records||[], meta:p.meta||{}, archive:p.archive||{count:0}, empty_note:p.empty_note||''};
+    var snap={version:SNAP_VER, updated:new Date().toISOString(), cards:cards, subjects:p.subjects||[],
+              records:p.records||[], heat:p.heat||{}, meta:p.meta||{}, archive:p.archive||{count:0},
+              empty_note:p.empty_note||''};
     try{ LS.setItem(SNAP_KEY, JSON.stringify(snap)); }catch(e){}
     return snap;
   }
@@ -3746,18 +3762,89 @@
     }).catch(function(){});
   }
 
+  /* ── 첫 화면용 data.json + 무거운 기준 데이터 catalog.json 합치기 ──
+     data.json 은 카드(아카이브는 id+이유만)·과목 이름·최근 점수·KPI만 갖고,
+     루브릭·자료 은행·연간 단원·아카이브 본문·기록 원장은 catalog.json 으로 뒤따라 온다. */
+  var CATALOG=null, LAST_LOAD=null;
+  function hydrateRefs(refs, idx, home){
+    return (refs||[]).map(function(r){
+      if(!r) return r;
+      var id=(typeof r==='string')? r : r.id;
+      var post=(idx && id)? idx[id] : null;
+      if(!post) return r;
+      var o={}; for(var k in post) o[k]=post[k];
+      o.why=(r && r.why)||'';
+      o.archive_home=post.archive_home||home||'';
+      return o;
+    });
+  }
+  function buildData(payload, cat){
+    var raw=payload||{};
+    var idx=(cat&&cat.archive&&cat.archive.posts)||null;
+    var home=(cat&&cat.archive&&cat.archive.home)||(raw.archive&&raw.archive.home)||'';
+    var subs=(cat&&cat.subjects&&cat.subjects.length)? cat.subjects : (raw.subjects||[]);
+    return {
+      cards:(raw.cards||[]).map(function(c){
+        var o={}; for(var k in c) o[k]=c[k];
+        o.archive=hydrateRefs(c.archive, idx, home);
+        return o;
+      }),
+      subjects:subs.map(function(s){
+        var o={}; for(var k in s) o[k]=s[k];
+        o.archive=hydrateRefs(s.archive, idx, home);
+        return o;
+      }),
+      records:(cat&&cat.records)||raw.records||[],
+      heat:raw.heat||{},
+      meta:raw.meta||{},
+      archive:raw.archive||{count:0},
+      empty_note:raw.empty_note||''
+    };
+  }
+  /* 아카이브 본문·연습문제는 빼고 비교한다(두 응답이 같은 내용을 가리키는지). */
+  function sigOf(p){
+    if(!p) return '';
+    var cs=(p.cards||[]).map(function(c){
+      var o={}; for(var k in c){ if(k==='archive'||k==='drills'||k==='worked') continue; o[k]=c[k]; } return o;
+    });
+    return JSON.stringify([cs, p.records||[], p.meta||{}]);
+  }
+  function commit(payload){
+    var next=buildData(payload, CATALOG);
+    if(!DATA || sigOf(DATA)!==sigOf(next)){ DATA=saveSnap(next); safeBoot(); }
+  }
+  function fetchCatalog(){
+    return fetch('catalog.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){
+      if(d && (d.subjects||[]).length){ CATALOG=d; return true; }
+      return false;
+    }).catch(function(){ return false; });
+  }
+
   // 1) 저장값 스냅샷이 있으면 그것으로 먼저 그린다(공유 후·백엔드가 죽어도 화면이 뜨게).
   var snap=loadSnap();
   if(snap){ DATA=snap; safeBoot(); }
-  else if(window.initialData){ DATA=saveSnap(window.initialData); safeBoot(); }
+  else if(window.initialData){ DATA=buildData(window.initialData,null); safeBoot(); }
 
-  // 2) 서버 응답이 있으면 최신으로 갱신하고, 바뀌었을 때만 다시 그린다.
-  fetch('data.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){
-    if(!d || !d.cards) return;
-    var before = DATA? JSON.stringify([DATA.cards,DATA.subjects]) : '';
-    var next = saveSnap(d);
-    var after = JSON.stringify([next.cards,next.subjects]);
-    if(!DATA || before!==after){ DATA=next; safeBoot(); }
+  // 2) 두 응답이 모두 오면 합쳐서 갱신하고, 내용이 바뀌었을 때만 다시 그린다.
+  //    카탈로그가 없으면(실패·구버전 배포) 스냅샷 화면을 그대로 둔다.
+  function refresh(payload){
+    if(!payload || !payload.cards) return;
+    LAST_LOAD=payload;
+    if(!CATALOG && !(payload.records||[]).length) return;   // 카탈로그가 와야 온전해진다
+    commit(payload);
+  }
+  Promise.all([
+    fetch('data.json',{cache:'no-store'}).then(function(r){return r.json();}).catch(function(){return null;}),
+    fetchCatalog()
+  ]).then(function(res){
+    var d=res[0], gotCat=res[1];
+    if(d && d.cards){ refresh(d); }
+    else if(!DATA) safeBoot();
+    if(!gotCat){
+      setTimeout(function(){
+        fetchCatalog().then(function(ok){ if(ok) refresh(LAST_LOAD); });
+      }, 2500);
+    }
   }).catch(function(){ if(!DATA) safeBoot(); });
   loadDrills();
 
