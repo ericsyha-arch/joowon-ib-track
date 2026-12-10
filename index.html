@@ -3841,11 +3841,16 @@
     if(d && d.cards){ refresh(d); }
     else if(!DATA) safeBoot();
     if(!gotCat){
-      setTimeout(function(){
-        fetchCatalog().then(function(ok){ if(ok) refresh(LAST_LOAD); });
-      }, 2500);
+      // 카탈로그가 없으면 과목 상세가 빈다 — 화면을 그대로 두고 조용히 다시 시도한다(2초·5초).
+      setTimeout(function(){ retryCatalog(2); }, 2000);
     }
   }).catch(function(){ if(!DATA) safeBoot(); });
+  function retryCatalog(left){
+    fetchCatalog().then(function(ok){
+      if(ok) refresh(LAST_LOAD);
+      else if(left>1) setTimeout(function(){ retryCatalog(left-1); }, 3000);
+    });
+  }
   loadDrills();
 
   /* ═════════════ 🔐 Firebase 로그인 게이트 + 실시간 동기화 ═════════════ */
