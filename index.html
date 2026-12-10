@@ -906,6 +906,62 @@
   }
   .footlink{border:0;background:transparent;color:var(--accent);font:inherit;font-size:11px;
     font-weight:800;text-decoration:underline;text-underline-offset:2px;cursor:pointer;padding:8px 4px 0;line-height:1}
+  /* ══════════════════════════════════════════════════════════════════════
+     🧊 3D 도형 인터랙티브 위젯 (전개도 · 겉넓이 · 부피)
+     예습 카드 본문에 들어가는 조작형 시각화 — 외부 라이브러리 없이 Canvas 2D.
+     ══════════════════════════════════════════════════════════════════════ */
+  .w3d{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:9px 9px 9px;margin:2px 0}
+  .w3d-tabs{display:flex;gap:5px;margin-bottom:7px}
+  .w3d-tab{flex:1 1 0;min-width:0;font:inherit;font-size:12px;font-weight:800;line-height:1.25;
+    color:var(--ink2);background:var(--bg);border:1px solid var(--line);border-radius:9px;
+    padding:6px 3px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .w3d-tab.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .w3d-stage{position:relative;height:240px;border-radius:11px;overflow:hidden;
+    background:radial-gradient(125% 95% at 50% 0%, var(--accent-soft) 0%, var(--bg) 72%);
+    border:1px solid var(--line)}
+  .w3d-stage canvas{display:block;width:100%;height:100%;touch-action:manipulation}
+  .w3d-dims{display:flex;flex-direction:column;gap:1px;margin-top:8px}
+  .w3d-dim{display:grid;grid-template-columns:18px 1fr 22px 26px;align-items:center;gap:8px;
+    font-size:12px;font-weight:800;color:var(--ink2)}
+  .w3d-dim span{color:var(--ink);font-style:italic;font-size:13px;font-family:Georgia,"Times New Roman",serif}
+  .w3d-dim b{text-align:right;color:var(--ink);font-size:13px;font-variant-numeric:tabular-nums}
+  .w3d-dim i{font-style:normal;font-size:12px;color:var(--ink3);font-weight:600}
+  .w3d-dim input[type=range]{width:100%;accent-color:var(--accent);height:24px;margin:0}
+  .w3d-row{display:flex;align-items:center;gap:8px;margin-top:7px}
+  .w3d-row input[type=range]{flex:1 1 auto;min-width:0;accent-color:var(--accent);height:24px;margin:0}
+  .w3d-row b{font-size:12px;color:var(--ink);min-width:42px;text-align:right;font-variant-numeric:tabular-nums}
+  .w3d-btn{flex:0 0 auto;font:inherit;font-size:12px;font-weight:800;color:var(--accent);
+    background:var(--accent-soft);border:1px solid var(--accent);border-radius:999px;
+    padding:7px 11px;cursor:pointer;white-space:nowrap;line-height:1.2}
+  .w3d-btn:active{transform:scale(.96)}
+  .w3d-hint{font-size:12px;color:var(--ink2);margin:8px 0 0;line-height:1.55}
+  .w3d-note{font-size:12px;color:var(--ink);margin:8px 0 0;line-height:1.6}
+  .w3d-note b{color:var(--accent)}
+  .w3d-legend{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+  .w3d-legend span{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;
+    color:var(--ink2);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:3px 7px}
+  .w3d-dot{width:11px;height:11px;border-radius:3px;flex:0 0 auto;box-shadow:inset 0 0 0 1px rgba(0,0,0,.22)}
+  .w3d-rows{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+  .w3d-rowbtn{display:flex;align-items:center;gap:7px;width:100%;text-align:left;font:inherit;font-size:12px;
+    color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:9px;
+    padding:7px 8px;cursor:pointer;line-height:1.35}
+  .w3d-rowbtn.on{border-color:var(--accent);background:var(--accent-soft)}
+  .w3d-rowbtn:active{transform:scale(.99)}
+  .w3d-rowbtn .w3d-rl{flex:1 1 auto;min-width:0}
+  .w3d-rowbtn .w3d-rl i{font-style:italic;color:var(--ink3);font-weight:700;font-family:Georgia,"Times New Roman",serif}
+  .w3d-rowbtn b{flex:0 0 auto;font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .w3d-total{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;
+    padding:7px 9px;border-radius:9px;background:var(--accent-soft);border:1px solid var(--accent);
+    font-size:12px;font-weight:800;color:var(--ink)}
+  .w3d-total b{color:var(--accent);font-variant-numeric:tabular-nums}
+  @media (min-width:760px){
+    .w3d-stage{height:300px}
+    .w3d-tab{font-size:13.5px;padding:8px 6px}
+    .w3d-dim,.w3d-dim i,.w3d-row b,.w3d-btn,.w3d-note,.w3d-hint,.w3d-rowbtn,.w3d-total,.w3d-legend span{font-size:13.5px}
+    .w3d-dim span,.w3d-dim b{font-size:14.5px}
+    .w3d-rowbtn b{font-size:13.5px}
+  }
+
   @media (min-width:760px){
     .p-grid{grid-template-columns:1fr 1fr;gap:12px;align-items:start}
     .p-subj-list{grid-template-columns:1fr 1fr}
@@ -1861,7 +1917,7 @@
 
   /* ═════════════ 📚 예습 과정 (Chapter Prep) — 새 챕터 선행·예습 트랙 ═════════════ */
   var PREP_DATA = {
-    updated: "2026-12-09 09:55 KST",
+    updated: "2026-12-10 10:58 KST",
     subjects: [
       { key:"science", ko:"과학 · MYP Science [4]", en:"Science · MYP [4]", ico:"🔬" },
       { key:"math",    ko:"수학 · MYP Math [6]",   en:"Math · MYP [6]",   ico:"📐" },
@@ -1870,6 +1926,108 @@
       { key:"other",   ko:"드라마 · Drama 6",      en:"Drama 6", ico:"🎭" }
     ],
     chapters: [
+{
+ "id": "math-unit2-3d-shapes-20261210",
+ "sk": "math",
+ "date": "2026-12-10",
+ "isNew": true,
+ "widget": "shapes3d",
+ "title_ko": "Unit 2: 3D 도형 — 전개도 · 겉넓이 · 부피 (직접 펼치고 채워 보기)",
+ "title_en": "Unit 2: 3D Shapes — Nets, Surface Area & Volume (fold it and fill it yourself)",
+ "sub_ko": "12/9 수업 리캡 · l · w · h 슬라이더 하나로 전개도 → 겉넓이 → 부피를 오가며",
+ "sub_en": "Dec 9 recap · one set of l · w · h sliders: net → surface area → volume",
+ "ctx_ko": "12/9(수) MYP Math [6] 수업에서 2D 복합 도형의 넓이 다음으로 3D 도형(직육면체·정육면체)으로 넘어갔습니다. 이 카드의 위젯은 상자 하나를 직접 만져 보는 실험입니다 — ① Unfold 슬라이더로 상자를 펴서 6개 면이 전개도가 되는 과정을 보고, ② 펼친 면마다 적힌 넓이를 더해 2(lw + lh + wh)가 어디서 나오는지 확인하고, ③ 밑면에 단위 정육면체를 한 층씩 쌓아 부피 = 밑넓이 × 높이를 눈으로 셉니다. l·w·h를 바꾸면 세 장면이 모두 즉시 다시 그려지므로, 공식을 외우기 전에 '왜 그런지'를 먼저 확인하세요.",
+ "ctx_en": "In the Dec 9 MYP Math [6] lesson the class moved from the area of 2D composite shapes to 3D shapes — cuboids and cubes. The widget in this card is one box you control: ① drag Unfold to flatten it and watch six faces become a net, ② add the area written on each face and see where 2(lw + lh + wh) comes from, ③ stack unit cubes on the base, layer by layer, and count why volume = base area × height. Changing l, w or h redraws all three scenes at once, so check the why before you memorise the formulas.",
+ "vocab": [
+  "Net — a flat pattern that folds into a 3D shape (전개도)",
+  "Face · edge · vertex (면 · 모서리 · 꼭짓점)",
+  "Cuboid / rectangular prism (직육면체), cube (정육면체)",
+  "Surface area = 2(lw + lh + wh), in cm² (겉넓이)",
+  "Volume = l × w × h = base area × height, in cm³ (부피 = 밑넓이 × 높이)",
+  "Unit cube 1 × 1 × 1 (단위 정육면체)",
+  "Opposite faces are congruent (마주 보는 면은 합동)"
+ ],
+ "khan": [
+  {
+   "title_ko": "Khan Academy · 6th grade 3D figures (Unit 10 · 전개도·겉넓이·부피)",
+   "title_en": "Khan Academy · 6th grade 3D figures (Unit 10)",
+   "desc_ko": "전개도 만들기, 겉넓이, 단위 정육면체로 부피 — 이번 단원 전체 영상·연습문제",
+   "desc_en": "Nets, surface area, and volume with unit cubes — the whole unit in videos and practice",
+   "url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-geometry-topic"
+  },
+  {
+   "title_ko": "Khan Academy · Nets of polyhedra (영상)",
+   "title_en": "Khan Academy · Nets of polyhedra (video)",
+   "desc_ko": "평평한 종이 한 장이 어떤 입체가 되는지 — 전개도의 각 면이 어디로 접히는지 하나씩 짚습니다",
+   "desc_en": "How one flat sheet becomes a solid — where each face of the net folds to",
+   "url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-geometry-topic/x0267d782:cc-6th-nets-of-3d-figures/v/nets-of-polyhedra"
+  },
+  {
+   "title_ko": "Khan Academy · Surface area of a box using nets (영상)",
+   "title_en": "Khan Academy · Surface area of a box using nets (video)",
+   "desc_ko": "상자를 펼쳐 6개 면의 넓이를 더해 겉넓이를 구하는 실제 풀이 — 2번 장면과 같은 순서",
+   "desc_en": "A worked example: unfold the box, add the six face areas — the same order as Scene 2",
+   "url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-geometry-topic/x0267d782:cc-6th-nets-of-3d-figures/v/surface-area-of-a-box-using-nets"
+  },
+  {
+   "title_ko": "Khan Academy · How volume changes from changing dimensions (영상)",
+   "title_en": "Khan Academy · How volume changes from changing dimensions (video)",
+   "desc_ko": "길이를 2배로 하면 부피가 왜 8배가 되는지 — 3번 확인 질문의 근거",
+   "desc_en": "Why doubling the dimensions multiplies volume by 8 — the evidence for check question 3",
+   "url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-geometry-topic/cc-6th-volume-with-fractions/v/how-volume-changes-from-changing-dimensions"
+  },
+  {
+   "title_ko": "Khan Academy · Surface area versus volume (읽기)",
+   "title_en": "Khan Academy · Surface area versus volume (article)",
+   "desc_ko": "같은 상자의 겉넓이와 부피가 무엇을 재는지, 언제 cm²이고 언제 cm³인지 정리",
+   "desc_en": "What each one measures, and when the unit is cm² and when it is cm³",
+   "url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-geometry-topic/cc-6th-surface-area/a/surface-area-versus-volume"
+  }
+ ],
+ "youtube": [
+  {
+   "title_ko": "Surface Area Of Rectangular Prisms (mrmaisonet, 5분)",
+   "title_en": "Surface Area Of Rectangular Prisms (mrmaisonet, 5:00)",
+   "desc_ko": "전개도로 펼친 뒤 6개 면을 두 개씩 짝지어 더하는 법. 모서리 하나에서 나온 세 길이만 곱하고 2배 하는 요령까지",
+   "desc_en": "Unfold it, pair the six faces, add them — including the trick of multiplying the three meeting edges and doubling",
+   "url": "https://www.youtube.com/watch?v=hwo-aHSbiqg"
+  },
+  {
+   "title_ko": "Finding Volume with Unit Cubes (Math with Mr. J, 5분 35초)",
+   "title_en": "Finding Volume with Unit Cubes (Math with Mr. J, 5:35)",
+   "desc_ko": "단위 정육면체를 한 층씩 세어 부피를 구한 뒤, 같은 답을 l × w × h로 다시 확인 — 3번 장면과 똑같은 순서",
+   "desc_en": "Count a layer of unit cubes, multiply by the number of layers, then re-check with l × w × h — Scene 3 in video form",
+   "url": "https://www.youtube.com/watch?v=RxkRlIAucMk"
+  },
+  {
+   "title_ko": "Math Antics — Volume (약 11분)",
+   "title_en": "Math Antics — Volume",
+   "desc_ko": "부피가 '차지하는 공간'이라는 뜻과 직육면체 공식을 그림으로 천천히 설명",
+   "desc_en": "What volume means and where the cuboid formula comes from, drawn out slowly",
+   "url": "https://www.youtube.com/watch?v=qJwecTgce6c"
+  }
+ ],
+ "questions": [
+  {
+   "q_en": "Open Scene 1 and set l = 4, w = 3, h = 2 cm. Write the six faces with their areas and the surface area. Why must the three pairs be equal, and if only h doubles, which pairs change?",
+   "q_ko": "(전개도 장면에서 l=4 · w=3 · h=2로 두고 6개 면의 넓이와 겉넓이를 쓰세요. 마주 보는 세 쌍이 왜 반드시 같은지, h만 2배가 되면 어느 쌍이 변하는지까지)",
+   "a_en": "<b>① Read the six labels first (Scene 2 at l = 4, w = 3, h = 2)</b>\n| Pair | Face | Each face | Both |\n| top · bottom | l × w | 4 × 3 = 12 | 24 |\n| front · back | l × h | 4 × 2 = 8 | 16 |\n| left · right | w × h | 3 × 2 = 6 | 12 |\nTotal: 24 + 16 + 12 = <u>52 cm²</u>. The widget prints the same thing as 2(lw + lh + wh) = 2(12 + 8 + 6) = 52 cm², because the formula is only this table written in one line: each pair is counted twice.\n\n<b>② Why the pairs must be equal</b>\nA face does not know whether it is the left one or the right one — it only knows <u>which two of the three edges it uses</u>. The top and the bottom both use l and w, so both are l × w. Front and back both use l and h. Left and right both use w and h. When the net folds, the two faces that end up opposite each other are always the two copies of the same pair of edges, so their areas are <u>equal by the fold itself</u>, not because we measured them. That is why the formula multiplies by 2 instead of adding six different numbers.\n\n<b>③ What doubling h alone does</b>\nOnly the faces that use h grow: front · back (l × h = 4 × 2 = 8 → 4 × 4 = 16) and left · right (w × h = 3 × 2 = 6 → 3 × 4 = 12). Top · bottom stay 12 each, because they do not use h at all.\nNew surface area with h = 4: 2(12) + 2(16) + 2(12) = 24 + 32 + 24 = <u>80 cm²</u>. Drag h to 4 in the widget and the total row must read 80 — if you got 104 (= 52 × 2), you doubled the whole surface instead of one dimension.\n\n<b>④ Habit to keep</b>\nWrite the three products before you add them, and put <u>cm²</u> on the answer line only.",
+   "a_ko": "① 먼저 6개 라벨을 읽습니다 (2번 장면, l=4 · w=3 · h=2)\n위·아래 l×w → 4×3 = 12씩, 합 24 / 앞·뒤 l×h → 4×2 = 8씩, 합 16 / 왼·오른 w×h → 3×2 = 6씩, 합 12\n겉넓이 = 24 + 16 + 12 = 52 cm². 위젯의 2(lw + lh + wh) = 2(12 + 8 + 6) = 52 cm²는 이 표를 한 줄로 쓴 것뿐입니다(각 쌍을 두 번 세므로 ×2).\n\n② 세 쌍이 반드시 같은 이유\n면은 자기가 왼쪽인지 오른쪽인지 모릅니다. 아는 것은 '세 모서리 중 어느 둘을 쓰는가'뿐입니다. 위·아래는 둘 다 l과 w를, 앞·뒤는 둘 다 l과 h를, 왼·오른은 둘 다 w와 h를 씁니다. 전개도를 접으면 마주 보게 되는 두 면은 언제나 같은 두 모서리의 복사본이므로, 넓이가 같은 것은 '재서'가 아니라 '접는 방식'이 보장합니다. 그래서 공식이 서로 다른 여섯 수를 더하지 않고 ×2를 씁니다.\n\n③ h만 2배로 키우면\nh를 쓰는 면만 커집니다 — 앞·뒤 4×2 = 8 → 4×4 = 16, 왼·오른 3×2 = 6 → 3×4 = 12. 위·아래는 h와 무관하므로 12씩 그대로입니다.\nh = 4일 때 겉넓이 = 2(12) + 2(16) + 2(12) = 24 + 32 + 24 = 80 cm². 위젯에서 h를 4로 끌면 합계가 80이어야 합니다. 104(52×2)가 나왔다면 한 변만 키운 것이 아니라 전체를 두 배로 한 것입니다.\n\n④ 습관: 세 곱을 먼저 쓰고 더한 뒤, 마지막 줄에만 cm²를 붙입니다."
+  },
+  {
+   "q_en": "Scene 3 fills the base with unit cubes. Explain in your own words why volume = base area × height is the same as V = l × w × h, and why the answer is cm³ while surface area is cm².",
+   "q_ko": "(부피 장면에서 단위 정육면체가 층층이 쌓이는 것을 보고, 부피 = 밑넓이 × 높이가 왜 l × w × h와 같은지, 왜 부피만 cm³인지 설명하세요)",
+   "a_en": "<b>① The layer picture is the proof</b>\nOne layer laid on the base holds exactly <u>l × w</u> unit cubes — that is the base area, only counted in cubes instead of square centimetres. The next layer is an exact copy of the first, and so is every layer after it, up to h of them. So the number of cubes is (cubes in one layer) × (number of layers) = (l × w) × h. Nothing else is added, and nothing is missed, because the cube fills the box with no gaps and no overlaps.\n\n<b>② Why it is the same as l × w × h</b>\nBase area = l × w, so base area × height = (l × w) × h = l × w × h. Multiplication is <u>associative</u> — the grouping does not change the product: (4 × 3) × 2 = 12 × 2 = 24 and 4 × (3 × 2) = 4 × 6 = 24. Check it in the widget at 4, 3, 2: one layer 12 cubes, two layers <u>24 cm³</u>.\n\n<b>③ Why cm³ and not cm²</b>\nThe unit multiplies exactly as the numbers do. Surface area multiplies <u>two</u> lengths — cm × cm = cm², a flat covering, like the cardboard you would need to wrap the box. Volume multiplies <u>three</u> lengths — cm × cm × cm = cm³, a filling, like the water or air inside it. The 4 × 3 × 2 box has 52 cm² of cardboard and holds 24 cm³ — the same box answers two different questions, so the unit tells you which question was asked.\n\n<b>④ Two checks that catch most mistakes</b>\n1. If the answer is a <u>single number times two lengths</u>, it is an area; if it came from three lengths, it is a volume.\n2. Doubling every dimension multiplies the volume by 8, not by 2 — the widget's cube count jumps from 24 to 192 when l, w and h all double.",
+   "a_ko": "① 층 그림이 곧 증명입니다\n밑면에 깐 한 층에는 정확히 l×w개의 단위 정육면체가 들어갑니다. 이것이 '제곱센티미터 대신 정육면체로 센 밑넓이'입니다. 다음 층은 첫 층의 정확한 복사본이고, h층까지 같습니다. 그래서 정육면체 수 = (한 층의 개수) × (층수) = (l×w) × h. 빈틈도 겹침도 없이 상자를 채우므로 더할 것도 빠뜨릴 것도 없습니다.\n\n② 왜 l×w×h와 같은가\n밑넓이 = l×w이므로 밑넓이 × 높이 = (l×w) × h = l×w×h입니다. 곱셈은 결합법칙이 성립해 묶는 순서가 결과를 바꾸지 않습니다: (4×3)×2 = 12×2 = 24, 4×(3×2) = 4×6 = 24. 위젯에서 4·3·2로 두면 한 층 12개, 두 층 24 cm³로 확인됩니다.\n\n③ 왜 cm³이고 cm²가 아닌가\n단위도 수와 똑같이 곱해집니다. 겉넓이는 길이를 두 번 곱합니다 — cm×cm = cm², 상자를 싸는 판지처럼 '덮는' 양입니다. 부피는 길이를 세 번 곱합니다 — cm×cm×cm = cm³, 안을 채우는 물이나 공기처럼 '차지하는' 양입니다. 4×3×2 상자는 판지 52 cm²를 쓰고 24 cm³를 담습니다. 같은 상자인데 다른 질문이므로 단위가 무엇을 물었는지 알려 줍니다.\n\n④ 실수를 잡는 두 가지 확인\n1) 두 길이의 곱이면 넓이, 세 길이의 곱이면 부피입니다. 2) 모든 변을 2배로 하면 부피는 2배가 아니라 8배입니다 — 위젯에서 l·w·h를 모두 2배로 하면 정육면체 수가 24개에서 192개로 뜁니다."
+  },
+  {
+   "q_en": "A cube has edge 3 cm. Before calculating, predict what happens to its surface area and its volume if every edge doubles to 6 cm. Then check your prediction in the widget and explain the 4 and the 8.",
+   "q_ko": "(한 모서리가 3 cm인 정육면체의 모든 모서리를 6 cm로 2배 하면 겉넓이와 부피가 어떻게 되는지 먼저 예측하고, 위젯으로 확인한 뒤 4배·8배의 이유를 설명하세요)",
+   "a_en": "<b>① Prediction first — say what grows and by how much</b>\nDoubling every edge makes each face <u>four times</u> bigger (each of its two edges doubles: 2 × 2 = 4), so the surface area should be × 4. The box holds <u>eight times</u> as many unit cubes (2 × 2 × 2 = 8), so the volume should be × 8.\n\n<b>② Now the numbers</b>\nEdge 3: face area 3 × 3 = 9, so surface area 6 × 9 = <u>54 cm²</u>; volume 3 × 3 × 3 = <u>27 cm³</u>.\nEdge 6: face area 36, so surface area 6 × 36 = <u>216 cm²</u>; volume <u>216 cm³</u>.\nChecks: 54 × 4 = 216 ✓ and 27 × 8 = 216 ✓ — the prediction holds.\n\n<b>③ Why 4 and why 8 — the reasoning</b>\nSurface area is built from <u>two</u> lengths per face, so a scale factor s applies twice: s² = 2² = 4. Volume is built from <u>three</u> lengths, so s applies three times: s³ = 2³ = 8. This is not a coincidence of the cube: doubling all the edges of any cuboid multiplies the surface area by 4 and the volume by 8, because every term of 2(lw + lh + wh) has two lengths in it, and every unit cube sits at a triple of positions.\n\n<b>④ A trap worth noticing</b>\nAt edge 6 both answers are 216 — but one is 216 cm² of cardboard and the other is 216 cm³ of space. When two different quantities land on the same number, only the <u>unit</u> and the <u>method</u> tell you which is which. Set the widget to 6, 6, 6 and read the two rows: the numbers match, the units never do.",
+   "a_ko": "① 먼저 예측 — 무엇이 몇 배가 되는지 말부터\n모든 모서리를 2배로 하면 각 면의 두 변이 모두 2배라 면의 넓이는 4배(2×2), 따라서 겉넓이는 ×4. 상자에 드는 단위 정육면체는 2×2×2 = 8배, 따라서 부피는 ×8.\n\n② 실제 수치\n모서리 3: 한 면 3×3 = 9 → 겉넓이 6×9 = 54 cm², 부피 3×3×3 = 27 cm³.\n모서리 6: 한 면 36 → 겉넓이 6×36 = 216 cm², 부피 216 cm³.\n확인: 54×4 = 216 ✓, 27×8 = 216 ✓ — 예측이 맞았습니다.\n\n③ 왜 4배, 왜 8배인가 (논리)\n겉넓이는 면마다 길이를 두 번 곱해 만들어지므로 배율 s가 두 번 적용되어 s² = 4. 부피는 길이를 세 번 곱하므로 s가 세 번 적용되어 s³ = 8. 정육면체만의 우연이 아니라, 어떤 직육면체든 모든 모서리를 2배로 하면 겉넓이는 4배, 부피는 8배입니다. 2(lw + lh + wh)의 모든 항이 길이 두 개이고, 단위 정육면체는 세 방향 위치의 조합마다 하나씩 놓이기 때문입니다.\n\n④ 짚고 갈 함정\n모서리 6에서는 두 답이 모두 216입니다. 그러나 하나는 판지 216 cm², 다른 하나는 공간 216 cm³입니다. 서로 다른 양이 같은 수가 될 때 어느 것인지 알려 주는 것은 단위와 계산 방법뿐입니다. 위젯을 6·6·6으로 두고 두 줄을 읽어 보세요 — 숫자는 같고 단위는 절대 같아지지 않습니다."
+  }
+ ]
+},
       {
        "id": "eng-unit2-bento-20261209",
        "sk": "english",
@@ -2194,7 +2352,7 @@
     ]
   };
   var PREP_TODO_KEY='prep_done:', PREP_SEEN_KEY='prep_seen:';
-  var prepState={ subj:'all', needOnly:false, q:'', open:{}, openDone:{} };
+  var prepState={ subj:'all', needOnly:false, q:'', open:{'math-unit2-3d-shapes-20261210':true}, openDone:{} };
   /* 과목 순서는 과학 → 수학 → 영어 → I&S → 기타로 항상 고정한다(빈 과목도 자리를 지킨다). */
   var PREP_SUBJ_ORDER=['science','math','english','iands','other'];
   function prepSubjects(){
@@ -2256,6 +2414,9 @@
       '<div class="p-ctx" style="font-size:11.5px">'+
       T('이 단원은 아래 영문 유튜브·개념 설명 중심으로 예습합니다.','Focus on the video and concept notes below.')+'</div>';
     var yt=(c.youtube||[]).map(function(r){ return prepLinkHTML(r,'yt'); }).join('');
+    var w3dBox = c.widget==='shapes3d'
+      ? '<div class="p-sec-box"><div class="p-lbl">🧊 '+T('3D 도형 직접 조작 — l · w · h','Interactive 3D shapes — l · w · h')+'</div><div data-w3d-mount></div></div>'
+      : '';
     var qh='';
     if((c.questions||[]).length){
       qh='<details class="p-qwrap" open><summary>💡 '+
@@ -2284,6 +2445,7 @@
       '<div class="p-body">'+
         '<div class="p-sec-box"><div class="p-lbl">📌 '+T('단원 배경 & 핵심 어휘','Context & Key Vocabulary')+'</div>'+
           '<div class="p-ctx">'+esc(ctx)+'<div class="p-vocab">'+vocab+'</div></div></div>'+
+        w3dBox+
         '<div class="p-sec-box"><div class="p-lbl">🟢 '+T('1. 칸 아카데미','1. Khan Academy')+'</div>'+
           '<div class="p-links">'+khan+'</div></div>'+
         '<div class="p-sec-box"><div class="p-lbl">🔴 '+T('2. 영문 유튜브 예습 영상','2. YouTube Prep Videos')+'</div>'+
@@ -2295,6 +2457,477 @@
         '</button></div>'+
       '</div></article>';
   }
+  /* ══════════════════════════════════════════════════════════════════════
+     🧊 3D 도형 인터랙티브 위젯 — PREP_DATA 챕터의 widget:"shapes3d" 카드에 붙는다.
+     외부 CDN 없이 순수 DOM + Canvas 2D. l·w·h 슬라이더 하나로 세 장면이 함께 움직인다.
+     ① 전개도 펼치기(Unfold) ② 겉넓이 분해(면 라벨·합산식) ③ 부피 채우기(단위 정육면체)
+     ══════════════════════════════════════════════════════════════════════ */
+  var W3D = {
+    store: { l:4, w:3, h:2, scene:1, unfold:0.55, fill:2, focus:-1 },
+    pairs: [
+      { hue:158, ko:'위 · 아래', en:'top · bottom', dim:'l × w' },
+      { hue:216, ko:'앞 · 뒤',   en:'front · back', dim:'l × h' },
+      { hue:268, ko:'왼 · 오른', en:'left · right', dim:'w × h' }
+    ],
+    live: []
+  };
+
+  /* ── 벡터·회전 (로드리게스) ── */
+  function w3dV(x,y,z){ return {x:x,y:y,z:z}; }
+  function w3dSub(a,b){ return {x:a.x-b.x, y:a.y-b.y, z:a.z-b.z}; }
+  function w3dCross(a,b){ return {x:a.y*b.z-a.z*b.y, y:a.z*b.x-a.x*b.z, z:a.x*b.y-a.y*b.x}; }
+  function w3dDot(a,b){ return a.x*b.x + a.y*b.y + a.z*b.z; }
+  function w3dRot(p,o,axis,ang){
+    var v=w3dSub(p,o), L=Math.sqrt(w3dDot(axis,axis))||1;
+    var k={x:axis.x/L, y:axis.y/L, z:axis.z/L};
+    var c=Math.cos(ang), s=Math.sin(ang), t=1-c;
+    var kv=w3dCross(k,v), kd=w3dDot(k,v);
+    return { x:o.x + v.x*c + kv.x*s + k.x*kd*t,
+             y:o.y + v.y*c + kv.y*s + k.y*kd*t,
+             z:o.z + v.z*c + kv.z*s + k.z*kd*t };
+  }
+  var W3D_AX={x:1,y:0,z:0}, W3D_AZ={x:0,y:0,z:1};
+  var W3D_C=Math.cos(Math.PI/6), W3D_S=Math.sin(Math.PI/6);
+  /* 아이소메트릭 투영 — 화면 X/Y, 깊이 d */
+  function w3dP(p){ return { X:(p.x-p.z)*W3D_C, Y:-(p.y)+(p.x+p.z)*W3D_S, d:p.x+p.z+p.y*1.6 }; }
+
+  /* ── 직육면체 전개도(접힘각) — 밑면 고정, 네 옆면이 경첩으로 서고 윗면은 앞면 끝에 붙는다 ── */
+  function w3dGeo(l,w,h,u){
+    var th=(1-u)*Math.PI/2;
+    var hf=w3dV(0,0,w), far=w3dRot(w3dV(0,0,w+h),hf,W3D_AX,-th);
+    function R(list,o,ax,a){ return list.map(function(p){ return w3dRot(p,o,ax,a); }); }
+    var faces=[
+      {key:'bottom', pair:0, pts:[w3dV(0,0,0),w3dV(l,0,0),w3dV(l,0,w),w3dV(0,0,w)]},
+      {key:'top',    pair:0, pts:[w3dV(0,0,w+h),w3dV(l,0,w+h),w3dV(l,0,w+h+w),w3dV(0,0,w+h+w)]
+                    .map(function(p){ return w3dRot(w3dRot(p,hf,W3D_AX,-th),far,W3D_AX,-th); })},
+      {key:'front',  pair:1, pts:R([w3dV(0,0,w),w3dV(l,0,w),w3dV(l,0,w+h),w3dV(0,0,w+h)],hf,W3D_AX,-th)},
+      {key:'back',   pair:1, pts:R([w3dV(0,0,0),w3dV(l,0,0),w3dV(l,0,-h),w3dV(0,0,-h)],w3dV(0,0,0),W3D_AX,th)},
+      {key:'right',  pair:2, pts:R([w3dV(l,0,0),w3dV(l,0,w),w3dV(l+h,0,w),w3dV(l+h,0,0)],w3dV(l,0,0),W3D_AZ,th)},
+      {key:'left',   pair:2, pts:R([w3dV(0,0,0),w3dV(0,0,w),w3dV(-h,0,w),w3dV(-h,0,0)],w3dV(0,0,0),W3D_AZ,-th)}
+    ];
+    var area={bottom:l*w, top:l*w, front:l*h, back:l*h, right:w*h, left:w*h};
+    faces.forEach(function(f){
+      var c=w3dV(0,0,0);
+      f.pts.forEach(function(p){ c.x+=p.x/4; c.y+=p.y/4; c.z+=p.z/4; });
+      f.c=c; f.area=area[f.key];
+      var n=w3dCross(w3dSub(f.pts[1],f.pts[0]), w3dSub(f.pts[2],f.pts[0]));
+      var nl=Math.sqrt(w3dDot(n,n))||1;
+      f.n={x:n.x/nl, y:n.y/nl, z:n.z/nl};
+      var q=w3dP(c); f.d=q.d;
+    });
+    return faces;
+  }
+  function w3dCalc(st){
+    return { lw:st.l*st.w, lh:st.l*st.h, wh:st.w*st.h,
+             sa:2*(st.l*st.w + st.l*st.h + st.w*st.h), vol:st.l*st.w*st.h };
+  }
+  function w3dName(key){ return isEn()? key : ({bottom:'밑면', top:'윗면', front:'앞면', back:'뒷면', right:'오른면', left:'왼면'})[key]; }
+  function w3dSwatch(hue){ return 'hsl('+hue+',68%,64%)'; }
+  function w3dDark(){
+    var t=document.documentElement.getAttribute('data-theme');
+    if(t==='dark') return true;
+    if(t==='light') return false;
+    return !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  }
+  function w3dPal(){
+    var dark=w3dDark();
+    return { dark:dark,
+      ink:  dark? '#f8fafc' : '#0b1220',
+      ink2: dark? '#cbd5e1' : '#475569',
+      line: dark? 'rgba(226,232,240,.34)' : 'rgba(15,23,42,.28)',
+      tagbg: dark? 'rgba(7,11,20,.74)' : 'rgba(255,255,255,.88)' };
+  }
+  function w3dFaceFill(hue,b,P){
+    var L = P.dark ? (26+11*b) : (70+12*b);
+    var S = P.dark ? 44 : 76;
+    return 'hsl('+hue+','+S+'%,'+L.toFixed(1)+'%)';
+  }
+  function w3dFaceLine(hue,P){ return P.dark? 'hsla('+hue+',80%,74%,.95)' : 'hsla('+hue+',60%,40%,.92)'; }
+
+  /* ── 장면 UI ── */
+  function w3dTabs(st){
+    var en=isEn();
+    var t=[[1, en?'① Net':'① 전개도'],[2, en?'② Surface area':'② 겉넓이'],[3, en?'③ Volume':'③ 부피']];
+    return '<div class="w3d-tabs">'+t.map(function(x){
+      return '<button type="button" class="w3d-tab'+(st.scene===x[0]?' on':'')+'" data-w3s="'+x[0]+'">'+esc(x[1])+'</button>';
+    }).join('')+'</div>';
+  }
+  function w3dCtrlHTML(st){
+    var en=isEn();
+    if(st.scene===1){
+      var pc=Math.round(st.unfold*100);
+      return '<div class="w3d-row">'+
+        '<button type="button" class="w3d-btn" data-w3d-play>'+(pc>98? (en?'▶ Fold':'▶ 접기') : (en?'▶ Unfold':'▶ 펼치기'))+'</button>'+
+        '<input type="range" min="0" max="100" step="1" value="'+pc+'" data-w3d-unfold aria-label="unfold">'+
+        '<b data-w3d-upt>'+pc+'%</b></div>';
+    }
+    if(st.scene===3){
+      var lv=Math.round(st.fill);
+      return '<div class="w3d-row">'+
+        '<button type="button" class="w3d-btn" data-w3d-stack>'+(en?'▶ Stack':'▶ 한 층씩 쌓기')+'</button>'+
+        '<input type="range" min="0" max="'+st.h+'" step="1" value="'+lv+'" data-w3d-fill aria-label="layers">'+
+        '<b data-w3d-flt>'+lv+' / '+st.h+'</b></div>';
+    }
+    return '<p class="w3d-hint">'+esc(en?
+      'The net lies flat here. Every face is labelled with its own area, so the six labels add up to the surface area.':
+      '여기서는 전개도를 펼친 채로 봅니다. 면마다 자기 넓이가 적혀 있으니, 여섯 라벨을 더하면 겉넓이입니다.')+'</p>';
+  }
+  function w3dReadHTML(st){
+    var en=isEn(), c=w3dCalc(st);
+    if(st.scene===1){
+      var lg=W3D.pairs.map(function(p,i){
+        var v = i===0? c.lw : (i===1? c.lh : c.wh);
+        return '<span><i class="w3d-dot" style="background:'+w3dSwatch(p.hue)+'"></i>'+
+          esc(en? p.en : p.ko)+' '+v+'</span>';
+      }).join('');
+      return '<p class="w3d-note">'+esc(en?
+        'Unfold 0% is the closed box and 100% is the flat net. A net always has 6 faces, and the two faces that end up opposite each other (top·bottom, front·back, left·right) are exactly the same size.':
+        'Unfold 0%이 접힌 상자, 100%가 다 펼친 전개도입니다. 전개도는 언제나 6개의 면이고, 마주 보게 되는 두 면(위·아래 / 앞·뒤 / 왼·오른)은 넓이가 정확히 같습니다.')+
+        '</p><div class="w3d-legend">'+lg+'</div>';
+    }
+    if(st.scene===2){
+      var rows=W3D.pairs.map(function(p,i){
+        var v = i===0? c.lw : (i===1? c.lh : c.wh);
+        var a = i===0? [st.l,st.w] : (i===1? [st.l,st.h] : [st.w,st.h]);
+        return '<button type="button" class="w3d-rowbtn'+(st.focus===i?' on':'')+'" data-w3d-pair="'+i+'">'+
+          '<i class="w3d-dot" style="background:'+w3dSwatch(p.hue)+'"></i>'+
+          '<span class="w3d-rl">'+esc(en? p.en : p.ko)+' · <i>'+p.dim+'</i></span>'+
+          '<b>2 × ('+a[0]+'×'+a[1]+') = '+(2*v)+'</b></button>';
+      }).join('');
+      return '<div class="w3d-rows">'+rows+'</div>'+
+        '<div class="w3d-total"><span>'+esc(en?'Surface area':'겉넓이')+'</span><b>'+c.sa+' cm²</b></div>'+
+        '<p class="w3d-hint">'+esc(en?
+          'Tap a face or a row to highlight that pair · 2(lw + lh + wh) = 2('+c.lw+' + '+c.lh+' + '+c.wh+') = '+c.sa+' cm²':
+          '면이나 아래 줄을 누르면 그 쌍이 강조됩니다 · 2(lw + lh + wh) = 2('+c.lw+' + '+c.lh+' + '+c.wh+') = '+c.sa+' cm²')+'</p>';
+    }
+    var n=st.l*st.w, layers=Math.max(0, Math.min(st.h, Math.round(st.fill)));
+    return '<p class="w3d-note">'+esc(en?
+      'One layer on the base holds l × w = '+n+' unit cubes. With h = '+st.h+' layers that is '+n+' × '+st.h+' = '+c.vol+' cubes — the whole reason volume = base area × height, measured in cm³.':
+      '밑면 한 층에 l × w = '+n+'개의 단위 정육면체가 들어갑니다. 그 층이 h = '+st.h+'층이면 '+n+' × '+st.h+' = '+c.vol+'개 — 부피 = 밑넓이 × 높이이고 단위가 cm³인 이유가 여기에 있습니다.')+
+      '</p><div class="w3d-total"><span>'+esc(en?'Volume':'부피')+'</span><b>'+c.vol+' cm³</b></div>'+
+      '<p class="w3d-hint">'+esc(en?
+        'Stacked so far: '+(layers*n)+' of '+c.vol+' unit cubes ('+layers+' / '+st.h+' layers)':
+        '지금까지 쌓인 단위 정육면체: '+(layers*n)+' / '+c.vol+'개 ('+layers+'층 / '+st.h+'층)')+'</p>';
+  }
+  function w3dHTML(st){
+    var dims=['l','w','h'].map(function(k){
+      return '<label class="w3d-dim"><span>'+k+'</span>'+
+        '<input type="range" min="1" max="6" step="1" value="'+st[k]+'" data-w3d-dim="'+k+'" aria-label="'+k+'">'+
+        '<b data-w3d-val="'+k+'">'+st[k]+'</b><i>cm</i></label>';
+    }).join('');
+    return '<div class="w3d">'+w3dTabs(st)+
+      '<div class="w3d-stage"><canvas role="img" aria-label="3D shapes widget"></canvas></div>'+
+      '<div class="w3d-dims">'+dims+'</div>'+
+      '<div data-w3d-ctrl>'+w3dCtrlHTML(st)+'</div>'+
+      '<div data-w3d-read>'+w3dReadHTML(st)+'</div></div>';
+  }
+
+  /* ── 캔버스 그리기 ── */
+  function w3dMount(el){
+    var st=W3D.store;
+    el.innerHTML=w3dHTML(st);
+    var stage=el.querySelector('.w3d-stage');
+    var canvas=el.querySelector('canvas');
+    var ctx=canvas && canvas.getContext ? canvas.getContext('2d') : null;
+    var ctrl=el.querySelector('[data-w3d-ctrl]');
+    var read=el.querySelector('[data-w3d-read]');
+    var hits=[], hover=-1, tw=null, raf=0;
+
+    function size(W,H){
+      var dpr=Math.min(window.devicePixelRatio||1,2);
+      var cw=Math.round(W*dpr), ch=Math.round(H*dpr);
+      if(canvas.width!==cw || canvas.height!==ch){ canvas.width=cw; canvas.height=ch; }
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+    }
+    function rr(x,y,w,h,r){
+      ctx.beginPath();
+      if(ctx.roundRect){ ctx.roundRect(x,y,w,h,r); return; }
+      ctx.moveTo(x+r,y); ctx.lineTo(x+w-r,y); ctx.quadraticCurveTo(x+w,y,x+w,y+r);
+      ctx.lineTo(x+w,y+h-r); ctx.quadraticCurveTo(x+w,y+h,x+w-r,y+h);
+      ctx.lineTo(x+r,y+h); ctx.quadraticCurveTo(x,y+h,x,y+h-r);
+      ctx.lineTo(x,y+r); ctx.quadraticCurveTo(x,y,x+r,y); ctx.closePath();
+    }
+    function font(size,weight){ return (weight||700)+' '+size+'px -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif'; }
+    function tag(text,x,y,P,size,bg){
+      ctx.font=font(size,700);
+      var tw=ctx.measureText(text).width, ph=size+7, pw=tw+10;
+      ctx.fillStyle=bg||P.tagbg; rr(x-pw/2,y-ph/2,pw,ph,5); ctx.fill();
+      ctx.fillStyle=P.ink; ctx.textAlign='center'; ctx.textBaseline='middle';
+      ctx.fillText(text,x,y+1);
+      ctx.textAlign='start'; ctx.textBaseline='alphabetic';
+    }
+    function chips(P,W,H){
+      var t='l = '+st.l+'   w = '+st.w+'   h = '+st.h+'  cm';
+      ctx.font='italic 700 12px Georgia,"Times New Roman",serif';
+      var w=ctx.measureText(t).width+16;
+      ctx.fillStyle=P.tagbg; rr(W-w-8,8,w,22,7); ctx.fill();
+      ctx.fillStyle=P.ink2; ctx.textAlign='left'; ctx.textBaseline='middle';
+      ctx.fillText(t,W-w+0,20);
+      ctx.textAlign='start'; ctx.textBaseline='alphabetic';
+    }
+
+    function drawNet(){
+      var W=stage.clientWidth, H=stage.clientHeight;
+      if(!W||!H||!ctx) return;
+      size(W,H);
+      var P=w3dPal();
+      ctx.clearRect(0,0,W,H);
+      var u = st.scene===2 ? 1 : st.unfold;
+      var faces=w3dGeo(st.l,st.w,st.h,u);
+      var minX=1e9,maxX=-1e9,minY=1e9,maxY=-1e9, proj=[];
+      faces.forEach(function(f){
+        var q=[];
+        f.pts.forEach(function(p){
+          var s=w3dP(p);
+          if(s.X<minX)minX=s.X; if(s.X>maxX)maxX=s.X;
+          if(s.Y<minY)minY=s.Y; if(s.Y>maxY)maxY=s.Y;
+          q.push(s);
+        });
+        proj.push(q);
+      });
+      var pad=Math.max(16, Math.min(W,H)*0.10);
+      var bw=Math.max(0.001,maxX-minX), bh=Math.max(0.001,maxY-minY);
+      var sc=Math.min((W-pad*2)/bw, (H-pad*2)/bh);
+      var ox=W/2-sc*(minX+maxX)/2, oy=H/2-sc*(minY+maxY)/2;
+      function S(p){ return {x:ox+p.X*sc, y:oy+p.Y*sc}; }
+      var ORD={back:0, bottom:1, left:2, right:3, front:4, top:5};
+      var order=faces.map(function(f,k){ return k; }).sort(function(a,b){ return ORD[faces[a].key]-ORD[faces[b].key]; });
+      var focus = st.focus>=0 ? st.focus : hover;
+      var fs = Math.max(12, Math.min(15, W/26));
+      hits=[];
+      order.forEach(function(k){
+        var f=faces[k], poly=proj[k].map(S);
+        var b=0.55+0.45*Math.abs(f.n.y*0.52 + f.n.z*0.60 + f.n.x*0.34);
+        ctx.globalAlpha = (focus>=0 && focus!==f.pair) ? 0.32 : 1;
+        ctx.beginPath();
+        poly.forEach(function(p,i){ i? ctx.lineTo(p.x,p.y) : ctx.moveTo(p.x,p.y); });
+        ctx.closePath();
+        ctx.fillStyle=w3dFaceFill(W3D.pairs[f.pair].hue, b, P);
+        ctx.fill();
+        ctx.lineWidth= focus===f.pair ? 2.6 : 1.5;
+        ctx.strokeStyle=w3dFaceLine(W3D.pairs[f.pair].hue, P);
+        ctx.stroke();
+        if(st.scene===2 && f.area>=1){
+          var c=S(w3dP(f.c));
+          var dw = (f.pair===0? [st.l,st.w] : (f.pair===1? [st.l,st.h] : [st.w,st.h]));
+          tag(w3dName(f.key), c.x, c.y-fs*0.72, P, fs*0.9, P.tagbg);
+          tag(dw[0]+'×'+dw[1]+' = '+f.area, c.x, c.y+fs*0.5, P, fs);
+        }
+        ctx.globalAlpha=1;
+        hits.push({pair:f.pair, poly:poly});
+      });
+      chips(P,W,H);
+    }
+
+    function drawVolume(){
+      var W=stage.clientWidth, H=stage.clientHeight;
+      if(!W||!H||!ctx) return;
+      size(W,H);
+      var P=w3dPal();
+      ctx.clearRect(0,0,W,H);
+      var l=st.l, w=st.w, h=st.h;
+      var level=Math.max(0, Math.min(h, st.fill));
+      var corners=[];
+      for(var a=0;a<2;a++) for(var b2=0;b2<2;b2++) for(var c2=0;c2<2;c2++){
+        corners.push(w3dV(a?l:0, c2?h:0, b2?w:0));
+      }
+      var minX=1e9,maxX=-1e9,minY=1e9,maxY=-1e9;
+      corners.forEach(function(p){
+        var s=w3dP(p);
+        if(s.X<minX)minX=s.X; if(s.X>maxX)maxX=s.X;
+        if(s.Y<minY)minY=s.Y; if(s.Y>maxY)maxY=s.Y;
+      });
+      var padX=Math.max(22, W*0.10), padY=Math.max(30, H*0.12);
+      var bw=Math.max(0.001,maxX-minX), bh=Math.max(0.001,maxY-minY);
+      var sc=Math.min((W-padX*2)/bw, (H-padY*2)/bh);
+      var ox=W/2-sc*(minX+maxX)/2, oy=H/2-sc*(minY+maxY)/2 + padY*0.18;
+      function S(p){ var s=w3dP(p); return {x:ox+s.X*sc, y:oy+s.Y*sc}; }
+      function quad(pts,fill,line,lw){
+        ctx.beginPath();
+        pts.forEach(function(p,i){ var q=S(p); i? ctx.lineTo(q.x,q.y) : ctx.moveTo(q.x,q.y); });
+        ctx.closePath();
+        if(fill){ ctx.fillStyle=fill; ctx.fill(); }
+        if(line){ ctx.lineWidth=lw||1; ctx.strokeStyle=line; ctx.stroke(); }
+      }
+      /* 바닥 격자 — 밑넓이 */
+      for(var i=0;i<l;i++) for(var j=0;j<w;j++){
+        var x0=i,x1=i+1,z0=j,z1=j+1;
+        quad([w3dV(x0,0,z0),w3dV(x1,0,z0),w3dV(x1,0,z1),w3dV(x0,0,z1)],null,P.line,1);
+      }
+      /* 단위 정육면체 — 뒤에서 앞으로 */
+      var cubes=[];
+      for(var k2=0;k2<h;k2++) for(var jj=0;jj<w;jj++) for(var ii=0;ii<l;ii++){
+        if(level < k2) continue;
+        cubes.push({i:ii,j:jj,k:k2, d:ii+jj+k2+(level-k2>1?0:0)});
+      }
+      cubes.sort(function(a,b){ return (a.i+a.j+a.k)-(b.i+b.j+b.k); });
+      cubes.forEach(function(cb){
+        var x=cb.i, y=cb.k, z=cb.j, hue=216;
+        var part = Math.max(0, Math.min(1, level-cb.k));   /* 마지막 층은 부드럽게 나타난다 */
+        var L = P.dark ? (18+11*(0.5+0.5*part)) : (72+10*(0.5+0.5*part));
+        L += (cb.k%2===0)? 0 : 4;
+        var S1 = P.dark?44:74;
+        function col(dl){ return 'hsl('+hue+','+S1+'%,'+Math.max(12,L+dl).toFixed(1)+'%)'; }
+        ctx.globalAlpha = 0.35 + 0.65*part;
+        var line = P.dark? 'hsla(216,72%,82%,.34)' : 'hsla(216,62%,34%,.32)';
+        quad([w3dV(x,y,z+1),w3dV(x+1,y,z+1),w3dV(x+1,y+1,z+1),w3dV(x,y+1,z+1)], col(-10), line, 0.9);
+        quad([w3dV(x+1,y,z),w3dV(x+1,y,z+1),w3dV(x+1,y+1,z+1),w3dV(x+1,y+1,z)], col(-4), line, 0.9);
+        quad([w3dV(x,y+1,z),w3dV(x+1,y+1,z),w3dV(x+1,y+1,z+1),w3dV(x,y+1,z+1)], col(8), line, 0.9);
+        ctx.globalAlpha = 1;
+      });
+      /* 목표 높이(h층) 천장 점선 */
+      ctx.setLineDash([4,4]);
+      quad([w3dV(0,h,0),w3dV(l,h,0),w3dV(l,h,w),w3dV(0,h,w)], null, P.line, 1.2);
+      ctx.setLineDash([]);
+      chips(P,W,H);
+    }
+
+    function draw(){
+      if(!ctx || !stage.clientWidth) return;
+      if(st.scene===3) drawVolume(); else drawNet();
+    }
+
+    /* ── 상태 → 화면 ── */
+    function sync(){
+      var vals=el.querySelectorAll('[data-w3d-val]');
+      Array.prototype.forEach.call(vals,function(b){ b.textContent=st[b.getAttribute('data-w3d-val')]; });
+      var dims=el.querySelectorAll('[data-w3d-dim]');
+      Array.prototype.forEach.call(dims,function(r){ if(+r.value!==+st[r.getAttribute('data-w3d-dim')]) r.value=st[r.getAttribute('data-w3d-dim')]; });
+      var un=el.querySelector('[data-w3d-unfold]');
+      if(un) un.value=Math.round(st.unfold*100);
+      var upt=el.querySelector('[data-w3d-upt]');
+      if(upt) upt.textContent=Math.round(st.unfold*100)+'%';
+      var fl=el.querySelector('[data-w3d-fill]');
+      if(fl){
+        if(+fl.max!==st.h) fl.max=st.h;
+        fl.value=Math.round(st.fill);
+      }
+      var flt=el.querySelector('[data-w3d-flt]');
+      if(flt) flt.textContent=Math.round(st.fill)+' / '+st.h;
+      var pb=el.querySelector('[data-w3d-play]');
+      if(pb) pb.textContent = st.unfold>0.98 ? T('▶ 접기','▶ Fold') : T('▶ 펼치기','▶ Unfold');
+    }
+    function refresh(rebuild){
+      if(rebuild){
+        if(ctrl) ctrl.innerHTML=w3dCtrlHTML(st);
+        if(read) read.innerHTML=w3dReadHTML(st);
+      }else{
+        if(read) read.innerHTML=w3dReadHTML(st);
+      }
+      sync();
+      draw();
+    }
+    function tween(from,to,dur,set){
+      tw={from:from,to:to,dur:dur,set:set,t0:(window.performance?performance.now():Date.now())};
+      if(!raf) raf=requestAnimationFrame(loop);
+    }
+    function loop(ts){
+      raf=0;
+      if(!tw) return;
+      var p=Math.min(1,Math.max(0,(ts-tw.t0)/tw.dur));
+      var e=1-Math.pow(1-p,3);
+      tw.set(tw.from+(tw.to-tw.from)*e);
+      refresh(false);
+      if(p<1) raf=requestAnimationFrame(loop); else tw=null;
+    }
+    function inPoly(x,y,poly){
+      var inside=false;
+      for(var i=0,j=poly.length-1;i<poly.length;j=i++){
+        var a=poly[i], b=poly[j];
+        if(((a.y>y)!==(b.y>y)) && (x < (b.x-a.x)*(y-a.y)/((b.y-a.y)||1e-9)+a.x)) inside=!inside;
+      }
+      return inside;
+    }
+
+    el.addEventListener('input',function(e){
+      var t=e.target;
+      if(!t || !t.getAttribute) return;
+      var dk=t.getAttribute('data-w3d-dim');
+      if(dk){
+        st[dk]=Math.max(1,Math.min(6,parseInt(t.value,10)||1));
+        if(st.fill>st.h) st.fill=st.h;
+        st.focus=-1; hover=-1;
+        refresh(true); return;
+      }
+      if(t.hasAttribute('data-w3d-unfold')){ st.unfold=(parseInt(t.value,10)||0)/100; refresh(false); return; }
+      if(t.hasAttribute('data-w3d-fill')){ st.fill=parseInt(t.value,10)||0; refresh(false); return; }
+    });
+    el.addEventListener('click',function(e){
+      var t=e.target.closest ? e.target.closest('[data-w3s],[data-w3d-play],[data-w3d-stack],[data-w3d-pair]') : null;
+      if(!t) return;
+      if(t.hasAttribute('data-w3s')){
+        st.scene=parseInt(t.getAttribute('data-w3s'),10)||1; st.focus=-1; hover=-1;
+        var tabs=el.querySelectorAll('.w3d-tab');
+        Array.prototype.forEach.call(tabs,function(b){ b.classList.toggle('on', b===t); });
+        refresh(true); return;
+      }
+      if(t.hasAttribute('data-w3d-play')){
+        tween(st.unfold, st.unfold>0.98?0:1, Math.max(750, Math.abs((st.unfold>0.98?0:1)-st.unfold)*1250), function(v){ st.unfold=Math.max(0,Math.min(1,v)); });
+        return;
+      }
+      if(t.hasAttribute('data-w3d-stack')){
+        if(st.fill>0){ st.fill=0; refresh(true); }
+        tween(0, st.h, 460+340*st.h, function(v){ st.fill=Math.max(0,Math.min(st.h,v)); });
+        return;
+      }
+      if(t.hasAttribute('data-w3d-pair')){
+        var pi=parseInt(t.getAttribute('data-w3d-pair'),10);
+        st.focus = (st.focus===pi? -1 : pi); hover=-1;
+        refresh(false); return;
+      }
+    });
+    canvas.addEventListener('click',function(e){
+      if(st.scene!==2) return;
+      var r=canvas.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top;
+      for(var i=hits.length-1;i>=0;i--){
+        if(inPoly(x,y,hits[i].poly)){
+          st.focus = (st.focus===hits[i].pair? -1 : hits[i].pair);
+          hover=-1; refresh(false); return;
+        }
+      }
+      st.focus=-1; refresh(false);
+    });
+    canvas.addEventListener('mousemove',function(e){
+      if(st.scene!==2 || (e.pointerType && e.pointerType!=='mouse')) return;
+      var r=canvas.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top, hit=-1;
+      for(var i=hits.length-1;i>=0;i--){ if(inPoly(x,y,hits[i].poly)){ hit=hits[i].pair; break; } }
+      if(hit!==hover){ hover=hit; draw(); }
+    });
+    canvas.addEventListener('mouseleave',function(){ if(hover!==-1){ hover=-1; draw(); } });
+
+    var ro=null, mo=null, mq=null, onChange=function(){ draw(); };
+    if(window.ResizeObserver){ ro=new ResizeObserver(function(){ draw(); }); ro.observe(stage); }
+    else window.addEventListener('resize',onChange);
+    if(window.MutationObserver){
+      mo=new MutationObserver(onChange);
+      mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+    }
+    if(window.matchMedia){
+      mq=window.matchMedia('(prefers-color-scheme: dark)');
+      if(mq.addEventListener) mq.addEventListener('change',onChange);
+      else if(mq.addListener) mq.addListener(onChange);
+    }
+    draw();
+    if(window.requestAnimationFrame) requestAnimationFrame(function(){ draw(); });
+
+    return { el:el, kill:function(){
+      if(ro) ro.disconnect();
+      if(mo) mo.disconnect();
+      if(mq){ if(mq.removeEventListener) mq.removeEventListener('change',onChange); else if(mq.removeListener) mq.removeListener(onChange); }
+      if(raf) cancelAnimationFrame(raf);
+      tw=null;
+    }};
+  }
+  function w3dInit(root){
+    W3D.live=W3D.live.filter(function(m){ if(m.el.isConnected) return true; m.kill(); return false; });
+    var els=(root||document).querySelectorAll('[data-w3d-mount]');
+    Array.prototype.forEach.call(els,function(el){
+      if(el.getAttribute('data-w3d-ready')==='1') return;
+      el.setAttribute('data-w3d-ready','1');
+      W3D.live.push(w3dMount(el));
+    });
+  }
+
   function prepStat(sk){
     var list=PREP_DATA.chapters.filter(function(c){ return c.sk===sk; });
     var done=list.filter(function(c){ return prepDone(c.id); }).length;
@@ -2379,6 +3012,7 @@
     }
     var host=document.getElementById('prepContent');
     if(host) host.innerHTML=html;
+    if(host) w3dInit(host);
     /* 완료분은 과목 안 아카이브로 옮겼으므로 페이지 맨 아래 전역 완료 목록은 비워 둔다 */
     var dw=document.getElementById('prepDoneWrap');
     if(dw) dw.innerHTML='';
