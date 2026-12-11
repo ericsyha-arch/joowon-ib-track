@@ -962,6 +962,77 @@
     .w3d-rowbtn b{font-size:13.5px}
   }
 
+  /* ── 🌿 제한 요인 실험실(photosynth) 위젯 ── */
+  .pf{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:10px;margin:2px 0}
+  .pf-tabs{display:flex;gap:5px;margin-bottom:8px}
+  .pf-tab{flex:1 1 0;min-width:0;font:inherit;font-size:12px;font-weight:800;line-height:1.25;
+    color:var(--ink2);background:var(--bg);border:1px solid var(--line);border-radius:9px;
+    padding:8px 4px;min-height:42px;cursor:pointer}
+  .pf-tab.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .pf-take{font-size:12.5px;line-height:1.6;color:var(--ink);background:var(--accent-soft);
+    border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:0 0 9px}
+  .pf-take b{color:var(--accent)}
+  .pf-stage{position:relative;height:238px;border-radius:11px;overflow:hidden;
+    background:var(--card);border:1px solid var(--line)}
+  .pf-stage canvas{display:block;width:100%;height:100%;touch-action:manipulation}
+  .pf-dims{display:flex;flex-direction:column;gap:1px;margin-top:9px}
+  .pf-dim{display:grid;grid-template-columns:56px 1fr 40px 30px;align-items:center;gap:8px;
+    min-height:44px;font-size:12px;color:var(--ink2)}
+  .pf-dim span{color:var(--ink);font-weight:800;font-size:12.5px}
+  .pf-dim b{text-align:right;color:var(--ink);font-size:13px;font-variant-numeric:tabular-nums}
+  .pf-dim i{font-style:normal;font-size:12px;color:var(--ink3);font-weight:700}
+  .pf-dim input[type=range]{width:100%;min-width:0;accent-color:var(--accent);height:32px;margin:0}
+  .pf-hint{font-size:12px;color:var(--ink2);margin:9px 0 0;line-height:1.62}
+  .pf-hint b{color:var(--accent)}
+  .pf-legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:9px}
+  .pf-legend span{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--ink2)}
+  .pf-dot{width:12px;height:12px;border-radius:3px;flex:0 0 auto;display:inline-block}
+  .pf-dash{width:16px!important;background:repeating-linear-gradient(90deg,var(--ink3) 0 4px,transparent 4px 8px)}
+  .pf-pipes{display:flex;gap:10px;align-items:flex-end;justify-content:space-around;margin:4px 0 2px}
+  .pf-pipe{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px}
+  .pf-tube{width:100%;max-width:76px;height:132px;border-radius:10px;background:var(--bg);
+    border:1px solid var(--line);display:flex;align-items:flex-end;overflow:hidden}
+  .pf-tube i{display:block;width:100%;background:var(--accent);opacity:.72}
+  .pf-pipe.lim .pf-tube{border-color:var(--bad)}
+  .pf-pipe.lim .pf-tube i{background:var(--bad);opacity:.95}
+  .pf-pl{display:flex;flex-direction:column;align-items:center;line-height:1.3}
+  .pf-pl b{font-size:12.5px;color:var(--ink)}
+  .pf-pl span{font-size:12px;color:var(--ink2);font-variant-numeric:tabular-nums}
+  .pf-badge{font-size:12px;font-weight:800;border-radius:999px;padding:2px 8px;background:var(--bad-bg);color:var(--bad)}
+  .pf-badge.off{background:transparent;color:var(--ink3)}
+  .pf-row{display:flex;gap:8px;margin-top:10px}
+  .pf-btn{flex:1 1 auto;font:inherit;font-size:12.5px;font-weight:800;color:var(--accent);
+    background:var(--accent-soft);border:1px solid var(--accent);border-radius:10px;
+    padding:10px 8px;min-height:44px;cursor:pointer}
+  .pf-btn:active{transform:scale(.98)}
+  .pf-seg{display:flex;gap:6px;margin:0 0 6px}
+  .pf-segbtn{flex:1 1 0;min-width:0;font:inherit;font-size:12.5px;font-weight:800;color:var(--ink2);
+    background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 6px;min-height:44px;cursor:pointer}
+  .pf-segbtn.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .pf-rowline{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:12.5px;
+    color:var(--ink2);padding:7px 0;border-bottom:1px solid var(--line)}
+  .pf-rowline b{color:var(--ink);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .pf-co2{margin:9px 0 0;display:flex;flex-direction:column;gap:8px}
+  .pf-barrow{display:grid;grid-template-columns:88px 1fr 62px;align-items:center;gap:8px;font-size:12px;color:var(--ink2)}
+  .pf-barrow em{font-style:normal;font-weight:700;color:var(--ink);line-height:1.3}
+  .pf-track{height:10px;border-radius:6px;background:var(--bg);border:1px solid var(--line);overflow:hidden}
+  .pf-track i{display:block;height:100%;border-radius:5px}
+  .pf-barrow b{text-align:right;font-size:12px;color:var(--ink);font-variant-numeric:tabular-nums}
+  .pf-cap{font-size:12px;color:var(--ink3);line-height:1.55;margin:9px 0 0}
+  .pf-hours{margin-top:10px}
+  .p-take{font-size:12.5px;line-height:1.62;margin:0 0 10px;padding:9px 11px;border-radius:11px;
+    background:var(--accent-soft);border:1px solid var(--line);color:var(--ink)}
+  @media (min-width:760px){
+    .pf-stage{height:292px}
+    .pf-tab,.pf-hint,.pf-legend span,.pf-pl span,.pf-barrow,.pf-barrow b,.pf-segbtn,.pf-btn,.pf-badge,.pf-cap{font-size:13.5px}
+    .pf-dim,.pf-dim i,.pf-rowline{font-size:13px}
+    .pf-dim span,.pf-pl b,.pf-rowline b{font-size:14px}
+    .pf-take,.p-take{font-size:13.5px}
+    .pf-dim{grid-template-columns:64px 1fr 44px 32px}
+    .pf-barrow{grid-template-columns:104px 1fr 70px}
+  }
+  @media (prefers-reduced-motion: reduce){ .pf-btn:active,.pf-segbtn:active{transform:none} }
+
   @media (min-width:760px){
     .p-grid{grid-template-columns:1fr 1fr;gap:12px;align-items:start}
     .p-subj-list{grid-template-columns:1fr 1fr}
@@ -1924,7 +1995,7 @@
 
   /* ═════════════ 📚 예습 과정 (Chapter Prep) — 새 챕터 선행·예습 트랙 ═════════════ */
   var PREP_DATA = {
-    updated: "2026-12-10 10:58 KST",
+    updated: "2026-12-12 02:40 KST",
     subjects: [
       { key:"science", ko:"과학 · MYP Science [4]", en:"Science · MYP [4]", ico:"🔬" },
       { key:"math",    ko:"수학 · MYP Math [6]",   en:"Math · MYP [6]",   ico:"📐" },
@@ -2149,6 +2220,9 @@
         sk: "science",
         date: "2026-12-08",
         isNew: true,
+        widget: "photosynth",
+        take_ko: "빛은 약 25 klx까지만 병목입니다 — 그 뒤로는 CO₂(400 ppm)가 천장을 정해 빛을 더 켜도 수확이 멈춥니다. 가장 좁은 요인을 찾아 넓히는 것이 온실 설계의 전부입니다.",
+        take_en: "Light is the bottleneck only up to about 25 klx — beyond that CO₂ at 400 ppm sets the ceiling and extra light stops paying. Finding and widening the narrowest factor is the whole job of greenhouse design.",
         title_ko: "Criterion D: 과학이 세상과 환경에 미치는 영향 성찰 (광합성 & 식물 변인)",
         title_en: "Criterion D: Reflecting on the Impacts of Science (Photosynthesis & Plant Variables)",
         sub_ko: "수업 도입: The Farmer's Dilemma · 온실 광합성 변인 조절",
@@ -2205,6 +2279,18 @@
             q_ko: "(예습 체크: 독립변인이 무엇인지, 그리고 온실 난방/조명 증가가 환경·경제에 미치는 양면 영향을 짚어보세요)",
             a_en: "<b>① Variables first — write these three lines before anything else</b>\n<b>Independent variable (I change it):</b> light intensity — e.g. 200 / 400 / 600 lux, or 6 / 12 / 18 hours of light per day.\n<b>Dependent variable (I measure it):</b> the rate of photosynthesis — <u>oxygen bubbles per minute</u> from pondweed, or plant growth (height / number of leaves) after two weeks.\n<b>Controlled variables (keep exactly the same):</b> water volume, CO₂ concentration, temperature, plant species and age, soil type and pot size. If these change too, you cannot say that light caused the result.\n\n<b>② The science in one line</b>\n6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂. Light is a <u>limiting factor</u>: more light speeds up photosynthesis only until another factor (CO₂ or temperature) becomes the limit — then the graph flattens.\n\n<b>③ Environmental impact</b>\n<u>Negative:</u> greenhouse lamps and heaters run on electricity; if that electricity comes from coal or gas, <u>CO₂ emissions rise</u> — the gas that drives climate change — and strong night lighting causes light pollution that disturbs insects and birds.\n<u>Positive:</u> more food per square metre means <u>less land must be cleared</u> (less deforestation), less water and fertiliser per kilogram of crop, and food can be grown near cities, so <u>food miles</u> and transport emissions fall.\n\n<b>④ Economic impact</b>\n<u>Negative:</u> LED panels, heaters, wiring and timers cost money to buy and to run; the electricity bill rises every month, and <u>small farmers may not be able to afford it</u>.\n<u>Positive:</u> plants grow all year, so the farmer earns a <u>steady income</u> instead of one harvest season; out-of-season vegetables sell at a higher price; a larger harvest means more profit.\n\n<b>⑤ Evaluation — the part that earns the top band</b>\nThe impact is <u>not simply good or bad</u>; it depends on <u>how the energy is produced and managed</u>. With solar panels on the greenhouse roof, energy-saving LEDs, and timers or sensors that switch the light off when natural sunlight is enough, the higher yield comes with <u>little extra CO₂</u>. <u>Conclusion:</u> controlling light is worth it when it is powered by renewable energy and matched to what the plants actually need; used carelessly, it trades food for emissions.\n\n<b>⑥ Scientific words to use:</b> independent / dependent / controlled variable, limiting factor, photosynthesis, carbon footprint, yield, renewable energy, trade-off, evaluate.",
             a_ko: "① 변인 정리부터 — 답안의 첫 문장이 되어야 합니다.\n· 독립변인(내가 바꾸는 것): 빛의 세기 (예: 200/400/600 lux, 하루 6·12·18시간)\n· 종속변인(내가 측정하는 것): 광합성 속도 — 물풀에서 1분간 나오는 산소 방울 수, 또는 2주 뒤 식물의 키·잎 수\n· 통제변인(똑같이 유지): 물의 양, 이산화탄소 농도, 온도, 식물의 종류와 나이, 흙과 화분 크기\n→ 통제변인이 흔들리면 \"빛 때문에 달라졌다\"고 말할 수 없습니다. 이 세 줄이 들어가야 루브릭 위쪽 밴드입니다.\n\n② 과학 원리 한 줄 — 6CO₂ + 6H₂O + 빛 → 포도당 + 6O₂.\n빛은 제한 요인이라, 세기를 올리면 광합성이 빨라지다가 CO₂나 온도가 부족해지면 더 늘지 않고 그래프가 평평해집니다. 이 '평평해지는 구간'을 언급하면 이해도가 드러납니다.\n\n③ 환경적 영향\n· 부정: 온실 조명·난방은 전기를 쓰고, 화석연료 전기라면 이산화탄소 배출이 늘어 기후변화를 부추깁니다. 밝은 야간 조명은 곤충·새에게 피해(광공해)를 줍니다.\n· 긍정: 같은 면적에서 더 많이 수확하므로 땅을 덜 개간해도 되고(삼림 파괴 감소), 작물 1kg당 물·비료가 줄며, 도시 근처에서 재배하면 운송 거리(푸드 마일)가 짧아집니다.\n\n④ 경제적 영향\n· 부정: LED·난방기·타이머 설치비와 매달 전기요금 부담이 큽니다. 소규모 농가는 감당하기 어려워 격차가 벌어집니다.\n· 긍정: 사계절 안정적으로 출하해 수입이 일정해지고, 제철이 아닌 채소는 비싸게 팔리며, 수확량이 늘어 매출이 커집니다.\n\n⑤ 평가(결론) — \"좋다/나쁘다\"로 끝내면 감점입니다. \"어떻게 전기를 만드느냐에 달렸다\"로 쓰세요.\n태양광 패널 + 고효율 LED + 타이머·센서로 자연광이 충분할 때 조명을 끄면, 수확량은 늘리면서 탄소 배출은 거의 늘리지 않을 수 있습니다. 즉 신재생에너지와 정밀한 관리가 함께 있을 때만 이득이 비용보다 큽니다.\n\n⑥ 답안 뼈대 (그대로 써도 됩니다)\n· \"In this greenhouse experiment, the independent variable is ___, the dependent variable is ___, and I control ___.\"\n· \"Increasing light raises the rate of photosynthesis until ___ becomes the limiting factor.\"\n· \"Environmentally, this is positive because ___; however, it is negative because ___.\"\n· \"Economically, ___.\"\n· \"Overall, the impact depends on ___, so I would recommend ___.\"\n\n⑦ 만점 체크 — 변인 3종 먼저 → 환경·경제를 각각 긍정/부정으로 나눠 서술 → 마지막에 조건부 결론(신재생에너지·타이머). 이 순서가 Criterion D 상위 수준 답안의 기본형입니다."
+          },
+          {
+            q_en: "In Scene 1, set the light to 80 klx with CO₂ at 400 ppm, read the rate and the flat ceiling, then raise CO₂ to 800 ppm. Explain both numbers, say which factor is the bottleneck in each case, and why pushing light from 80 to 100 klx adds almost nothing.",
+            q_ko: "(예습 체크: 빛 80 klx에서 CO₂를 400 → 800 ppm으로 올릴 때 곡선과 천장이 어떻게 움직이는지, 각 경우의 병목이 무엇인지 짚어 보세요)",
+            a_en: "<b>① The principle — three pipes multiplied</b>\nThe rate is what you get when the openings of three pipes are multiplied: light, CO₂ and temperature. Multiplying means the <u>narrowest</u> pipe holds the whole result down, so the useful question is never \"what is high?\" but \"what is lowest?\". Light opens quickly and then stops improving, while CO₂ and temperature set a <u>ceiling</u> that the curve can only approach.\n\n<b>② The two settings, read off the widget (100% = the best possible conditions)</b>\nLight 80 klx: light pipe 80 ÷ (80 + 25) = 76%. CO₂ 400 ppm: CO₂ pipe 400 ÷ (400 + 400) = 50%. At 22°C the temperature pipe is about 91% of the best (25°C).\nRate ≈ 100 × 0.76 × 0.50 × 0.91 ≈ <u>35%</u>, and the ceiling the curve approaches ≈ 100 × 0.50 × 0.91 ≈ <u>46%</u>.\nRaise CO₂ to 800 ppm and the CO₂ pipe becomes 800 ÷ 1200 = 67%, so the rate ≈ 100 × 0.76 × 0.67 × 0.91 ≈ <u>46%</u> and the ceiling rises to ≈ <u>61%</u>. The whole curve lifts — but it lifts toward the new ceiling, not to 100%.\n\n<b>③ Which factor is the bottleneck in each case</b>\nCompare the three openings, not the three values: light 76%, CO₂ 50% then 67%, temperature 91%. <u>CO₂ is the bottleneck in both cases</u>, even after doubling it, because 67% is still below 76%. Light stops being the narrowest at about <u>25 klx</u> with 400 ppm and at about <u>50 klx</u> with 800 ppm — doubling CO₂ doubles that turning point, which is exactly the dashed vertical line the widget draws.\n\n<b>④ Why pushing light from 80 to 100 klx adds almost nothing</b>\nThe light pipe opens only from 76% to 80%, so the rate moves about two percentage points (35% → 37%; with 800 ppm, 46% → 49%). Light is <u>saturating</u>: each extra klx buys less than the one before, and once CO₂ is the narrowest pipe the extra light is wasted.\n\n<b>⑤ Traps to name out loud</b>\n1. \"More light always means more photosynthesis\" — true only while light is the narrowest pipe. After the kink the plateau is the answer, not a measurement error.\n2. \"The plateau is the plant's maximum\" — it is the maximum <u>for that CO₂ and temperature</u>. Raise CO₂ and the same plant goes higher: the ceiling belongs to the conditions, not to the plant.\n3. \"Raise both and add the two gains\" — gains do not add. The second factor helps only until it becomes the narrowest, then the third one starts limiting.\n4. \"I changed the light, so light caused it\" — only if the heater and the CO₂ supply were held constant. Variables first, claim second.\n\n<b>⑥ Rubric keywords</b>\n<u>limiting factor</u>, <u>rate of photosynthesis</u>, <u>saturation curve / plateau</u>, <u>ceiling set by CO₂ concentration and temperature</u>, <u>independent variable</u>, and the sentence \"light is no longer the limiting factor beyond ___ klx\".\n\n<b>⑦ Where this goes next</b>\nThe same pipe logic returns as <u>enzyme saturation</u> (Michaelis–Menten) in DP Biology, as the slowest stage fixing the throughput of a whole process in chemistry and physics, and inside Criterion D itself: the binding constraint — not the impressive input — decides the outcome. That is exactly the reasoning you need when you evaluate a greenhouse policy.",
+            a_ko: "① 원리 — 세 개의 관을 곱한 것\n속도는 빛·CO₂·온도 세 관의 열린 정도를 곱한 값입니다. 곱하기 때문에 <b>가장 좁은 관</b>이 전체 결과를 붙잡습니다. 그래서 쓸모 있는 질문은 \"무엇이 큰가\"가 아니라 \"무엇이 가장 작은가\"입니다. 빛은 빨리 열리다가 곧 포화되고, CO₂와 온도는 곡선이 다가갈 수만 있는 <b>천장</b>을 정합니다.\n\n② 위젯에서 읽은 두 설정 (100% = 가능한 최고 조건)\n빛 80 klx → 빛 관 80 ÷ (80+25) = 76%. CO₂ 400 ppm → CO₂ 관 400 ÷ 800 = 50%. 22°C의 온도 관은 최적 25°C의 약 91%.\n속도 ≈ 100 × 0.76 × 0.50 × 0.91 ≈ <b>35%</b>, 곡선이 다가가는 천장 ≈ 100 × 0.50 × 0.91 ≈ <b>46%</b>.\nCO₂를 800 ppm으로 올리면 CO₂ 관이 800 ÷ 1200 = 67%가 되어 속도 ≈ 100 × 0.76 × 0.67 × 0.91 ≈ <b>46%</b>, 천장은 ≈ <b>61%</b>로 올라갑니다. 곡선 전체가 들리지만 100%가 아니라 새 천장 쪽으로 들립니다.\n\n③ 각 경우의 병목\n값이 아니라 세 관의 열린 정도를 비교하세요: 빛 76%, CO₂ 50% → 67%, 온도 91%. <b>두 경우 모두 CO₂가 병목</b>입니다 — 2배로 올린 뒤에도 67%가 76%보다 작기 때문입니다. 빛이 병목에서 빠지는 지점은 400 ppm에서 약 <b>25 klx</b>, 800 ppm에서 약 <b>50 klx</b>입니다. CO₂를 2배로 하면 그 꺾이는 지점도 2배가 되고, 위젯의 세로 점선이 바로 그 자리입니다.\n\n④ 빛을 80 → 100 klx로 올려도 거의 그대로인 이유\n빛 관은 76%에서 80%로만 열립니다. 그래서 속도는 약 2%p만 움직입니다(35% → 37%, 800 ppm이면 46% → 49%). 빛은 <b>포화</b>되고 있어 klx를 더할수록 얻는 것이 줄고, CO₂가 가장 좁은 관이 된 뒤에는 더 준 빛이 그냥 낭비됩니다.\n\n⑤ 함정\n1. \"빛이 많으면 광합성도 많다\" — 빛이 가장 좁은 관일 때만 참입니다. 꺾인 뒤의 평평한 구간은 측정 오류가 아니라 정답입니다.\n2. \"평평한 구간은 식물의 최대치\" — 그 CO₂·온도에서의 최대치입니다. CO₂를 올리면 같은 식물이 더 높이 갑니다. 천장은 식물이 아니라 조건의 성질입니다.\n3. \"둘 다 올리면 이득이 더해진다\" — 더해지지 않습니다. 두 번째 요인은 자기가 가장 좁아질 때까지만 도움이 되고, 그다음엔 세 번째가 제한합니다.\n4. \"빛을 바꿨으니 빛이 원인\" — 난방기와 CO₂ 공급을 일정하게 두었을 때만 그렇게 말할 수 있습니다.\n\n⑥ 루브릭 키워드\nlimiting factor · rate of photosynthesis · saturation curve / plateau · ceiling set by CO₂ concentration and temperature · independent variable, 그리고 \"light is no longer the limiting factor beyond ___ klx\".\n\n⑦ 다음 연결\n같은 관 논리는 DP 생물의 효소 포화(Michaelis–Menten), 화학·물리의 '가장 느린 단계가 전체를 정한다', 그리고 Criterion D 자체로 이어집니다 — 눈에 띄는 투입이 아니라 '가장 좁은 제약'이 결과를 정한다는 것, 이것이 온실 정책을 평가할 때 필요한 논리입니다."
+          },
+          {
+            q_en: "Scene 3: with CO₂ at 400 ppm, compare 12 h and 18 h of LED lighting. Give the yield index and the weekly CO₂ for a fossil grid and for solar, then write the single evaluation sentence a top-band Criterion D answer needs.",
+            q_ko: "(예습 체크: 12시간과 18시간 조명의 수확 지수·주간 CO₂를 비교하고, 화석연료 전력과 태양광이 결론을 어떻게 바꾸는지 평가 문장으로 써 보세요)",
+            a_en: "<b>① The numbers from Scene 3 (CO₂ 400 ppm, 22°C)</b>\nTime under the lamp works like light intensity: 12 h ≈ 67 klx-equivalent → rate ≈ 33%; 18 h ≈ 80 klx-equivalent → rate ≈ 36%. So the <u>yield index ≈ 110</u> — six extra hours buy about <u>+10%</u>, not +50%, because CO₂ is still the narrowest pipe.\nEnergy: 0.2 kW × 18 h × 7 = <u>25.2 kWh a week</u> (12 h = 16.8 kWh).\nCO₂: fossil grid 25.2 × 0.45 ≈ <u>11.3 kg a week</u> (12 h ≈ 7.6 kg); solar 25.2 × 0.04 ≈ <u>1.0 kg</u> (12 h ≈ 0.67 kg).\nCost: 25.2 kWh × ₩150 ≈ <u>₩3,780</u> a week (12 h ≈ ₩2,520).\n\n<b>② The comparison that decides the verdict</b>\nThe extra six hours add about <u>3.8 kg of CO₂</u> on a fossil grid but only about <u>0.34 kg</u> on solar, for the same +10% yield. Per one percent of yield that is ≈ 0.38 kg against ≈ 0.03 kg — a factor of about eleven. The environmental verdict is therefore decided by <u>how the electricity is made</u>, not by how many hours the lamps run.\n\n<b>③ The economic side, honestly</b>\n+₩1,260 a week for +10% yield: whether that pays depends on the crop price, and the panel cost is excluded from this model. A small farm may not be able to finance the panels at all — the impact is positive in total but unevenly shared, which is exactly the kind of point Criterion D rewards.\n\n<b>④ Traps</b>\n1. \"More yield is good, so more light is good\" — the mark comes from the <u>trade-off</u>, not from one side of it.\n2. Forgetting <u>where</u> the CO₂ leaves the pipe: at the power station, not in the greenhouse, which is why the greenhouse itself looks clean.\n3. Leaving out the other side of the ledger: more food per square metre also means <u>less land cleared and less water and fertiliser per kilogram</u>.\n4. \"Evaluate\" means a <u>conditional conclusion</u> (\"it depends on ___, so I recommend ___\"), not a list of impacts.\n\n<b>⑤ Model evaluation sentence — the shape a top band needs</b>\n\"<u>Although</u> extending lighting from 12 to 18 hours raises the yield index from 100 to about 110, on a fossil-fuel grid it also adds about 3.8 kg of CO₂ per week. <u>Therefore</u> the net benefit depends less on how much light is used than on how that electricity is generated: <u>powered by solar panels</u>, the same 10% gain costs only about 0.34 kg of CO₂, which makes the extra lighting worth recommending, with the installation cost as the remaining constraint.\"\n\n<b>⑥ Rubric keywords</b>\n<u>trade-off</u>, <u>evaluate</u>, <u>carbon footprint</u>, <u>renewable energy</u>, <u>yield</u>, <u>marginal benefit</u>, <u>sustainable</u>, <u>depends on</u> (conditional conclusion).\n\n<b>⑦ Next connection</b>\nThis is the Criterion D paragraph for the Farmer's Dilemma, already in the right order: variables (Q1), the science principle and its limiting factor (Q2), environmental and economic impacts with both signs (③④), and a conditional evaluation (⑤). Rehearse it here with numbers, then reuse the structure on whatever data the teacher gives.",
+            a_ko: "① 장면 3의 수치 (CO₂ 400 ppm, 22°C)\n조명 시간은 빛 세기처럼 작동합니다: 12시간 ≈ 67 klx 상당 → 속도 ≈ 33%, 18시간 ≈ 80 klx 상당 → 속도 ≈ 36%. 따라서 <b>수확 지수 ≈ 110</b> — 6시간을 더 켜도 +50%가 아니라 <b>+10%</b>뿐입니다. CO₂가 여전히 가장 좁은 관이기 때문입니다.\n전력: 0.2 kW × 18시간 × 7일 = 주 <b>25.2 kWh</b> (12시간 16.8 kWh).\nCO₂: 화석연료 전력 25.2 × 0.45 ≈ 주 <b>11.3 kg</b> (12시간 ≈ 7.6 kg), 태양광 25.2 × 0.04 ≈ <b>1.0 kg</b> (12시간 ≈ 0.67 kg).\n전기료: 25.2 kWh × 150원 ≈ 주 <b>3,780원</b> (12시간 ≈ 2,520원).\n\n② 결론을 가르는 비교\n같은 +10% 수확에 화석연료 전력은 <b>3.8 kg</b>, 태양광은 <b>0.34 kg</b>의 CO₂가 붙습니다. 수확 1%당으로 보면 약 0.38 kg 대 0.03 kg — 약 11배 차이입니다. 환경 결론은 '몇 시간 켜는가'가 아니라 <b>'그 전기를 어떻게 만드는가'</b>가 결정합니다.\n\n③ 경제 쪽도 정직하게\n+10% 수확에 주 1,260원이 더 듭니다. 작물 가격에 따라 남을 수도 있고, 패널 설치비는 이 모형에 없습니다. 소규모 농가는 패널을 마련하지 못할 수 있어 총량은 이득이어도 분배는 고르지 않습니다 — Criterion D가 점수를 주는 부분입니다.\n\n④ 함정\n1. \"수확이 늘면 좋으니 빛을 더 켜면 좋다\" — 점수는 <b>맞바꿈(trade-off)</b>에서 나옵니다.\n2. CO₂가 <b>어디서</b> 나오는지 빠뜨리기 — 온실이 아니라 발전소입니다. 그래서 온실만 보면 깨끗해 보입니다.\n3. 장부의 반대편 누락 — 같은 면적에서 더 많이 수확하면 개간·용수·비료가 1kg당 줄어듭니다.\n4. '평가'는 영향 나열이 아니라 <b>조건부 결론</b>(\"...에 달려 있으므로 ...를 권한다\")입니다.\n\n⑤ 모범 평가 문장 (상위 밴드의 모양)\n\"12시간에서 18시간으로 늘리면 수확 지수는 100에서 약 110으로 오르지만, 화석연료 전력에서는 주 약 3.8 kg의 CO₂가 더 나온다. 따라서 순이득은 빛의 양보다 그 전기를 어떻게 만드는지에 달려 있으며, 태양광이면 같은 10%를 약 0.34 kg의 CO₂로 얻을 수 있어 추가 조명을 권할 만하다 — 남는 제약은 설치비다.\"\n\n⑥ 루브릭 키워드\ntrade-off · evaluate · carbon footprint · renewable energy · yield · marginal benefit · sustainable · depends on(조건부 결론).\n\n⑦ 다음 연결\n이것이 Farmer's Dilemma 수행평가의 Criterion D 문단을 이미 순서대로 갖춘 것입니다: 변인(Q1) → 과학 원리와 제한 요인(Q2) → 환경·경제 영향의 양면(③④) → 조건부 평가(⑤). 여기서 숫자로 연습한 뒤, 선생님이 주는 자료에 같은 구조를 그대로 쓰면 됩니다."
           }
         ]
       },
@@ -2423,7 +2509,9 @@
     var yt=(c.youtube||[]).map(function(r){ return prepLinkHTML(r,'yt'); }).join('');
     var w3dBox = c.widget==='shapes3d'
       ? '<div class="p-sec-box"><div class="p-lbl">🧊 '+T('3D 도형 직접 조작 — l · w · h','Interactive 3D shapes — l · w · h')+'</div><div data-w3d-mount></div></div>'
-      : '';
+      : (c.widget==='photosynth'
+        ? '<div class="p-sec-box"><div class="p-lbl">🌿 '+T('제한 요인 실험실 — 빛 · CO₂ · 온도','Interactive limiting-factor lab — light · CO₂ · temperature')+'</div><div data-pf-mount></div></div>'
+        : '');
     var qh='';
     if((c.questions||[]).length){
       qh='<details class="p-qwrap" open><summary>💡 '+
@@ -2433,7 +2521,7 @@
             ((!isEn() && q.q_ko)? '<div class="p-qk">'+esc(q.q_ko)+'</div>' : '')+
             '<details class="p-awrap"><summary>▶ '+T('모범 답안 보기','Show Model Answer')+'</summary>'+
             '<div class="p-ans">'+prepRich(q.a_en)+
-              ((!isEn() && q.a_ko)? '<div class="p-ko">'+esc(q.a_ko)+'</div>' : '')+
+              ((!isEn() && q.a_ko)? '<div class="p-ko">'+prepRich(q.a_ko)+'</div>' : '')+
             '</div></details></div>';
         }).join('')+'</details>';
     }
@@ -2450,6 +2538,7 @@
         '<span class="p-chev">▼</span>'+
       '</div>'+
       '<div class="p-body">'+
+        (c.take_ko? '<p class="p-take">💡 '+esc(isEn()? c.take_en : c.take_ko)+'</p>' : '')+
         '<div class="p-sec-box"><div class="p-lbl">📌 '+T('단원 배경 & 핵심 어휘','Context & Key Vocabulary')+'</div>'+
           '<div class="p-ctx">'+esc(ctx)+'<div class="p-vocab">'+vocab+'</div></div></div>'+
         w3dBox+
@@ -2935,6 +3024,387 @@
     });
   }
 
+  /* ══════════════════════════════════════════════════════════════════════
+     🌿 제한 요인 실험실 — PREP_DATA 챕터의 widget:"photosynth" 카드에 붙는다.
+     ① 빛 반응 곡선(빛·CO₂·온도 슬라이더) ② 가장 좁은 쪽이 병목 ③ 온실 수확 vs 탄소
+     외부 CDN 없이 순수 DOM + Canvas 2D. 세 장면이 같은 슬라이더로 함께 움직인다.
+     ══════════════════════════════════════════════════════════════════════ */
+  var PFL = { store:{ light:60, co2:400, temp:22, hours:12, solar:0, scene:1 }, live:[] };
+  var PF_F = [
+    { key:'light', ko:'빛',  en:'Light', unit:'klx' },
+    { key:'co2',   ko:'CO₂', en:'CO₂',   unit:'ppm' },
+    { key:'temp',  ko:'온도', en:'Temp',  unit:'°C'  }
+  ];
+  function pfFname(k){
+    for(var i=0;i<PF_F.length;i++){ if(PF_F[i].key===k) return PF_F[i]; }
+    return PF_F[0];
+  }
+  function pfF(st){
+    return { light: st.light/(st.light+25),
+             co2:   st.co2/(st.co2+400),
+             temp:  Math.exp(-Math.pow(st.temp-25,2)/98) };
+  }
+  function pfRate(st, light){
+    var f=pfF(st), L=(light==null? st.light : light);
+    return 100*(L/(L+25))*f.co2*f.temp;
+  }
+  function pfBottle(st){
+    var f=pfF(st), k='light';
+    if(f.co2<f[k]) k='co2';
+    if(f.temp<f[k]) k='temp';
+    return { key:k, pct:f[k]*100, f:f };
+  }
+  function pfCeil(st){ var f=pfF(st); return 100*f.co2*f.temp; }
+  function pfKink(st){
+    var f=pfF(st), m=Math.min(f.co2, f.temp);
+    if(m>=0.995) return 100;
+    return Math.max(0, Math.min(100, 25*m/(1-m)));
+  }
+  function pfD(v,d){ var p=Math.pow(10,d||0); return (Math.round(v*p)/p).toFixed(d||0); }
+  function pfWon(v){
+    var s=String(Math.round(v)), out='';
+    for(var i=0;i<s.length;i++){
+      if(i && ((s.length-i)%3)===0) out+=',';
+      out+=s.charAt(i);
+    }
+    return '₩'+out;
+  }
+  function pfTake(st){
+    var b=pfBottle(st), r=pfRate(st), nm=pfFname(b.key), pct=Math.round(b.pct);
+    if(isEn()){
+      var h = b.key==='light' ? 'raise the light and it still climbs'
+            : b.key==='co2'   ? 'more light is wasted here — CO₂ is the ceiling'
+            : 'move the temperature toward 25°C — more light or CO₂ will not help';
+      return 'At '+st.light+' klx, '+st.co2+' ppm and '+st.temp+'°C the rate is <b>'+Math.round(r)+'%</b> of the best possible; the narrowest pipe is <b>'+nm.en+' ('+pct+'%)</b>, so '+h+'.';
+    }
+    var hk = b.key==='light' ? '빛을 더 올리면 아직 빨라집니다'
+           : b.key==='co2'   ? '빛을 더 올려도 여기서 멈춥니다(CO₂가 천장)'
+           : '온도를 25°C 쪽으로 옮겨야 늘어납니다(빛·CO₂를 더 줘도 소용없습니다)';
+    return '빛 '+st.light+' klx · CO₂ '+st.co2+' ppm · '+st.temp+'°C에서 광합성 속도는 최고의 <b>'+Math.round(r)+'%</b>, 가장 좁은 병목은 <b>'+nm.ko+'('+pct+'%)</b> — '+hk+'.';
+  }
+  function pfLive1(st){
+    var k=pfKink(st), c=pfCeil(st);
+    if(isEn()){
+      return 'The curve turns at about '+Math.round(k)+' klx: left of it light is the narrowest pipe, right of it light is no longer limiting and the curve flattens toward the CO₂ · temperature ceiling of '+Math.round(c)+'%.';
+    }
+    return '곡선은 빛 '+Math.round(k)+' klx 부근에서 꺾입니다 — 왼쪽은 빛이 가장 좁은 관, 오른쪽은 빛이 더 이상 병목이 아니어서 CO₂·온도가 정한 천장 '+Math.round(c)+'% 쪽으로 평평해집니다.';
+  }
+  function pfLive2(st){
+    var b=pfBottle(st), nm=pfFname(b.key);
+    if(isEn()){
+      return 'Right now <b>'+nm.en+'</b> is the narrowest at <b>'+Math.round(b.pct)+'%</b>. Widen it and the rate rises — then watch the bottleneck move to another pipe.';
+    }
+    return '지금은 <b>'+nm.ko+'</b>이(가) <b>'+Math.round(b.pct)+'%</b>로 가장 좁습니다. 여기를 넓히면 속도가 오르고, 병목이 다른 관으로 옮겨 갑니다.';
+  }
+  function pfAria(st){
+    var b=pfBottle(st), k=pfKink(st);
+    if(isEn()){
+      return 'Rate of photosynthesis against light intensity. At '+st.light+' klx the rate is '+Math.round(pfRate(st))+'% with a ceiling of '+Math.round(pfCeil(st))+'%; light limits the curve up to about '+Math.round(k)+' klx, and the narrowest factor now is '+pfFname(b.key).en+'.';
+    }
+    return '빛 세기에 따른 광합성 속도 곡선. 지금 빛 '+st.light+' klx에서 속도 '+Math.round(pfRate(st))+'%, CO₂·온도 천장 '+Math.round(pfCeil(st))+'%. 빛이 병목인 구간은 약 '+Math.round(k)+' klx까지이고, 지금 가장 좁은 요인은 '+pfFname(b.key).ko+'입니다.';
+  }
+  function pfBoost(st){
+    var b=pfBottle(st);
+    if(b.key==='light') st.light=Math.min(100, st.light+12);
+    else if(b.key==='co2') st.co2=Math.min(1000, st.co2+160);
+    else st.temp = (st.temp<25? Math.min(25, st.temp+3) : Math.max(25, st.temp-3));
+  }
+  function pfTabs(st){
+    var en=isEn();
+    var t=[[1, en? '① Rate vs light':'① 빛 반응'],[2, en? '② Bottleneck':'② 병목'],[3, en? '③ Greenhouse':'③ 온실']];
+    return '<div class="pf-tabs">'+t.map(function(x){
+      return '<button type="button" class="pf-tab'+(st.scene===x[0]?' on':'')+'" data-pfs="'+x[0]+'">'+esc(x[1])+'</button>';
+    }).join('')+'</div>';
+  }
+  function pfSliders(st){
+    var spec={ light:[0,100,2,'klx'], co2:[200,1000,20,'ppm'], temp:[12,34,1,'°C'] };
+    return '<div class="pf-dims">'+PF_F.map(function(f){
+      var sp=spec[f.key];
+      return '<label class="pf-dim"><span>'+esc(isEn()? f.en : f.ko)+'</span>'+
+        '<input type="range" min="'+sp[0]+'" max="'+sp[1]+'" step="'+sp[2]+'" value="'+st[f.key]+'" data-pf-dim="'+f.key+'" aria-label="'+esc(isEn()? f.en : f.ko)+'">'+
+        '<b data-pf-val="'+f.key+'">'+st[f.key]+'</b><i>'+sp[3]+'</i></label>';
+    }).join('')+'</div>';
+  }
+  function pfScene1(st){
+    return '<div class="pf-stage"><canvas role="img" aria-label="'+esc(pfAria(st))+'"></canvas></div>'+
+      pfSliders(st)+
+      '<div class="pf-legend">'+
+        '<span><i class="pf-dot" style="background:var(--accent)"></i>'+T('지금 설정','now')+'</span>'+
+        (st.co2<1000? '<span><i class="pf-dot pf-dash"></i>'+T('CO₂ 2배일 때','CO₂ doubled')+'</span>':'')+
+        '<span><i class="pf-dot" style="background:var(--ink3)"></i>'+T('CO₂·온도 천장','CO₂ · temp ceiling')+'</span>'+
+      '</div>'+
+      '<p class="pf-hint" data-pf-live>'+pfLive1(st)+'</p>';
+  }
+  function pfScene2(st){
+    var b=pfBottle(st), f=b.f;
+    var pipes=PF_F.map(function(x){
+      var pct=Math.round(f[x.key]*100), lim=(x.key===b.key);
+      return '<div class="pf-pipe'+(lim?' lim':'')+'">'+
+        '<div class="pf-tube" role="img" aria-label="'+esc((isEn()? x.en : x.ko)+' '+pct+'%')+'"><i style="height:'+Math.max(3,Math.min(100,pct))+'%"></i></div>'+
+        '<div class="pf-pl"><b>'+esc(isEn()? x.en : x.ko)+'</b><span>'+pct+'%</span></div>'+
+        (lim? '<div class="pf-badge">'+T('병목','bottleneck')+'</div>' : '<div class="pf-badge off">&nbsp;</div>')+
+      '</div>';
+    }).join('');
+    return '<div class="pf-pipes">'+pipes+'</div>'+
+      '<p class="pf-hint">'+(isEn()
+        ? 'Water flows at the speed of the narrowest pipe, and photosynthesis behaves the same way: the smallest of the three openings sets the rate, so widening the other two changes nothing.'
+        : '물은 가장 좁은 관의 속도로 흐릅니다. 광합성도 같습니다 — 세 구멍 중 가장 좁은 것이 전체 속도를 정하고, 나머지 둘을 넓혀도 속도는 그대로입니다.')+'</p>'+
+      '<div class="pf-row"><button type="button" class="pf-btn" data-pf-boost="1">＋ '+T('가장 좁은 병목 넓히기','Widen the narrowest pipe')+'</button></div>'+
+      pfSliders(st)+
+      '<p class="pf-hint" data-pf-live>'+pfLive2(st)+'</p>';
+  }
+  function pfG(st){
+    var base=pfRate(st, 100*(12/18));
+    var cur=pfRate(st, 100*(st.hours/18));
+    var energy=0.2*st.hours*7;
+    return {
+      base:base, cur:cur,
+      idx:(base>0.001? cur/base*100 : 100),
+      energy:energy,
+      co2g:energy*0.45,
+      co2s:energy*0.04,
+      won:energy*150,
+      dCo2g:(energy-0.2*12*7)*0.45,
+      dCo2s:(energy-0.2*12*7)*0.04,
+      dWon:(energy-0.2*12*7)*150
+    };
+  }
+  function pfBar(label, v, max, color, valText){
+    var wpc=Math.max(2, Math.min(100, v/max*100));
+    return '<div class="pf-barrow"><em>'+esc(label)+'</em>'+
+      '<div class="pf-track"><i style="width:'+wpc.toFixed(1)+'%;background:'+color+'"></i></div>'+
+      '<b>'+esc(valText)+'</b></div>';
+  }
+  function pfS3Read(st){
+    var g=pfG(st), en=isEn(), d=Math.round(g.idx-100);
+    var maxCo2=Math.max(1, g.co2g, g.co2s);
+    var rows=
+      '<div class="pf-rowline"><span>'+T('수확 지수 (12시간 = 100)','Yield index (12 h = 100)')+'</span><b>'+Math.round(g.idx)+(d>=0?' (+'+d+')':' ('+d+')')+'</b></div>'+
+      '<div class="pf-rowline"><span>'+T('주간 조명 전력 (LED 200 W)','Lighting energy per week (LED 200 W)')+'</span><b>'+pfD(g.energy,1)+' kWh</b></div>'+
+      '<div class="pf-rowline"><span>'+T('전기료 (150원/kWh)','Electricity (₩150/kWh)')+'</span><b>'+pfWon(g.won)+'</b></div>'+
+      '<div class="pf-co2">'+
+        pfBar(T('화석연료 전력 CO₂','Fossil-grid CO₂'), g.co2g, maxCo2, 'var(--bad)', pfD(g.co2g,1)+' kg')+
+        pfBar(T('태양광 CO₂','Solar CO₂'), g.co2s, maxCo2, 'var(--good)', pfD(g.co2s,1)+' kg')+
+      '</div>'+
+      '<p class="pf-hint">'+pfVerdict(st)+'</p>'+
+      '<p class="pf-cap">'+T('예시 가정: LED 200 W · CO₂ 0.45 kg/kWh(화석연료)·0.04 kg/kWh(태양광) · 150원/kWh · 패널 설치비 제외. 실제 값은 전력원과 계절에 따라 다릅니다.',
+        'Example assumptions: 200 W LED · 0.45 kg CO₂/kWh (fossil) · 0.04 kg CO₂/kWh (solar) · ₩150/kWh · panel cost excluded. Real values vary with the energy source and season.')+'</p>';
+    return rows;
+  }
+  function pfVerdict(st){
+    var g=pfG(st), d=Math.round(g.idx-100), en=isEn();
+    var extra=st.hours-12;
+    if(d===0){
+      return en
+        ? '12 h is the baseline: more hours add both yield and CO₂, fewer hours give up some yield and save both money and carbon.'
+        : '12시간이 기준입니다 — 더 켜면 수확과 CO₂가 함께 늘고, 줄이면 수확을 조금 포기하는 대신 전기료와 탄소를 아낍니다.';
+    }
+    if(d<0){
+      return en
+        ? 'Cutting to '+st.hours+' h loses '+Math.abs(d)+'% of the yield but also saves '+(extra<0? pfD(-g.dCo2g,1):'0')+' kg of CO₂ a week on a fossil grid — cheaper and lower-carbon, smaller harvest.'
+        : st.hours+'시간으로 줄이면 수확은 '+Math.abs(d)+'% 줄지만 화석연료 전력 기준 주 '+pfD(-g.dCo2g,1)+' kg의 CO₂를 덜 내게 됩니다 — 수확을 조금 포기하고 전기료와 탄소를 아끼는 선택입니다.';
+    }
+    if(d<=4){
+      return en
+        ? 'The extra '+(extra>0? extra+' h':'light')+' buys only +'+d+'%: CO₂ is the bottleneck, so the added electricity goes into the bill and the CO₂ column rather than into growth.'
+        : '조명을 더 켜도 수확은 +'+d+'%뿐입니다 — 병목이 CO₂라서 늘어난 전기는 수확이 아니라 전기료와 탄소 배출로 갑니다.';
+    }
+    if(st.solar){
+      return en
+        ? 'With solar power the same +'+d+'% costs only '+pfD(g.dCo2s,1)+' kg of extra CO₂ a week — the gain is real once the electricity is clean, though the panels must be paid for.'
+        : '태양광이면 같은 +'+d+'%를 얻는 데 드는 CO₂가 주 '+pfD(g.dCo2s,1)+' kg뿐입니다 — 전기가 깨끗하면 이득이 실제로 남습니다(패널 설치비는 따로).';
+    }
+    return en
+      ? '+'+d+'% yield costs '+pfD(g.dCo2g,1)+' kg of CO₂ a week on a fossil grid — the way the electricity is made, not the number of hours, decides whether this is a good trade.'
+      : '+'+d+'% 수확에 화석연료 전력 기준 주 '+pfD(g.dCo2g,1)+' kg의 CO₂가 붙습니다 — 이득인지 아닌지는 켜는 시간이 아니라 그 전기를 어떻게 만드는지가 결정합니다.';
+  }
+  function pfScene3(st){
+    return '<div class="pf-seg">'+
+        '<button type="button" class="pf-segbtn'+(st.solar?'':' on')+'" data-pf-solar="0">🔥 '+T('화석연료 전력','Fossil grid')+'</button>'+
+        '<button type="button" class="pf-segbtn'+(st.solar?' on':'')+'" data-pf-solar="1">☀️ '+T('태양광','Solar')+'</button>'+
+      '</div>'+
+      '<label class="pf-dim pf-hours"><span>'+T('하루 조명','Light/day')+'</span>'+
+        '<input type="range" min="6" max="18" step="1" value="'+st.hours+'" data-pf-hours aria-label="'+esc(T('하루 조명 시간','Lighting hours per day'))+'">'+
+        '<b data-pf-hval>'+st.hours+'</b><i>h</i></label>'+
+      '<div data-pf-s3>'+pfS3Read(st)+'</div>';
+  }
+  function pfDraw(cv, st){
+    if(!cv || !cv.getContext) return;
+    var box=cv.parentNode;
+    var W=(box && box.clientWidth)||0, H=(box && box.clientHeight)||0;
+    if(!W||!H) return;
+    var dpr=Math.min(window.devicePixelRatio||1,2);
+    if(cv.width!==Math.round(W*dpr)) cv.width=Math.round(W*dpr);
+    if(cv.height!==Math.round(H*dpr)) cv.height=Math.round(H*dpr);
+    var ctx=cv.getContext('2d');
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.clearRect(0,0,W,H);
+    var dark=w3dDark();
+    var ink=dark?'#f1f5f9':'#0b1220', ink2=dark?'#c2cbd8':'#475569', ink3=dark?'#94a0b2':'#6b7280';
+    var acc=dark?'#8fb0ff':'#2f6df6';
+    var accSoft=dark?'rgba(143,176,255,.15)':'rgba(47,109,246,.08)';
+    var gridc=dark?'rgba(226,232,240,.16)':'rgba(15,23,42,.10)';
+    var L=50, Rp=14, Tp=24, Bp=30;
+    var w=Math.max(10, W-L-Rp), h=Math.max(10, H-Tp-Bp);
+    function X(v){ return L + w*(v/100); }
+    function Y(v){ return Tp + h*(1-v/100); }
+    function fnt(px,wt){ return (wt||600)+' '+px+'px -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif'; }
+    function boxp(x,y,w2,h2,r){
+      ctx.beginPath();
+      if(ctx.roundRect){ ctx.roundRect(x,y,w2,h2,r); return; }
+      ctx.moveTo(x+r,y); ctx.lineTo(x+w2-r,y); ctx.quadraticCurveTo(x+w2,y,x+w2,y+r);
+      ctx.lineTo(x+w2,y+h2-r); ctx.quadraticCurveTo(x+w2,y+h2,x+w2-r,y+h2);
+      ctx.lineTo(x+r,y+h2); ctx.quadraticCurveTo(x,y+h2,x,y+h2-r);
+      ctx.lineTo(x,y+r); ctx.quadraticCurveTo(x,y,x+r,y); ctx.closePath();
+    }
+    ctx.fillStyle=dark?'rgba(148,163,184,.06)':'rgba(15,23,42,.025)';
+    ctx.fillRect(L,Tp,w,h);
+
+    var f=pfF(st), kink=pfKink(st), ceil=pfCeil(st);
+    if(kink<100){ ctx.fillStyle=accSoft; ctx.fillRect(X(kink), Tp, X(100)-X(kink), h); }
+
+    ctx.strokeStyle=gridc; ctx.lineWidth=1;
+    ctx.font=fnt(12,600); ctx.fillStyle=ink3;
+    [0,25,50,75,100].forEach(function(v){
+      ctx.beginPath(); ctx.moveTo(L,Y(v)); ctx.lineTo(L+w,Y(v)); ctx.stroke();
+      if(v%50===0){ ctx.textAlign='right'; ctx.textBaseline='middle'; ctx.fillText(v+'%', L-6, Y(v)); }
+    });
+    [0,25,50,75,100].forEach(function(v){
+      ctx.beginPath(); ctx.moveTo(X(v),Tp); ctx.lineTo(X(v),Tp+h); ctx.stroke();
+      if(v%50===0){ ctx.textAlign='center'; ctx.textBaseline='top'; ctx.fillText(String(v), X(v), Tp+h+6); }
+    });
+
+    ctx.font=fnt(12,800); ctx.fillStyle=ink3;
+    ctx.textAlign='left'; ctx.textBaseline='top';
+    ctx.fillText(T('속도','rate'), 4, 3);
+    ctx.textAlign='right';
+    ctx.fillText(T('빛 (klx)','light (klx)'), L+w, 3);
+
+    ctx.save(); ctx.setLineDash([5,5]); ctx.strokeStyle=ink3; ctx.lineWidth=1.2;
+    ctx.beginPath(); ctx.moveTo(L, Y(ceil)); ctx.lineTo(L+w, Y(ceil)); ctx.stroke();
+    ctx.restore();
+
+    function curve(c2, dash, color, width){
+      ctx.save();
+      if(dash) ctx.setLineDash([4,4]);
+      ctx.strokeStyle=color; ctx.lineWidth=width; ctx.lineJoin='round';
+      ctx.beginPath();
+      for(var x=0;x<=100;x+=2){
+        var y=100*(x/(x+25))*c2*f.temp;
+        if(x===0) ctx.moveTo(X(x),Y(y)); else ctx.lineTo(X(x),Y(y));
+      }
+      ctx.stroke(); ctx.restore();
+    }
+    if(st.co2<1000){
+      var c2=Math.min(1000, st.co2*2)/(Math.min(1000, st.co2*2)+400);
+      curve(c2, true, ink3, 1.4);
+    }
+    curve(f.co2, false, acc, 2.6);
+
+    if(kink>2 && kink<98){
+      ctx.save(); ctx.setLineDash([3,4]);
+      ctx.strokeStyle=dark?'rgba(255,255,255,.42)':'rgba(15,23,42,.32)'; ctx.lineWidth=1.2;
+      ctx.beginPath(); ctx.moveTo(X(kink),Tp); ctx.lineTo(X(kink),Tp+h); ctx.stroke();
+      ctx.restore();
+    }
+    ctx.font=fnt(12,700); ctx.textBaseline='middle'; ctx.fillStyle=ink2;
+    if(kink>22){ ctx.textAlign='center'; ctx.fillText(T('빛이 병목','light-limited'), X(kink*0.5), Tp+12); }
+    if(kink<90){ ctx.textAlign='center'; ctx.fillText(T('CO₂·온도가 병목','factor-limited'), X((kink+100)/2), Tp+12); }
+
+    var r=pfRate(st);
+    ctx.fillStyle=acc; ctx.beginPath(); ctx.arc(X(st.light),Y(r),5,0,Math.PI*2); ctx.fill();
+    ctx.strokeStyle=dark?'#0f1115':'#ffffff'; ctx.lineWidth=2; ctx.stroke();
+
+    var lab=Math.round(r)+'%';
+    ctx.font=fnt(12,800);
+    var lw=ctx.measureText(lab).width+13, lh=21;
+    var lx=Math.max(L, Math.min(L+w-lw, X(st.light)-lw/2));
+    var ly=Math.min(Tp+h-lh-2, Math.max(Tp+2, Y(r)-lh-9));
+    ctx.fillStyle=dark?'rgba(15,17,21,.9)':'rgba(255,255,255,.95)';
+    boxp(lx,ly,lw,lh,6); ctx.fill();
+    ctx.strokeStyle=acc; ctx.lineWidth=1.2; ctx.stroke();
+    ctx.fillStyle=acc; ctx.textAlign='center'; ctx.textBaseline='middle';
+    ctx.fillText(lab, lx+lw/2, ly+lh/2+1);
+    cv.setAttribute('aria-label', pfAria(st));
+  }
+  function pfMount(el){
+    var st=PFL.store, cv=null, ro=null, mo=null, mq=null, resizeFn=null;
+    function build(){
+      var body = st.scene===3? pfScene3(st) : (st.scene===2? pfScene2(st) : pfScene1(st));
+      el.innerHTML='<div class="pf">'+pfTabs(st)+
+        '<div class="pf-take" data-pf-take>💡 '+(isEn()? 'Takeaway · ':'한 줄 요약 · ')+pfTake(st)+'</div>'+body+'</div>';
+      cv=el.querySelector('canvas');
+      if(cv) pfDraw(cv, st);
+    }
+    function sync(){
+      var t=el.querySelector('[data-pf-take]');
+      if(t) t.innerHTML='💡 '+(isEn()? 'Takeaway · ':'한 줄 요약 · ')+pfTake(st);
+      var lv=el.querySelector('[data-pf-live]');
+      if(lv) lv.innerHTML=(st.scene===1? pfLive1(st) : pfLive2(st));
+      var vals=el.querySelectorAll('[data-pf-val]');
+      Array.prototype.forEach.call(vals,function(b){ b.textContent=st[b.getAttribute('data-pf-val')]; });
+      if(cv) pfDraw(cv, st);
+    }
+    el.addEventListener('input', function(e){
+      var t=e.target;
+      if(!t || !t.getAttribute) return;
+      var dk=t.getAttribute('data-pf-dim');
+      if(dk){ st[dk]=parseFloat(t.value); sync(); return; }
+      if(t.hasAttribute('data-pf-hours')){
+        st.hours=parseFloat(t.value)||12;
+        var hv=el.querySelector('[data-pf-hval]'); if(hv) hv.textContent=st.hours;
+        var box=el.querySelector('[data-pf-s3]'); if(box) box.innerHTML=pfS3Read(st);
+        return;
+      }
+    });
+    el.addEventListener('click', function(e){
+      var t=e.target.closest ? e.target.closest('[data-pfs],[data-pf-boost],[data-pf-solar]') : null;
+      if(!t) return;
+      if(t.hasAttribute('data-pfs')){
+        st.scene=parseInt(t.getAttribute('data-pfs'),10)||1; build(); return;
+      }
+      if(t.hasAttribute('data-pf-boost')){ pfBoost(st); build(); return; }
+      if(t.hasAttribute('data-pf-solar')){
+        st.solar=(t.getAttribute('data-pf-solar')==='1')?1:0;
+        build(); return;
+      }
+    });
+    resizeFn=function(){ drawNow(); };
+    function drawNow(){ if(cv) pfDraw(cv, st); }
+    if(window.ResizeObserver){
+      ro=new ResizeObserver(function(){ drawNow(); });
+      ro.observe(el);
+    }else{
+      window.addEventListener('resize', resizeFn);
+    }
+    if(window.MutationObserver){
+      mo=new MutationObserver(function(){ drawNow(); });
+      mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+    }
+    if(window.matchMedia){
+      mq=window.matchMedia('(prefers-color-scheme: dark)');
+      if(mq.addEventListener) mq.addEventListener('change', resizeFn);
+      else if(mq.addListener) mq.addListener(resizeFn);
+    }
+    build();
+    if(window.requestAnimationFrame) requestAnimationFrame(function(){ drawNow(); });
+    return { el:el, kill:function(){
+      if(ro) ro.disconnect();
+      if(mo) mo.disconnect();
+      if(mq){ if(mq.removeEventListener) mq.removeEventListener('change', resizeFn); else if(mq.removeListener) mq.removeListener(resizeFn); }
+      window.removeEventListener('resize', resizeFn);
+    }};
+  }
+  function pfInit(root){
+    PFL.live=PFL.live.filter(function(m){ if(m.el.isConnected) return true; m.kill(); return false; });
+    var els=(root||document).querySelectorAll('[data-pf-mount]');
+    Array.prototype.forEach.call(els,function(el){
+      if(el.getAttribute('data-pf-ready')==='1') return;
+      el.setAttribute('data-pf-ready','1');
+      PFL.live.push(pfMount(el));
+    });
+  }
+
   function prepStat(sk){
     var list=PREP_DATA.chapters.filter(function(c){ return c.sk===sk; });
     var done=list.filter(function(c){ return prepDone(c.id); }).length;
@@ -3019,7 +3489,7 @@
     }
     var host=document.getElementById('prepContent');
     if(host) host.innerHTML=html;
-    if(host) w3dInit(host);
+    if(host){ w3dInit(host); pfInit(host); }
     /* 완료분은 과목 안 아카이브로 옮겼으므로 페이지 맨 아래 전역 완료 목록은 비워 둔다 */
     var dw=document.getElementById('prepDoneWrap');
     if(dw) dw.innerHTML='';
