@@ -1033,6 +1033,81 @@
   }
   @media (prefers-reduced-motion: reduce){ .pf-btn:active,.pf-segbtn:active{transform:none} }
 
+  /* ── 🗂 사료 실험실(source) 위젯 ── */
+  .so .pf-stage{height:176px}
+  .so-tl{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 0;font-size:12px;color:var(--ink2);font-weight:700}
+  .so-tl span{display:inline-flex;align-items:center;gap:5px}
+  .so-tl i{width:10px;height:10px;border-radius:50%;display:inline-block;flex:0 0 auto}
+  .so-chips{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 4px}
+  .so-chip{font:inherit;font-size:12px;font-weight:800;color:var(--ink2);background:var(--bg);
+    border:1px solid var(--line);border-radius:999px;padding:9px 11px;min-height:40px;cursor:pointer;
+    line-height:1.3;text-align:left}
+  .so-chip.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .so-chip:active{transform:scale(.98)}
+  .so-meters{display:flex;flex-direction:column;gap:7px;margin:9px 0 2px}
+  .so-meter{display:grid;grid-template-columns:108px 1fr 42px;align-items:center;gap:8px;
+    font-size:12px;color:var(--ink2)}
+  .so-meter b{text-align:right;font-size:12.5px;color:var(--ink);font-variant-numeric:tabular-nums}
+  .so-track{height:10px;border-radius:6px;background:var(--bg);border:1px solid var(--line);overflow:hidden}
+  .so-track i{display:block;height:100%;border-radius:5px}
+  .so-lens{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:2px 0 9px}
+  .so-lensbtn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;font:inherit;
+    background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:9px 10px;
+    min-height:52px;cursor:pointer;text-align:left}
+  .so-lensbtn b{font-size:13px;color:var(--accent)}
+  .so-lensbtn span{font-size:12px;color:var(--ink2);font-weight:700;line-height:1.3}
+  .so-lensbtn.on{background:var(--accent-soft);border-color:var(--accent)}
+  .so-lensbtn.on span{color:var(--ink)}
+  .so-lensbox{background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:10px 11px}
+  .so-lensh{font-size:12.5px;font-weight:800;color:var(--accent);margin-bottom:4px}
+  .so-lensbox p{margin:0;font-size:12.5px;color:var(--ink);line-height:1.62}
+  .so-mx{display:flex;flex-direction:column;gap:7px}
+  .so-mxrow{display:grid;grid-template-columns:1fr repeat(3,46px);gap:8px;align-items:center;
+    padding:5px 6px;border-radius:10px}
+  .so-mxrow.on{background:var(--accent-soft)}
+  .so-mxrow.so-mxh{padding:0 6px}
+  .so-mxh span{font-size:12px;font-weight:800;color:var(--ink3);text-align:center}
+  .so-mxs{font-size:12px;font-weight:800;color:var(--ink);line-height:1.35;min-width:0}
+  .so-cell{font:inherit;font-size:14px;font-weight:800;min-height:44px;min-width:44px;border-radius:10px;
+    border:1px solid var(--line);background:var(--bg);cursor:pointer;color:var(--ink2);padding:0}
+  .so-cell.s{color:var(--good);border-color:var(--good);background:var(--good-bg)}
+  .so-cell.p{color:var(--mid);border-color:var(--mid);background:var(--mid-bg)}
+  .so-cell.c{color:var(--bad);border-color:var(--bad);background:var(--bad-bg)}
+  .so-cell.n{color:var(--ink3);border-color:var(--line);background:var(--bg)}
+  .so-legend{display:flex;flex-wrap:wrap;gap:10px;margin:9px 0 0}
+  .so-lg{font-size:12px;font-weight:800}
+  .so-lg.s{color:var(--good)} .so-lg.p{color:var(--mid)} .so-lg.c{color:var(--bad)} .so-lg.n{color:var(--ink3)}
+  .so-cl{display:flex;flex-direction:column;gap:4px;margin:9px 0 0}
+  .so-cli{font-size:12px;color:var(--ink2);line-height:1.5;padding:5px 8px;border-radius:8px;background:var(--bg)}
+  .so-cli.on{color:var(--ink);font-weight:800;background:var(--accent-soft)}
+  .so-note{margin-top:9px;background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:10px 11px}
+  .so-note b{font-size:12.5px;color:var(--ink);display:block;margin-bottom:3px}
+  .so-note p{margin:0;font-size:12.5px;color:var(--ink2);line-height:1.62}
+  .so-field{display:grid;grid-template-columns:74px 1fr;gap:8px;align-items:center;min-height:46px}
+  .so-field span{font-size:12.5px;font-weight:800;color:var(--ink2)}
+  .so-sel{font:inherit;font-size:12.5px;font-weight:700;min-height:44px;width:100%;min-width:0;
+    border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 10px}
+  .so-seg{font-size:12px;padding:7px 3px}
+  .so-types{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 0 8px}
+  .so-types .so-seg{min-height:44px}
+  .so-lensbtn b em{font-style:normal;font-weight:800}
+  .so-lensbtn b em{font-size:12.5px}
+  .so-card{background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:10px 11px;margin-top:10px}
+  .so-ch{font-size:12px;font-weight:800;color:var(--ink3);margin-bottom:5px}
+  .so-cite{font-size:12.5px;color:var(--ink);line-height:1.7;word-break:break-word}
+  .so-sub{font-size:12px;color:var(--ink2);line-height:1.6;margin-top:6px}
+  .so-noteq{font-size:12.5px;color:var(--ink);line-height:1.65}
+  .so-warn{display:flex;flex-direction:column;gap:5px;margin-top:9px;font-size:12px;line-height:1.55;color:var(--bad)}
+  @media (min-width:760px){
+    .so .pf-stage{height:212px}
+    .so-seg,.so-chip{font-size:13px}
+    .so-lensh,.so-lensbox p,.so-cell,.so-cli,.so-note b,.so-note p,.so-field span,.so-sel,
+    .so-cite,.so-noteq,.so-warn{font-size:13.5px}
+    .so-sub,.so-ch,.so-mxs,.so-meter,.so-lg,.so-tl{font-size:13px}
+    .so-chip{padding:9px 13px}
+    .so-field{grid-template-columns:86px 1fr}
+  }
+
   /* ── 📐 넓이 실험실(area) 위젯 ── */
   .ar .pf-stage{height:252px}
   .ar .pf-seg{margin:9px 0 0}
@@ -2010,7 +2085,7 @@
 
   /* ═════════════ 📚 예습 과정 (Chapter Prep) — 새 챕터 선행·예습 트랙 ═════════════ */
   var PREP_DATA = {
-    updated: "2026-12-13 02:55 KST",
+    updated: "2026-12-13 04:25 KST",
     subjects: [
       { key:"science", ko:"과학 · MYP Science [4]", en:"Science · MYP [4]", ico:"🔬" },
       { key:"math",    ko:"수학 · MYP Math [6]",   en:"Math · MYP [6]",   ico:"📐" },
@@ -2314,6 +2389,9 @@
         sk: "iands",
         date: "2026-12-08",
         isNew: true,
+        widget: "source",
+        take_ko: "사료의 가치는 '1차 = 진실'이 아니라 사건과의 거리·목적·독자가 정합니다 — 12/18 노트에는 OPVL과 인용, 그리고 사료끼리 갈리는 지점을 함께 적으세요.",
+        take_en: "A source's value is set by its distance from the event, its purpose and its audience — not by \"primary = true\". For the Dec 18 note sheet, write the OPVL, the citation, and where the sources disagree with each other.",
         title_ko: "Criterion D: 역사적 자료조사 & 사료 노트테이킹 (마감 12/18)",
         title_en: "Criterion D: Historical Research & Source Note-Taking (Due Dec 18)",
         sub_ko: "12/8 자료조사 숙제 · NoodleTools & Mrs. Seewald 사료 검색법",
@@ -2363,6 +2441,24 @@
             q_ko: "(예습 체크: 1차 사료의 생생함과 한계, 2차 사료의 넓은 맥락을 연결해 보세요)",
             a_en: "<b>① Primary source — a voice from inside the event</b>\n<b>Definition:</b> made <u>at the time, by someone who was there</u> — a letter, diary, photograph, newspaper from that day, speech, or object.\n<b>Strengths:</b> a <u>firsthand eyewitness perspective</u>; authentic emotion, tone and small details (prices, sounds, fears) that later writers leave out; and it lets us hear ordinary people who are missing from textbooks.\n<b>Limitations:</b> only <u>one viewpoint</u>; the writer may exaggerate, lie, forget or misunderstand; it is often unrepresentative (only educated or wealthy people left diaries); and it cannot explain the <u>bigger picture</u> — one soldier's letter will not tell you why the whole war began.\n\n<b>② Secondary source — the map of the whole event</b>\n<b>Definition:</b> written <u>later</u> by someone who was not there, using many sources — a textbook, a historian's book, a documentary.\n<b>Strengths:</b> it <u>synthesises many sources</u> into one explanation; it gives <u>historical context</u> (causes, long-term consequences, links to other events); it uses <u>hindsight</u>, so the historian can see what people at the time could not; and other historians check the work.\n<b>Limitations:</b> the author's own <u>interpretation and selection</u> (what they left out matters too); it is <u>far from the event</u>, so it depends on the sources it used and can repeat their bias; it may be out of date.\n\n<b>③ Why a historian needs both</b>\nThey answer different questions: the primary source answers \"What did it feel like? What did one person see?\"; the secondary source answers \"Why did it happen? How does it fit the whole story?\"\nTogether they <u>check each other</u>: the primary detail tests whether the secondary's general claim is true, and the secondary context explains the strange detail in the letter. With only one source you are trusting without checking, so bias wins.\n<b>Example:</b> a 1916 soldier's diary (\"the mud reached our knees and the officers never came\") plus a historian's account of the alliance system gives both the human experience and the cause of the war.\n\n<b>④ OPVL — how to judge every source</b>\n<u>Origin:</u> who made it, when, where, in what situation?\n<u>Purpose:</u> why was it made — a private diary, a letter to a worried mother, or public propaganda? Purpose shapes what is said.\n<u>Value:</u> what can this source <u>reliably</u> tell me (a diary is valuable for daily life and feelings)?\n<u>Limitation:</u> what can it <u>not</u> tell me (one private letter cannot show government decisions or the enemy's view)?\n→ Write OPVL for both sources on your note sheet. That turns \"I found a letter\" into \"this source is valuable because ___ but limited because ___\".\n\n<b>⑤ Why exact citation in NoodleTools matters</b>\n1. <u>Checkability:</u> a reader must be able to find the exact source and check the evidence; history is only as good as its evidence.\n2. <u>OPVL:</u> you cannot judge origin and purpose if you did not record the author, date, publisher, database, URL and access date.\n3. <u>Telling sources apart:</u> a citation shows whether something is a primary newspaper from 1916 or a modern commentary about it.\n4. <u>Academic honesty:</u> using someone's words or ideas without a citation is plagiarism.\n5. <u>Organisation:</u> NoodleTools keeps each note beside its source, so your Note-Taking Sheet can say exactly where every fact came from — which is what Criterion D marks.",
             a_ko: "① 1차 사료(Primary source) — 사건 안에서 들리는 목소리\n· 정의: 사건 당시, 그 자리에 있던 사람이 만든 자료 — 편지, 일기, 사진, 그날의 신문, 연설, 유물.\n· 장점: 직접 목격한 1인칭 시점(firsthand eyewitness perspective), 생생한 감정과 말투, 가격·소리·두려움 같은 세부가 남아 있습니다. 교과서에 나오지 않는 평범한 사람의 목소리를 들을 수 있습니다.\n· 한계: 한 사람의 관점뿐입니다. 거짓말·과장·망각·오해가 섞일 수 있고, 글을 쓸 수 있는 계층만 일기를 남겨 대표성이 떨어집니다. 무엇보다 전체 그림(bigger picture)을 설명하지 못합니다 — 병사의 편지 한 통으로 전쟁이 왜 시작됐는지는 알 수 없습니다.\n\n② 2차 사료(Secondary source) — 사건 전체를 그린 지도\n· 정의: 나중에, 그 자리에 없던 사람이 여러 자료를 모아 쓴 것 — 교과서, 역사가의 책, 다큐멘터리.\n· 장점: 여러 사료를 종합(synthesise)해 하나의 설명으로 만들어 줍니다. 원인·장기적 결과·다른 사건과의 연결 같은 역사적 맥락을 제공하고, 후대의 시점(hindsight)으로 당시 사람이 몰랐던 것을 볼 수 있으며, 다른 역사가들의 검증을 거칩니다.\n· 한계: 저자의 해석과 선택이 들어갑니다(무엇을 뺐는지도 중요). 사건과 거리가 있어 사용한 사료의 편향을 물려받을 수 있고, 내용이 낡았을 수 있습니다.\n\n③ 역사가가 둘을 함께 쓰는 이유 — 핵심 논리\n· 서로 다른 질문에 답합니다. 1차 사료는 \"그때 어떤 기분이었나? 한 사람은 무엇을 보았나?\", 2차 사료는 \"왜 일어났나? 전체 이야기에서 어떤 위치인가?\"에 답합니다.\n· 함께 쓰면 서로를 검증합니다. 1차 사료의 세부가 2차 사료의 일반적 주장이 맞는지 시험하고, 2차 사료의 맥락이 편지 속 이상한 대목을 설명해 줍니다. 한쪽만 쓰면 확인 없이 믿는 것이므로 편향이 이깁니다.\n· 예: 1916년 병사의 일기(\"진흙이 무릎까지 왔고 장교는 오지 않았다\") + 동맹 체제를 설명한 역사가의 책 → 인간의 경험과 전쟁의 원인을 함께 얻습니다.\n\n④ OPVL — 모든 사료를 판단하는 틀\n· Origin(출처): 누가, 언제, 어디서, 어떤 상황에서 만들었나?\n· Purpose(목적): 왜 만들었나 — 사적인 일기인가, 걱정하는 어머니에게 보낸 편지인가, 대중을 위한 선전물인가? 목적이 내용을 바꿉니다.\n· Value(가치): 이 사료가 안정적으로 알려 줄 수 있는 것은? (일기는 일상과 감정에 가치가 큼)\n· Limitation(한계): 알려 줄 수 없는 것은? (사적 편지 한 통은 정부 결정이나 적국의 시각을 보여 주지 못함)\n→ 두 사료 모두 OPVL을 노트에 적으세요. \"편지를 찾았다\"가 \"이 사료는 ___ 때문에 가치가 있지만 ___ 때문에 한계가 있다\"로 바뀝니다.\n\n⑤ NoodleTools로 정확히 인용해야 하는 이유\n1. 검증 가능성: 읽는 사람이 그 자료를 직접 찾아 근거를 확인할 수 있어야 합니다. 역사는 근거의 질만큼만 믿을 수 있습니다.\n2. OPVL: 저자·날짜·출판사·데이터베이스·URL·접속일을 기록하지 않으면 출처와 목적을 판단할 수 없습니다.\n3. 사료 구분: 1916년 당시 신문인지, 그에 대한 현대의 해설인지 인용 정보로 드러납니다.\n4. 학문적 정직성: 출처 없이 남의 말·아이디어를 쓰면 표절입니다.\n5. 정리: NoodleTools는 메모를 사료별로 붙여 두므로, 노트테이킹 시트에 \"이 사실은 어디서 왔는지\"를 정확히 쓸 수 있습니다. Criterion D가 바로 이 점을 평가합니다.\n\n⑥ 답안 뼈대\n· \"A primary source gives a firsthand perspective, which is valuable because ___, but it is limited because ___.\"\n· \"A secondary source synthesises many sources and provides historical context, so it helps explain ___.\"\n· \"A historian needs both because one source alone ___.\"\n· \"Using OPVL, the origin of ___ means ___, so its value is ___ but its limitation is ___.\"\n· \"Recording the citation in NoodleTools matters because ___."
+          },
+          {
+            q_en: "Scene ①: place your source 0, 15 and 60 years after the fire and read the two meters. What does each distance give you, and what does it cost you? Then look at the three sources in the widget: which is closest to the event, and does being closest make it the most reliable?",
+            q_ko: "(예습 체크: 사료를 사건 0년·15년·60년 뒤에 놓고 두 막대가 무엇을 주고 무엇을 잃게 하는지 비교한 뒤, 위젯의 세 사료 중 가장 가까운 것과 '가까우면 더 신뢰할 수 있는가'를 판단해 보세요)",
+            a_en: "<b>① The distance trade-off, read off the widget</b>\n0 years: detail 100%, hindsight 0% — exact words, times, names and the state of the doors; but nothing about what the fire changed, and the people nearest to it had the most to defend.\n15 years: detail about 55%, hindsight about 30% — memory still alive, some consequences visible, but details begin to merge.\n60 years: detail about 23%, hindsight about 63% — consequences and causes are clear, but every detail is second-hand from surviving records.\nThe two meters cross: what one gains the other loses. That is why \"which source is best\" has no single answer — the question decides.\n\n<b>② Which of the three is closest</b>\n1 <u>the owner's diary</u> — 1911, the week of the fire, 0 years: the closest.<br>2 <u>the Gazette editorial</u> — 1912, one year later: still inside living memory.\n3 <u>the museum panel</u> — 2019, 108 years later: the farthest, and the only one that can say what changed afterwards.\n\n<b>③ Does closeness make it most reliable? No — and this is the mark</b>\nReliability is not one scale from primary to secondary. Judge each source on <u>origin (who, when, where)</u>, <u>purpose (why it was made)</u> and <u>audience (who it was for)</u>. The diary is closest and also the most interested party: it is <u>reliable evidence of what the owner believed</u> and <u>unreliable evidence of what the workers experienced</u>. The panel is farthest and most detached, so it is good for consequences and weak on the day itself. \"Primary = true\" and \"secondary = biased\" are both wrong as rules.\n\n<b>④ Traps</b>\n1. Calling a source \"biased\" as if that made it useless: a bias is information — it tells you what the author needed the reader to believe.\n2. Using a 2019 panel to prove a detail about the night of the fire without checking what it was based on.\n3. Assuming a later source knows more: it knows more about <u>consequences</u>, less about <u>the event</u>.\n4. Forgetting the audience — a diary for oneself and an editorial for the public say different things even when both are honest.\n\n<b>⑤ Rubric keywords</b>\n<u>provenance</u>, <u>contemporary source</u>, <u>hindsight</u>, <u>purpose</u>, <u>audience</u>, <u>bias as evidence</u>, <u>value and limitation</u>, and the sentence \"this source is reliable <u>for</u> ___ but not <u>for</u> ___\".\n\n<b>⑥ Sentence frame you can reuse</b>\n\"Because it was written [when] by [whom] in order to [purpose], this source is valuable for showing ___; however, it cannot tell me ___ because ___.\"\n\n<b>⑦ Where this goes next</b>\nThe same three questions become the O · P · V · L boxes of the note sheet, and then corroboration: one source is a claim, three independent sources from different origins are evidence.",
+            a_ko: "① 위젯에서 읽은 거리의 맞바꿈\n0년: 세부 100%, 후견지명 0% — 정확한 말·시각·이름, 문의 상태까지. 그러나 그 화재가 무엇을 바꿨는지는 없고, 가장 가까이 있던 사람이 가장 변호할 것이 많습니다.\n15년: 세부 약 55%, 후견지명 약 30% — 기억은 살아 있고 결과도 일부 보이지만 세부가 섞이기 시작합니다.\n60년: 세부 약 23%, 후견지명 약 63% — 원인과 결과는 선명하지만 모든 세부가 남은 기록을 거친 간접 정보입니다.\n두 막대는 교차합니다. 하나를 얻으면 다른 하나를 잃습니다 — 그래서 '가장 좋은 사료'는 하나로 정해지지 않고, 질문이 정합니다.\n\n② 세 사료 중 가장 가까운 것\n① <b>공장주 일기</b> — 1911년, 화재 당주, 0년: 가장 가깝습니다.\n② <b>가제트 사설</b> — 1912년, 1년 뒤: 아직 동시대의 기억 안입니다.\n③ <b>박물관 전시문</b> — 2019년, 108년 뒤: 가장 멀고, '그 뒤에 무엇이 바뀌었나'를 말할 수 있는 유일한 사료입니다.\n\n③ 가까우면 더 신뢰할 수 있나? 아니다 — 여기가 점수입니다\n신뢰도는 '1차 ↔ 2차' 한 줄로 재는 것이 아닙니다. 각 사료를 <b>출처(누가·언제·어디서)</b>, <b>목적(왜 만들었나)</b>, <b>독자(누구를 위해)</b>로 봅니다. 일기는 가장 가깝지만 동시에 가장 이해관계가 큰 당사자입니다. <b>공장주가 무엇을 믿었는가</b>에는 신뢰할 만한 증거이고, <b>노동자가 무엇을 겪었는가</b>에는 신뢰할 수 없습니다. 전시문은 가장 멀고 가장 초연하므로 결과에는 강하고 그날의 세부에는 약합니다. '1차 = 진실', '2차 = 편향'은 둘 다 규칙으로는 틀렸습니다.\n\n④ 함정\n1. '편향되어 있으니 쓸모없다'고 넘기기: 편향은 정보입니다 — 그 저자가 독자에게 무엇을 믿게 하려 했는지를 알려 줍니다.\n2. 2019년 전시문으로 화재 당야의 세부를, 그것이 무엇에 근거했는지 확인하지 않고 증명하기.\n3. 뒤에 나온 사료가 더 많이 안다고 가정하기: <b>결과</b>는 더 알지만 <b>사건</b>은 덜 압니다.\n4. 독자를 잊기 — 자기에게 쓰는 일기와 시민에게 쓰는 사설은 둘 다 정직해도 다른 말을 합니다.\n\n⑤ 루브릭 키워드\nprovenance · contemporary source · hindsight · purpose · audience · bias as evidence · value and limitation, 그리고 \"this source is reliable <b>for</b> ___ but not <b>for</b> ___\" 문장.\n\n⑥ 그대로 쓸 수 있는 문장 틀\n\"[언제] [누가] [무엇을 위해] 썼기 때문에 이 사료는 ___을 보여 주는 데 가치가 있다. 그러나 ___은 알 수 없는데, ___ 때문이다.\"\n\n⑦ 다음 연결\n같은 세 질문이 노트 시트의 O · P · V · L 칸이 되고, 그다음이 상호 보강입니다. 사료 하나는 주장이고, 출처가 다른 세 사료가 증거입니다."
+          },
+          {
+            q_en: "Scene ②: for the claim \"workers worked a 12-hour day\", which sources support it and what makes that corroboration strong? Then take \"the owner believed the machines were safe\": which source can actually tell you, which one cannot, and why? Finally, what do you do with the claim the sources disagree about?",
+            q_ko: "(예습 체크: '노동자는 하루 12시간을 일했다'를 뒷받침하는 사료와 그 보강이 강한 이유, '공장주는 기계가 안전하다고 믿었다'를 말할 수 있는 사료와 없는 사료, 그리고 사료가 갈리는 주장을 어떻게 다룰지 적어 보세요)",
+            a_en: "<b>① C1 — a 12-hour day: all three agree</b>\nThe diary records the shift times; the editorial cites the 12-hour shift as a figure; the panel states it. Three sources, three different origins (participant, contemporary observer, later synthesis) and three different purposes — when they still agree, that is <u>corroboration</u>, and it is the strongest kind of evidence available for a plain fact like working hours.\nOne check before you celebrate: are they <u>independent</u>? If the panel's figure was copied from the diary, there is one origin behind two documents, and the agreement is weaker than it looks. Ask \"where did this number come from?\" once for every source.\n\n<b>② C2 — the owner's belief: only one source can answer</b>\nThe diary can: he wrote it himself. For a <u>belief</u>, the person's own statement is the best evidence there is.\nThe editorial <u>cannot tell</u>: a journalist cannot know what was in his head. What the paper prints about his intention is <u>inference</u>, not evidence, and it may be the paper's guess dressed as fact.\nThe panel is <u>partly</u>: it summarizes the trial record, so it reports what was said in court — second-hand, and only as much as the panel had room for.\n\n<b>③ C3 — locked doors: the sources disagree, and the disagreement is the note</b>\nThe diary <u>challenges</u> (he writes the doors were open); the editorial <u>supports</u> (eyewitness quotes about chained doors); the panel is <u>partly</u> (\"the state of the doors was disputed\"). Do not average these or pick the one you like: record the conflict and explain it by origin, purpose and audience. The owner writing for himself, a week after a fire that killed people, has a reason to say the doors were open; the paper has a reason to print the most damning testimony. <u>Both can be reporting honestly and still differ</u> — that analysis is what earns the top band.\n\n<b>④ What the note sheet should carry for each row</b>\n1. The claim, in one line. 2. The quotation or paraphrase with its page. 3. The verdict (supports / partly / challenges / cannot tell) and <u>why</u>. 4. Where it disagrees with another source. A table of verdicts without reasons scores lower than two rows with reasons.\n\n<b>⑤ Traps</b>\n1. Confusing <u>citation</u> with <u>evidence</u>: a citation makes a claim traceable, not true.\n2. Treating a report of someone's opinion as proof of the fact it is about (the paper says he knew → therefore the machines were unsafe: two different claims).\n3. Ignoring a shared origin — three documents quoting one source are one source.\n4. Writing \"cannot tell\" as a weakness: knowing what a source cannot show is a rubric point, not a gap.\n\n<b>⑥ Rubric keywords</b>\n<u>corroboration</u>, <u>independent origin</u>, <u>inference vs evidence</u>, <u>hearsay</u>, <u>explicit vs implied</u>, <u>conflicting evidence</u>, <u>reliability for a specific claim</u>.\n\n<b>⑦ Where this goes next</b>\nCorroboration plus OPVL is the body of the research note; the next step is turning it into a research question that the disagreement itself can answer \"why did accounts of the doors differ?\" is a stronger question than \"were the doors locked?\"",
+            a_ko: "① C1 — 12시간 노동: 세 사료가 모두 뒷받침\n일기에 교대 시간이 적혀 있고, 사설이 12시간 교대를 수치로 인용하며, 전시문도 명시합니다. 출처가 서로 다른 세 사료(당사자·동시대 관찰자·후대 정리)가 목적도 다른데도 같은 사실을 말할 때 이것이 <b>상호 보강(corroboration)</b>이며, 노동 시간 같은 단순 사실에 대해 얻을 수 있는 가장 강한 증거입니다.\n단, 확인할 것이 하나 있습니다 — 정말 <b>독립</b>인가? 전시문의 수치가 일기에서 온 것이라면 문서는 셋이지만 출처는 하나이고, 일치의 힘은 훨씬 약해집니다. 사료마다 \"이 숫자는 어디서 왔나\"를 한 번씩 물으세요.\n\n② C2 — 공장주의 믿음: 한 사료만 답할 수 있음\n일기는 답할 수 있습니다. 본인이 썼기 때문입니다. <b>믿음</b>에 대해서는 본인의 진술이 가장 좋은 증거입니다.\n사설은 <b>알 수 없습니다</b> — 기자는 그의 머릿속을 알 수 없고, 신문이 그의 의도에 대해 쓴 것은 <b>추론</b>이지 증거가 아닙니다. 신문의 짐작이 사실처럼 실렸을 수 있습니다.\n전시문은 <b>부분적</b>입니다. 재판 기록을 요약했으므로 법정에서 오간 말을 전달하지만, 간접적이고 전시 분량만큼만 담았습니다.\n\n③ C3 — 잠긴 문: 사료가 갈리고, 그 갈림이 곧 노트\n일기는 <b>반박</b>하고(문이 열려 있었다고 씀), 사설은 <b>뒷받침하며</b>(사슬로 묶인 문에 대한 목격 진술), 전시문은 <b>부분적</b>입니다(\"문의 상태는 논란이 있었다\"). 이것을 평균 내거나 마음에 드는 쪽을 고르지 말고, 갈린 사실을 기록한 뒤 출처·목적·독자로 설명하세요. 사람이 죽은 화재 일주일 뒤 자기 자신에게 쓰는 공장주에게 '문이 열려 있었다'고 쓸 이유가 있고, 신문에는 가장 충격적인 증언을 싣을 이유가 있습니다. <b>둘 다 정직하게 보도하고도 다를 수 있습니다</b> — 이 분석이 상위 밴드입니다.\n\n④ 노트 시트의 각 행에 담을 것\n1. 주장 한 줄. 2. 인용 또는 바꿔 쓰기 + 페이지. 3. 판정(뒷받침/부분적/반박/알 수 없음)과 <b>그 이유</b>. 4. 다른 사료와 갈리는 지점. 이유 없는 판정표보다 이유가 붙은 두 행이 더 높은 점수를 받습니다.\n\n⑤ 함정\n1. <b>인용</b>과 <b>증거</b>의 혼동: 인용은 주장을 추적 가능하게 할 뿐, 참으로 만들지 않습니다.\n2. 누군가의 의견에 대한 보도를 그 의견이 말하는 사실의 증거로 쓰기(신문이 '그가 알고 있었다'고 했다 → 그러므로 기계가 위험했다: 두 개의 다른 주장).\n3. 공유 출처 무시 — 한 출처를 세 문서가 인용하면 출처는 하나입니다.\n4. '알 수 없음'을 약점으로 쓰기: 그 사료가 무엇을 보여 줄 수 없는지 아는 것이 루브릭 점수입니다.\n\n⑥ 루브릭 키워드\ncorroboration · independent origin · inference vs evidence · hearsay · explicit vs implied · conflicting evidence · reliability for a specific claim.\n\n⑦ 다음 연결\n상호 보강 + OPVL이 조사 노트의 본문이고, 다음 단계는 그 갈림 자체를 답할 수 있는 연구 질문입니다. \"문은 잠겨 있었나?\"보다 \"왜 문에 대한 기록이 서로 달랐나?\"가 훨씬 강한 질문입니다."
+          },
+          {
+            q_en: "Scene ③: build the works-cited entry for the 2019 museum panel — no personal author, title \"1911: The Ellsworth Mill Fire\", publisher the museum. Explain the rule you used. Then choose quote, paraphrase and summary for the same sentence and say exactly what each kind of note needs to avoid plagiarism.",
+            q_ko: "(예습 체크: 2019년 박물관 전시문(개인 저자 없음, 제목 '1911: The Ellsworth Mill Fire', 출판 박물관)의 참고문헌을 만들고 그 규칙을 설명한 뒤, 같은 문장을 인용·바꿔 쓰기·요약으로 각각 옮길 때 표절을 피하려면 무엇이 필요한지 적어 보세요)",
+            a_en: "<b>① The entry, and the rule behind it</b>\n<u>1911: The Ellsworth Mill Fire</u>. Ellsworth History Museum, 2019.\nNo author is named, so the entry <u>begins with the title</u> — that is MLA's rule, not a guess. The title of a whole work is italicised; the publisher is the museum that produced the panel; the year is 2019. In-text, use a short form of the title in quotation marks: <u>(\"1911\" 2)</u> for page or panel 2. If a personal author exists, the order flips: Author. <u>Title</u>. Publisher, Year.\n\n<b>② The same sentence, three note types</b>\n<u>Quote:</u> \"The doors were chained and the stairwell held thirty people\" (Ellsworth History Museum, p. 2). Exact words inside quotation marks, page, citation. Use it only for the words you will analyse word by word.\n<u>Paraphrase:</u> the inquiry heard that the exits had been secured and that about thirty people were trapped on the stairwell (Ellsworth History Museum, p. 2). Your own sentence structure and vocabulary, the same meaning, still cited with the page.\n<u>Summary:</u> the panel argues that the 1911 fire led directly to the state's first factory safety law (Ellsworth History Museum). The whole source's main idea in your words; no page required, but the citation is.\n\n<b>③ The line between citing and copying</b>\nA citation tells the reader where the words came from; it does <u>not</u> give you permission to keep them. Exact words without quotation marks are plagiarism even with a citation. Changing one or two words (\"the doors were chained\" → \"the doors had been chained\") is patchwriting and is still copying: the sentence body must be yours. The test: cover the original and rewrite from your notes — if your sentence only makes sense with the original in front of you, it is not a paraphrase.\n\n<b>④ Traps</b>\n1. Starting with \"Anonymous\" instead of the title when no author is named.\n2. Quoting a museum panel without a page or panel number — nothing to check it against.\n3. Using a secondary source's quotation as if you had read the primary — cite what you actually read (\"qtd. in\").\n4. Summarising one paragraph and calling it a summary of the source.\n\n<b>⑤ Rubric keywords</b>\n<u>MLA 9</u>, <u>works cited</u>, <u>container</u>, <u>publisher</u>, <u>in-text citation</u>, <u>quotation marks</u>, <u>paraphrase</u>, <u>summary</u>, <u>academic honesty</u>, <u>NoodleTools</u>.\n\n<b>⑥ Building the note sheet for 12/18</b>\nFor each of your three sources write: the citation, then three or four notes — each one a claim, a quote or paraphrase with a page, and one OPVL line. NoodleTools will format the citation once the fields are right; the thinking that earns the mark is the OPVL line and the disagreement between sources.\n\n<b>⑦ Where this goes next</b>\nThe same note set becomes the evidence table of the research essay: one column claim, one column source with page, one column evaluation. DP History and every extended essay run on exactly this table.",
+            a_ko: "① 인용 항목과 그 규칙\n<u>1911: The Ellsworth Mill Fire</u>. Ellsworth History Museum, 2019.\n저자가 없으므로 항목은 <b>제목으로 시작</b>합니다 — 짐작이 아니라 MLA의 규칙입니다. 작품 전체의 제목은 이탤릭, 출판사는 전시문을 만든 박물관, 연도는 2019입니다. 본문 표시는 짧은 제목을 따옴표로: <u>(\"1911\" 2)</u>. 개인 저자가 있으면 순서가 바뀝니다: 저자. <u>제목</u>. 출판사, 연도.\n\n② 같은 문장, 세 가지 노트\n<b>직접 인용:</b> \"문은 사슬로 묶여 있었고 계단참에는 서른 명이 몰려 있었다\" (Ellsworth History Museum, p. 2). 그대로 옮긴 말을 따옴표 안에, 페이지, 출처. 단어 하나하나를 분석할 문장에만 씁니다.\n<b>바꿔 쓰기:</b> 조사에서 출구가 잠겨 있었고 계단참에 약 서른 명이 갇혔다는 진술이 나왔다 (Ellsworth History Museum, p. 2). 내 문장 구조와 내 단어로 같은 뜻을, 페이지와 출처는 그대로.\n<b>요약:</b> 전시문은 1911년 화재가 주 최초의 공장 안전법으로 이어졌다고 정리한다 (Ellsworth History Museum). 자료 전체의 중심 생각을 내 말로. 페이지는 필요 없지만 출처는 필요합니다.\n\n③ 인용과 표절의 경계\n출처 표시는 독자에게 '이 말이 어디서 왔는지'를 알려 줄 뿐, 그 말을 그대로 써도 된다는 허가가 아닙니다. 따옴표 없이 그대로 옮기면 출처를 달아도 표절입니다. 한두 단어만 바꾸는 것(\"문은 사슬로 묶여 있었다\" → \"문은 사슬로 묶여 있던 상태였다\")은 patchwriting이며 여전히 베낀 것입니다. 문장의 몸통이 내 것이어야 합니다. 검사법: 원문을 덮고 내 노트만 보고 다시 써 보세요. 원문이 눈앞에 있어야만 문장이 된다면 그것은 바꿔 쓰기가 아닙니다.\n\n④ 함정\n1. 저자가 없을 때 제목 대신 'Anonymous'로 시작하기.\n2. 박물관 전시문을 페이지·패널 번호 없이 인용하기 — 확인할 근거가 없습니다.\n3. 2차 사료가 인용한 말을 1차 사료를 읽은 것처럼 쓰기 — 실제로 읽은 것을 인용합니다(\"qtd. in\").\n4. 한 문단을 요약해 놓고 자료 전체의 요약이라고 쓰기.\n\n⑤ 루브릭 키워드\nMLA 9 · works cited · container · publisher · in-text citation · quotation marks · paraphrase · summary · academic honesty · NoodleTools.\n\n⑥ 12/18 노트 시트 만들기\n세 사료마다 인용 항목을 쓰고, 노트를 3~4개 붙입니다. 각 노트는 ① 주장 ② 페이지가 붙은 인용 또는 바꿔 쓰기 ③ OPVL 한 줄. NoodleTools는 항목만 제대로 채우면 서식을 맞춰 줍니다. 점수를 만드는 사고는 OPVL 한 줄과 사료 사이의 갈림입니다.\n\n⑦ 다음 연결\n같은 노트 묶음이 조사 에세이의 증거 표가 됩니다 — 주장 한 칸, 페이지가 붙은 사료 한 칸, 평가 한 칸. DP 역사와 모든 extended essay가 이 표로 돌아갑니다."
           }
         ]
       },
@@ -2549,7 +2645,9 @@
         ? '<div class="p-sec-box"><div class="p-lbl">🌿 '+T('제한 요인 실험실 — 빛 · CO₂ · 온도','Interactive limiting-factor lab — light · CO₂ · temperature')+'</div><div data-pf-mount></div></div>'
         : (c.widget==='area'
           ? '<div class="p-sec-box"><div class="p-lbl">📐 '+T('넓이 실험실 — 분해 · 공식 · 타일 견적','Interactive area lab — decompose · formula · tile quote')+'</div><div data-ar-mount></div></div>'
-          : ''));
+          : (c.widget==='source'
+            ? '<div class="p-sec-box"><div class="p-lbl">🗂 '+T('사료 실험실 — 거리 · OPVL · 인용','Interactive source lab — distance · OPVL · citation')+'</div><div data-so-mount></div></div>'
+            : '')));
     var qh='';
     if((c.questions||[]).length){
       qh='<details class="p-qwrap" open><summary>💡 '+
@@ -3969,6 +4067,485 @@
     });
   }
 
+  /* ══════════════════════════════════════════════════════════════════════
+     🗂 사료 실험실 — PREP_DATA 챕터의 widget:"source" 카드에 붙는다.
+     ① 사건과 사료 사이의 거리(시간·참여자·목적) ② OPVL 네 칸과 주장–사료 대조표
+     ③ 메모 카드와 MLA 인용 만들기
+     외부 CDN 없이 순수 DOM + Canvas 2D. 예시 사료는 수업용으로 만든 가상의 사료입니다.
+     ══════════════════════════════════════════════════════════════════════ */
+  var SRC = { store:{ src:0, gap:15, claim:0, lens:-1, scene:1, stype:'web', note:'quote',
+                      page:2, auth:0, year:2, title:3, pub:1 }, live:[] };
+  var SO_SRC = [
+    { key:'diary', year:1911, n:1,
+      ko:'공장주 일기', en:"The owner's diary",
+      kind_ko:'1차 사료 · 사건 당사자', kind_en:'Primary · a participant',
+      who_ko:'공장주 본인', who_en:'the mill owner himself',
+      pur_ko:'자기 결정을 정당화하려고 씀', pur_en:'to justify his own decisions',
+      aud_ko:'본인과 가족', aud_en:'himself and his family',
+      o_ko:'1911년, 화재가 난 그 주에 공장주가 직접 쓴 기록입니다. 사건 안에 있던 사람의 목소리입니다.',
+      o_en:'Written in 1911, in the week of the fire, by the mill owner — a voice from inside the event.',
+      p_ko:'화재 뒤 자기 판단(잠긴 문·야간 교대)을 설명하고 변호하려는 목적이 뚜렷합니다. 읽는 사람은 자기 자신입니다.',
+      p_en:'Its purpose is to explain and defend his own decisions (the locked doors, the night shift); the reader is himself.',
+      v_ko:'교대 시간·문의 상태·기계 배치처럼 그가 아니면 알 수 없는 세부를 줍니다. "공장주가 무엇을 믿었는가"에는 결정적 증거입니다.',
+      v_en:'It gives details only he could know — shift hours, the state of the doors, the machine layout — and it is decisive for what the owner believed.',
+      l_ko:'자기 변호가 목적이라 책임을 줄였을 수 있고, 노동자의 생각은 거의 나오지 않습니다.',
+      l_en:'Because it defends him, blame may be understated, and the workers\' own views barely appear.' },
+    { key:'gazette', year:1912, n:2,
+      ko:'신문 사설', en:'Newspaper editorial',
+      kind_ko:'1차 사료 · 동시대 관찰자', kind_en:'Primary · a contemporary observer',
+      who_ko:'지역 신문 기자', who_en:'a local newspaper editor',
+      pur_ko:'안전법을 요구하도록 독자를 설득', pur_en:'to persuade readers to demand safety laws',
+      aud_ko:'그 도시의 시민', aud_en:'the city\'s citizens',
+      o_ko:'1912년, 화재 조사가 진행되던 해에 지역 신문 《엘스워스 가제트》 1면에 실린 사설입니다. 사건 밖에서 본 동시대인의 기록입니다.',
+      o_en:'A front-page editorial in the Ellsworth Gazette in 1912, while the inquiry was running — a contemporary account from outside the event.',
+      p_ko:'독자를 움직여 안전법을 만들게 하려는 글이므로, 가장 극적인 증언과 숫자를 고릅니다.',
+      p_en:'Written to move readers into demanding safety laws, so it selects the most dramatic testimony and numbers.',
+      v_ko:'사건 직후의 분위기, 목격자 진술, 12시간 교대 같은 구체적 수치를 줍니다.',
+      v_en:'It gives the mood right after the fire, eyewitness statements and concrete figures such as the 12-hour shift.',
+      l_ko:'설득이 목적이라 과장될 수 있고, 공장주의 의도는 추측으로만 다룹니다.',
+      l_en:'Persuasion is its purpose, so it may exaggerate, and it treats the owner\'s intentions only as guesswork.' },
+    { key:'panel', year:2019, n:3,
+      ko:'박물관 전시문', en:'Museum panel',
+      kind_ko:'2차 사료 · 후대의 정리', kind_en:'Secondary · later synthesis',
+      who_ko:'박물관 큐레이터', who_en:'a museum curator',
+      pur_ko:'방문객에게 사건을 알리기', pur_en:'to inform visitors about the event',
+      aud_ko:'일반 관람객', aud_en:'general visitors',
+      o_ko:'2019년 엘스워스 역사박물관 상설전의 전시문입니다. 사건이 끝난 지 108년 뒤, 연구 결과를 정리한 글입니다.',
+      o_en:'An exhibition panel at the Ellsworth History Museum, 2019 — a synthesis written 108 years after the event.',
+      p_ko:'짧은 전시문 안에서 사건의 원인과 결과를 알기 쉽게 전달하려 합니다.',
+      p_en:'Its purpose is to convey the causes and consequences clearly within a short panel.',
+      v_ko:'사건의 결과(법 개정)와 전체 맥락을 줍니다. 동시대 사료만으로는 보기 어려운 "그래서 무엇이 바뀌었나"를 알 수 있습니다.',
+      v_en:'It gives the consequences (the new safety laws) and the wider context — the "what changed afterwards" that contemporary sources cannot show.',
+      l_ko:'세부를 생략하고 분량에 맞춰 요약했으며, 108년 뒤라 당시의 감정과 세부는 흐려져 있습니다.',
+      l_en:'It compresses and selects details for a panel, and after 108 years the feelings and small details of the day have faded.' }
+  ];
+  var SO_CLAIM = [
+    { ko:'노동자는 하루 12시간을 일했다.', en:'Workers worked a 12-hour day.' },
+    { ko:'공장주는 기계가 안전하다고 믿었다.', en:'The owner believed the machines were safe.' },
+    { ko:'화재 때 공장 문은 잠겨 있었다.', en:'The factory doors were locked during the fire.' }
+  ];
+  var SO_MATCH = {
+    diary: [
+      { v:'s', ko:'일기에 교대 시간이 직접 적혀 있습니다. 다만 자기 기록이므로 시간이 줄여 적혔을 수 있습니다.', en:'The diary records the shift times directly — though, as his own record, the hours may be understated.' },
+      { v:'s', ko:'그가 "기계는 안전하다고 믿었다"고 직접 썼습니다. 믿음에 대해서는 가장 강한 증거입니다.', en:'He writes that he believed the machines were safe — the strongest evidence available for a belief.' },
+      { v:'c', ko:'그는 문이 열려 있었다고 씁니다. 신문·전시문과 정면으로 부딪히는 지점입니다.', en:'He writes that the doors were open, which collides head-on with the newspaper and the panel.' }
+    ],
+    gazette: [
+      { v:'s', ko:'기사가 12시간 교대를 수치로 인용합니다. 일기와 독립된 출처라 서로 보강합니다.', en:'The editorial cites the 12-hour shift as a figure — independent of the diary, so the two corroborate each other.' },
+      { v:'n', ko:'기자는 공장주의 마음을 알 수 없습니다. 그가 쓴 것은 의도에 대한 추측입니다.', en:'A journalist cannot know the owner\'s mind; what he writes about intention is inference, not evidence.' },
+      { v:'s', ko:'목격자 진술을 인용해 잠긴 문을 보도합니다. 다만 신문의 선택과 편집을 거쳤습니다.', en:'It reports the locked doors through eyewitness quotes — though selected and edited by the paper.' }
+    ],
+    panel: [
+      { v:'s', ko:'전시문에 12시간 교대가 명시되어 있습니다. 세 출처가 같은 수를 말합니다.', en:'The panel states the 12-hour shift explicitly, so all three sources agree on the same number.' },
+      { v:'p', ko:'재판 기록을 요약해 간접적으로만 전합니다. 공장주 본인의 말이 아니라 후대의 정리입니다.', en:'It summarizes the trial record, so only indirectly — a later summary, not his own words.' },
+      { v:'p', ko:'조사 결과를 "논란이 있었다"로 요약합니다. 확정하지도, 부정하지도 않습니다.', en:'It summarizes the inquiry as "disputed" — neither confirming nor denying.' }
+    ]
+  };
+  var SO_LENS = [
+    { k:'O', ko:'언제·누가·어디서', en:'when, who, where', ko2:'Origin', en2:'Origin' },
+    { k:'P', ko:'왜 만들었나', en:'why it was made', ko2:'Purpose', en2:'Purpose' },
+    { k:'V', ko:'무엇을 알려 주나', en:'what it tells you', ko2:'Value', en2:'Value' },
+    { k:'L', ko:'무엇을 못 보나', en:'what it hides', ko2:'Limitation', en2:'Limitation' }
+  ];
+  function soLensTitle(l){ return isEn()? (l.en2+' — '+l.en) : (l.ko2+' — '+l.ko); }
+  function soS(st){ return SO_SRC[Math.max(0, Math.min(SO_SRC.length-1, st.src))]; }
+  function soVerdict(v){
+    return { s:{ ch:'✓', ko:'뒷받침', en:'supports', cls:'s' },
+             p:{ ch:'◐', ko:'부분적', en:'partly', cls:'p' },
+             c:{ ch:'✕', ko:'반박', en:'challenges', cls:'c' },
+             n:{ ch:'?', ko:'알 수 없음', en:'cannot tell', cls:'n' } }[v];
+  }
+  function soDetail(st){
+    var g=Math.max(0, st.gap);
+    return { detail: 100/(1+g/18), persp: 100*g/(g+35) };
+  }
+  function soAuthorName(i){
+    return ['','Hawkins, M.','Torres, A.','Ellsworth History Museum'][i]||'';
+  }
+  function soSur(st){
+    var a=soAuthorName(st.auth);
+    if(!a) return '';
+    var n=a.split(',')[0].trim();
+    return (n==='Ellsworth History Museum')? 'Ellsworth History Museum' : n;
+  }
+  function soDot(a){
+    if(!a) return '';
+    return /\.$/.test(a)? a : a+'.';
+  }
+  function soTitle(st){
+    return ['The Ellsworth Mill Fire','Voices from the Mill','Mill Safety in the Progressive Era','1911: The Ellsworth Mill Fire'][st.title]||'';
+  }
+  function soCite(st){
+    var A=['','Hawkins, M.','Torres, A.','Ellsworth History Museum'];
+    var Y=['1911','1988','2019','2020'];
+    var Tt=['The Ellsworth Mill Fire','Voices from the Mill','Mill Safety in the Progressive Era','1911: The Ellsworth Mill Fire'];
+    var P=['Ellsworth Press','Ellsworth History Museum','Journal of Industrial History','ellsworthhistory.org'];
+    var a=A[st.auth]||'', y=Y[st.year], t=Tt[st.title], p=P[st.pub];
+    var line='', types={};
+    if(st.auth===0){ line='<i>'+esc(t)+'</i>. '+esc(p)+', '+y+'.'; }
+    else { line=esc(soDot(a))+' <i>'+esc(t)+'</i>. '+esc(p)+', '+y+'.'; }
+    types.doc=esc(a? soDot(a)+' ':'')+'<i>'+esc(t)+'</i>. '+y+', '+esc(p)+', Ellsworth Collection.';
+    types.web=esc(st.auth? soDot(a)+' ':'')+'"'+esc(t)+'." <i>'+esc(p)+'</i>, '+y+'.';
+    types.db=esc(st.auth? soDot(a)+' ':'')+'"'+esc(t)+'." <i>'+esc(p)+'</i>, '+y+'.';
+    var intext = (st.auth===0? '("'+esc(t.split(':')[0])+'" '+st.page+')' : '('+esc(soSur(st))+' '+st.page+')');
+    return { line: (st.stype==='book'||st.stype==='db')? line : (types[st.stype]||line),
+             intext: intext,
+             authorLabel: st.auth===0? T('저자 없음','No author') : A[st.auth] };
+  }
+  function soNoteCard(st){
+    var c=soCite(st), en=isEn(), au=(st.auth===0? '"'+soTitle(st).split(':')[0]+'"' : soSur(st));
+    if(st.note==='quote'){
+      return { head: T('직접 인용','Direct quotation'),
+        body: en ? '"The doors were chained and the stairwell held thirty people." ('+au+', p. '+st.page+')'
+                 : '"문은 사슬로 묶여 있었고 계단참에는 서른 명이 몰려 있었다." ('+au+', p. '+st.page+')',
+        need: en ? 'Exact words inside quotation marks + page + citation. Quote only what you will analyse.'
+                 : '그대로 옮긴 말을 따옴표 안에 + 페이지 + 출처. 인용은 분석할 문장만 짧게.' };
+    }
+    if(st.note==='paraphrase'){
+      return { head: T('바꿔 쓰기','Paraphrase'),
+        body: en ? 'The inquiry heard that the exit doors had been secured and that about thirty people were trapped on the stairwell ('+au+', p. '+st.page+').'
+                 : '조사에서 출구 문이 잠겨 있었고 계단참에 약 서른 명이 갇혔다는 진술이 나왔다 ('+au+', p. '+st.page+').',
+        need: en ? 'Your own sentence structure and words, same information, still cited with a page.'
+                 : '내 문장 구조와 내 단어로 같은 내용을, 페이지와 출처는 그대로.' };
+    }
+    return { head: T('요약','Summary'),
+      body: en ? 'The panel argues that the 1911 fire led directly to the state\'s first factory safety law ('+au+').'
+               : '전시문은 1911년 화재가 주 최초의 공장 안전법으로 이어졌다고 정리한다 ('+au+').',
+      need: en ? 'The whole source\'s main idea in a few of your own sentences; a page is not required, the citation is.'
+               : '자료 전체의 중심 생각을 내 문장 몇 개로. 페이지는 필요 없지만 출처 표시는 필요합니다.' };
+  }
+  function soWarn(st){
+    var out=[], en=isEn();
+    if(st.note==='quote' && st.page<1) out.push(en?'A quotation without a page number cannot be checked — always add it.':'인용에 페이지가 없으면 확인할 수 없습니다 — 반드시 붙이세요.');
+    if(st.auth===0) out.push(en?'No author: the citation starts with the title, and the in-text note uses a short title.':'저자가 없으면 인용은 제목으로 시작하고, 본문 표시는 짧은 제목을 씁니다.');
+    if(st.note!=='summary') out.push(en?'Changing one or two words is still copying: rewrite the sentence, then cite it.':'한두 단어만 바꾼 것은 여전히 베낀 것입니다. 문장을 새로 쓰고 출처를 답니다.');
+    return out;
+  }
+  function soTake(st){
+    var en=isEn();
+    if(st.scene===2){
+      var s=soS(st), m=SO_MATCH[s.key][st.claim], v=soVerdict(m.v);
+      return en ? 'For <b>'+esc(s.en)+'</b>, the claim "'+esc(SO_CLAIM[st.claim].en)+'" is <b>'+v.en+'</b>: '+esc(m.en)
+                : '<b>'+esc(s.ko)+'</b>은 "'+esc(SO_CLAIM[st.claim].ko)+'"에 대해 <b>'+v.ko+'</b>입니다 — '+esc(m.ko);
+    }
+    if(st.scene===3){
+      var c=soCite(st), n=soNoteCard(st);
+      return en ? 'A <b>'+n.head+'</b> note is complete only with the citation below: '+c.line
+                : '<b>'+n.head+'</b> 메모는 아래 인용이 함께 있어야 완성됩니다: '+c.line;
+    }
+    var d=soDetail(st), s2=soS(st);
+    return en ? 'Your source sits <b>'+st.gap+' years</b> after the fire: detail '+Math.round(d.detail)+'%, hindsight '+Math.round(d.persp)+'%. The closest source here is '+esc(SO_SRC[0].en)+' ('+(1911-SO_SRC[0].year)+' yr) — closeness buys detail, not truth.'
+              : '사료가 사건에서 <b>'+st.gap+'년</b> 떨어져 있습니다: 세부 '+Math.round(d.detail)+'%, 후견지명 '+Math.round(d.persp)+'%. 여기서 가장 가까운 사료는 '+esc(SO_SRC[0].ko)+'(0년) — 가까움은 세부를 줄 뿐, 진실을 보장하지 않습니다.';
+  }
+  function soAria(st){
+    var s=soS(st), d=soDetail(st);
+    return isEn()
+      ? 'Timeline from 1911 to 2026. The fire is at 1911; source 1 (owner diary) at 1911, source 2 (Gazette editorial) at 1912, source 3 (museum panel) at 2019. The hypothetical source sits at '+(1911+st.gap)+', '+st.gap+' years after the fire, giving '+Math.round(d.detail)+' percent detail and '+Math.round(d.persp)+' percent hindsight.'
+      : '1911년부터 2026년까지의 타임라인. 1911년에 화재, ① 공장주 일기 1911년, ② 신문 사설 1912년, ③ 박물관 전시문 2019년. 가상 사료는 '+(1911+st.gap)+'년, 사건 '+st.gap+'년 뒤이며 세부 '+Math.round(d.detail)+'%, 후견지명 '+Math.round(d.persp)+'%입니다.';
+  }
+  function soTabs(st){
+    var t=[[1, T('① 거리·출처','① Distance')],[2, T('② OPVL·대조','② OPVL')],[3, T('③ 인용·메모','③ Citation')]];
+    return '<div class="pf-tabs">'+t.map(function(x){
+      return '<button type="button" class="pf-tab'+(st.scene===x[0]?' on':'')+'" data-sos="'+x[0]+'">'+esc(x[1])+'</button>';
+    }).join('')+'</div>';
+  }
+  function soSrcBtns(st,attr){
+    return '<div class="so-chips">'+SO_SRC.map(function(s,i){
+      return '<button type="button" class="so-chip'+(st.src===i?' on':'')+'" data-sosrc="'+i+'"'+(attr?' '+attr:'')+'>'+esc(s.n+' '+ (isEn()? s.en : s.ko))+'</button>';
+    }).join('')+'</div>';
+  }
+  function soMeters(st){
+    var d=soDetail(st);
+    function bar(lab,v,color){
+      return '<div class="so-meter"><span>'+esc(lab)+'</span>'+
+        '<div class="so-track"><i style="width:'+Math.max(2,Math.min(100,v)).toFixed(1)+'%;background:'+color+'"></i></div>'+
+        '<b>'+Math.round(v)+'%</b></div>';
+    }
+    return '<div class="so-meters">'+
+      bar(T('세부·즉시성','detail · immediacy'), d.detail, 'var(--accent)')+
+      bar(T('후견지명·맥락','hindsight · context'), d.persp, 'var(--good)')+
+      '</div>';
+  }
+  function soS1Read(st){
+    var s=soS(st), d=soDetail(st), en=isEn();
+    return '<div class="pf-rowline"><span>'+T('고른 사료','Selected source')+'</span><b>'+esc(en? s.en : s.ko)+'</b></div>'+
+      '<div class="pf-rowline"><span>'+T('사건과의 거리','Distance from the event')+'</span><b>'+Math.abs(1911-s.year)+' '+T('년','yrs')+'</b></div>'+
+      '<div class="pf-rowline"><span>'+T('성격','Type')+'</span><b>'+esc(en? s.kind_en : s.kind_ko)+'</b></div>'+
+      '<div class="pf-rowline"><span>'+T('목적','Purpose')+'</span><b>'+esc(en? s.pur_en : s.pur_ko)+'</b></div>'+
+      '<div class="pf-rowline"><span>'+T('독자','Audience')+'</span><b>'+esc(en? s.aud_en : s.aud_ko)+'</b></div>'+
+      '<p class="pf-hint">'+esc(en? s.o_en : s.o_ko)+'</p>';
+  }
+  function soScene1(st){
+    return '<div class="pf-stage"><canvas role="img" aria-label="'+esc(soAria(st))+'"></canvas></div>'+
+      '<div class="so-tl">'+
+        '<span><i style="background:var(--bad)"></i>'+T('화재 1911','fire 1911')+'</span>'+
+        '<span><i style="background:var(--ink3)"></i>'+T('사료 3건','3 sources')+'</span>'+
+        '<span><i style="background:transparent;box-shadow:inset 0 0 0 2px var(--good)"></i>'+T('내 사료','my source')+'</span>'+
+      '</div>'+
+      soSrcBtns(st)+
+      '<label class="pf-dim"><span>'+T('사건 뒤','after')+'</span>'+
+        '<input type="range" min="0" max="110" step="1" value="'+st.gap+'" data-so-gap aria-label="'+esc(T('사건에서 몇 년 뒤에 만들어진 사료인가','How many years after the event the source was made'))+'">'+
+        '<b data-so-gapv>'+st.gap+'</b><i>'+T('년','yr')+'</i></label>'+
+      soMeters(st)+
+      '<div data-so-read>'+soS1Read(st)+'</div>'+
+      '<p class="pf-hint">'+(isEn()
+        ? 'Slide the years and watch the two meters cross: close to the event you get exact detail but no view of what followed; far from it you get consequences but lose the day itself. Neither is "more reliable" — each answers a different question, so the sheet needs both.'
+        : '연도를 밀면 두 막대가 교차합니다. 사건에 가까우면 정확한 세부를 얻지만 그 뒤에 무엇이 있었는지는 모르고, 멀면 결과를 얻지만 그날의 세부를 잃습니다. 어느 쪽이 "더 신뢰할 만한" 것이 아니라 서로 다른 질문에 답하는 것입니다 — 그래서 노트에는 둘 다 필요합니다.')+'</p>'+
+      '<p class="pf-hint" data-so-live>'+soLive1(st)+'</p>';
+  }
+  function soLive1(st){
+    var d=soDetail(st), en=isEn();
+    if(en){
+      if(st.gap<=2) return 'At '+st.gap+' years the source can quote exact words and times, but it cannot know what the fire changed — and the people closest to it had the most to defend.';
+      if(st.gap<40) return 'At '+st.gap+' years memory is still alive and some consequences are visible, but details start to merge; check whether it names where each detail came from.';
+      return 'At '+st.gap+' years the source explains consequences well (hindsight '+Math.round(d.persp)+'%) but must rely on surviving records, so details are second-hand.';
+    }
+    if(st.gap<=2) return st.gap+'년 뒤 사료는 정확한 말과 시각을 인용할 수 있지만, 그 화재가 무엇을 바꿨는지는 알 수 없습니다 — 그리고 가장 가까이 있던 사람이 가장 변호할 것이 많습니다.';
+    if(st.gap<40) return st.gap+'년 뒤에는 기억이 남아 있고 결과도 일부 보이지만 세부가 섞이기 시작합니다. 각 세부가 어디서 왔는지 밝히는지 확인하세요.';
+    return st.gap+'년 뒤 사료는 결과를 잘 설명하지만(후견지명 '+Math.round(d.persp)+'%) 남은 기록에 의존하므로 세부는 간접적입니다.';
+  }
+  function soLensBody(st){
+    var s=soS(st), en=isEn();
+    if(st.lens<0){
+      return '<p class="pf-hint" style="margin-top:0">'+(en? 'Tap O · P · V · L above to open that question for this source. Every source is strong on some of them and blind on others.'
+        : '위의 O · P · V · L 을 눌러 이 사료가 그 질문에 무엇을 답하는지 확인하세요. 모든 사료는 어떤 칸에 강하고 어떤 칸에 눈먼지를 함께 봐야 합니다.')+'</p>';
+    }
+    var key=['o','p','v','l'][st.lens];
+    return '<div class="so-lensbox"><div class="so-lensh">'+esc(soLensTitle(SO_LENS[st.lens]))+'</div>'+
+      '<p>'+esc(en? s[key+'_en'] : s[key+'_ko'])+'</p></div>';
+  }
+  function soMatrix(st){
+    var en=isEn(), head='<div class="so-mxrow so-mxh"><span></span>'+
+      SO_CLAIM.map(function(c,i){ return '<span>C'+(i+1)+'</span>'; }).join('')+'</div>';
+    var rows=SO_SRC.map(function(s,si){
+      return '<div class="so-mxrow'+(st.src===si?' on':'')+'"><span class="so-mxs">'+esc(s.n+'. '+(en? s.en : s.ko))+'</span>'+
+        SO_CLAIM.map(function(c,ci){
+          var m=SO_MATCH[s.key][ci], v=soVerdict(m.v);
+          return '<button type="button" class="so-cell '+v.cls+'" data-somatch="'+si+','+ci+'" aria-label="'+esc((en? s.en : s.ko)+' — '+(en? c.en : c.ko)+': '+(en? v.en : v.ko))+'">'+v.ch+'</button>';
+        }).join('')+'</div>';
+    }).join('');
+    return '<div class="so-mx">'+head+rows+'</div>'+
+      '<div class="so-cl">'+SO_CLAIM.map(function(c,i){
+        return '<div class="so-cli'+(st.claim===i?' on':'')+'">C'+(i+1)+'. '+esc(en? c.en : c.ko)+'</div>';
+      }).join('')+'</div>'+
+      '<div class="so-legend"><span class="so-lg s">✓ '+T('뒷받침','supports')+'</span><span class="so-lg p">◐ '+T('부분적','partly')+'</span><span class="so-lg c">✕ '+T('반박','challenges')+'</span><span class="so-lg n">? '+T('알 수 없음','cannot tell')+'</span></div>'+
+      '<div data-so-mxnote>'+soMxNote(st)+'</div>';
+  }
+  function soMxNote(st){
+    var s=soS(st), m=SO_MATCH[s.key][st.claim], v=soVerdict(m.v), en=isEn();
+    return '<div class="so-note"><b>'+esc(en? s.en : s.ko)+' × C'+(st.claim+1)+' — '+ (en? v.en : v.ko)+'</b><p>'+esc(en? m.en : m.ko)+'</p></div>';
+  }
+  function soScene2(st){
+    return soSrcBtns(st)+
+      '<div class="so-lens">'+SO_LENS.map(function(l,i){
+        return '<button type="button" class="so-lensbtn'+(st.lens===i?' on':'')+'" data-solens="'+i+'"><b>'+l.k+' <em>'+(isEn()? l.en2 : l.ko2)+'</em></b><span>'+esc(isEn()? l.en : l.ko)+'</span></button>';
+      }).join('')+'</div>'+
+      '<div data-so-lensbody>'+soLensBody(st)+'</div>'+
+      '<div class="pf-lbl" style="margin:12px 0 6px">'+T('주장 × 사료 대조표','Claim × source matrix')+'</div>'+
+      '<div data-so-mx>'+soMatrix(st)+'</div>'+
+      '<p class="pf-hint" data-so-live>'+soLive2(st)+'</p>';
+  }
+  function soLive2(st){
+    var en=isEn();
+    var agree = SO_SRC.filter(function(s){ return SO_MATCH[s.key][0].v==='s'; }).length;
+    if(en){
+      return 'C1 is supported by '+agree+' of 3 sources with different origins — that is corroboration. C2 is answered by one source only, and C3 splits into support and contradiction, which is exactly where the note sheet must say <b>why</b> they disagree.';
+    }
+    return 'C1은 성격이 다른 '+agree+'개 사료가 함께 뒷받침합니다 — 이것이 상호 보강(corroboration)입니다. C2는 한 사료만 답할 수 있고, C3은 뒷받침과 반박으로 갈립니다. 갈리는 지점에서 노트는 <b>왜</b> 다른지를 반드시 적어야 합니다.';
+  }
+  function soSel(id,label,opts,val){
+    return '<label class="so-field"><span>'+esc(label)+'</span><select class="so-sel" data-so-sel="'+id+'" aria-label="'+esc(label)+'">'+
+      opts.map(function(o,i){ return '<option value="'+i+'"'+(i===val?' selected':'')+'>'+esc(o)+'</option>'; }).join('')+
+      '</select></label>';
+  }
+  function soScene3(st){
+    var c=soCite(st), n=soNoteCard(st), warns=soWarn(st), en=isEn();
+    var types=[['book',T('책','Book')],['web',T('웹 문서','Website')],['db',T('DB 논문','Database')],['doc',T('1차 사료','Primary doc')]];
+    var notes=[['quote',T('직접 인용','Quote')],['paraphrase',T('바꿔 쓰기','Paraphrase')],['summary',T('요약','Summary')]];
+    return '<div class="so-types">'+types.map(function(t){
+        return '<button type="button" class="pf-segbtn so-seg'+(st.stype===t[0]?' on':'')+'" data-sostype="'+t[0]+'">'+esc(t[1])+'</button>';
+      }).join('')+'</div>'+
+      soSel('auth', T('저자','Author'), [T('저자 없음','No author'),'Hawkins, M.','Torres, A.','Ellsworth History Museum'], st.auth)+
+      soSel('year', T('연도','Year'), ['1911','1988','2019','2020'], st.year)+
+      soSel('title', T('제목','Title'), ['The Ellsworth Mill Fire','Voices from the Mill','Mill Safety in the Progressive Era','1911: The Ellsworth Mill Fire'], st.title)+
+      soSel('pub', T('출판/사이트','Publisher / site'), ['Ellsworth Press','Ellsworth History Museum','Journal of Industrial History','ellsworthhistory.org'], st.pub)+
+      '<div class="so-card"><div class="so-ch">'+T('참고문헌 (MLA 9 형태)','Works cited (MLA 9 form)')+'</div>'+
+        '<div class="so-cite" data-so-cite>'+c.line+'</div>'+
+        '<div class="so-sub">'+T('본문 표시','In-text')+' · '+c.intext+'</div></div>'+
+      '<div class="pf-seg" style="margin-top:10px">'+notes.map(function(t){
+        return '<button type="button" class="pf-segbtn so-seg'+(st.note===t[0]?' on':'')+'" data-sonote="'+t[0]+'">'+esc(t[1])+'</button>';
+      }).join('')+'</div>'+
+      '<label class="pf-dim"><span>'+T('페이지','page')+'</span>'+
+        '<input type="range" min="0" max="20" step="1" value="'+st.page+'" data-so-page aria-label="'+esc(T('인용한 페이지','Page cited'))+'">'+
+        '<b data-so-pagev>'+(st.page? 'p. '+st.page : T('없음','none'))+'</b><i></i></label>'+
+      '<div class="so-card" data-so-note><div class="so-ch">'+n.head+'</div>'+
+        '<div class="so-noteq">'+n.body+'</div>'+
+        '<div class="so-sub">'+n.need+'</div></div>'+
+      '<div class="so-warn" data-so-warn>'+warns.map(function(w){ return '<div>⚠ '+esc(w)+'</div>'; }).join('')+'</div>'+
+      '<p class="pf-cap">'+T('인용 형식은 MLA 9의 뼈대만 보여 줍니다. 학교가 정한 형식(NoodleTools 기본값 포함)이 우선입니다.',
+        'This shows only the skeleton of MLA 9; whatever format the school sets (including NoodleTools defaults) comes first.')+'</p>';
+  }
+  function soDrawTimeline(cv, st){
+    if(!cv || !cv.getContext) return;
+    var box=cv.parentNode, W=(box&&box.clientWidth)||0, H=(box&&box.clientHeight)||0;
+    if(!W||!H) return;
+    var dpr=Math.min(window.devicePixelRatio||1,2);
+    if(cv.width!==Math.round(W*dpr)) cv.width=Math.round(W*dpr);
+    if(cv.height!==Math.round(H*dpr)) cv.height=Math.round(H*dpr);
+    var ctx=cv.getContext('2d');
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.clearRect(0,0,W,H);
+    var dark=w3dDark();
+    var ink=dark?'#f1f5f9':'#0b1220', ink2=dark?'#c2cbd8':'#475569', ink3=dark?'#94a0b2':'#6b7280';
+    var acc=dark?'#8fb0ff':'#2f6df6', good=dark?'#7dd3a8':'#0e9f6e', bad=dark?'#ff9b9b':'#d92d20';
+    var gridc=dark?'rgba(226,232,240,.16)':'rgba(15,23,42,.10)';
+    function fnt(px,wt){ return (wt||600)+' '+px+'px -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif'; }
+    var maxY=110, Lb=88, Rb=42, Tp=18;
+    var bw=Math.max(20, W-Lb-Rb);
+    var rows=[];
+    SO_SRC.forEach(function(s,i){ rows.push({ lab:(isEn()? s.en : s.ko), gap:Math.abs(1911-s.year), sel:(st.src===i), col:(st.src===i? acc : ink3) }); });
+    rows.push({ lab:T('내 사료','my source'), gap:st.gap, sel:false, mine:true, col:good });
+    var rh=Math.min(30, (H-Tp-26)/rows.length);
+    function X(g){ return Lb + bw*(Math.max(0,Math.min(maxY,g))/maxY); }
+    ctx.font=fnt(12,700);
+    rows.forEach(function(r,i){
+      var y=Tp + i*rh, bh=13, yy=y+4, gapx=X(r.gap);
+      if(r.sel){
+        ctx.fillStyle=dark?'rgba(143,176,255,.13)':'rgba(47,109,246,.08)';
+        ctx.beginPath();
+        if(ctx.roundRect) ctx.roundRect(2, yy-3, W-8, bh+6, 8); else ctx.rect(2, yy-3, W-8, bh+6);
+        ctx.fill();
+      }
+      ctx.fillStyle=r.mine? good : (r.sel? acc : ink2);
+      ctx.textAlign='right'; ctx.textBaseline='middle';
+      ctx.font=fnt(12, r.sel||r.mine? 800:600);
+      var lab=r.lab;
+      while(ctx.measureText(lab).width>Lb-12 && lab.length>3){ lab=lab.slice(0,-2); }
+      ctx.fillText(lab, Lb-10, yy+bh/2);
+      ctx.fillStyle=dark?'rgba(148,163,184,.14)':'rgba(15,23,42,.05)';
+      ctx.fillRect(Lb, yy, bw, bh);
+      ctx.fillStyle=r.col;
+      if(r.mine){
+        ctx.strokeStyle=good; ctx.lineWidth=1.6; ctx.setLineDash([4,3]);
+        ctx.strokeRect(Lb+0.5, yy+0.5, Math.max(2,gapx-Lb), bh-1);
+        ctx.setLineDash([]);
+      }else{
+        ctx.globalAlpha=r.sel? .95 : .55;
+        ctx.fillRect(Lb, yy, Math.max(2,gapx-Lb), bh);
+        ctx.globalAlpha=1;
+      }
+      ctx.fillStyle=r.mine? good : (r.sel? acc : ink2);
+      ctx.font=fnt(12,800); ctx.textAlign='left'; ctx.textBaseline='middle';
+      ctx.fillText((r.mine? '+':'')+r.gap+T('년','y'), gapx+6, yy+bh/2);
+    });
+    var ay=Tp+rows.length*rh+2;
+    ctx.strokeStyle=gridc; ctx.lineWidth=1.2;
+    ctx.beginPath(); ctx.moveTo(Lb, ay); ctx.lineTo(Lb+bw, ay); ctx.stroke();
+    ctx.font=fnt(12,600); ctx.fillStyle=ink3; ctx.textBaseline='top';
+    ctx.textAlign='left'; ctx.fillText(T('사건 0년','event'), Lb, ay+4);
+    ctx.textAlign='right'; ctx.fillText(T('110년 뒤','110 yrs'), Lb+bw, ay+4);
+    ctx.strokeStyle=bad; ctx.lineWidth=1.6; ctx.globalAlpha=.75;
+    ctx.beginPath(); ctx.moveTo(Lb, Tp-6); ctx.lineTo(Lb, ay); ctx.stroke();
+    ctx.globalAlpha=1;
+    ctx.textAlign='left'; ctx.fillStyle=bad; ctx.font=fnt(12,800);
+    ctx.fillText('1911', Lb+4, 2);
+  }
+  function soDraw(cv, st){ soDrawTimeline(cv, st); }
+  function soMount(el){
+    var st=SRC.store, cv=null, ro=null, mo=null, mq=null, resizeFn=null;
+    function body(){
+      if(st.scene===2) return soScene2(st);
+      if(st.scene===3) return soScene3(st);
+      return soScene1(st);
+    }
+    function build(){
+      el.innerHTML='<div class="pf so"><div class="pf-take" data-so-take>💡 '+(isEn()? 'Takeaway · ':'한 줄 요약 · ')+soTake(st)+'</div>'+
+        soTabs(st)+body()+'</div>';
+      cv=el.querySelector('canvas');
+      if(cv) soDraw(cv, st);
+    }
+    function sync(){
+      var tk=el.querySelector('[data-so-take]');
+      if(tk) tk.innerHTML='💡 '+(isEn()? 'Takeaway · ':'한 줄 요약 · ')+soTake(st);
+      if(cv) soDraw(cv, st);
+    }
+    el.addEventListener('input', function(e){
+      var t=e.target;
+      if(!t || !t.getAttribute) return;
+      if(t.hasAttribute('data-so-gap')){
+        st.gap=parseFloat(t.value)||0;
+        var gv=el.querySelector('[data-so-gapv]'); if(gv) gv.textContent=st.gap;
+        var r=el.querySelector('[data-so-read]'); if(r) r.innerHTML=soS1Read(st);
+        var m=el.querySelector('.so-meters'); if(m) m.outerHTML=soMeters(st);
+        var lv=el.querySelector('[data-so-live]'); if(lv) lv.innerHTML=soLive1(st);
+        sync(); return;
+      }
+      if(t.hasAttribute('data-so-page')){
+        st.page=parseFloat(t.value)||0;
+        var pv=el.querySelector('[data-so-pagev]'); if(pv) pv.textContent=(st.page? 'p. '+st.page : T('없음','none'));
+        var nc=el.querySelector('[data-so-note]'); if(nc) nc.outerHTML=soNoteCardHTML(st);
+        var wn=el.querySelector('[data-so-warn]'); if(wn) wn.innerHTML=soWarnHTML(st);
+        sync(); return;
+      }
+    });
+    el.addEventListener('change', function(e){
+      var t=e.target;
+      if(!t || !t.getAttribute) return;
+      var sel=t.getAttribute('data-so-sel');
+      if(sel){ st[sel]=parseInt(t.value,10)||0; build(); }
+    });
+    el.addEventListener('click', function(e){
+      var t=e.target.closest ? e.target.closest('[data-sos],[data-sosrc],[data-solens],[data-somatch],[data-sostype],[data-sonote]') : null;
+      if(!t) return;
+      if(t.hasAttribute('data-sos')){ st.scene=parseInt(t.getAttribute('data-sos'),10)||1; build(); return; }
+      if(t.hasAttribute('data-sosrc')){ st.src=parseInt(t.getAttribute('data-sosrc'),10)||0; build(); return; }
+      if(t.hasAttribute('data-solens')){ st.lens=parseInt(t.getAttribute('data-solens'),10); build(); return; }
+      if(t.hasAttribute('data-somatch')){
+        var p=t.getAttribute('data-somatch').split(',');
+        st.src=parseInt(p[0],10)||0; st.claim=parseInt(p[1],10)||0; build(); return;
+      }
+      if(t.hasAttribute('data-sostype')){ st.stype=t.getAttribute('data-sostype'); build(); return; }
+      if(t.hasAttribute('data-sonote')){ st.note=t.getAttribute('data-sonote'); build(); return; }
+    });
+    resizeFn=function(){ if(cv) soDraw(cv, st); };
+    if(window.ResizeObserver){ ro=new ResizeObserver(resizeFn); ro.observe(el); }
+    else window.addEventListener('resize', resizeFn);
+    if(window.MutationObserver){
+      mo=new MutationObserver(resizeFn);
+      mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+    }
+    if(window.matchMedia){
+      mq=window.matchMedia('(prefers-color-scheme: dark)');
+      if(mq.addEventListener) mq.addEventListener('change', resizeFn);
+      else if(mq.addListener) mq.addListener(resizeFn);
+    }
+    build();
+    if(window.requestAnimationFrame) requestAnimationFrame(function(){ if(cv) soDraw(cv, st); });
+    return { el:el, kill:function(){
+      if(ro) ro.disconnect();
+      if(mo) mo.disconnect();
+      if(mq){ if(mq.removeEventListener) mq.removeEventListener('change', resizeFn); else if(mq.removeListener) mq.removeListener(resizeFn); }
+      window.removeEventListener('resize', resizeFn);
+    }};
+  }
+  function soNoteCardHTML(st){
+    var n=soNoteCard(st);
+    return '<div class="so-card" data-so-note><div class="so-ch">'+n.head+'</div>'+
+      '<div class="so-noteq">'+n.body+'</div><div class="so-sub">'+n.need+'</div></div>';
+  }
+  function soWarnHTML(st){
+    return soWarn(st).map(function(w){ return '<div>⚠ '+esc(w)+'</div>'; }).join('');
+  }
+  function soInit(root){
+    SRC.live=SRC.live.filter(function(m){ if(m.el.isConnected) return true; m.kill(); return false; });
+    var els=(root||document).querySelectorAll('[data-so-mount]');
+    Array.prototype.forEach.call(els,function(el){
+      if(el.getAttribute('data-so-ready')==='1') return;
+      el.setAttribute('data-so-ready','1');
+      SRC.live.push(soMount(el));
+    });
+  }
+
   function prepStat(sk){
     var list=PREP_DATA.chapters.filter(function(c){ return c.sk===sk; });
     var done=list.filter(function(c){ return prepDone(c.id); }).length;
@@ -4053,7 +4630,7 @@
     }
     var host=document.getElementById('prepContent');
     if(host) host.innerHTML=html;
-    if(host){ w3dInit(host); pfInit(host); arInit(host); }
+    if(host){ w3dInit(host); pfInit(host); arInit(host); soInit(host); }
     /* 완료분은 과목 안 아카이브로 옮겼으므로 페이지 맨 아래 전역 완료 목록은 비워 둔다 */
     var dw=document.getElementById('prepDoneWrap');
     if(dw) dw.innerHTML='';
