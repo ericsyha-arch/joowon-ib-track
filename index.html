@@ -430,6 +430,25 @@
     #list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;align-items:start}
     .hm-grid{grid-template-columns:110px repeat(4,1fr);gap:8px}
   }
+  /* ── 🎯 목표 공대 연계 ── */
+  .br-wrap{margin:14px 0 4px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .br-wrap>summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;flex-direction:column;gap:4px;min-height:48px;justify-content:center}
+  .br-wrap>summary::-webkit-details-marker{display:none}
+  .br-t{font-weight:800;font-size:15px;color:var(--ink)}
+  .br-sub{font-size:12px;color:var(--ink2);line-height:1.45}
+  .br-body{padding:0 16px 16px;display:flex;flex-direction:column;gap:10px}
+  .br-card{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg)}
+  .br-head{display:flex;align-items:center;gap:8px}
+  .br-head h3{margin:0;font-size:14px;color:var(--ink)}
+  .br-dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+  .br-goal{margin:6px 0 4px;font-size:12.5px;font-weight:700;color:var(--ink2)}
+  .br-facts{margin:0;padding-left:17px;font-size:12.5px;line-height:1.6;color:var(--ink)}
+  .br-fit{margin:8px 0 0;font-size:12.5px;line-height:1.6;color:var(--ink2);border-left:3px solid var(--accent);padding-left:9px}
+  .br-subj h4{margin:4px 0 6px;font-size:13px;color:var(--ink)}
+  .br-subj ul{margin:0;padding-left:17px;font-size:12.5px;line-height:1.7;color:var(--ink)}
+  .br-note{margin:2px 0 0;font-size:11.5px;line-height:1.55;color:var(--ink3)}
+  @media (min-width:760px){ .br-body{display:grid;grid-template-columns:1fr 1fr;gap:12px} .br-subj,.br-note{grid-column:1/-1} .br-t{font-size:16px} .br-facts,.br-fit,.br-subj ul,.br-goal{font-size:14px} }
+
   /* ── 📊 성적 추이 (Grade Trends) ── */
   .tr-note{font-size:11px;color:var(--ink3);margin:0 2px 8px;line-height:1.5}
   .tr-flabel{font-size:10.5px;font-weight:800;color:var(--ink3);letter-spacing:.04em;margin:10px 2px 0}
@@ -1292,6 +1311,7 @@
 
   <main id="trackView">
     <section class="summary" id="summary"></section>
+    <div id="bridgeWrap"></div>
     <div id="sumLines"></div>
     <div class="search"><span class="mag">🔍</span><input id="q" type="search" placeholder="코멘트에서 찾기 (예: variable)" autocomplete="off"></div>
     <div class="chips" id="subjChips"></div>
@@ -1559,9 +1579,59 @@
     if(arch) arch.textContent = T('🔖 아카이브 인사이트 '+acnt+'건 연동 ↗', '🔖 Archive Insights ('+acnt+') ↗');
     var u = document.getElementById('updated');
     if(u) u.textContent = updatedText();
+    renderBridge();
     document.querySelectorAll('#langToggle button').forEach(function(b){
       b.classList.toggle('on', b.getAttribute('data-lang')===state.lang);
     });
+  }
+
+  /* ── 🎯 목표 공대 연계 (Target Engineering Admissions Bridge) ──
+     근거: repos/univ-research (MIT·스탠퍼드·칼텍·CMU·UC버클리 2026-12-13 기준 수집분).
+     화면에 들어가는 것은 그 자료에서 확인된 사실만. 2032년 사이클에 그대로 적용된다고 가정하지 않는다. */
+  var BRIDGE = [
+    { id:'mit', name:'MIT', color:'var(--sk-science-fg)',
+      ko:{goal:'수학·과학 심화 + 직접 만든 것', facts:['MITES(구 OEOP): 7~12학년 대상, 전 프로그램 무료','MITES Saturdays(7~12학년, 보스턴·케임브리지·로렌스 공립학교)','MITES Semester(예비 졸업반, 6개월) · MITES Summer'], fit:'과학·수학 과제에서 “직접 설계해 검증한 기록”을 남기는 것이 가장 MIT다운 준비.'},
+      en:{goal:'Depth in math/science + building real things', facts:['MITES (formerly OEOP): grades 7–12, every program free of cost','MITES Saturdays (grades 7–12, Boston/Cambridge/Lawrence public schools)','MITES Semester (pre-senior, 6 months) · MITES Summer'], fit:'In science and math work, keep a record of what you designed and verified yourself — that is the most MIT-like preparation.'} },
+    { id:'stanford', name:'Stanford', color:'var(--sk-others-fg)',
+      ko:{goal:'표준화시험 필수 + 폭넓은 탐구', facts:['SAT/ACT 제출 필수 · Class of 2029 중간 50%: SAT 1520–1570, ACT 34–36','SUMaC(수학 캠프) 2027 온라인 Session One: 2027-06-14 ~ 07-02','SPCS 계열: Pre-Collegiate Summer Institutes · Summer Humanities Institute · SIMR · Middle School Scholars · AI4ALL · Math Circle','Stanford Online High School: 7~12학년'], fit:'수학 깊이(SUMaC)와 인문 글쓰기(Summer Humanities Institute)를 같이 보는 학교 — 영어 과제의 분석형 글쓰기가 그대로 지원 자산이 된다.'},
+      en:{goal:'Tests required + breadth of inquiry', facts:['SAT/ACT required · Class of 2029 middle 50%: SAT 1520–1570, ACT 34–36','SUMaC 2027 online Session One: 2027-06-14 – 07-02','SPCS family: Pre-Collegiate Summer Institutes · Summer Humanities Institute · SIMR · Middle School Scholars · AI4ALL · Math Circle','Stanford Online High School: grades 7–12'], fit:'A school that looks at mathematical depth (SUMaC) and humanities writing together — analytic writing in English assignments becomes application material.'} },
+    { id:'caltech', name:'Caltech', color:'var(--sk-math-fg)',
+      ko:{goal:'시험 유연 + 연구 경험', facts:['test-flexible: SAT·ACT·IB·AP·Cambridge A-Level·French Bac 중 택일 제출 필수(예측 점수 가능)','SAT 슈퍼스코어 허용, ACT 슈퍼스코어 불가','RSI(Research Science Institute): 무료, 35명(미국 25 + 국제 10), 수업 훈련 + 연구 멘토십','YESS: 450명 지원 중 30명 선발, 3주 무료'], fit:'IB DP 예측 점수와 HL 선택이 직접 쓰이는 학교 — 지금부터 HL 과목 선택을 “무엇을 깊게 팠는가”로 설명할 수 있게 준비.'},
+      en:{goal:'Flexible testing + research experience', facts:['test-flexible: one of SAT · ACT · IB · AP · Cambridge A-Level · French Bac required (predicted scores accepted)','SAT superscore allowed; ACT superscore not allowed','RSI (Research Science Institute): free, 35 students (25 U.S. + 10 international), classroom training + research mentorship','YESS: 30 of 450 applicants, 3 weeks, free'], fit:'A school where IB DP predicted grades and HL choices count directly — from now on, be able to explain HL choices as “what I went deep into.”'} },
+    { id:'cmu', name:'CMU', color:'var(--sk-iands-fg)',
+      ko:{goal:'전인적 심사 + 에세이·추천서', facts:['holistic review — Building a Class · Academic and Creative Potential · Recommendations · Standardized Testing · Activities · Essays 6개 축','신입생 추천서 상한 2통(편입 1통)','Supplemental Essays 3문항','CDS C8: SAT/ACT “Consider if Submitted”'], fit:'활동(Activities)·에세이 비중이 큰 학교 — 과제를 “왜 그렇게 했는지” 문장으로 남기는 습관이 그대로 활동 서술로 이어진다.'},
+      en:{goal:'Holistic review + essays and recommendations', facts:['Holistic review across six areas: Building a Class · Academic and Creative Potential · Recommendations · Standardized Testing · Activities · Essays','First-year recommendation limit: 2 (transfer: 1)','3 supplemental essays','CDS C8: SAT/ACT “Consider if Submitted”'], fit:'Activities and essays carry weight here — the habit of writing down why you did an assignment becomes the activity description itself.'} },
+    { id:'berkeley', name:'UC Berkeley', color:'var(--sk-english-fg)',
+      ko:{goal:'시험 미반영 + 과목 이수·성적', facts:['test-free: SAT/ACT 점수를 어떤 심사 부분에도 사용하지 않음','13개 심사 요인 — A-G GPA(UC 인증 우등 과정 가산), 최소 요건을 넘는 A-G 과목 수·내용·성적, UC 승인 우등·AP·IB HL·편입 가능 대학 과정 수와 성적, ELC(고교 3학년 말 상위 9%) 등','지원 개시 8/1, 제출 10/1~11/30','국제학생은 연방·주·need-based 재정지원 대상 아님'], fit:'점수 대신 과목 이수 폭과 성적을 본다 — 모든 과목을 빠짐없이 A로 유지하는 것이 곧 전략.'},
+      en:{goal:'Test-free + course rigor and grades', facts:['Test-free: SAT/ACT scores are not used in any part of the review','13 review factors — A-G GPA (with UC-certified honors weighting), number/content/grades of A-G courses beyond the minimum, number of UC-approved honors · AP · IB HL · transferable college courses and grades, ELC (top 9% at end of junior year), and more','Application opens Aug 1; submission Oct 1 – Nov 30','International students are not eligible for federal, state, or need-based financial aid'], fit:'It reads course breadth and grades instead of scores — keeping every subject at A is itself the strategy.'} }
+  ];
+  var SUBJ_LINK = [
+    { key:'science', ko:'과학 → MIT(만든 것·검증 기록) · Caltech(RSI·연구) · Berkeley(과목 이수 폭)', en:'Science → MIT (built & verified) · Caltech (RSI, research) · Berkeley (course breadth)' },
+    { key:'math', ko:'수학 → Stanford(SUMaC·시험 필수) · Caltech(IB HL·예측점수) · MIT(심화)', en:'Math → Stanford (SUMaC, tests) · Caltech (IB HL, predicted) · MIT (depth)' },
+    { key:'english', ko:'영어 → Stanford(인문 글쓰기) · CMU(에세이 3문항) · Berkeley(과목 성적)', en:'English → Stanford (humanities writing) · CMU (3 essays) · Berkeley (course grades)' },
+    { key:'iands', ko:'I&S → CMU(활동·전인적 심사) · Berkeley(A-G GPA)', en:'I&S → CMU (activities, holistic) · Berkeley (A-G GPA)' }
+  ];
+  function renderBridge(){
+    var wrap=document.getElementById('bridgeWrap'); if(!wrap) return;
+    var unis=BRIDGE.map(function(u){
+      var t=isEn()?u.en:u.ko;
+      return '<div class="br-card">'+
+        '<div class="br-head"><span class="br-dot" style="background:'+u.color+'"></span><h3>'+esc(u.name)+'</h3></div>'+
+        '<p class="br-goal">'+esc(t.goal)+'</p>'+
+        '<ul class="br-facts">'+t.facts.map(function(f){ return '<li>'+esc(f)+'</li>'; }).join('')+'</ul>'+
+        '<p class="br-fit">'+esc(t.fit)+'</p>'+
+      '</div>';
+    }).join('');
+    var links=SUBJ_LINK.map(function(s){
+      return '<li><b>'+esc(isEn()?s.en.split('→')[0].trim():s.ko.split('→')[0].trim())+'</b> → '+esc((isEn()?s.en:s.ko).split('→').slice(1).join('→').trim())+'</li>';
+    }).join('');
+    wrap.innerHTML='<details class="br-wrap" id="bridgeBox">'+
+      '<summary><span class="br-t">'+esc(T('🎯 목표 공대 연계 안내','🎯 Target Engineering Admissions Bridge'))+'</span>'+
+      '<span class="br-sub">'+esc(T('MIT·스탠퍼드·칼텍·CMU·UC버클리 입학 리서치 확인 사실','Verified from the MIT · Stanford · Caltech · CMU · UC Berkeley research'))+'</span></summary>'+
+      '<div class="br-body">'+unis+
+        '<div class="br-subj"><h4>'+esc(T('과목별 연결','Subject-by-subject link'))+'</h4><ul>'+links+'</ul></div>'+
+        '<p class="br-note">'+esc(T('※ 2026-12-13 시점 공개 자료에서 확인된 사실만 적었습니다. 정책·일정은 2032년 지원 사이에 바뀔 수 있으니 지원 전 공식 사이트로 다시 확인합니다. (근거: repos/univ-research)','※ Only facts confirmed in public sources as of 2026-12-13. Policies and dates can change before a 2032 application, so re-check the official sites before applying. (Source: repos/univ-research)'))+'</p>'+
+      '</div></details>';
   }
 
   function renderSummary(){
