@@ -388,6 +388,8 @@
     display:inline-flex;align-items:center;gap:6px;padding:10px 15px;
     border:1px solid var(--accent);border-radius:999px;background:var(--card);color:var(--accent);
     box-shadow:0 6px 18px rgba(0,0,0,.22);font:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
+  /* display:inline-flex 가 hidden 속성(UA display:none)을 덮어써서 숨김 상태에서도 보이던 문제 */
+  .back-home-btn[hidden],#fabBack[hidden]{display:none}
   .done-btn{width:100%;margin:8px 0 4px;padding:9px 12px;border:1px solid var(--good);border-radius:10px;
     background:var(--good-bg);color:var(--good);font:inherit;font-size:12px;font-weight:800;cursor:pointer;
     display:inline-flex;align-items:center;justify-content:center;gap:8px}
@@ -872,6 +874,68 @@
   .p-done.on{border-color:var(--line);background:var(--bg);color:var(--ink2)}
   .p-done.on .chkbox{border-color:var(--good);background:var(--good);color:var(--on-solid)}
   .p-empty{font-size:12px;color:var(--ink3);padding:8px 2px;margin:0}
+  /* ══════════════════════════════════════════════════════════════════════
+     ⏰ 오답 기록 & 1·3·7·14일 간격 반복 복습 큐
+     · 헤더 안의 통합 큐 배너(.rvq) — 예습 + 교사 피드백 문항을 한 목록으로
+     · 문항마다 ✓/✗ 채점 버튼(.rvrow) — 터치 타깃 최소 48px
+     · 챕터·카드의 마스터 배지(.rvbadge) — 1/2 통과 · 🏆 마스터
+     ══════════════════════════════════════════════════════════════════════ */
+  .rvq{margin:9px 0 0;padding:9px 10px;border:1px solid var(--line);border-radius:14px;
+    background:var(--bg);transition:border-color .3s var(--ease),background .3s var(--ease)}
+  .rvq.has{border-color:var(--mid);background:var(--mid-bg)}
+  .rvq-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .rvq-ico{font-size:16px;line-height:1;flex:0 0 auto}
+  .rvq-title{font-size:13px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+  .rvq-n{font-size:12px;font-weight:800;padding:2px 8px;border-radius:999px;
+    background:var(--card);border:1px solid var(--line);color:var(--ink2);white-space:nowrap}
+  .rvq-n.hot{background:var(--solid-bad);border-color:var(--solid-bad);color:#fff}
+  .rvq-fold{margin-left:auto;border:1px solid var(--line);background:var(--card);color:var(--ink2);
+    border-radius:999px;font:inherit;font-size:12px;font-weight:800;padding:6px 11px;cursor:pointer;
+    min-height:36px;white-space:nowrap}
+  .rvq-fold:active{transform:scale(.96)}
+  .rvq-list{margin-top:7px;display:flex;flex-direction:column;gap:5px;max-height:242px;
+    overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+  .rvq-item{display:flex;align-items:center;gap:6px;width:100%;text-align:left;font:inherit;
+    cursor:pointer;min-height:48px;padding:6px 9px;border-radius:11px;
+    border:1px solid var(--line);background:var(--card);color:var(--ink);
+    transition:transform .25s var(--spring),border-color .2s var(--ease)}
+  .rvq-item:active{transform:scale(.985)}
+  .rvq-item.due{border-color:var(--bad)}
+  .rvq-tag{flex:0 0 auto;font-size:12px;font-weight:800;padding:2px 6px;border-radius:6px;
+    background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+  .rvq-tag.d{background:var(--sk-iands-bg);color:var(--sk-iands-fg)}
+  .rvq-sub{flex:0 0 auto;font-size:12px;font-weight:800;color:var(--ink3);white-space:nowrap}
+  .rvq-q{flex:1 1 auto;min-width:0;font-size:12.5px;color:var(--ink2);
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .rvq-due{flex:0 0 auto;font-size:12px;font-weight:800;color:var(--mid);white-space:nowrap}
+  .rvq-empty{margin:6px 2px 0;font-size:12px;color:var(--ink3);line-height:1.5}
+  /* 문항별 채점 버튼 */
+  .rvrow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:8px 0 2px}
+  .rvbtn{display:inline-flex;align-items:center;justify-content:center;gap:4px;
+    min-height:48px;min-width:112px;padding:8px 13px;border-radius:12px;
+    border:1px solid var(--line);background:var(--card);color:var(--ink2);
+    font:inherit;font-size:13px;font-weight:800;cursor:pointer;
+    transition:transform .25s var(--spring),background .25s var(--ease),
+               border-color .25s var(--ease),color .25s var(--ease)}
+  .rvbtn:active{transform:scale(.97)}
+  .rvbtn.ok{color:var(--good);border-color:var(--good)}
+  .rvbtn.no{color:var(--bad);border-color:var(--bad)}
+  .rvbtn.ok.on{background:var(--good);color:var(--on-solid)}
+  .rvbtn.no.on{background:var(--solid-bad);border-color:var(--solid-bad);color:#fff}
+  .rvnote{font-size:12px;font-weight:700;color:var(--ink3);line-height:1.35}
+  .rvnote.mid{color:var(--mid)} .rvnote.good{color:var(--good)}
+  /* 챕터·카드 마스터 배지 */
+  .rvbadge{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:800;
+    padding:2px 8px;border-radius:999px;background:var(--bg);color:var(--ink3);
+    border:1px solid var(--line);white-space:nowrap}
+  .rvbadge.half{background:var(--mid-bg);color:var(--mid);border-color:var(--mid)}
+  .rvbadge.master{background:var(--mid-bg);color:var(--mid);border-color:var(--mid);
+    box-shadow:0 0 0 2px var(--mid-bg)}
+  .rvbadge.off{display:none}
+  .rvprog{font-size:12px;font-weight:700;color:var(--ink3);white-space:nowrap}
+  .rvprog.pass{color:var(--good)}
+  @keyframes rvFlash{0%{box-shadow:0 0 0 0 var(--mid)}28%{box-shadow:0 0 0 4px var(--mid-bg)}100%{box-shadow:0 0 0 0 transparent}}
+  .rv-flash{animation:rvFlash 1.5s var(--ease)}
   /* 우하단 플로팅 뒤로가기: 공통 유리 표면 규칙(position:relative)보다 강하게 고정한다 */
   #fabBack{position:fixed;right:16px;bottom:calc(72px + env(safe-area-inset-bottom));z-index:60}
   /* 플로터가 떠 있는 화면은 맨 끝 내용이 버튼에 가리지 않게 아래 여백을 더 준다 */
@@ -1249,6 +1313,12 @@
     .tr-pname{font-size:13.5px}
     .tr-note,.tr-flabel,.chart-sub{font-size:13.5px}
     .p-chev{font-size:12px}
+    /* ⏰ 오답 복습 큐 · 채점 버튼 */
+    .rvq-title{font-size:14px}
+    .rvq-n,.rvq-tag,.rvq-sub,.rvq-due,.rvq-empty,.rvnote,.rvbadge,.rvprog{font-size:13.5px}
+    .rvq-q{font-size:14px}
+    .rvq-fold{font-size:13.5px}
+    .rvbtn{font-size:14.5px;min-width:128px}
   }
 </style>
 </head>
@@ -1300,6 +1370,7 @@
       <button id="tabTrend" data-tab="trend">📊 성적 추이</button>
       <button id="tabPrep" data-tab="prep"><span id="tabPrepLbl">📚 예습 과정</span><span class="tab-new" id="tabPrepNew" hidden>new</span></button>
     </div>
+    <section class="rvq" id="revQueue" aria-label="Review queue"></section>
     <p class="order" id="hdrOrder">기준 서열: ① 학교 루브릭 → ② IB 공식 → ③ 개념·유튜브 → ④ 아카이브 기출·문제뱅크</p>
     <div class="sync-row" id="syncRow" hidden>
       <span class="sync-dot" id="syncDot"></span>
@@ -1398,7 +1469,9 @@
     { name:'done',      prefix:'done:' },
     { name:'seen',      prefix:'seen:' },
     { name:'prep_done', prefix:'prep_done:' },
-    { name:'prep_seen', prefix:'prep_seen:' }
+    { name:'prep_seen', prefix:'prep_seen:' },
+    /* 오답·간격 반복(1·3·7·14일) 기록 — 체크가 아니라 짧은 JSON 문자열을 보관한다. */
+    { name:'rev',       prefix:'rev:', text:true }
   ];
   function bucketOf(k){
     if(!k) return null;
@@ -1579,6 +1652,7 @@
     if(arch) arch.textContent = T('🔖 아카이브 인사이트 '+acnt+'건 연동 ↗', '🔖 Archive Insights ('+acnt+') ↗');
     var u = document.getElementById('updated');
     if(u) u.textContent = updatedText();
+    renderRevQueue();
     renderBridge();
     document.querySelectorAll('#langToggle button').forEach(function(b){
       b.classList.toggle('on', b.getAttribute('data-lang')===state.lang);
@@ -1889,9 +1963,14 @@
       html+='</div></div>';
     }
     if(drills.length){
-      html+='<div class="drill-box"><details class="drill-wrap"><summary><span class="caret">▶</span>✏️ '+T('Practice Drills · 맞춤 보충문제 풀기','Practice Drills')+' <span class="hint">'+drills.length+T('문항 열기 ▾',' questions ▾')+'</span></summary><div style="margin-top:8px">';
-      drills.forEach(function(d){
-        html+='<div class="drill-card"><div class="drill-q">'+esc(stripKoParens(d.q))+'</div>'+
+      html+='<div class="drill-box"><details class="drill-wrap" id="rvd-'+esc(c.id)+'"><summary><span class="caret">▶</span>✏️ '+T('Practice Drills · 맞춤 보충문제 풀기','Practice Drills')+' <span class="hint">'+drills.length+T('문항 열기 ▾',' questions ▾')+'</span></summary>'+
+        '<div class="drillmeta"><span class="'+REV.progCls(c.id)+'" data-rvprog="'+esc(c.id)+'">'+REV.progHTML(c.id)+'</span>'+
+        '<span class="'+REV.badgeCls(c.id)+'" data-rvbadge="'+esc(c.id)+'">'+REV.badgeHTML(c.id)+'</span>'+
+        '<span class="rvnote">'+T('1·3·7·14일 복습','D+1·3·7·14 review')+'</span></div>'+
+        '<div style="margin-top:4px">';
+      drills.forEach(function(d,i){
+        var dqid=REV.qid('drill',c.id,i);
+        html+='<div class="drill-card" id="rv-'+esc(dqid)+'"><div class="drill-q">'+esc(stripKoParens(d.q))+'</div>'+REV.answerRow(dqid)+
           '<details class="drill-ans"><summary>▶ '+T('Model Answer · 모범정답 보기','Show Model Answer')+'</summary><div class="ans">'+fmtAns(stripKoParens(d.a))+'</div></details></div>';
       });
       html+='</div></details></div>';
@@ -2039,7 +2118,8 @@
     var sTxt = [c.assignment, c.comment, c.category, c.subject].join(' ').toLowerCase();
     return '<li class="node '+nodeClass(c)+'" data-search="'+esc(sTxt)+'">'+
       '<button class="nodebtn" data-node="'+esc(c.id)+'">'+
-        '<div class="nrow"><span class="ndate">'+esc(fmtDate(c.received))+'</span>'+flagged+newTag+'</div>'+
+        '<div class="nrow"><span class="ndate">'+esc(fmtDate(c.received))+'</span>'+flagged+newTag+
+          '<span class="'+REV.badgeCls(c.id)+'" data-rvbadge="'+esc(c.id)+'">'+REV.badgeHTML(c.id)+'</span></div>'+
         '<div class="ntitle">'+esc(c.assignment||'(Untitled)')+'</div>'+
         '<div class="nbadges">'+scoreBadges(c)+'</div>'+
       '</button>'+
@@ -2863,9 +2943,12 @@
     if((c.questions||[]).length){
       qh='<details class="p-qwrap" open><summary>💡 '+
         T('예습 확인 질문 ('+c.questions.length+'문항)','Check Questions ('+c.questions.length+')')+
+        ' <span class="'+REV.progCls(c.id)+'" data-rvprog="'+esc(c.id)+'">'+REV.progHTML(c.id)+'</span>'+
         '</summary>'+ c.questions.map(function(q,i){
-          return '<div class="p-q"><div><b>Q'+(i+1)+'.</b> '+esc(q.q_en)+'</div>'+
+          var qqid=REV.qid('prep',c.id,i);
+          return '<div class="p-q" id="rv-'+esc(qqid)+'"><div><b>Q'+(i+1)+'.</b> '+esc(q.q_en)+'</div>'+
             ((!isEn() && q.q_ko)? '<div class="p-qk">'+esc(q.q_ko)+'</div>' : '')+
+            REV.answerRow(qqid)+
             '<details class="p-awrap"><summary>▶ '+T('모범 답안 보기','Show Model Answer')+'</summary>'+
             '<div class="p-ans">'+prepRich(q.a_en)+
               ((!isEn() && q.a_ko)? '<div class="p-ko">'+prepRich(q.a_ko)+'</div>' : '')+
@@ -2878,6 +2961,7 @@
           '<span class="subject-pill" data-sk="'+esc(c.sk)+'">'+esc(prepLabel(c.sk))+'</span>'+
           (unseen? '<span class="new-badge">NEW</span>':'')+
           '<span class="date">'+esc(fmtDate(c.date))+'</span>'+
+          '<span class="'+REV.badgeCls(c.id)+'" data-rvbadge="'+esc(c.id)+'">'+REV.badgeHTML(c.id)+'</span>'+
           (done? '<button type="button" class="p-undo" data-pdone="'+esc(c.id)+'">↩ '+T('되돌리기','Undo')+'</button>':'')+
         '</div>'+
         '<h3 class="p-title">'+esc(title)+'</h3>'+
@@ -5807,6 +5891,246 @@
       IM.live.push(imMount(el));
     });
   }
+  /* ══════════════════════════════════════════════════════════════════════
+     ⏰ 오답 기록 & 1·3·7·14일 간격 반복 복습 큐 (Mistake List & Spaced Re-drill)
+     프로토콜(2026-12-13 「Learning Any Subject in 30 Days」 인출 연습 + 간격 반복):
+       ① 한 번에 1개념·예시 → ② 힌트·정답을 먼저 보지 않고 3~4문항 직접 확인
+       → ③ 틀린 문항 자동 기록(Mistake List) → ④ D+1 → D+3 → D+7 → D+14 재출제
+       → ⑤ 80%(4문항 중 3문항) 이상을 서로 다른 두 날에 통과하면 마스터.
+     예습 확인 질문(p_)과 교사 피드백 연습문제(d_)가 같은 큐·같은 규칙을 쓴다.
+     저장: localStorage 'rev:<qid>' = {a:마지막채점(1/0), s:단계(1|3|7|14, 0=졸업),
+            d:다음 복습일, t:마지막 시도일, c:정답을 낸 날짜들, g:졸업 표시}
+     ※ 기존 done:/seen:/prep_done:/prep_seen: 키는 읽기만 하고 지우지 않는다.
+     ══════════════════════════════════════════════════════════════════════ */
+  var REV=(function(){
+    var STEP=[1,3,7,14];
+    var cache=null, cacheLang='';
+    function pad(n){ return (n<10?'0':'')+n; }
+    function iso(d){ return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
+    function today(){ return iso(new Date()); }
+    function addDays(base,n){
+      var p=String(base||today()).split('-');
+      var d=new Date(+p[0],(+p[1]||1)-1,(+p[2])||1);
+      d.setDate(d.getDate()+n);
+      return iso(d);
+    }
+    function qid(kind,parent,i){ return (kind==='prep'?'p_':'d_')+parent+'_'+(i+1); }
+    function rec(id){
+      var raw=get('rev:'+id,''); if(!raw) return null;
+      try{ var o=JSON.parse(raw); return (o&&typeof o==='object')?o:null; }catch(e){ return null; }
+    }
+    function save(id,o){ try{ set('rev:'+id, JSON.stringify(o)); }catch(e){} }
+    function invalidate(){ cache=null; }
+    /* 문제 목록 — 예습 확인 질문 + 교사 피드백 연습문제(api/drills) */
+    function list(){
+      var out=[];
+      (PREP_DATA.chapters||[]).forEach(function(c){
+        (c.questions||[]).forEach(function(q,i){
+          out.push({id:qid('prep',c.id,i), kind:'prep', parent:c.id, i:i, sk:c.sk,
+            title:String((isEn()? c.title_en : c.title_ko)||c.id),
+            q:String(isEn()? (q.q_en||'') : (q.q_ko||q.q_en||''))});
+        });
+      });
+      cards().forEach(function(c){
+        (c.drills||[]).forEach(function(d,i){
+          out.push({id:qid('drill',c.id,i), kind:'drill', parent:c.id, i:i, sk:c.subject_key,
+            title:String(c.assignment||c.id),
+            q:String(isEn()? stripKoParens(d.q) : (d.q||''))});
+        });
+      });
+      return out;
+    }
+    function index(){
+      if(cache && cacheLang===state.lang) return cache;
+      var m={}, g={};
+      list().forEach(function(q){
+        m[q.id]=q;
+        var grp=g[q.parent]||(g[q.parent]={kind:q.kind, sk:q.sk, ids:[], title:q.title});
+        grp.ids.push(q.id);
+      });
+      cache={map:m, groups:g}; cacheLang=state.lang;
+      return cache;
+    }
+    function map(){ return index().map; }
+    function groups(){ return index().groups; }
+    /* 75~80% 통과 기준 — 4문항이면 3문항, 2문항이면 2문항, 1문항이면 1문항 */
+    function need(n){ return n<=1? 1 : Math.max(2, Math.ceil(n*0.75)); }
+    function dstr(s){ return s? fmtDate(s) : ''; }
+    function groupInfo(parent){
+      var g=groups()[parent]; if(!g) return null;
+      var byDate={}, t=today(), todayN=0;
+      g.ids.forEach(function(id){
+        var r=rec(id); if(!r) return;
+        (r.c||[]).forEach(function(d){ if(d) byDate[d]=(byDate[d]||0)+1; });
+        if((r.c||[]).indexOf(t)>=0) todayN++;
+      });
+      var nd=need(g.ids.length);
+      var passes=Object.keys(byDate).filter(function(d){ return byDate[d]>=nd; }).sort();
+      return {n:g.ids.length, need:nd, passes:passes, got:Math.min(2,passes.length), todayN:todayN};
+    }
+    function badgeHTML(parent){
+      var g=groupInfo(parent); if(!g) return '';
+      if(g.got>=2) return '🏆 '+T('마스터','Master');
+      if(g.got===1) return '1/2 '+T('통과','passed');
+      return '';
+    }
+    function badgeCls(parent){
+      var g=groupInfo(parent); if(!g) return 'rvbadge off';
+      return 'rvbadge '+(g.got>=2?'master':(g.got===1?'half':'off'));
+    }
+    function progHTML(parent){
+      var g=groupInfo(parent); if(!g) return '';
+      var pass=g.todayN>=g.need;
+      return T('오늘 '+g.todayN+'/'+g.n+' 정답','Today '+g.todayN+'/'+g.n+' correct')+
+        (pass? T(' · 통과 ✓',' · pass ✓') : '')+
+        ' · '+T('기준 '+g.need+'/'+g.n,'need '+g.need+'/'+g.n);
+    }
+    function progCls(parent){
+      var g=groupInfo(parent);
+      return 'rvprog'+((g && g.todayN>=g.need)? ' pass':'');
+    }
+    function note(id){
+      var r=rec(id);
+      if(!r) return {html:'', cls:''};
+      if(r.s>0) return {html:T('다음 복습 D+'+r.s+' · ','Next D+'+r.s+' · ')+dstr(r.d), cls:'mid'};
+      if(r.g) return {html:T('🏅 D+14 통과 — 큐 졸업','🏅 Cleared D+14 — graduated'), cls:'good'};
+      if(r.a===1) return {html:T('정답 기록','Correct'), cls:'good'};
+      return {html:'', cls:''};
+    }
+    /* 채점 — 틀리면 D+1로 리셋, 맞히면 다음 단계(1→3→7→14→졸업)로 이동 */
+    function verdict(id, ok){
+      var r=rec(id)||{};
+      var t=today();
+      var c=(r.c||[]).slice();
+      if(ok){
+        if(c.indexOf(t)<0) c.push(t);
+        c=c.slice(-8);
+        var s=r.s||0;
+        /* 바로 이전 채점이 오답이었을 때만 다음 단계로 — 같은 '맞았어요'를 여러 번 눌러도 두 번 오르지 않는다. */
+        if(r.a!==1 && s>0){
+          var at=STEP.indexOf(s); if(at<0) at=0;
+          if(at>=STEP.length-1){ s=0; r.g=1; }
+          else { s=STEP[at+1]; }
+          r.d=s>0? addDays(t,s) : '';
+        }
+        r.s=s;
+      }else{
+        r.s=1; r.d=addDays(t,1); r.g=0;
+      }
+      r.a=ok?1:0; r.t=t; r.c=c;
+      save(id,r);
+      return r;
+    }
+    /* 복습 큐 — 오늘 풀 것(기한 지난 포함)과 예정된 것을 한 목록으로 */
+    function queue(){
+      var t=today(), due=[], soon=[];
+      var m=map();
+      Object.keys(m).forEach(function(id){
+        var r=rec(id); if(!r || !(r.s>0)) return;
+        var it={q:m[id], r:r, due:r.d||'', late:!!(r.d && r.d<=t)};
+        (it.late? due : soon).push(it);
+      });
+      function byDue(a,b){ return String(a.due).localeCompare(String(b.due)) || String(a.q.id).localeCompare(String(b.q.id)); }
+      due.sort(byDue); soon.sort(byDue);
+      return {due:due, soon:soon.slice(0,12), total:due.length+soon.length};
+    }
+    /* 문항 하나의 채점 버튼 줄 — 터치 타깃 최소 48px */
+    function answerRow(id){
+      var r=rec(id), a=r? r.a : null, n=note(id);
+      return '<div class="rvrow">'+
+        '<button type="button" class="rvbtn ok'+(a===1?' on':'')+'" data-rv="'+esc(id)+'" data-rvv="1" aria-pressed="'+(a===1?'true':'false')+'" aria-label="'+T('맞았어요','Got it correct')+'">✓ '+T('맞았어요','Got it')+'</button>'+
+        '<button type="button" class="rvbtn no'+(a===0?' on':'')+'" data-rv="'+esc(id)+'" data-rvv="0" aria-pressed="'+(a===0?'true':'false')+'" aria-label="'+T('틀렸어요','Marked wrong')+'">✗ '+T('틀렸어요','Missed')+'</button>'+
+        '<span class="'+(n.cls? 'rvnote '+n.cls : 'rvnote')+'" data-rvnote="'+esc(id)+'">'+n.html+'</span>'+
+      '</div>';
+    }
+    return {qid:qid, rec:rec, verdict:verdict, note:note, queue:queue, list:list, map:map,
+            groups:groups, groupInfo:groupInfo, badgeHTML:badgeHTML, badgeCls:badgeCls,
+            progHTML:progHTML, progCls:progCls, answerRow:answerRow, invalidate:invalidate,
+            today:today, addDays:addDays};
+  })();
+
+  /* ── 큐 배너 렌더 (헤더 안 · 모든 탭에서 보이는 단일 통합 큐) ── */
+  var revOpen=(function(){ try{ var v=sessionStorage.getItem('ib_revq'); return v===null? true : v==='1'; }catch(e){ return true; } })();
+  function revSnippet(s){
+    var t=String(s||'').replace(/\s+/g,' ').trim();
+    return t.length>58? t.slice(0,57)+'…' : t;
+  }
+  function renderRevQueue(){
+    var host=document.getElementById('revQueue'); if(!host) return;
+    var Q=REV.queue();
+    var html='<div class="rvq-head">'+
+      '<span class="rvq-ico" aria-hidden="true">⏰</span>'+
+      '<b class="rvq-title">'+T('오늘 다시 풀 오답','Due for re-drill today')+'</b>'+
+      '<span class="rvq-n'+(Q.due.length?' hot':'')+'">'+Q.due.length+T('건','')+'</span>'+
+      (Q.soon.length? '<span class="rvq-n">'+T('예정 '+Q.soon.length+'건','Upcoming '+Q.soon.length)+'</span>' : '')+
+      (Q.total? '<button type="button" class="rvq-fold" data-rvqfold="1">'+(revOpen? T('접기 ▾','Hide ▾') : T('펼치기 ▸','Show ▸'))+'</button>' : '')+
+      '</div>';
+    if(!Q.total){
+      html+='<p class="rvq-empty">'+T('오늘 다시 풀 오답이 없습니다 — 틀린 문항은 D+1·D+3·D+7·D+14에 자동으로 다시 나옵니다.',
+        'No mistakes to re-drill — any wrong answer comes back on D+1, D+3, D+7 and D+14.')+'</p>';
+    }else if(revOpen){
+      html+='<div class="rvq-list">'+Q.due.concat(Q.soon).map(function(it){
+        var lab = it.late? T('오늘 · D+'+it.r.s,'Today · D+'+it.r.s) : 'D+'+it.r.s+(it.due? ' · '+fmtDate(it.due):'');
+        return '<button type="button" class="rvq-item'+(it.late?' due':'')+'" data-rvjump="'+esc(it.q.id)+'">'+
+          '<span class="rvq-tag'+(it.q.kind==='drill'?' d':'')+'">'+T(it.q.kind==='drill'?'피드백':'예습', it.q.kind==='drill'?'Feedback':'Prep')+'</span>'+
+          '<span class="rvq-sub">'+esc(prepShort(it.q.sk))+'</span>'+
+          '<span class="rvq-q">'+esc(revSnippet(it.q.q))+'</span>'+
+          '<span class="rvq-due">'+esc(lab)+'</span>'+
+          '</button>';
+      }).join('')+'</div>';
+    }
+    host.className='rvq'+(Q.due.length? ' has':'');
+    host.innerHTML=html;
+  }
+  function revFlash(eid){
+    var el=document.getElementById(eid); if(!el) return;
+    try{ el.scrollIntoView({block:'center',behavior:'smooth'}); }
+    catch(e){ if(el.scrollIntoView) el.scrollIntoView(); }
+    el.classList.add('rv-flash');
+    setTimeout(function(){ el.classList.remove('rv-flash'); }, 1600);
+  }
+  /* 큐 항목 → 해당 문항으로 이동(탭·과목·챕터·카드를 자동으로 펼친다) */
+  function revJump(id){
+    var q=REV.map()[id]; if(!q) return;
+    if(q.kind==='prep'){
+      prepState.subj=q.sk; prepState.needOnly=false; prepState.q=''; prepState.open[q.parent]=true;
+      var pqi=document.getElementById('prepQ'); if(pqi) pqi.value='';
+      switchTab('prep');
+      setTimeout(function(){ revFlash('rv-'+id); }, 70);
+    }else{
+      state.subject=q.sk; state.showAllTracks=true; openNodes[q.parent]=true;
+      switchTab('track'); renderSubjChips(); renderTracks();
+      setTimeout(function(){
+        var d=document.getElementById('rvd-'+q.parent); if(d) d.open=true;
+        revFlash('rv-'+id);
+      }, 70);
+    }
+  }
+  /* 채점 직후: 그 문항의 버튼·안내문과 챕터/카드 배지만 다시 칠한다(전체 재렌더 없음) */
+  function revPaint(id){
+    var r=REV.rec(id);
+    var host=document.getElementById('rv-'+id);
+    if(host){
+      var ok=host.querySelector('[data-rvv="1"]'), no=host.querySelector('[data-rvv="0"]');
+      if(ok){ ok.classList.toggle('on', !!(r && r.a===1)); ok.setAttribute('aria-pressed', (r&&r.a===1)?'true':'false'); }
+      if(no){ no.classList.toggle('on', !!(r && r.a===0)); no.setAttribute('aria-pressed', (r&&r.a===0)?'true':'false'); }
+      var n=host.querySelector('[data-rvnote]');
+      if(n){ var nn=REV.note(id); n.innerHTML=nn.html; n.className=nn.cls? 'rvnote '+nn.cls : 'rvnote'; }
+    }
+    var q=REV.map()[id];
+    if(!q) return;
+    var all=document.querySelectorAll('[data-rvbadge="'+q.parent+'"]');
+    for(var i=0;i<all.length;i++){
+      all[i].className=REV.badgeCls(q.parent);
+      all[i].innerHTML=REV.badgeHTML(q.parent);
+    }
+    var prs=document.querySelectorAll('[data-rvprog="'+q.parent+'"]');
+    for(var j=0;j<prs.length;j++){
+      prs[j].className=REV.progCls(q.parent);
+      prs[j].textContent=REV.progHTML(q.parent);
+    }
+  }
+
   function renderPrep(){
     if(!document.getElementById('prepView')) return;
     var all=PREP_DATA.chapters;
@@ -5906,6 +6230,18 @@
       if((t=e.target.closest('[data-lang]'))){
         state.lang=t.getAttribute('data-lang'); set('lang',state.lang);
         renderChrome(); renderSummary(); renderSubjChips(); renderSumLines(); renderTracks(); renderFeed(); renderTrend(); renderPrep();
+        return;
+      }
+      if((t=e.target.closest('[data-rvv]'))){
+        var rid=t.getAttribute('data-rv');
+        if(rid){ REV.verdict(rid, t.getAttribute('data-rvv')==='1'); revPaint(rid); renderRevQueue(); }
+        return;
+      }
+      if((t=e.target.closest('[data-rvjump]'))){ revJump(t.getAttribute('data-rvjump')); return; }
+      if(e.target.closest('[data-rvqfold]')){
+        revOpen=!revOpen;
+        try{ sessionStorage.setItem('ib_revq', revOpen?'1':'0'); }catch(err){}
+        renderRevQueue();
         return;
       }
       if((t=e.target.closest('#themeToggle button'))){
@@ -6583,6 +6919,7 @@
       var l=DRILLS[normKey(c.assignment)];
       if(l && l.length) c.drills=l;
     });
+    try{ REV.invalidate(); }catch(e){}
   }
   // 도해형 보충 예시(Worked Example)도 같이 받아 과제명으로 카드에 붙인다.
   var WORKED=null;
@@ -6767,7 +7104,12 @@
     FB.applying = true;
     try{
       var rm = [];
-      for(var i=LS.length-1;i>=0;i--){ var k=LS.key(i); if(bucketOf(k)) rm.push(k); }
+      for(var i=LS.length-1;i>=0;i--){
+        var k=LS.key(i); var bb=bucketOf(k); if(!bb) continue;
+        /* rev 처럼 문자열 기록은 서버에 아직 없는 로컬 값도 지우지 않는다(오프라인에 남긴 복습 기록 보호). */
+        if(bb.text && (v[bb.name]||{})[k.slice(bb.prefix.length)]==null) continue;
+        rm.push(k);
+      }
       rm.forEach(function(k){ try{ LS.removeItem(k); }catch(e){} });
       SYNC_BUCKETS.forEach(function(b){
         var src = v[b.name] || {};
@@ -6799,9 +7141,15 @@
             for(var i=0;i<LS.length;i++){
               var k = LS.key(i); if(!k) continue;
               var b = bucketOf(k); if(!b) continue;
-              if(LS.getItem(k)!=='1') continue;   // 서버에 없는 '완료·열람(1)'만 올린다 — 0은 없는 것과 같다
+              var vv = LS.getItem(k);
               var srv = (v && v[b.name]) || {};
-              if(srv[k.slice(b.prefix.length)]==null) up[b.name+'/'+k.slice(b.prefix.length)] = '1';
+              var bid = k.slice(b.prefix.length);
+              if(b.text){   // 오답 복습 기록(rev)은 '1'이 아니라 문자열이므로 서버에 없으면 그대로 올린다
+                if(vv && srv[bid]==null) up[b.name+'/'+bid] = vv;
+                continue;
+              }
+              if(vv!=='1') continue;   // 서버에 없는 '완료·열람(1)'만 올린다 — 0은 없는 것과 같다
+              if(srv[bid]==null) up[b.name+'/'+bid] = '1';
             }
           }catch(e){}
           if(Object.keys(up).length){ try{ FB.dir.update(up); return; }catch(e){} }
