@@ -1335,6 +1335,44 @@
     .rvq-fold{font-size:13.5px}
     .rvbtn{font-size:14.5px;min-width:128px}
   }
+
+  /* ══════════════════════════════════════════════════════════════════════
+     🖥️ PC 크롬 대화면(1360px~)·초대화면(1640px~·1820px~) 와이드 반응형
+     모바일(≤559)과 일반 노트북(760~1359)의 레이아웃·글씨 크기는 그대로 두고,
+     넓은 창에서만 컨테이너 폭과 그리드 열 수를 늘려 여백을 없앤다.
+     ══════════════════════════════════════════════════════════════════════ */
+  @media (min-width:1360px){
+    .wrap{max-width:min(94vw,1300px);padding:0 28px}
+
+    /* 첫 화면 대시보드: 히트맵(좌) + 과목별 보완 포인트·완료 아카이브(우) */
+    #sumLines:has(> .focus-grid > .focus-card){display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);
+      gap:14px 20px;align-items:start;align-content:start}
+    #sumLines:has(> .focus-grid > .focus-card) > .hm-card{grid-column:1;grid-row:1 / span 3;margin:0}
+    #sumLines:has(> .focus-grid > .focus-card) > .focus-hdr{grid-column:2;grid-row:1;margin:0 2px}
+    #sumLines:has(> .focus-grid > .focus-card) > .focus-grid{grid-column:2;grid-row:2;grid-template-columns:repeat(2,minmax(0,1fr))}
+    #sumLines:has(> .focus-grid > .focus-card) > details.done-archive{grid-column:2;grid-row:3;margin-top:0}
+    .hm-grid{grid-template-columns:120px repeat(4,minmax(0,1fr));gap:9px}
+
+    /* 과목 트랙 카드: 한 줄에 2장(한 과목만 열면 자동으로 전체 폭) */
+    #tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(600px,1fr));gap:16px;align-items:start}
+    #tracks > .all-tracks-btn{grid-column:1/-1;margin:6px 0 0}
+    /* 한 과목만 연 경우(auto-fit이 한 칸으로 늘어남)는 980px에서 끊어 줄 길이를 지킨다 */
+    #tracks > .track{margin-bottom:0;max-width:980px}
+
+    /* 성적 카드 전체 목록: 카드마다 긴 코멘트·연습문제가 들어가므로 2열(≈820px)로 읽기 폭을 지킨다 */
+    #cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(560px,1fr));gap:14px;align-items:start}
+    /* 예습 챕터 카드: 한 장뿐일 때는 620px까지만 늘려 줄 길이를 지킨다 */
+    .p-grid{grid-template-columns:repeat(auto-fit,minmax(460px,620px));justify-content:start;gap:12px}
+    .p-subj-list{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .br-body{grid-template-columns:repeat(3,minmax(0,1fr))}
+  }
+  @media (min-width:1640px){
+    .wrap{max-width:min(94vw,1520px)}
+    #tracks{grid-template-columns:repeat(auto-fit,minmax(680px,1fr));gap:18px}
+  }
+  @media (min-width:1820px){
+    .wrap{max-width:min(92vw,1680px)}
+  }
 </style>
 </head>
 <body class="locked">
