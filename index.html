@@ -1359,8 +1359,8 @@
     /* 한 과목만 연 경우(auto-fit이 한 칸으로 늘어남)는 980px에서 끊어 줄 길이를 지킨다 */
     #tracks > .track{margin-bottom:0;max-width:980px}
 
-    /* 성적 카드 전체 목록: 카드마다 긴 코멘트·연습문제가 들어가므로 2열(≈820px)로 읽기 폭을 지킨다 */
-    #cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(560px,1fr));gap:14px;align-items:start}
+    /* 성적 카드 전체 목록: 창 폭에 따라 2열(≈630~730px) → 3열(≈530px)로 자연스럽게 늘어난다 */
+    #cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(500px,1fr));gap:14px;align-items:start}
     /* 예습 챕터 카드: 한 장뿐일 때는 620px까지만 늘려 줄 길이를 지킨다 */
     .p-grid{grid-template-columns:repeat(auto-fit,minmax(460px,620px));justify-content:start;gap:12px}
     .p-subj-list{grid-template-columns:repeat(3,minmax(0,1fr))}
