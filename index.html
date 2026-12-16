@@ -69,6 +69,7 @@
     --sk-iands-bg:#fdf6e9;   --sk-iands-bd:#efd4a4;   --sk-iands-fg:#a86810;
     --sk-english-bg:#f4efff; --sk-english-bd:#d5c4fc; --sk-english-fg:#6b3cd1;
     --sk-other-bg:#faeff3;   --sk-other-bd:#edc2d1;   --sk-other-fg:#b03d60;
+    --sk-mandarin-bg:#e6f7fb; --sk-mandarin-bd:#a5e0ef; --sk-mandarin-fg:#0e7490;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
@@ -77,6 +78,7 @@
       --sk-iands-bg:#241d10;   --sk-iands-bd:#4f3e1d;   --sk-iands-fg:#f0ba5d;
       --sk-english-bg:#1e1630; --sk-english-bd:#3c2c63; --sk-english-fg:#b89eff;
       --sk-other-bg:#26161d;   --sk-other-bd:#4f2939;   --sk-other-fg:#f08aa8;
+      --sk-mandarin-bg:#10262f; --sk-mandarin-bd:#1f4a5c; --sk-mandarin-fg:#67e8f9;
     }
   }
   :root[data-theme="dark"]{
@@ -85,32 +87,38 @@
     --sk-iands-bg:#241d10;   --sk-iands-bd:#4f3e1d;   --sk-iands-fg:#f0ba5d;
     --sk-english-bg:#1e1630; --sk-english-bd:#3c2c63; --sk-english-fg:#b89eff;
     --sk-other-bg:#26161d;   --sk-other-bd:#4f2939;   --sk-other-fg:#f08aa8;
+    --sk-mandarin-bg:#10262f; --sk-mandarin-bd:#1f4a5c; --sk-mandarin-fg:#67e8f9;
   }
   .chip[data-sk="science"]:not(.on){background:var(--sk-science-bg);border-color:var(--sk-science-bd);color:var(--sk-science-fg)}
   .chip[data-sk="math"]:not(.on){background:var(--sk-math-bg);border-color:var(--sk-math-bd);color:var(--sk-math-fg)}
   .chip[data-sk="iands"]:not(.on){background:var(--sk-iands-bg);border-color:var(--sk-iands-bd);color:var(--sk-iands-fg)}
   .chip[data-sk="english"]:not(.on){background:var(--sk-english-bg);border-color:var(--sk-english-bd);color:var(--sk-english-fg)}
   .chip[data-sk="other"]:not(.on){background:var(--sk-other-bg);border-color:var(--sk-other-bd);color:var(--sk-other-fg)}
+  .chip[data-sk="mandarin"]:not(.on){background:var(--sk-mandarin-bg);border-color:var(--sk-mandarin-bd);color:var(--sk-mandarin-fg)}
   .chip[data-sk="science"].on{background:var(--sk-science-fg);border-color:var(--sk-science-fg);color:var(--on-solid)}
   .chip[data-sk="math"].on{background:var(--sk-math-fg);border-color:var(--sk-math-fg);color:var(--on-solid)}
   .chip[data-sk="iands"].on{background:var(--sk-iands-fg);border-color:var(--sk-iands-fg);color:var(--on-solid)}
   .chip[data-sk="english"].on{background:var(--sk-english-fg);border-color:var(--sk-english-fg);color:var(--on-solid)}
   .chip[data-sk="other"].on{background:var(--sk-other-fg);border-color:var(--sk-other-fg);color:var(--on-solid)}
+  .chip[data-sk="mandarin"].on{background:var(--sk-mandarin-fg);border-color:var(--sk-mandarin-fg);color:var(--on-solid)}
   .track[data-sk="science"]{background:linear-gradient(180deg,var(--sk-science-bg) 0%,var(--card) 120px);border-color:var(--sk-science-bd)}
   .track[data-sk="math"]{background:linear-gradient(180deg,var(--sk-math-bg) 0%,var(--card) 120px);border-color:var(--sk-math-bd)}
   .track[data-sk="iands"]{background:linear-gradient(180deg,var(--sk-iands-bg) 0%,var(--card) 120px);border-color:var(--sk-iands-bd)}
   .track[data-sk="english"]{background:linear-gradient(180deg,var(--sk-english-bg) 0%,var(--card) 120px);border-color:var(--sk-english-bd)}
   .track[data-sk="other"]{background:linear-gradient(180deg,var(--sk-other-bg) 0%,var(--card) 120px);border-color:var(--sk-other-bd)}
+  .track[data-sk="mandarin"]{background:linear-gradient(180deg,var(--sk-mandarin-bg) 0%,var(--card) 120px);border-color:var(--sk-mandarin-bd)}
   .subject-pill[data-sk="science"]{background:var(--sk-science-bg);color:var(--sk-science-fg)}
   .subject-pill[data-sk="math"]{background:var(--sk-math-bg);color:var(--sk-math-fg)}
   .subject-pill[data-sk="iands"]{background:var(--sk-iands-bg);color:var(--sk-iands-fg)}
   .subject-pill[data-sk="english"]{background:var(--sk-english-bg);color:var(--sk-english-fg)}
   .subject-pill[data-sk="other"]{background:var(--sk-other-bg);color:var(--sk-other-fg)}
+  .subject-pill[data-sk="mandarin"]{background:var(--sk-mandarin-bg);color:var(--sk-mandarin-fg)}
   .card[data-sk="science"]{border-color:var(--sk-science-bd)}
   .card[data-sk="math"]{border-color:var(--sk-math-bd)}
   .card[data-sk="iands"]{border-color:var(--sk-iands-bd)}
   .card[data-sk="english"]{border-color:var(--sk-english-bd)}
   .card[data-sk="other"]{border-color:var(--sk-other-bd)}
+  .card[data-sk="mandarin"]{border-color:var(--sk-mandarin-bd)}
   /* ── syllabus track ── */
   .track{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
     padding:14px 14px 8px;margin-bottom:14px}
@@ -601,6 +609,7 @@
     --sk-iands-bg:rgba(245,158,11,.15);   --sk-iands-bd:rgba(245,158,11,.32);   --sk-iands-fg:#855000;
     --sk-english-bg:rgba(139,92,246,.13); --sk-english-bd:rgba(139,92,246,.30); --sk-english-fg:#6d28d9;
     --sk-other-bg:rgba(236,72,153,.12);   --sk-other-bd:rgba(236,72,153,.28);   --sk-other-fg:#a5144f;
+    --sk-mandarin-bg:rgba(6,182,212,.13); --sk-mandarin-bd:rgba(6,182,212,.30); --sk-mandarin-fg:#0e7490;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
@@ -628,6 +637,7 @@
       --sk-iands-bg:rgba(245,158,11,.20);   --sk-iands-bd:rgba(252,211,77,.28);    --sk-iands-fg:#fcd34d;
       --sk-english-bg:rgba(139,92,246,.20); --sk-english-bd:rgba(196,181,253,.28); --sk-english-fg:#c4b5fd;
       --sk-other-bg:rgba(236,72,153,.18);   --sk-other-bd:rgba(249,168,212,.28);   --sk-other-fg:#f9a8d4;
+      --sk-mandarin-bg:rgba(6,182,212,.20); --sk-mandarin-bd:rgba(103,232,249,.28); --sk-mandarin-fg:#67e8f9;
     }
   }
   :root[data-theme="dark"]{
@@ -655,6 +665,7 @@
     --sk-iands-bg:rgba(245,158,11,.20);   --sk-iands-bd:rgba(252,211,77,.28);    --sk-iands-fg:#fcd34d;
     --sk-english-bg:rgba(139,92,246,.20); --sk-english-bd:rgba(196,181,253,.28); --sk-english-fg:#c4b5fd;
     --sk-other-bg:rgba(236,72,153,.18);   --sk-other-bd:rgba(249,168,212,.28);   --sk-other-fg:#f9a8d4;
+    --sk-mandarin-bg:rgba(6,182,212,.20); --sk-mandarin-bd:rgba(103,232,249,.28); --sk-mandarin-fg:#67e8f9;
   }
 
   html{background:var(--bg);-webkit-tap-highlight-color:transparent}
@@ -750,6 +761,7 @@
   .chips .chip[data-sk="iands"].on{background:var(--sk-iands-fg);border-color:var(--sk-iands-fg);color:var(--on-solid)}
   .chips .chip[data-sk="english"].on{background:var(--sk-english-fg);border-color:var(--sk-english-fg);color:var(--on-solid)}
   .chips .chip[data-sk="other"].on{background:var(--sk-other-fg);border-color:var(--sk-other-fg);color:var(--on-solid)}
+  .chips .chip[data-sk="mandarin"].on{background:var(--sk-mandarin-fg);border-color:var(--sk-mandarin-fg);color:var(--on-solid)}
 
   /* ── 눌림 스프링 ── */
   .card:active,.stat:active,.focus-card:active,.chip:active,.tr-lg:active,
@@ -804,6 +816,7 @@
   .p-sec[data-sk="iands"]{border-color:var(--sk-iands-bd);background:linear-gradient(180deg,var(--sk-iands-bg) 0%,var(--card) 120px)}
   .p-sec[data-sk="english"]{border-color:var(--sk-english-bd);background:linear-gradient(180deg,var(--sk-english-bg) 0%,var(--card) 120px)}
   .p-sec[data-sk="other"]{border-color:var(--sk-other-bd);background:linear-gradient(180deg,var(--sk-other-bg) 0%,var(--card) 120px)}
+  .p-sec[data-sk="mandarin"]{border-color:var(--sk-mandarin-bd);background:linear-gradient(180deg,var(--sk-mandarin-bg) 0%,var(--card) 120px)}
   .p-sec-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
   .p-sec-head h2{font-size:16.5px;font-weight:800;margin:0;letter-spacing:-.01em}
   .p-sec-cnt{margin-left:auto;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;
@@ -818,6 +831,7 @@
   .p-card[data-sk="iands"]{border-color:var(--sk-iands-bd)}
   .p-card[data-sk="english"]{border-color:var(--sk-english-bd)}
   .p-card[data-sk="other"]{border-color:var(--sk-other-bd)}
+  .p-card[data-sk="mandarin"]{border-color:var(--sk-mandarin-bd)}
   .p-card:active{transform:scale(.985)}
   .p-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;cursor:pointer}
   .p-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:5px}
@@ -952,6 +966,7 @@
   .p-subj[data-sk="english"]{border-left-color:var(--sk-english-fg)}
   .p-subj[data-sk="iands"]{border-left-color:var(--sk-iands-fg)}
   .p-subj[data-sk="other"]{border-left-color:var(--sk-other-fg)}
+  .p-subj[data-sk="mandarin"]{border-left-color:var(--sk-mandarin-fg)}
   .p-subj .ps-ico{font-size:20px;line-height:1;flex:0 0 auto}
   .p-subj .ps-main{min-width:0;flex:1 1 auto;display:flex;flex-direction:column;gap:2px}
   .p-subj .ps-name{font-size:15px;font-weight:800;letter-spacing:-.01em;color:var(--ink)}
@@ -1494,7 +1509,7 @@
     if(b) fbPush(b.name, k.slice(b.prefix.length), v);
   }
 
-  var SUBJ = {science:'과학', math:'수학', iands:'I&S', english:'영어', other:'기타'};
+  var SUBJ = {science:'과학', math:'수학', iands:'I&S', english:'영어', other:'기타', mandarin:'중국어'};
   function scoreClass(n){ if(n==null) return 'n'; if(n>=7) return 'g'; if(n>=5) return 'm'; return 'b'; }
   function fmtDate(d){
     var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(d||'');
@@ -1536,7 +1551,7 @@
   function noKoText(s, fallback){ return isEn() && /[가-힣]/.test(s||'')? (fallback||'') : (s||''); }
   function enTitle(s){ return isEn()? String(s||'').replace(/\s*—\s*[^—]*[가-힣][^—]*$/,'').trim() : String(s||''); }
   function enLen(s){ return isEn()? String(s||'').replace(/(\d+)분\s*/g,'$1m ').replace(/(\d+)초/g,'$1s').trim() : String(s||''); }
-  var SUBJ_EN = {science:'Science', math:'Mathematics', english:'English', iands:'I&S', other:'Other'};
+  var SUBJ_EN = {science:'Science', math:'Mathematics', english:'English', iands:'I&S', other:'Other', mandarin:'Mandarin'};
   function subjName(sk, fallback){ return isEn()? (SUBJ_EN[sk]||fallback||sk) : (SUBJ[sk]||fallback||sk); }
 
   function isDone(id){ return get('done:'+id,'0')==='1'; }
@@ -2290,13 +2305,14 @@
 
   /* ═════════════ 📚 예습 과정 (Chapter Prep) — 새 챕터 선행·예습 트랙 ═════════════ */
   var PREP_DATA = {
-    updated: "2026-12-16 01:00 KST",
+    updated: "2026-12-16 12:19 KST",
     subjects: [
       { key:"science", ko:"과학 · MYP Science [4]", en:"Science · MYP [4]", ico:"🔬" },
       { key:"math",    ko:"수학 · MYP Math [6]",   en:"Math · MYP [6]",   ico:"📐" },
       { key:"english", ko:"영어 · MYP English [4]", en:"English · MYP [4]", ico:"📖" },
       { key:"iands",   ko:"I&S · 역사/사회 [4]",   en:"I&S · Individuals & Societies [4]", ico:"🌍" },
-      { key:"other",   ko:"드라마·디자인 · Drama & Design", en:"Drama 6 & Design 6.1", ico:"🎭" }
+      { key:"other",   ko:"드라마·디자인 · Drama & Design", en:"Drama 6 & Design 6.1", ico:"🎭" },
+      { key:"mandarin", ko:"중국어 · Mandarin Phase 2(2)", en:"Mandarin · Mandarin Phase 2(2)", ico:"🇨🇳" }
     ],
     chapters: [
 {
@@ -2973,13 +2989,130 @@
             a_ko: "<b>Side-coaching</b>은 게임을 멈추지 않고 옆에서 흐름을 잡아 주는 짧은 피드백입니다. 예: <i>\"지금 선택을 밀고 나가 보세요!\"</i> / <i>\"상대가 준 제안을 그대로 받아 이어 가세요!\"</i>"
           }
         ]
+      },
+      {
+        "id": "mandarin-unit2-comic-20261216",
+        "sk": "mandarin",
+        "date": "2026-12-16",
+        "isNew": true,
+        "take_ko": "그림 솜씨가 아니라 '그림마다 중국어 문장 1개, 단원 어휘·문형으로 7단계 이야기'가 100점을 가릅니다.",
+        "take_en": "The 100 points come from one Chinese sentence per panel and a clear 7-step story built from the unit's vocabulary and sentence patterns — not from drawing skill.",
+        "title_ko": "Mandarin Phase 2(2) · Unit 2 중국어 만화책 프로젝트 (四季·天气·生病)",
+        "title_en": "Mandarin Phase 2(2) · Unit 2 Chinese Comic Book Project (Seasons · Weather · Sickness)",
+        "sub_ko": "12/16 게시 · 마감일 미정 · 100점 · 6~8컷 · 7단계 스토리 구조",
+        "sub_en": "Posted Dec 16 · No due date · 100 pts · 6–8 panels · 7-step story structure",
+        "ctx_ko": "12/16(수) 11:35 Mandarin Phase 2(2)(Xin Zhao 선생님)에 100점 과제 「Unit 2 Create your own Chinese comic book about seasons (四季), weather (天气), and sickness (生病).」가 새로 게시되었습니다(마감일 미정). 첨부 문서 「Comic book project」의 Your Task: ① 그림으로 짧은 이야기 만들기 ② 그림마다 간단한 중국어 문장 ③ 이번 단원의 어휘와 문형 사용 ④ 처음·중간·끝이 분명한 이야기. Plan Your Comic Book: 6~8장의 그림(페이지·컷)으로, ① 介绍季节 ② 天气怎么样？ ③ 做什么？ ④ 我生病了！ ⑤ 去看医生 ⑥ 在家休息 ⑦ 我好多了！의 7단계 구조를 따릅니다.",
+        "ctx_en": "Posted Wed Dec 16 11:35 AM in Mandarin Phase 2(2) (Xin Zhao), 100 points, no due date set — 「Unit 2 Create your own Chinese comic book about seasons (四季), weather (天气), and sickness (生病).」 The attached doc 「Comic book project」 says — Your Task: drawings for each picture · simple Chinese sentences for each picture · vocabulary and sentence patterns from our unit · a story with a clear beginning, middle and ending. Plan Your Comic Book: 6–8 pictures (pages or panels) following the 7-step structure — ① 介绍季节 Introduce the season ② 天气怎么样？ Describe the weather ③ 做什么？ Activities ④ 我生病了！ Someone gets sick ⑤ 去看医生 Visit the doctor ⑥ 在家休息 Rest at home ⑦ 我好多了！ Getting better.",
+        "vocab": [
+          "季节 jìjié — season (계절) · 四季 sìjì — the four seasons (사계절): 春天 chūntiān spring · 夏天 xiàtiān summer · 秋天 qiūtiān autumn · 冬天 dōngtiān winter",
+          "天气 tiānqì — weather (날씨): 今天天气怎么样？ Jīntiān tiānqì zěnmeyàng? — How is the weather today?",
+          "晴天 qíngtiān sunny (맑음) · 阴天 yīntiān cloudy (흐림) · 下雨 xiàyǔ to rain (비가 오다) · 下雪 xiàxuě to snow (눈이 오다)",
+          "很热 hěn rè very hot (덥다) · 很冷 hěn lěng very cold (춥다) · 很暖和 hěn nuǎnhuo warm (따뜻하다) · 有点儿冷 yǒudiǎnr lěng a little cold (조금 춥다)",
+          "做什么 zuò shénme — what do (you) do? (무엇을 하나): 去滑雪 qù huáxuě go skiing · 去游泳 qù yóuyǒng go swimming · 踢足球 tī zúqiú play soccer · 堆雪人 duī xuěrén build a snowman · 打雪仗 dǎ xuězhàng have a snowball fight",
+          "生病 shēngbìng — to get sick (병에 걸리다) · 我生病了 wǒ shēngbìng le — I got sick (了 = a new change)",
+          "感冒 gǎnmào — catch a cold (감기) · 发烧 fāshāo — have a fever (열이 나다) · 咳嗽 késou — cough (기침하다) · 头疼 tóuténg — headache (머리가 아프다) · 肚子疼 dùzi téng — stomachache (배가 아프다)",
+          "看医生 kàn yīshēng / 看病 kànbìng — see a doctor (진찰을 받다) · 去医院 qù yīyuàn — go to the hospital (병원에 가다)",
+          "医生 yīshēng — doctor (의사) · 带 dài — take someone along (데리고 가다) · 让 ràng — tell / let someone do (…하게 하다)",
+          "多喝水 duō hē shuǐ — drink more water (물을 많이 마시다) · 多休息 duō xiūxi — rest more (많이 쉬다) · 吃药 chī yào — take medicine (약을 먹다)",
+          "在家休息 zài jiā xiūxi — rest at home (집에서 쉬다) · 好多了 hǎo duō le — much better (많이 좋아졌다)",
+          "因为…所以… yīnwèi… suǒyǐ… — because … so … (왜냐하면 … 그래서 …) · 一个星期以后 yí ge xīngqī yǐhòu — after one week (일주일 뒤)"
+        ],
+        "guide": [
+          {
+            "h_ko": "① 이 과제가 진짜 채점하는 것 — Big Idea",
+            "h_en": "① What the task really grades — the big idea",
+            "b_ko": "만화책은 <b>그림 솜씨 대회가 아니라 Unit 2 어휘·문형으로 이야기를 꺼내 쓰는 시험</b>입니다. 첨부 문서가 요구하는 네 가지가 그대로 채점표입니다: ① 그림마다 중국어 문장 1개 ② 이번 단원 어휘와 문형 사용 ③ 계절(四季)·날씨(天气)·병(生病)이라는 세 주제 ④ 처음·중간·끝이 분명한 이야기(6~8컷).<br><b>배우는 이유</b>: '날씨가 어떻다'와 '아프다'는 실생활 중국어에서 가장 먼저 쓰이는 말입니다. 여기에 <u>了(변화)</u> · <u>有点儿(조금)</u> · <u>因为…所以…(인과)</u>를 붙이면 단어 나열이 아니라 하나의 사건이 됩니다. 뒤의 말하기·쓰기 평가도 '정해진 어휘로 이어지는 이야기'를 요구합니다.",
+            "b_en": "The comic book is <b>not a drawing contest — it is a test of telling a story with the unit's own vocabulary and sentence patterns</b>. The attached doc lists four requirements, and they are the marking sheet: ① one simple Chinese sentence for every picture ② vocabulary and sentence patterns from our unit ③ the three themes — seasons (四季), weather (天气), sickness (生病) ④ a story with a clear beginning, middle and ending (6–8 panels).<br><b>Why it matters</b>: saying how the weather is and saying you are sick are the first phrases anyone uses in real Chinese. Add <u>了 (a change)</u>, <u>有点儿 (a little)</u> and <u>因为…所以… (because … so …)</u> and a list of words becomes one event. Later speaking and writing tasks ask for exactly that: connected sentences, not isolated words."
+          },
+          {
+            "h_ko": "② 7단계 스토리 뼈대 — 컷별 모범 문장",
+            "h_en": "② The 7-step story skeleton — a model sentence for each panel",
+            "b_ko": "이야기는 아래 순서 그대로 7컷을 만들면 됩니다. 6컷으로 줄일 때는 이웃한 단계끼리 합치고(①+② 또는 ⑤+⑥), ④ 아픔과 ⑦ 회복은 절대 빼지 마세요.<br><b>1. 介绍季节 — 계절 소개</b>: 我最喜欢冬天。(Wǒ zuì xǐhuan dōngtiān. — 나는 겨울을 가장 좋아한다)<br><b>2. 天气怎么样？ — 날씨</b>: 今天天气很冷，下雪了。(Jīntiān tiānqì hěn lěng, xià xuě le. — 오늘 날씨가 아주 춥고 눈이 왔다)<br><b>3. 做什么？ — 활동</b>: 我和朋友一起去滑雪，还堆了雪人。(Wǒ hé péngyou yìqǐ qù huáxuě, hái duī le xuěrén. — 나는 친구와 함께 스키를 타러 가고 눈사람도 만들었다)<br><b>4. 我生病了！ — 아픔</b>: 因为天气太冷，我穿得太少，所以我感冒了。(Yīnwèi tiānqì tài lěng, wǒ chuān de tài shǎo, suǒyǐ wǒ gǎnmào le. — 날씨가 너무 추운데 너무 얇게 입어서 감기에 걸렸다)<br><b>5. 去看医生 — 진찰</b>: 妈妈带我去医院看医生。医生说：“你感冒了，有点儿发烧。” (Māma dài wǒ qù yīyuàn kàn yīshēng. Yīshēng shuō: “Nǐ gǎnmào le, yǒudiǎnr fāshāo.” — 엄마가 병원에 데려가 의사 선생님을 만났다. 의사가 “감기에 걸렸고 약간 열이 난다”고 했다)<br><b>6. 在家休息 — 휴식</b>: 医生让我多喝水、多休息。我在家吃药、休息。(Yīshēng ràng wǒ duō hē shuǐ, duō xiūxi. Wǒ zài jiā chī yào, xiūxi. — 의사가 물을 많이 마시고 많이 쉬라고 했다. 나는 집에서 약을 먹고 쉰다)<br><b>7. 我好多了！ — 회복</b>: 一个星期以后，我好多了，我的病也好了。(Yí ge xīngqī yǐhòu, wǒ hǎo duō le, wǒ de bìng yě hǎo le. — 일주일 뒤 나는 많이 좋아졌고 병도 나았다)<br><b>8컷을 쓴다면</b> 마지막 컷을 교훈으로: 以后冬天我要多穿衣服。(Yǐhòu dōngtiān wǒ yào duō chuān yīfu. — 앞으로 겨울에는 옷을 많이 입어야겠다)",
+            "b_en": "Build the story in exactly this order; 7 panels = one step each. If you only have 6 panels, merge neighbours (①+② or ⑤+⑥) — never drop ④ getting sick or ⑦ getting better.<br><b>1. 介绍季节 Introduce the season</b>: 我最喜欢冬天。 (Wǒ zuì xǐhuan dōngtiān. — I like winter best.)<br><b>2. 天气怎么样？ Describe the weather</b>: 今天天气很冷，下雪了。 (Jīntiān tiānqì hěn lěng, xià xuě le. — It is very cold today, and it is snowing.)<br><b>3. 做什么？ Activities</b>: 我和朋友一起去滑雪，还堆了雪人。 (Wǒ hé péngyou yìqǐ qù huáxuě, hái duī le xuěrén. — My friend and I go skiing and built a snowman.)<br><b>4. 我生病了！ Someone gets sick</b>: 因为天气太冷，我穿得太少，所以我感冒了。 (Yīnwèi tiānqì tài lěng, wǒ chuān de tài shǎo, suǒyǐ wǒ gǎnmào le. — Because it was so cold and I was wearing too little, I caught a cold.)<br><b>5. 去看医生 Visit the doctor</b>: 妈妈带我去医院看医生。医生说：“你感冒了，有点儿发烧。” (Māma dài wǒ qù yīyuàn kàn yīshēng. Yīshēng shuō: “Nǐ gǎnmào le, yǒudiǎnr fāshāo.” — Mom took me to the hospital to see the doctor. The doctor said, “You have a cold and a slight fever.”)<br><b>6. 在家休息 Rest at home</b>: 医生让我多喝水、多休息。我在家吃药、休息。 (Yīshēng ràng wǒ duō hē shuǐ, duō xiūxi. Wǒ zài jiā chī yào, xiūxi. — The doctor told me to drink more water and rest more. I take my medicine and rest at home.)<br><b>7. 我好多了！ Getting better</b>: 一个星期以后，我好多了，我的病也好了。 (Yí ge xīngqī yǐhòu, wǒ hǎo duō le, wǒ de bìng yě hǎo le. — After one week I felt much better, and my illness was gone.)<br><b>If you use 8 panels</b>, add a closing lesson: 以后冬天我要多穿衣服。 (Yǐhòu dōngtiān wǒ yào duō chuān yīfu. — From now on I will wear more clothes in winter.)"
+          },
+          {
+            "h_ko": "③ 꼭 써야 할 문형 8개 (Sentence patterns)",
+            "h_en": "③ Eight sentence patterns to use",
+            "b_ko": "① <b>계절</b>: 你最喜欢什么季节？ — 我最喜欢冬天。 / 冬天来了。<br>② <b>날씨</b>: 今天天气怎么样？ — 今天天气很冷。 / 今天下雪了。 / 今天有点儿冷。<br>③ <b>활동</b>: 你在做什么？ — 我和朋友去滑雪。 / 我喜欢堆雪人。<br>④ <b>아픔</b>: 你怎么了？ — 我感冒了。 / 我头疼，还有点儿发烧。 / 我生病了。<br>⑤ <b>진찰</b>: 医生说什么？ — 医生说我感冒了。 / 医生让我多喝水，多休息。<br>⑥ <b>휴식</b>: 我在家休息，吃药。<br>⑦ <b>회복</b>: 你现在怎么样？ — 我好多了。 / 我的病好了。<br>⑧ <b>인과</b>: 因为…所以… — 因为天气太冷，我穿得太少，所以我感冒了。 (원인은 因为 뒤에, 결과는 所以 뒤에)",
+            "b_en": "① <b>Season</b>: 你最喜欢什么季节？ — 我最喜欢冬天。 / 冬天来了。<br>② <b>Weather</b>: 今天天气怎么样？ — 今天天气很冷。 / 今天下雪了。 / 今天有点儿冷。<br>③ <b>Activities</b>: 你在做什么？ — 我和朋友去滑雪。 / 我喜欢堆雪人。<br>④ <b>Sickness</b>: 你怎么了？ — 我感冒了。 / 我头疼，还有点儿发烧。 / 我生病了。<br>⑤ <b>Doctor</b>: 医生说什么？ — 医生说我感冒了。 / 医生让我多喝水，多休息。<br>⑥ <b>Rest</b>: 我在家休息，吃药。<br>⑦ <b>Recovery</b>: 你现在怎么样？ — 我好多了。 / 我的病好了。<br>⑧ <b>Cause</b>: 因为…所以… — 因为天气太冷，我穿得太少，所以我感冒了。 (cause after 因为, result after 所以)"
+          },
+          {
+            "h_ko": "④ 자주 하는 실수 10가지",
+            "h_en": "④ Ten mistakes to avoid",
+            "b_ko": "1) <b>그림만 있고 문장이 없음</b> — 그림마다 중국어 문장 1개가 반드시 있어야 합니다. 그림 솜씨는 채점 항목이 아닙니다.<br>2) <b>컷 수·단계 누락</b> — 6~8컷 안에서 7단계를 모두 다룹니다. ④ 아픔 → ⑦ 회복의 변화가 이야기의 핵심입니다.<br>3) <b>了 빠뜨림</b> — '아프게 되었다'는 <u>我生病了 · 我感冒了 · 发烧了</u>, '나았다'는 <u>好多了 · 好了</u>처럼 새 변화에 了를 붙입니다. 我感冒 (X).<br>4) <b>有点儿 vs 一点儿</b> — <u>有点儿 + 형용사</u>(有点儿冷 · 有点儿发烧), <u>一点儿 + 명사</u>(喝一点儿水). 자리를 바꾸면 틀립니다.<br>5) <b>的 · 得</b> — '옷을 너무 적게 입었다'는 <u>穿得太少</u>(정도보어 得), '입은 옷'은 <u>穿的衣服</u>(관형 的).<br>6) <b>太…了 짝</b> — 今天太冷了 (O) / 今天太冷 (X). 太가 있으면 문장 끝에 了를 꼭 씁니다.<br>7) <b>看医生 vs 去医生</b> — '병원에 가서 진찰 받다'는 <u>去看医生</u> 또는 <u>去医院看医生</u>. 去医生 (X).<br>8) <b>번체자·병음만 쓰기</b> — 이 반은 간체자 쓰기입니다: 天气(O) 天氣(X) · 医生(O) 醫生(X) · 发烧(O) 發燒(X). 병음만 쓰면 중국어 문장이 아닙니다.<br>9) <b>주어·시간 표현 흔들림</b> — '我' 한 사람의 이야기로 유지하고, 昨天 · 今天 · 一个星期以后 같은 시간 표현을 붙이세요.<br>10) <b>어순</b> — 시간 표현은 주어 앞이나 뒤에: 昨天我感冒了 = 我昨天感冒了. 我去医院昨天 (X).",
+            "b_en": "1) <b>No sentence</b> — every picture needs one Chinese sentence. Drawing skill is not on the marking sheet.<br>2) <b>Wrong panel count or missing step</b> — cover all 7 steps inside 6–8 panels. The change from ④ getting sick to ⑦ getting better is the heart of the story.<br>3) <b>Missing 了</b> — mark each new change: <u>我生病了 · 我感冒了 · 发烧了</u> and <u>好多了 · 好了</u>. 我感冒 (X).<br>4) <b>有点儿 vs 一点儿</b> — <u>有点儿 + adjective</u> (有点儿冷 · 有点儿发烧), <u>一点儿 + noun</u> (喝一点儿水). Swapping them is wrong.<br>5) <b>的 vs 得</b> — “wore too little” is <u>穿得太少</u> (degree complement 得); “the clothes I wore” is <u>穿的衣服</u> (possessive 的).<br>6) <b>太…了 pair</b> — 今天太冷了 (O) / 今天太冷 (X). Whenever 太 is used, close the sentence with 了.<br>7) <b>看医生 vs 去医生</b> — “go and see the doctor” is <u>去看医生</u> or <u>去医院看医生</u>. 去医生 (X).<br>8) <b>Traditional characters or pinyin only</b> — this class writes simplified characters: 天气(O) 天氣(X) · 医生(O) 醫生(X) · 发烧(O) 發燒(X). A line of pinyin alone is not a Chinese sentence.<br>9) <b>Shifting narrator or time</b> — keep one narrator (我) and add time words: 昨天 · 今天 · 一个星期以后.<br>10) <b>Word order</b> — a time word goes before or after the subject: 昨天我感冒了 = 我昨天感冒了. 我去医院昨天 (X)."
+          },
+          {
+            "h_ko": "⑤ 다음 개념으로 — 어디에 이어지나",
+            "h_en": "⑤ Where this goes next",
+            "b_ko": "· 이 7단계는 Unit 2 듣기 연습 《我感冒了》의 이야기와 같은 뼈대입니다(有点冷 → 很累 → 头疼 → 多喝水·多休息 → 好了). 만화의 문장을 소리 내어 읽으면 말하기 평가도 함께 준비됩니다.<br>· <u>因为…所以…</u> · <u>了</u> · <u>有点儿</u> · <u>太…了</u>는 다음 단원의 자기소개·경험 말하기에서 그대로 다시 나옵니다.<br>· 다음 단원에서 더 긴 글(일기·편지)을 쓸 때도 '처음 → 문제 → 해결 → 끝'의 같은 구조를 씁니다. 지금 7컷을 제대로 만들면 뒤의 쓰기 과제가 쉬워집니다.",
+            "b_en": "· These 7 steps are the same skeleton as the Unit 2 listening story 《我感冒了》 (有点冷 → 很累 → 头疼 → 多喝水·多休息 → 好了). Reading your comic sentences aloud is speaking practice at the same time.<br>· <u>因为…所以…</u> · <u>了</u> · <u>有点儿</u> · <u>太…了</u> all come back in the next unit's self-introduction and experience speaking tasks.<br>· Longer writing (a diary or letter) in later units uses the same shape — beginning → problem → solution → ending. Build these 7 panels properly now and the next writing task becomes easy."
+          }
+        ],
+        "khan": [],
+        "youtube": [
+          {
+            "title_ko": "我感冒了 | Slow Chinese Stories Beginner (Chinese Listening Practice HSK 2/3)",
+            "title_en": "我感冒了 | Slow Chinese Stories Beginner (Chinese Listening Practice HSK 2/3)",
+            "desc_ko": "Unit 2 듣기 연습 《我感冒了》 원본 영상 — 날씨 → 아픔 → 병원 → 회복의 같은 이야기를 느린 중국어로 듣습니다",
+            "desc_en": "The original video from the Unit 2 Listening Practice — the same weather → sick → doctor → recovery story in slow Chinese",
+            "url": "https://www.youtube.com/watch?v=iamQclBCfoY"
+          },
+          {
+            "title_ko": "Learn Seasons in Mandarin Chinese — Learn Chinese with Emma (3:43)",
+            "title_en": "Learn Seasons in Mandarin Chinese — Learn Chinese with Emma (3:43)",
+            "desc_ko": "봄·여름·가을·겨울(四季)과 '你最喜欢什么季节？ — 我最喜欢…' 문형을 천천히 가르치는 영상",
+            "desc_en": "The four seasons and the pattern 你最喜欢什么季节？ — 我最喜欢… taught slowly",
+            "url": "https://www.youtube.com/watch?v=omH1iDk75LA"
+          },
+          {
+            "title_ko": "Learn Chinese for kids — Weather 学中文-天气 (4:25)",
+            "title_en": "Learn Chinese for kids — Weather 学中文-天气 (4:25)",
+            "desc_ko": "太阳·雨·雪·风 등 날씨 단어를 병음·간체자로 익히는 영상 — 2번 컷 날씨 패널에 바로 쓸 단어",
+            "desc_en": "Weather words (sun, rain, snow, wind) with pinyin and simplified characters — words you can put straight into panel 2",
+            "url": "https://www.youtube.com/watch?v=iZ9VP2ansh8"
+          },
+          {
+            "title_ko": "Four Seasons: Draw & Learn Chinese 一年四季 (9:55)",
+            "title_en": "Four Seasons: Draw & Learn Chinese 一年四季 (9:55)",
+            "desc_ko": "그림으로 배우는 사계절 이야기 — '계절 소개 → 무엇을 하나' 컷을 구상할 때 참고",
+            "desc_en": "A drawn four-seasons story — a good model for the 'introduce the season → what we do' panels",
+            "url": "https://www.youtube.com/watch?v=xj5BTSXPfRs"
+          }
+        ],
+        "questions": [
+          {
+            "q_en": "Plan a 7-panel comic book that follows the unit's story structure (1. 介绍季节 → 2. 天气怎么样？ → 3. 做什么？ → 4. 我生病了！ → 5. 去看医生 → 6. 在家休息 → 7. 我好多了！). For each panel write the Chinese sentence you would put under the drawing (with pinyin), then say what drawing goes with it.",
+            "q_ko": "(7단계 구조로 7컷 만화를 계획하세요. 각 컷 아래에 넣을 중국어 문장과 병음을 쓰고, 어떤 그림을 그릴지도 적으세요.)",
+            "a_en": "<b>① The 7 panels — one sentence and one drawing each</b>\n1. <b>介绍季节</b> — 我最喜欢冬天。 (Wǒ zuì xǐhuan dōngtiān. — I like winter best.) / Drawing: a snowy day, the narrator in a warm coat.\n2. <b>天气怎么样？</b> — 今天天气很冷，下雪了。 (Jīntiān tiānqì hěn lěng, xià xuě le. — It is very cold today, and it is snowing.) / Drawing: snow falling, a thermometer or a thick scarf.\n3. <b>做什么？</b> — 我和朋友一起去滑雪，还堆了雪人。 (Wǒ hé péngyou yìqǐ qù huáxuě, hái duī le xuěrén. — My friend and I go skiing and built a snowman.) / Drawing: two children on a slope and a snowman.\n4. <b>我生病了！</b> — 因为天气太冷，我穿得太少，所以我感冒了。 (Yīnwèi tiānqì tài lěng, wǒ chuān de tài shǎo, suǒyǐ wǒ gǎnmào le. — Because it was so cold and I was wearing too little, I caught a cold.) / Drawing: the child in bed, a thermometer, a tired face.\n5. <b>去看医生</b> — 妈妈带我去医院看医生。医生说：“你感冒了，有点儿发烧。” (Māma dài wǒ qù yīyuàn kàn yīshēng. Yīshēng shuō: “Nǐ gǎnmào le, yǒudiǎnr fāshāo.” — Mom took me to the hospital to see the doctor. The doctor said, “You have a cold and a slight fever.”) / Drawing: a clinic, the doctor with a stethoscope.\n6. <b>在家休息</b> — 医生让我多喝水、多休息。我在家吃药、休息。 (Yīshēng ràng wǒ duō hē shuǐ, duō xiūxi. Wǒ zài jiā chī yào, xiūxi. — The doctor told me to drink more water and rest more. I take my medicine and rest at home.) / Drawing: a glass of water, medicine, a blanket.\n7. <b>我好多了！</b> — 一个星期以后，我好多了，我的病也好了。 (Yí ge xīngqī yǐhòu, wǒ hǎo duō le, wǒ de bìng yě hǎo le. — After a week I felt much better, and my illness was gone.) / Drawing: the narrator smiling and running outside.\n\n<b>② Why this earns the 100 points</b>\n• Every panel has <u>one drawing + one Chinese sentence</u> — the task's first two requirements.\n• The words are the unit's own: 季节 · 天气 · 下雪 · 滑雪 · 生病 · 感冒 · 发烧 · 看医生 · 医院 · 休息 · 好多了 — the third requirement.\n• The story has a real <u>beginning (1–2) → middle / problem (3–4) → resolution (5–7)</u> — the fourth requirement.\n• The change particle 了 marks every new stage: 下雪了 → 感冒了 → 好了.\n\n<b>③ If you only have 6 panels</b>\nMerge 1+2 (我最喜欢冬天。今天天气很冷，下雪了。) or 5+6 (医生说我感冒了，让我在家多喝水、多休息。). Never drop panel 4 (getting sick) or panel 7 (getting better) — the change from sick to better is the heart of the story.\n\n<b>④ Before you write on the paper</b>\nWrite the sentence first, then draw the picture to match it — not the other way round. Check the simplified characters: 天气 (not 天氣), 医生 (not 醫生).",
+            "a_ko": "① 7컷 — 컷마다 문장 하나, 그림 하나\n1. 介绍季节 — 我最喜欢冬天。 (Wǒ zuì xǐhuan dōngtiān. — 나는 겨울을 가장 좋아한다) / 그림: 눈 오는 날, 두꺼운 외투를 입은 주인공.\n2. 天气怎么样？ — 今天天气很冷，下雪了。 (오늘 날씨가 아주 춥고 눈이 왔다) / 그림: 눈 내리는 하늘, 온도계 또는 목도리.\n3. 做什么？ — 我和朋友一起去滑雪，还堆了雪人。 (나는 친구와 함께 스키를 타고 눈사람도 만들었다) / 그림: 눈밭의 친구 둘과 눈사람.\n4. 我生病了！ — 因为天气太冷，我穿得太少，所以我感冒了。 (날씨가 너무 추운데 너무 얇게 입어서 감기에 걸렸다) / 그림: 침대에 누운 아이, 체온계, 힘없는 표정.\n5. 去看医生 — 妈妈带我去医院看医生。医生说：“你感冒了，有点儿发烧。” (엄마가 병원에 데려갔고 의사가 “감기에 걸렸고 약간 열이 난다”고 했다) / 그림: 진료실, 청진기를 든 의사.\n6. 在家休息 — 医生让我多喝水、多休息。我在家吃药、休息。 (의사가 물을 많이 마시고 쉬라고 했다. 나는 집에서 약을 먹고 쉰다) / 그림: 물컵, 약, 담요.\n7. 我好多了！ — 一个星期以后，我好多了，我的病也好了。 (일주일 뒤 많이 좋아졌고 병도 나았다) / 그림: 웃으며 밖에서 뛰는 주인공.\n\n② 왜 이 계획이 100점인가\n· 컷마다 <u>그림 1 + 중국어 문장 1</u> — 과제의 첫 두 요건.\n· 단원 어휘를 그대로 씀: 季节 · 天气 · 下雪 · 滑雪 · 生病 · 感冒 · 发烧 · 看医生 · 医院 · 休息 · 好多了 — 세 번째 요건.\n· 이야기에 <u>처음(1~2) → 중간·문제(3~4) → 해결(5~7)</u>가 있음 — 네 번째 요건.\n· 변화의 了가 단계마다 붙음: 下雪了 → 感冒了 → 好了.\n\n③ 6컷만 쓴다면\n1+2를 합치거나(我最喜欢冬天。今天天气很冷，下雪了。) 5+6을 합칩니다(医生说我感冒了，让我在家多喝水、多休息。). 4번(아픔)과 7번(회복)은 절대 빼지 마세요 — 아픔에서 회복으로 가는 변화가 이야기의 핵심입니다.\n\n④ 종이에 그리기 전에\n그림을 먼저 그리지 말고 문장을 먼저 쓴 뒤 그림을 맞춥니다. 간체자 확인: 天气(天氣 X), 医生(醫生 X)."
+          },
+          {
+            "q_en": "Choose the correct word and explain why: (a) 今天天气 有点儿 / 一点儿 冷。 (b) 我喝 有点儿 / 一点儿 水。 (c) 我感冒 [ 了 / nothing ] and 我昨天穿得 [ 的 / 得 ] 太少。 (d) 今天太冷 [ 了 / nothing ]! Then answer aloud: 今天天气怎么样？ 你怎么了？ 医生说让你做什么？",
+            "q_ko": "(알맞은 말을 고르고 이유를 설명하세요: (a)(b) 有点儿/一点儿, (c) 了·的/得, (d) 太…了. 그런 다음 문형으로 今天天气怎么样？ · 你怎么了？ · 医生说让你做什么？에 소리 내어 답해 보세요.)",
+            "a_en": "<b>① The answers</b>\n(a) 今天天气<u>有点儿</u>冷。 — 有点儿 goes <u>before an adjective</u> and carries a slight negative: \"a bit (too) cold\".\n(b) 我喝<u>一点儿</u>水。 — 一点儿 goes <u>before a noun</u> (一点儿水 = a little water). Swapping them gives the ungrammatical 有点儿水 / 一点儿冷.\n(c) 我感冒<u>了</u>。 — 了 marks a <u>change of state</u>: I was fine, now I have a cold; without 了 the sentence sounds unfinished. And 我昨天穿<u>得</u>太少。 — 得 links a verb to its degree: HOW MUCH you wore is 太少. 的 would belong to “the clothes I wore” (我穿的衣服).\n(d) 今天太冷<u>了</u>! — 太 + adjective always closes with 了 (太…了). The same pair sits inside 我穿得太少了 and 天气太冷了.\n\n<b>② Model spoken answers</b>\n• 今天天气怎么样？ — 今天天气很冷，还有点儿风。 (Hěn lěng, hái yǒudiǎnr fēng. — Very cold, and a little windy.)\n• 你怎么了？ — 我头疼，还有点儿发烧。 / 我感冒了。 (I have a headache and a slight fever. / I caught a cold.)\n• 医生说让你做什么？ — 医生让我多喝水、多休息，还要吃药。 (Yīshēng ràng wǒ duō hē shuǐ, duō xiūxi, hái yào chī yào. — The doctor told me to drink more water, rest more, and take medicine.)\n\n<b>③ The grammar behind all four</b>\n• 了 = \"now it is different\": 下雪了 · 我感冒了 · 我生病了 · 我好多了 · 我的病好了.\n• 有点儿 + adjective vs 一点儿 + noun.\n• 得 = degree complement after a verb; 的 = possessive, before a noun.\n• 太…了 is a fixed pair — never half of it.\n\n<b>④ One-line habit check</b>\nAfter each sentence ask: \"is the word on the right side of the word it describes?\" 有点儿 → adjective · 一点儿 → noun · 得 → after the verb · 的 → before the noun.",
+            "a_ko": "① 정답\n(a) 今天天气有点儿冷。 — 有点儿는 <u>형용사 앞</u>에 오며 약간 부정적인 '조금 (너무) 춥다'의 뜻입니다.\n(b) 我喝一点儿水。 — 一点儿은 <u>명사 앞</u>(一点儿水 = 물 조금). 바꿔 쓰면 有点儿水 / 一点儿冷이 되어 틀립니다.\n(c) 我感冒了。 — 了는 <u>상태의 변화</u>: 아까는 괜찮았는데 지금은 감기에 걸렸다. 了가 없으면 문장이 끝나지 않은 느낌입니다. 그리고 我昨天穿得太少。 — 得는 동사와 정도(얼마나 입었는지 = 太少)를 이어 줍니다. 的는 '내가 입은 옷'(我穿的衣服)에 씁니다.\n(d) 今天太冷了! — 太 + 형용사는 항상 了로 닫습니다(太…了). 我穿得太少了, 天气太冷了도 같은 짝입니다.\n\n② 말하기 모범 답안\n· 今天天气怎么样？ — 今天天气很冷，还有点儿风。 (아주 춥고 바람도 조금 분다)\n· 你怎么了？ — 我头疼，还有点儿发烧。 / 我感冒了。 (머리가 아프고 열도 조금 난다 / 감기에 걸렸다)\n· 医生说让你做什么？ — 医生让我多喝水、多休息，还要吃药。 (의사가 물을 많이 마시고 많이 쉬라고, 그리고 약도 먹으라고 했다)\n\n③ 네 문제의 공통 문법\n· 了 = '이제 달라졌다': 下雪了 · 我感冒了 · 我生病了 · 我好多了 · 我的病好了.\n· 有点儿 + 형용사 vs 一点儿 + 명사.\n· 得 = 동사 뒤 정도보어 / 的 = 명사 앞 관형어.\n· 太…了는 한 짝 — 반만 쓰면 틀립니다.\n\n④ 한 줄 습관 점검\n문장을 쓴 뒤 '그 말이 꾸미는 말의 올바른 자리에 있는가?'를 묻습니다: 有点儿 → 형용사 앞 · 一点儿 → 명사 앞 · 得 → 동사 뒤 · 的 → 명사 앞."
+          },
+          {
+            "q_en": "Find and fix the five mistakes in this panel script: 「我最喜欢冬天。昨天天气太冷，我穿太少的衣服，所以感冒。妈妈带我去医院看医生。医生说：“你有点儿发烧，多一点儿休息。”一个星期以后，我好了多了，我的病好了！」",
+            "q_ko": "(아래 대본에서 다섯 가지 실수를 찾아 고치세요: 「我最喜欢冬天。昨天天气太冷，我穿太少的衣服，所以感冒。妈妈带我去医院看医生。医生说：“你有点儿发烧，多一点儿休息。”一个星期以后，我好了多了，我的病好了！」)",
+            "a_en": "<b>① The five mistakes and their fixes</b>\n1. 昨天天气太冷 → 昨天天气<u>太冷了</u>。 — 太 must be closed by 了 (太…了 pair).\n2. 我穿太少的衣服 → 我穿<u>得</u>太少<u>了</u>。 — \"how much I wore\" is a degree after the verb: 穿 + 得 + 太少 (你穿的衣服太少 is also possible, with 的 for \"the clothes\").\n3. 所以感冒 → 所以<u>我</u>感冒<u>了</u>。 — 所以 needs its own subject and the new state takes 了 (I was fine → now I have a cold).\n4. 多一点儿休息 → <u>多休息</u>。 — 多 + verb (多喝水 · 多休息) means \"do more of it\". 一点儿 goes before a noun, not before a verb like 休息.\n5. 我好了多了 → 我<u>好多了</u>。 — 好多了 is a fixed phrase (adjective + 多了 = much more …).\n\n<b>② The corrected script</b>\n我最喜欢冬天。昨天天气太冷了，我穿得太少了，所以我感冒了。妈妈带我去医院看医生。医生说：“你有点儿发烧，多喝水、多休息。”一个星期以后，我好多了，我的病也好了！\n\n<b>③ Notice what is already correct</b>\n• 有点儿发烧 — 有点儿 + adjective is right (not 一点儿).\n• 去医院看医生 — the right way to say \"go to the hospital and see the doctor\".\n• 你感冒了 / 我的病好了 — 了 marks the change both ways.\n• The story already has a beginning (winter) → problem (sick) → solution (doctor, rest) → ending (better). Do not change that.\n\n<b>④ The one check that catches most of these</b>\nRead each sentence and ask three questions: (1) Is there a subject? (2) Does every new state have 了? (3) Is 太 closed by 了? Fix the sentence yourself once before you draw the panel.",
+            "a_ko": "① 다섯 가지 실수와 고침\n1. 昨天天气太冷 → 昨天天气太冷了。 — 太는 반드시 了로 닫습니다(太…了).\n2. 我穿太少的衣服 → 我穿得太少了。 — '얼마나 입었는지'는 동사 뒤 정도보어: 穿 + 得 + 太少. (你穿的衣服太少처럼 '입은 옷'이면 的를 씁니다.)\n3. 所以感冒 → 所以我感冒了。 — 所以 뒤에는 주어가 있어야 하고, 새 상태이므로 了를 붙입니다.\n4. 多一点儿休息 → 多休息。 — 多 + 동사(多喝水 · 多休息)는 '많이 하다'. 一点儿은 명사 앞에 오며 동사 休息 앞에는 쓰지 않습니다.\n5. 我好了多了 → 我好多了。 — 好多了는 굳어진 표현(형용사 + 多了 = 훨씬 더 …).\n\n② 고친 대본\n我最喜欢冬天。昨天天气太冷了，我穿得太少了，所以我感冒了。妈妈带我去医院看医生。医生说：“你有点儿发烧，多喝水、多休息。”一个星期以后，我好多了，我的病也好了！\n\n③ 이미 잘 쓴 부분\n· 有点儿发烧 — 有点儿 + 형용사(1번 문제 정답 형).\n· 去医院看医生 — '병원에 가서 진찰 받다'의 맞는 표현.\n· 你感冒了 / 我的病好了 — 了가 양방향 변화를 표시.\n· 이야기 구조는 이미 처음(겨울) → 문제(아픔) → 해결(의사·휴식) → 결말(회복). 여기는 바꾸지 마세요.\n\n④ 이런 실수를 대부분 잡는 한 가지 점검\n문장마다 세 가지를 묻습니다: ① 주어가 있는가? ② 새 상태마다 了가 있는가? ③ 太가 了로 닫혔는가? 그림을 그리기 전에 문장을 한 번 스스로 고쳐 보세요."
+          },
+          {
+            "q_en": "A classmate drew 12 beautiful panels but wrote no Chinese sentences and skipped the doctor visit. Another drew 6 rough stick-figure panels, with one clear Chinese sentence in each, the unit's words, and a beginning, middle and ending. Which one follows the task? Justify your answer with the task's own wording, then list your pre-submit checklist.",
+            "q_ko": "(한 친구는 예쁜 그림 12컷을 그렸지만 중국어 문장이 없고 병원 장면도 빠졌습니다. 다른 친구는 간단한 막대 그림 6컷에 컷마다 분명한 중국어 문장을 넣고 단원 어휘와 처음·중간·끝을 살렸습니다. 어느 쪽이 과제에 맞는지 과제 문구를 들어 설명하고, 제출 전 체크리스트를 적어 보세요.)",
+            "a_en": "<b>① The second student matches the task</b>\nThe attached doc says the comic <u>must include</u>: drawings for each picture · simple Chinese sentences for each picture · vocabulary and sentence patterns from our unit · a story with a clear beginning, middle and ending. And Plan Your Comic Book says it should have <u>6–8 pictures (pages or panels)</u> following the 7-step structure.\nThe first student misses three of the four: 12 panels is outside 6–8; no Chinese sentences means no unit vocabulary or sentence patterns; skipping the doctor visit removes the middle step (去看医生) and breaks the story arc. \"Beautiful drawings\" is not on the list of requirements.\nThe second student meets every line: 6 panels is inside the range, one Chinese sentence per panel, unit words (天气 · 感冒 · 看医生 · 休息 · 好多了), and a clear arc — season → weather → sick → doctor → rest → better.\n\n<b>② A legal way to fit 7 steps into 6 panels</b>\n1. 介绍季节 + 2. 天气怎么样？ → 我最喜欢冬天。今天天气很冷，下雪了。\n3. 做什么？ → 我和朋友一起去滑雪。\n4. 我生病了！ → 因为天气太冷，我穿得太少，所以我感冒了。\n5. 去看医生 → 妈妈带我去医院看医生，医生让我多喝水、多休息。\n6. 在家休息 → 我在家吃药、休息。\n7. 我好多了！ → 一个星期以后，我好多了。\n(You may merge 1+2 or 5+6 — but keep both the getting-sick panel and the getting-better panel.)\n\n<b>③ Pre-submit checklist</b>\n□ 6–8 panels (pages) □ a drawing in every panel □ one simple Chinese sentence under every drawing □ unit words present (season · weather · sickness) □ sentence patterns from the guide (怎么样 · 有点儿 · 因为…所以… · 了 · 太…了) □ beginning (1–2) · middle (3–5) · ending (6–7) □ simplified characters correct (天气 · 医生) □ title and your name on the cover □ turned in through Google Classroom — the doc is view-only, so add your own file or photos □ read each sentence aloud once; if you cannot say it, simplify it.\n\n<b>④ Why the marks are about language, not art</b>\nThe task's own sentence says: \"You will tell a short story <u>through drawings and simple Chinese sentences</u>.\" The drawing carries the scene; the sentence carries the language being graded. A clear stick figure is enough for \"snow + skiing + sick in bed\" — the grader reads the Chinese.",
+            "a_ko": "① 두 번째 친구가 과제에 맞습니다\n첨부 문서가 <u>반드시 포함하라</u>고 한 네 가지: 그림마다 그림 · 그림마다 간단한 중국어 문장 · 우리 단원의 어휘와 문형 · 처음·중간·끝이 분명한 이야기. 그리고 Plan Your Comic Book은 <u>6~8장의 그림(페이지·컷)</u>으로 7단계 구조를 따르라고 합니다.\n첫 친구는 네 가지 중 셋을 놓쳤습니다: 12컷은 6~8 범위 밖, 중국어 문장이 없어 단원 어휘·문형도 없음, 병원 장면을 빼서 중간 단계(去看医生)와 이야기 흐름이 끊김. '예쁜 그림'은 채점 항목에 없습니다.\n두 번째 친구는 모든 줄을 충족합니다: 6컷은 범위 안, 컷마다 중국어 문장 1개, 단원 어휘(天气·感冒·看医生·休息·好多了), 그리고 명확한 흐름 — 계절 → 날씨 → 아픔 → 병원 → 휴식 → 회복.\n\n② 7단계를 6컷에 담는 올바른 방법\n1. 介绍季节 + 2. 天气怎么样？ → 我最喜欢冬天。今天天气很冷，下雪了。\n3. 做什么？ → 我和朋友一起去滑雪。\n4. 我生病了！ → 因为天气太冷，我穿得太少，所以我感冒了。\n5. 去看医生 → 妈妈带我去医院看医生，医生让我多喝水、多休息。\n6. 在家休息 → 我在家吃药、休息。\n7. 我好多了！ → 一个星期以后，我好多了。\n(1+2 또는 5+6을 합칠 수 있지만, 아픔 컷과 회복 컷은 반드시 남깁니다.)\n\n③ 제출 전 체크리스트\n□ 6~8컷 □ 컷마다 그림 □ 그림마다 간단한 중국어 문장 1개 □ 단원 어휘(계절·날씨·병) 포함 □ 가이드 문형(怎么样·有点儿·因为…所以…·了·太…了) 사용 □ 처음(1~2)·중간(3~5)·끝(6~7) □ 간체자 확인(天气·医生) □ 표지에 제목과 이름 □ 구글 클래스룸으로 제출 — 문서는 보기 전용이므로 내 파일·사진으로 첨부 □ 각 문장을 소리 내어 한 번 읽기 — 못 읽으면 더 쉽게 고치기.\n\n④ 왜 그림이 아니라 언어로 점수가 나는가\n과제 문장 그대로: “You will tell a short story <u>through drawings and simple Chinese sentences</u>.” 그림은 장면을, 문장은 채점 대상인 언어를 담습니다. '눈 + 스키 + 아픈 사람'을 막대 그림으로 분명히 그리면 충분합니다 — 채점자가 읽는 것은 중국어입니다."
+          }
+        ]
       }
     ]
   };
   var PREP_TODO_KEY='prep_done:', PREP_SEEN_KEY='prep_seen:';
   var prepState={ subj:'all', needOnly:false, q:'', open:{'math-unit2-3d-shapes-20261210':true}, openDone:{} };
-  /* 과목 순서는 과학 → 수학 → 영어 → I&S → 기타로 항상 고정한다(빈 과목도 자리를 지킨다). */
-  var PREP_SUBJ_ORDER=['science','math','english','iands','other'];
+  /* 과목 순서는 과학 → 수학 → 영어 → I&S → 중국어 → 기타로 항상 고정한다(빈 과목도 자리를 지킨다). */
+  var PREP_SUBJ_ORDER=['science','math','english','iands','mandarin','other'];
   function prepSubjects(){
     var by={};
     (PREP_DATA.subjects||[]).forEach(function(s){ by[s.key]=s; });
