@@ -1971,6 +1971,19 @@
     *,*::before,*::after{animation:none!important;transition:none!important}
   }
 
+
+  /* ── 📈 기울기·변화율 실험실(rate) · 📊 데이터 처리 실험실(datalab) — 2026-12-25 ── */
+  .rl .tbl-scroll{overflow-x:auto}
+  .rl-tbl{width:100%; border-collapse:collapse; margin:6px 0 8px; font-size:12px}
+  .rl-tbl th,.rl-tbl td{border:1px solid var(--line); padding:5px 8px; text-align:right}
+  .rl-tbl th{color:var(--ink2); font-weight:800; background:var(--bg); text-align:center}
+  .dl-checks{display:flex; flex-direction:column; gap:6px; margin:10px 0 2px}
+  .dl-chk{display:block; width:100%; text-align:left; font:inherit; font-size:12.5px; font-weight:700; color:var(--ink2);
+    background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:9px 11px; min-height:44px; cursor:pointer; line-height:1.35}
+  .dl-chk.on{background:var(--accent-soft); border-color:var(--accent); color:var(--ink)}
+  .dl-chk:active{transform:scale(.98)}
+  @media (min-width:760px){ .rl-tbl{font-size:13.5px} .dl-chk{font-size:13.5px} }
+
 </style>
 </head>
 <body class="locked">
@@ -3179,7 +3192,7 @@
   }
   /* ═════════════ 📚 예습 과정 (Chapter Prep) — 새 챕터 선행·예습 트랙 ═════════════ */
   var PREP_DATA = {
-    updated: "2026-12-20 22:45 KST",
+    updated: "2026-12-25 01:40 KST",
     subjects: [
       { key:"science", ko:"과학 · MYP Science [4]", en:"Science · MYP [4]", ico:"🔬" },
       { key:"math",    ko:"수학 · MYP Math [6]",   en:"Math · MYP [6]",   ico:"📐" },
@@ -4761,6 +4774,405 @@
   }
  ]
 },
+{
+ "id": "math-unit3-rate-slope-20261225",
+ "sk": "math",
+ "date": "2026-12-25",
+ "isNew": true,
+ "widget": "rate",
+ "take_ko": "기울기 = 세로 변화 ÷ 가로 변화 — 이것은 '1초에 몇 cm'라는 단위 비율과 같은 말입니다. 바퀴 지름 10 cm · 기어비 3이면 속도는 π×10÷3 ≈ 10.5 cm/s이고, 거리–시간 그래프의 기울기 · 표의 변화량 · 식 d = vt가 모두 같은 수를 가리킵니다.",
+ "take_en": "Slope = rise ÷ run — the same idea as a unit rate, 'how many cm per second'. A 10 cm wheel with a gear ratio of 3 gives a speed of π × 10 ÷ 3 ≈ 10.5 cm/s, and the slope on the graph, the change in the table and the equation d = vt all point at the same number.",
+ "title_ko": "Unit 3: Rates, Slope & Linear Models — 비율·변화율·기울기로 모델링하기",
+ "title_en": "Unit 3: Rates, Slope & Linear Models — modelling change with unit rates",
+ "sub_ko": "겨울방학 심화 · Unit 1 비율·변화율 + Unit 2 식 연결 · 위젯 3장면 · 6문항",
+ "sub_en": "Winter deep-dive · bridges Unit 1 rates and Unit 2 algebra · 3-scene widget · 6 questions",
+ "ctx_ko": "Unit 1(Ratios, Rates & Data)의 단위 비율과 Unit 2(Shapes & Algebra)의 식 사이에는 다리 하나가 있습니다 — 기울기(slope)입니다. 이 카드는 ① 거리–시간 그래프에서 rise ÷ run으로 기울기를 읽고, ② VEX IQ 로봇의 바퀴 지름과 기어비로 1초에 가는 거리를 예측하며, ③ 표 → 식 d = vt → 예측으로 이어 가는 세 장면을 한 위젯에서 보여 줍니다. 세 장면은 같은 슬라이더(바퀴 지름 · 기어비 · 시간)로 함께 움직입니다. 학교가 새로 공지한 과제가 아니라 피클이 만든 겨울방학 심화(Winter Prep 확장) 챕터이며, 영문이 기본이고 괄호 안에 한글 포인트가 있습니다. 실측 프로필: Star 360 렉사일 1500점대(성인 원서 수준)로 영어 독해는 이미 강점 — 이 카드의 목표는 읽은 것을 영문 한 문장으로 '설명·서술'하는 힘(IB 수학 Criterion C의 서술형 답안)입니다.",
+ "ctx_en": "There is one bridge between Unit 1 (Ratios, Rates & Data) and Unit 2 (Shapes & Algebra): the slope. This card has three scenes in one widget — ① read the slope of a distance–time graph as rise ÷ run, ② predict how far a VEX IQ robot travels in one second from its wheel diameter and gear ratio, and ③ move from a table to the equation d = vt and use it to predict. All three scenes share the same sliders (wheel diameter, gear ratio, time). It is Pickle's winter deep-dive (a Winter Prep extension), not a new assignment announced by the school — English first, Korean points in brackets. Measured profile: Star 360 Lexile in the 1500s (adult-reading level) — reading is already a strength; this card's target is explaining it in written English (the IB maths Criterion C written answer).",
+ "vocab": [
+  "Rate / Unit rate — how much per 1 unit (변화율 · 단위 비율)",
+  "Slope = rise ÷ run = Δy ÷ Δx (기울기)",
+  "Proportional relationship: y = kx, passes through (0, 0) (비례 관계)",
+  "Linear model: y = mx + b (일차 모델)",
+  "Gear ratio = driven teeth ÷ driver teeth (기어비)",
+  "Circumference C = πd (원의 둘레)",
+  "Speed v = distance ÷ time (속도)",
+  "Prediction / extrapolation (예측 · 외삽)"
+ ],
+ "guide": [
+  {
+   "h_ko": "① 기울기 = 세로 변화 ÷ 가로 변화 — 단위 비율의 다른 이름",
+   "h_en": "① Slope = rise ÷ run — another name for a unit rate",
+   "b_ko": "<b>Slope(기울기)</b>는 직선 위 두 점 사이의 <b>세로 변화(rise) ÷ 가로 변화(run)</b>입니다. 가로축이 시간, 세로축이 거리라면 기울기는 '1초에 몇 cm' — 바로 <b>unit rate(단위 비율)</b>입니다. 직선이므로 어느 두 점을 골라도 기울기는 같습니다. 오른쪽으로 갈 때 직선이 올라가면 양수, 내려가면 음수입니다. y축을 (0, b)에서 만나면 식은 <b>y = mx + b</b>이고 b는 시간 0일 때의 값(출발점)입니다.",
+   "b_en": "<b>Slope</b> is <b>rise ÷ run</b> between two points on a line. If the x-axis is time and the y-axis is distance, the slope is 'how many cm per second' — a <b>unit rate</b>. Any two points give the same slope because the line is straight. Going right, a rising line has positive slope and a falling line has negative slope. If the line meets the y-axis at (0, b), the equation is <b>y = mx + b</b>, and b is the value when time = 0 (the starting point)."
+  },
+  {
+   "h_ko": "② VEX 로봇: 바퀴 한 바퀴 = πd, 기어비 = driven ÷ driver",
+   "h_en": "② VEX robot: one wheel turn = πd, gear ratio = driven ÷ driver",
+   "b_ko": "바퀴가 <b>한 바퀴</b> 굴러가면 로봇은 원의 둘레만큼, 즉 <b>C = πd</b> 만큼 갑니다(지름 d cm → 약 3.14 × d cm). 12개 이빨 모터 기어가 36개 이빨 기어를 돌리면 모터가 3번 돌 때 바퀴는 1번 돕니다 — <b>gear ratio = driven ÷ driver = 36 ÷ 12 = 3</b>. 그래서 <b>모터 1회전당 이동 거리 = C ÷ gear ratio</b>이고, 모터가 60 rpm(초당 1회전)이면 <b>속도 v = πd ÷ gear ratio</b> cm/s입니다. 모터 회전수를 그대로 바퀴 회전수로 쓰면 기어비만큼 빠르게 계산되어 답이 눈에 띄게 틀립니다.",
+   "b_en": "One turn of the wheel rolls the robot along the circle's circumference, <b>C = πd</b> (a wheel of diameter d cm travels about 3.14 × d cm per turn). When a 12-tooth motor gear drives a 36-tooth gear, the wheel turns once for every three motor turns — <b>gear ratio = driven ÷ driver = 36 ÷ 12 = 3</b>. So <b>distance per motor turn = C ÷ gear ratio</b>; with the motor at 60 rpm (one turn per second), the <b>speed v = πd ÷ gear ratio</b> cm/s. Using motor turns as wheel turns makes the answer too fast by the gear ratio."
+  },
+  {
+   "h_ko": "③ 표 → 그래프 → 식 y = mx + b → 예측",
+   "h_en": "③ Table → graph → equation y = mx + b → prediction",
+   "b_ko": "표에 (시간, 거리) 짝이 있으면 ① 두 점 사이의 변화량으로 <b>m = Δdistance ÷ Δtime</b>을 구하고 ② 시간 0일 때의 값을 <b>b</b>로 읽고 ③ <b>d = mt + b</b>로 쓰고 ④ 새 시간을 대입해 <b>예측</b>합니다. 예: 0초 0 cm, 2초 30 cm, 4초 60 cm → m = 30 ÷ 2 = 15 cm/s, b = 0 → d = 15t → 6초면 90 cm. 두 로봇을 비교할 때 기울기가 큰 쪽이 <b>더 빠르고</b>, b가 큰 쪽이 <b>앞서 있습니다</b>. 두 그래프가 만나는 점은 두 거리가 같아지는 시간입니다.",
+   "b_en": "From a table of (time, distance) pairs: ① find <b>m = Δdistance ÷ Δtime</b> between two points, ② read <b>b</b> as the value at time 0, ③ write <b>d = mt + b</b>, ④ substitute a new time to <b>predict</b>. Example: 0 s → 0 cm, 2 s → 30 cm, 4 s → 60 cm gives m = 30 ÷ 2 = 15 cm/s, b = 0, so d = 15t and 6 s gives 90 cm. Comparing two robots, the larger slope is <b>faster</b> and the larger b <b>starts ahead</b>; where the graphs cross is when their distances are equal."
+  },
+  {
+   "h_ko": "④ 자주 하는 실수 — 순서 · 단위 · 나눗셈 방향",
+   "h_en": "④ Common traps — order, units, which way you divide",
+   "b_ko": "① <b>run ÷ rise</b>로 뒤집어 나누기 → 기울기가 역수가 됩니다. ② <b>단위</b>를 빼먹기: 'cm/s'가 없으면 답의 의미가 사라집니다. ③ 표에서 시간끼리 · 거리끼리 빼지 않고 섞어 빼기. ④ 비례 관계(y = kx)는 반드시 (0, 0)을 지나지만 일차식(y = mx + b)은 b ≠ 0일 수 있습니다 — 출발점이 0이 아닐 수 있음. ⑤ 바퀴 지름과 반지름을 바꿔 쓰기(둘레는 πd = 2πr). ⑥ 기어비를 거꾸로(driver ÷ driven) 쓰기.",
+   "b_en": "① Dividing <b>run ÷ rise</b> instead of rise ÷ run turns the slope upside down. ② Dropping the <b>unit</b> (cm/s) removes the meaning of the answer. ③ Subtracting a time from a distance instead of subtracting like with like. ④ Proportional relationships (y = kx) pass through (0, 0), but a linear equation (y = mx + b) may have b ≠ 0 — the start is not always zero. ⑤ Mixing up diameter and radius (circumference = πd = 2πr). ⑥ Writing the gear ratio backwards (driver ÷ driven)."
+  }
+ ],
+ "khan": [
+  {
+   "title_ko": "Khan Academy · Unit 1: Ratios (6학년 비 · 비율 · 단위 비율)",
+   "title_en": "Khan Academy · Unit 1: Ratios (grade 6)",
+   "desc_ko": "동치비 · 비율표 · 이중 수직선 · 단위 비율 — 이 카드 2장면의 바탕",
+   "desc_en": "Equivalent ratios, ratio tables, double number lines and unit rates — the base for scene 2",
+   "url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-ratios-prop-topic"
+  },
+  {
+   "title_ko": "Khan Academy · Graphing lines and slope (기울기 — 영문)",
+   "title_en": "Khan Academy · Graphing lines and slope",
+   "desc_ko": "그래프에서 기울기 읽기 · 두 점에서 기울기 · y = mx + b — 1 · 3장면의 개념 전체",
+   "desc_en": "Slope from a graph, slope from two points, and y = mx + b — the concepts behind scenes 1 and 3",
+   "url": "https://www.khanacademy.org/math/algebra-basics/alg-basics-graphing-lines-and-slope"
+  },
+  {
+   "title_ko": "Khan Academy · Data and statistics (6학년 자료 — 표 · 그래프)",
+   "title_en": "Khan Academy · Data and statistics (grade 6)",
+   "desc_ko": "표와 그래프로 자료를 읽는 연습 — 3장면의 표 · 그래프 연결",
+   "desc_en": "Reading data from tables and graphs — the table-to-graph link in scene 3",
+   "url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-data-statistics"
+  }
+ ],
+ "youtube": [
+  {
+   "title_ko": "Finding the slope of a line from its graph (Khan Academy, 4:39)",
+   "title_en": "Finding the slope of a line from its graph (Khan Academy, 4:39)",
+   "desc_ko": "그래프에서 두 점을 골라 rise ÷ run으로 기울기를 구하는 실제 풀이 — 1장면과 같은 순서",
+   "desc_en": "A worked example: pick two points and compute rise ÷ run — the same order as scene 1",
+   "url": "https://www.youtube.com/watch?v=R948Tsyq4vA"
+  },
+  {
+   "title_ko": "Ratios and rates (기존 링크뱅크 영상)",
+   "title_en": "Ratios and rates (existing link-bank video)",
+   "desc_ko": "비와 비율을 말로 푸는 기본 — 2장면 전에 한 번",
+   "desc_en": "The basics of reading ratios and rates in words — watch once before scene 2",
+   "url": "https://www.youtube.com/watch?v=RQ2nYUBVvqI"
+  }
+ ],
+ "links": [
+  {
+   "title_ko": "Khan Academy · 6th grade math — 코스 전체",
+   "title_en": "Khan Academy · 6th grade math — full course",
+   "desc_ko": "이 카드 뒤에 약한 유형을 더 연습할 때 들어가는 코스",
+   "desc_en": "The course to continue the types you miss after this card",
+   "url": "https://www.khanacademy.org/math/cc-sixth-grade-math"
+  }
+ ],
+ "questions": [
+  {
+   "q_en": "What is the slope of a line, and why is it the same idea as a unit rate? Use the words rise, run and per.",
+   "q_ko": "(개념 1 — 기울기를 rise · run · per를 써서 '단위 비율과 같은 말인 이유'까지 설명해 보세요)",
+   "a_en": "<b>① Definition</b><br>Slope is the <u>rise (vertical change) divided by the run (horizontal change)</u> between any two points on a straight line: slope = Δy ÷ Δx.<br><br><b>② Why it is a unit rate</b><br>A unit rate says how much of one quantity comes <u>per 1</u> of another — 15 cm per second, $1.50 per notebook. Rewrite the slope: it is how much y changes when run = 1, i.e. <u>per one unit of x</u>. If the axes are distance and time, slope = cm per second; if they are cost and notebooks, slope = dollars per notebook. Same number, same meaning.<br><br><b>③ One example from the widget</b><br>Wheel diameter 10 cm, gear ratio 3: v = πd ÷ 3 = 31.4 ÷ 3 ≈ 10.5 cm/s. On the distance–time graph the line goes from (0, 0) to (1 s, 10.5 cm): rise 10.5, run 1 → slope 10.5 cm/s — equal to the unit rate.<br><br><b>④ Traps</b><br>· Slope is not 'change ÷ time' in a loose sense — it is change in the <u>y-quantity per one unit of the x-quantity</u>; read the axis labels first.<br>· The unit of slope is <u>y-unit ÷ x-unit</u>, not a single unit.<br>· A straight line has the same slope between <u>any</u> two points; far-apart points make rise and run easier to read.<br><br><b>⑤ Rubric words</b><br><u>rate of change</u>, <u>constant slope</u>, <u>rise ÷ run</u>, <u>per</u>, <u>unit rate</u>, <u>linear relationship</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> MIT and Caltech both say they look for the capacity to explain reasoning, not just the answer; “slope is a unit rate” is the sentence you reuse in physics (v = Δd ÷ Δt) and in VEX (speed = πd ÷ gear ratio).",
+   "a_ko": "① 정의<br>기울기 = 직선 위 두 점 사이의 <b>세로 변화(rise) ÷ 가로 변화(run)</b> = Δy ÷ Δx.<br><br>② 왜 단위 비율인가<br>단위 비율은 '다른 양 1당 얼마'(15 cm per second, $1.50 per notebook)입니다. 기울기를 다시 쓰면 '가로(run)가 1일 때 세로가 얼마나 변하나' — 즉 <b>x 1단위당 y의 변화</b>입니다. 가로축이 시간, 세로축이 거리면 기울기는 cm/s, 가로축이 노트 수, 세로축이 가격이면 $/권. 같은 수, 같은 뜻입니다.<br><br>③ 위젯 예<br>바퀴 지름 10 cm, 기어비 3 → v = πd ÷ 3 = 31.4 ÷ 3 ≈ 10.5 cm/s. 그래프는 (0, 0)에서 (1 s, 10.5 cm)로: rise 10.5, run 1 → 기울기 10.5 cm/s — 단위 비율과 같은 수.<br><br>④ 함정<br>· '기울기 = 변화 ÷ 시간'이라는 느슨한 기억은 금물 — <b>y 양의 변화 ÷ x 양 1단위</b>입니다. 축 이름을 먼저 읽으세요.<br>· 기울기의 단위는 <b>y의 단위 ÷ x의 단위</b>입니다.<br>· 직선은 어느 두 점에서도 기울기가 같습니다. 멀리 떨어진 점을 고르면 rise · run을 읽기 쉽습니다.<br><br>⑤ 루브릭 키워드<br>rate of change · constant slope · rise ÷ run · per · unit rate · linear relationship.<br><br><b>↗ 목표 공대 · VEX 연결:</b> MIT·칼텍 모두 답이 아니라 추론을 설명하는 힘을 봅니다. '기울기 = 단위 비율'은 물리(v = Δd ÷ Δt)와 VEX(속도 = πd ÷ 기어비)에서 그대로 다시 쓰는 문장입니다."
+  },
+  {
+   "q_en": "A line on a distance–time graph passes through (0, 2) and (4, 10). Find the slope. Then explain what the slope and the number 2 each mean in this situation.",
+   "q_ko": "(그래프 2 — (0, 2) → (4, 10): 기울기를 구하고, 기울기와 2가 이 상황에서 각각 무엇을 뜻하는지 말해 보세요)",
+   "a_en": "<b>① Pick the two points and write rise over run</b><br>Points: (0, 2) and (4, 10).<br>rise = 10 − 2 = <u>8</u>; run = 4 − 0 = <u>4</u>.<br>slope = rise ÷ run = 8 ÷ 4 = <b>2</b>.<br>Unit: the y-axis is distance (cm) and the x-axis is time (s) → <b>2 cm/s</b>.<br><br><b>② What the slope means</b><br>The distance grows by <u>2 cm every second</u> — the object's <u>speed</u> (a unit rate). It is constant because the graph is a line.<br><br><b>③ What the number 2 means</b><br>At time 0 the distance is already 2 cm: the object <u>started 2 cm ahead</u> of the zero point. This is the <u>y-intercept b</u>.<br><br><b>④ Write the equation and check</b><br>d = mt + b → <b>d = 2t + 2</b>. Check with the second point: 2 × 4 + 2 = 10 ✓. At t = 5 s, d = 12 cm.<br><br><b>⑤ The test question behind it</b><br>Why is it NOT a proportional relationship? Because a proportional graph must go through (0, 0); here it starts at 2 — the line is <u>linear</u> but not <u>proportional</u>.<br><br><b>⑥ Traps</b><br>· (10 − 2) ÷ (0 − 4) = −2: dividing the points in mixed order flips the sign — keep the same order on both axes.<br>· Saying 'the slope is 2' with no unit — an answer without units loses the mark.<br>· Reading 2 as a distance travelled: it is the start, not movement.<br><br><b>⑦ Rubric words</b><br><u>rate of change</u>, <u>y-intercept</u>, <u>initial value</u>, <u>linear but not proportional</u>, <u>cm per second</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> the y-intercept is the “head start” — the 10 cm lead in the VEX comparison (Q6) and the initial value in any Criterion C graph.",
+   "a_ko": "① 두 점을 고르고 rise / run 쓰기<br>(0, 2), (4, 10) → rise = 10 − 2 = 8, run = 4 − 0 = 4 → 기울기 = 8 ÷ 4 = <b>2</b>. 단위: y축 거리(cm), x축 시간(s) → <b>2 cm/s</b>.<br><br>② 기울기의 뜻<br>거리가 <b>1초마다 2 cm</b> 늘어납니다 — 물체의 <b>속도</b>(단위 비율)이고, 그래프가 직선이라 일정합니다.<br><br>③ 2의 뜻<br>시간 0일 때 거리가 이미 2 cm — 출발점이 <b>2 cm 앞서</b> 있었습니다. 이것이 <b>y절편 b</b>입니다.<br><br>④ 식과 검산<br>d = mt + b → <b>d = 2t + 2</b>. 둘째 점으로 검산: 2×4 + 2 = 10 ✓. t = 5 s면 d = 12 cm.<br><br>⑤ 시험에서 물어보는 것<br>왜 비례 관계가 아닌가? 비례 그래프는 반드시 (0, 0)을 지나야 하는데 여기는 2에서 시작합니다 — <b>일차(linear)이지만 비례(proportional)는 아닙니다</b>.<br><br>⑥ 함정<br>· (10−2) ÷ (0−4) = −2: 두 점의 순서를 뒤섞으면 부호가 뒤집힙니다 — 두 축 모두 같은 순서로.<br>· '기울기는 2'에서 단위 누락 — 단위 없는 답은 점수를 잃습니다.<br>· 2를 '이동한 거리'로 읽기: 2는 출발점이지 움직임이 아닙니다.<br><br>⑦ 루브릭 키워드<br>rate of change · y-intercept · initial value · linear but not proportional · cm per second.<br><br><b>↗ 목표 공대 · VEX 연결:</b> y절편은 '앞선 출발' — VEX 비교(Q6)의 10 cm 리드이고, Criterion C 그래프의 초기값입니다."
+  },
+  {
+   "q_en": "A VEX IQ robot has a 12-tooth motor gear driving a 36-tooth wheel gear. (a) What is the gear ratio? (b) The motor spins at 90 rpm. How many turns does the wheel make in one minute? (c) With a 10 cm wheel, how far does the robot travel in one minute?",
+   "q_ko": "(기어비 3 — 12 → 36, 모터 90 rpm, 바퀴 지름 10 cm: (a) 기어비 (b) 1분간 바퀴 회전수 (c) 1분 이동 거리)",
+   "a_en": "<b>① (a) Gear ratio = driven ÷ driver</b><br>driven = 36 teeth, driver = 12 teeth → 36 ÷ 12 = <b>3</b>.<br>Meaning: the motor turns <u>3 times</u> for the wheel to turn <u>once</u> — a 3:1 <u>speed reduction</u> (slower, more torque).<br><br><b>② (b) Wheel turns per minute</b><br>90 rpm is 90 motor turns in one minute.<br>wheel turns = motor turns ÷ gear ratio = 90 ÷ 3 = <b>30 turns per minute</b>.<br><br><b>③ (c) Distance in one minute — circumference first</b><br>C = πd = π × 10 ≈ <u>31.4 cm per turn</u>.<br>distance = 30 turns × 31.4 cm = <b>942 cm ≈ 9.4 m per minute</b>.<br>As a unit rate: 942 ÷ 60 = <b>15.7 cm/s</b> (v = πd ÷ 3 × 1 = 10.5 cm/s only when the motor is 60 rpm — here rpm is 90, 1.5× faster).<br><br><b>④ Check</b><br>Speed = π × 10 ÷ 3 × (90 ÷ 60) = 10.47 × 1.5 = 15.7 cm/s; × 60 s = 942 cm ✓<br><br><b>⑤ Traps</b><br>· Using 90 as wheel turns (forgetting to divide by 3) → 2,826 cm, three times too far.<br>· Writing gear ratio as 12 ÷ 36 = 1/3 — label which gear is driver and which is driven.<br>· Forgetting the unit: the answer is a distance (cm or m), so say so.<br><br><b>⑥ Rubric words</b><br><u>gear ratio</u>, <u>driven ÷ driver</u>, <u>speed reduction</u>, <u>circumference</u>, <u>unit rate</u>, <u>cm per second</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> this is the gear-ratio calculation for the Jan 23–24 VEX IQ Nationals driver practice — a 3:1 reduction trades speed for torque, so the number you compute here is the one you tune on the field.",
+   "a_ko": "① (a) 기어비 = driven ÷ driver<br>종동 36T, 구동 12T → 36 ÷ 12 = <b>3</b>. 모터가 <b>3번</b> 돌 때 바퀴가 <b>1번</b> — 3:1 <b>감속</b>(느려지고 토크는 커짐).<br><br>② (b) 1분간 바퀴 회전수<br>90 rpm은 모터가 1분에 90번 회전. 바퀴 회전 = 90 ÷ 3 = <b>분당 30번</b>.<br><br>③ (c) 1분 이동 거리 — 둘레 먼저<br>C = πd = π × 10 ≈ <b>한 바퀴 31.4 cm</b>.<br>거리 = 30 × 31.4 = <b>942 cm ≈ 9.4 m</b>/분. 단위 비율로는 942 ÷ 60 = <b>15.7 cm/s</b> (모터가 60 rpm일 때만 v = πd ÷ 3 = 10.5 cm/s — 여기선 90 rpm이라 1.5배 빠름).<br><br>④ 검산<br>속도 = π × 10 ÷ 3 × (90 ÷ 60) = 10.47 × 1.5 = 15.7 cm/s; × 60초 = 942 cm ✓<br><br>⑤ 함정<br>· 90을 바퀴 회전수로 그대로 쓰기(3으로 나누는 것 잊음) → 2,826 cm, 세 배 과대.<br>· 기어비를 12 ÷ 36 = 1/3로 쓰기 — 어느 쪽이 driver이고 driven인지 표시.<br>· 단위 누락: 거리이므로 cm 또는 m를 꼭 붙입니다.<br><br>⑥ 루브릭 키워드<br>gear ratio · driven ÷ driver · speed reduction · circumference · unit rate · cm per second.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 1/23~24 VEX IQ 내셔널 드라이버 연습에 쓰는 기어비 계산입니다 — 3:1 감속은 속도를 토크로 바꾸는 선택이고, 여기서 구한 수가 현장에서 조정하는 수입니다."
+  },
+  {
+   "q_en": "Robot A has a 6 cm wheel and Robot B a 10 cm wheel. Both use the same motor (60 rpm) and the same gear ratio, driven ÷ driver = 3. Which robot is faster, by what factor, and why? Use C = πd.",
+   "q_ko": "(비교 4 — 바퀴 6 cm vs 10 cm, 모터 60 rpm · 기어비 3: 누가 얼마나 빠른지, 왜인지 C = πd로)",
+   "a_en": "<b>① One formula for both robots</b><br>With a 60 rpm motor (one motor turn per second), speed = circumference ÷ gear ratio = <b>πd ÷ 3</b> cm/s.<br><br><b>② Calculate</b><br>Robot A: π × 6 ÷ 3 = 18.85 ÷ 3 ≈ <u>6.28 cm/s</u>.<br>Robot B: π × 10 ÷ 3 = 31.42 ÷ 3 ≈ <u>10.47 cm/s</u>.<br><br><b>③ Compare as a factor</b><br>B ÷ A = 10.47 ÷ 6.28 ≈ 1.67 — Robot B is <b>about 1.67 times faster</b>.<br>Check: 10 ÷ 6 = 1.67 ✓<br><br><b>④ Why — the model says it directly</b><br>v = πd ÷ G. The gear ratio G = 3 is the same for both, and π and G cancel in the ratio, so <b>v ∝ d</b>: the speed is proportional to the wheel's <u>diameter</u>. A bigger wheel covers more ground in one turn (C = πd), so it goes farther in the same time.<br><br><b>⑤ What would change the answer</b><br>If Robot B also had a 6 cm wheel but a gear ratio of 1.8, its speed would be π × 6 ÷ 1.8 = 10.47 cm/s — same as B now.<br><br><b>⑥ Traps</b><br>· Comparing only the wheel numbers ('10 > 6, so faster') without the formula or the units.<br>· Thinking a larger wheel means more torque — bigger wheels usually need more torque; assume the motors and loads are the same as the question states.<br>· Using radius instead of diameter in C = πd (or forgetting π).<br><br><b>⑦ Rubric words</b><br><u>proportional</u>, <u>circumference</u>, <u>speed = πd ÷ gear ratio</u>, <u>factor of 1.67</u>, <u>cm per second</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> the same proportional reasoning (v ∝ d) is how you choose a wheel size for a VEX course; at MIT and Caltech it appears as “model the effect of changing one variable”.",
+   "a_ko": "① 두 로봇에 같은 공식<br>모터 60 rpm(초당 1회전)이면 속도 = 둘레 ÷ 기어비 = <b>πd ÷ 3</b> cm/s.<br><br>② 계산<br>A: π × 6 ÷ 3 = 18.85 ÷ 3 ≈ 6.28 cm/s. B: π × 10 ÷ 3 = 31.42 ÷ 3 ≈ 10.47 cm/s.<br><br>③ 몇 배인가<br>B ÷ A = 10.47 ÷ 6.28 ≈ 1.67 — B가 약 <b>1.67배 빠릅니다</b>. 검산: 10 ÷ 6 = 1.67 ✓<br><br>④ 왜 — 식이 바로 말해 줍니다<br>v = πd ÷ G. 기어비 G = 3이 같으므로 비에서 π와 G가 약분되어 <b>v ∝ d</b> — 속도는 바퀴 <b>지름</b>에 비례합니다. 큰 바퀴는 한 바퀴에 더 많은 땅(C = πd)을 가므로 같은 시간에 더 멉니다.<br><br>⑤ 답이 바뀌는 조건<br>B가 6 cm 바퀴에 기어비 1.8을 쓴다면 π × 6 ÷ 1.8 = 10.47 cm/s — 지금 B와 같습니다.<br><br>⑥ 함정<br>· 숫자만 보고 '10 > 6이니 빠르다' — 공식과 단위 없이.<br>· 큰 바퀴가 토크가 크다고 생각 — 브리프는 모터와 부하가 같다고 했습니다.<br>· C = πd에 반지름을 넣거나 π를 빼먹기.<br><br>⑦ 루브릭 키워드<br>proportional · circumference · speed = πd ÷ gear ratio · factor of 1.67 · cm per second.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 같은 비례 추론(v ∝ d)으로 VEX 코스에 맞는 바퀴 크기를 고릅니다. MIT·칼텍에서는 '한 변인을 바꾸면 어떻게 되는가를 모형으로 말하기'로 다시 나옵니다."
+  },
+  {
+   "q_en": "A table shows a robot's distance: 0 s → 0 cm, 2 s → 24 cm, 4 s → 48 cm, 6 s → 72 cm. Write the equation, predict the time needed to travel 1.5 m, and say what the slope means.",
+   "q_ko": "(표 → 식 5 — 0/2/4/6초 → 0/24/48/72 cm: 식을 쓰고 1.5 m 걸리는 시간을 예측하고 기울기의 뜻을 말해 보세요)",
+   "a_en": "<b>① Find the slope from two rows</b><br>Use (0, 0) and (2, 24): rise = 24 − 0 = 24; run = 2 − 0 = 2 → m = 24 ÷ 2 = <u>12 cm/s</u>.<br>Check another pair: (48 − 24) ÷ (4 − 2) = 12 ✓ — same slope, because it is a straight-line (linear) pattern.<br><br><b>② Find b and write the equation</b><br>At t = 0, d = 0 → b = 0. So <b>d = 12t</b> (d in cm, t in s).<br>It passes through (0, 0): this is a <u>proportional</u> relationship.<br><br><b>③ Predict — match the units first</b><br>1.5 m = <u>150 cm</u>.<br>150 = 12t → t = 150 ÷ 12 = <b>12.5 s</b>.<br>(Check: d = 12 × 12.5 = 150 ✓)<br><br><b>④ What the slope means</b><br>12 cm per second: the robot's <u>speed</u> — the distance it covers in each second. Predictions: 10 s → 120 cm; 1 s → 12 cm.<br><br><b>⑤ Traps</b><br>· Using 1.5 m as 1.5 in d = 12t → t = 0.125 s — always convert units first.<br>· Computing slope as 2 ÷ 24 = 0.083 (run ÷ rise) — upside down.<br>· Writing d = 12t + 24 by reading a table row as b — b is the value at <u>time 0</u>.<br><br><b>⑥ Rubric words</b><br><u>constant rate of change</u>, <u>proportional</u>, <u>slope = speed</u>, <u>substitute</u>, <u>unit conversion</u>.<br><br><b>↗ Where this goes — goal schools:</b> this is the Unit 1 (rates) → Unit 2 (equations) → MAP Math bridge; the same “table → equation → predict” move is the Criterion C data-processing step in science.",
+   "a_ko": "① 두 줄에서 기울기<br>(0, 0), (2, 24): rise = 24, run = 2 → m = 24 ÷ 2 = <b>12 cm/s</b>. 다른 짝으로 검산: (48−24) ÷ (4−2) = 12 ✓ — 직선(일차) 패턴이라 같은 기울기.<br><br>② b를 찾고 식 쓰기<br>t = 0일 때 d = 0 → b = 0. 따라서 <b>d = 12t</b>(d는 cm, t는 s). (0, 0)을 지나므로 <b>비례 관계</b>.<br><br>③ 예측 — 단위부터 맞추기<br>1.5 m = <b>150 cm</b>. 150 = 12t → t = 150 ÷ 12 = <b>12.5초</b>. (검산: 12 × 12.5 = 150 ✓)<br><br>④ 기울기의 뜻<br>초당 12 cm — 로봇의 <b>속도</b>. 10초면 120 cm, 1초면 12 cm.<br><br>⑤ 함정<br>· 1.5 m를 그대로 넣고 t = 0.125초라고 답하기 — 단위 변환 먼저.<br>· 기울기를 2 ÷ 24 = 0.083(run ÷ rise)으로 계산 — 뒤집힘.<br>· 표의 한 줄을 b로 읽어 d = 12t + 24라고 쓰기 — b는 <b>시간 0</b>일 때의 값.<br><br>⑥ 루브릭 키워드<br>constant rate of change · proportional · slope = speed · substitute · unit conversion.<br><br><b>↗ 목표 공대 연결:</b> Unit 1(비율) → Unit 2(식) → MAP Math를 잇는 다리이고, 같은 '표 → 식 → 예측'이 과학 Criterion C의 자료 처리 단계입니다."
+  },
+  {
+   "q_en": "Robot A follows d = 15t. Robot B follows d = 12t + 10 (d in cm, t in seconds). (a) Which robot is faster? (b) Where does each start? (c) When do they reach the same distance? (d) What does each number in d = 12t + 10 mean?",
+   "q_ko": "(모델 비교 6 — d = 15t vs d = 12t + 10: 누가 빠른지, 출발점, 같은 거리가 되는 시간, 12와 10의 뜻)",
+   "a_en": "<b>① Read the two models against y = mx + b</b><br>Robot A: m = 15 cm/s, b = 0 — starts at 0 cm.<br>Robot B: m = 12 cm/s, b = 10 cm — starts 10 cm ahead.<br><br><b>② (a) Faster robot</b><br>A, because its <u>slope is larger</u>: 15 > 12 — 3 cm per second faster.<br><br><b>③ (b) Starting positions</b><br>A: 0 cm. B: 10 cm — the <u>y-intercept</u> is the value at t = 0.<br><br><b>④ (c) When the distances are equal</b><br>Set them equal: 15t = 12t + 10 → 3t = 10 → t = 10/3 ≈ <b>3.33 s</b>.<br>Distance then: 15 × 3.33 ≈ <b>50 cm</b> (check B: 12 × 3.33 + 10 ≈ 50 ✓).<br>On a graph this is the <u>intersection point</u> of the two lines.<br><br><b>⑤ (d) What each number in d = 12t + 10 means</b><br>· 12 → <u>speed of B</u>: 12 cm per second (the slope).<br>· 10 → B's <u>head start</u> at t = 0 (the y-intercept), 10 cm ahead.<br>· t → time in seconds since the start.<br>· d → distance from the same start line, in cm.<br><br><b>⑥ The sentence that earns the mark</b><br>\"A is faster (15 cm/s against 12 cm/s), but B starts 10 cm ahead, so A catches B at about 3.3 s and 50 cm; after that A is ahead.\"<br><br><b>⑦ Traps</b><br>· Saying 'B is faster because 10 > 12' or comparing b with m — slope is speed, intercept is start.<br>· 15t = 12t + 10 → adding instead of subtracting 12t → 27t = 10.<br>· Giving the answer just as a number with no units (s, cm).<br><br><b>⑧ Rubric words</b><br><u>compare rates</u>, <u>slope</u>, <u>y-intercept</u>, <u>solve the equation</u>, <u>intersection</u>, <u>cm per second</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> comparing two linear models by slope and intercept is the skeleton of every math-modelling answer — MIT’s “explain your reasoning” and Caltech’s “Scientific Drive”, and the VEX speed-vs-head-start comparison on the field.",
+   "a_ko": "① 두 모델을 y = mx + b로 읽기<br>A: m = 15 cm/s, b = 0 — 0 cm에서 출발. B: m = 12 cm/s, b = 10 cm — 10 cm 앞에서 출발.<br><br>② (a) 빠른 로봇<br>A. <b>기울기가 더 큼</b>: 15 > 12 → 초당 3 cm 빠름.<br><br>③ (b) 출발점<br>A: 0 cm. B: 10 cm — <b>y절편</b>은 t = 0일 때의 값.<br><br>④ (c) 같은 거리가 되는 시간<br>15t = 12t + 10 → 3t = 10 → t = 10/3 ≈ <b>3.33초</b>. 그때 거리: 15 × 3.33 ≈ <b>50 cm</b>(B 검산: 12 × 3.33 + 10 ≈ 50 ✓). 그래프에서는 두 직선의 <b>교점</b>.<br><br>⑤ (d) d = 12t + 10의 각 숫자<br>· 12 → B의 <b>속도</b>: 초당 12 cm(기울기)<br>· 10 → t = 0일 때 B의 <b>앞선 거리</b>(y절편), 10 cm 앞<br>· t → 출발 후 시간(초) · d → 같은 출발선에서 잰 거리(cm)<br><br>⑥ 점수를 받는 문장<br>\"A가 더 빠르지만(15 vs 12 cm/s) B가 10 cm 앞서 출발하므로, A는 약 3.3초 · 50 cm에서 B를 따라잡고 그 뒤로는 A가 앞선다.\"<br><br>⑦ 함정<br>· '10 > 12라서 B가 빠르다' 또는 b와 m을 비교 — 기울기가 속도, 절편이 출발점.<br>· 15t = 12t + 10에서 12t를 더함 → 27t = 10.<br>· 단위 없이 숫자만 답하기(s, cm).<br><br>⑧ 루브릭 키워드<br>compare rates · slope · y-intercept · solve the equation · intersection · cm per second.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 두 일차 모델을 기울기와 절편으로 비교하는 것은 모든 수학 모델링 답안의 뼈대 — MIT의 '추론을 설명하라', 칼텍의 'Scientific Drive', 그리고 VEX 필드에서의 속도 대 선두 비교입니다."
+  }
+ ]
+},
+{
+ "id": "sci-crit-c-data-20261225",
+ "sk": "science",
+ "date": "2026-12-25",
+ "isNew": true,
+ "widget": "datalab",
+ "take_ko": "Criterion C는 '얻은 데이터를 어떻게 처리하고, 그 결과를 얼마나 믿을 수 있는가'를 묻습니다. 표의 변인 정리 → 축·단위가 맞는 그래프 → 이상값 확인 → 반복과 평균 → % 오차 → 타당도·한계 → 결론의 순서가 그대로 답안의 뼈대입니다.",
+ "take_en": "Criterion C asks how you process the data you collected and how far the result can be trusted: variables in a table → a graph with the right axes and units → check for outliers → repeats and means → % error → validity and limitations → a conclusion. That order is the skeleton of the answer.",
+ "title_ko": "Criterion C: Processing & Evaluating — 표 · 그래프 · 이상값 · 오차로 결론 내리기",
+ "title_en": "Criterion C: Processing & Evaluating — tables, graphs, outliers and uncertainty",
+ "sub_ko": "겨울방학 심화 · MYP Science 기준 C(처리·평가) · 위젯 3장면 · 5문항",
+ "sub_en": "Winter deep-dive · MYP Science Criterion C · 3-scene widget · 5 questions",
+ "ctx_ko": "MYP Science의 네 기준 중 Criterion C(Processing and Evaluating)는 실험 데이터를 표 · 그래프로 정리하고, 결과의 타당도를 따지고, 한계와 개선점을 말하는 기준입니다. 기존 카드가 Criterion B(탐구 설계) · D(과학의 영향) 중심이었다면, 이 챕터는 '표에서 그래프로 → 이상값 → 반복 · 평균 → % 오차 → 타당도 · 한계' 다섯 단계를 위젯 3장면으로 직접 조작해 보며 Criterion C의 서술 언어를 익힙니다. 학교 새 공지가 아니라 피클이 만든 Winter Prep 확장 챕터(영문 기본 + 괄호 한글)입니다. 실측 프로필: Star 360 렉사일 1500점대(성인 원서 수준) — '많이 읽는 것'과 '근거·구조·반론을 갖춘 아카데믹 글쓰기' 사이의 간극을 Criterion C의 결론 문장(주장–근거–한계–개선)으로 좁히는 챕터입니다.",
+ "ctx_en": "Among MYP Science's four criteria, Criterion C (Processing and Evaluating) is the one about turning data into tables and graphs, judging how trustworthy the result is, and stating limitations and improvements. Earlier cards centred on Criterion B (design) and D (impact of science); this chapter works through five steps — table → graph → outlier → repeats and mean → % error → validity and limitations — with a 3-scene widget. It is a Winter Prep extension written by Pickle, not a new school assignment. Measured profile: Star 360 Lexile in the 1500s (adult-reading level) — this chapter narrows the gap between reading a lot and academic writing with evidence, structure and counter-argument, through the Criterion C conclusion sentence (claim–evidence–limitation–improvement).",
+ "vocab": [
+  "Independent variable (IV) — x-axis (독립변인)",
+  "Dependent variable (DV) — y-axis (종속변인)",
+  "Outlier (이상값)",
+  "Mean / median / range (평균 · 중앙값 · 범위)",
+  "Repeat trials (반복 측정)",
+  "% error = |measured − predicted| ÷ predicted × 100 (백분율 오차)",
+  "Validity vs reliability (타당도 · 신뢰도)",
+  "Best-fit line (가장 잘 맞는 직선)",
+  "Limitation / improvement (한계 · 개선점)"
+ ],
+ "guide": [
+  {
+   "h_ko": "① 축에 무엇을 놓나 — 독립변인 x, 종속변인 y, 단위와 등간격",
+   "h_en": "① What goes on each axis — IV on x, DV on y, units and equal intervals",
+   "b_ko": "표에서 <b>내가 바꾼 변인(independent variable)</b>이 가로축(x), <b>내가 측정한 변인(dependent variable)</b>이 세로축(y)입니다. 두 축 모두 <b>이름 + 단위</b>를 붙입니다(예: Time (s), Distance (cm)). 눈금은 <b>등간격</b>으로 — 0 · 10 · 20을 1칸 · 2칸 · 3칸에 놓지 마세요. 0을 표시할 수 없으면 축이 끊긴 표시(//)를 넣습니다. 점은 <b>점으로</b> 찍고, 추세를 보여 줄 때는 점을 꺾은선으로 잇지 말고 <b>가장 잘 맞는 직선(best-fit line)</b>을 긋습니다.",
+   "b_en": "In the table, the variable you changed (<b>independent variable</b>) goes on the x-axis and the variable you measured (<b>dependent variable</b>) on the y-axis. Both axes carry a <b>name + unit</b> (Time (s), Distance (cm)). Use <b>equal intervals</b> — do not put 0, 10, 20 at 1, 2, 3 squares. If 0 cannot be shown, mark a break (//) in the axis. Plot data as <b>dots</b>; to show the trend, do not join the dots with a jagged line — draw a <b>best-fit line</b>."
+  },
+  {
+   "h_ko": "② 이상값(outlier) — 평균 vs 중앙값, 그리고 '버릴 수 있나'",
+   "h_en": "② Outliers — mean vs median, and whether you may drop one",
+   "b_ko": "다른 값과 크게 떨어진 측정값이 <b>이상값</b>입니다. 먼저 <b>왜</b> 그런지 질문하세요 — 기록 오류 · 기기 문제 · 일시적 환경 변화. 원인을 확인했을 때만 빼고, 그 경우 <b>이유를 한 줄로 기록</b>합니다. 이상값이 남아 있는데 평균을 내면 끌려가므로 <b>중앙값(median)</b>을 함께 보고합니다. 보고는 보통 '평균 ± 범위' 또는 '평균과 반복 수' 형태로 합니다.",
+   "b_en": "A reading far from the others is an <b>outlier</b>. First ask <b>why</b> — a recording error, an instrument problem, a one-off change in conditions. Exclude it only after finding the cause, and <b>write the reason in one line</b>. If an outlier stays in the data, it drags the mean, so report the <b>median</b> as well. Report the result as 'mean ± range' or 'mean with the number of repeats'."
+  },
+  {
+   "h_ko": "③ % 오차와 불확실성 — 얼마나 믿을 수 있는가",
+   "h_en": "③ % error and uncertainty — how far can we trust it",
+   "b_ko": "<b>% error = |측정값 − 예측값| ÷ 예측값 × 100</b>. 예: 예측 40 cm, 측정 34 cm → |34 − 40| ÷ 40 × 100 = 15%. 오차가 크면 '데이터가 가설을 <b>부분적으로</b> 지지한다'고 조심스럽게 판단합니다. 같은 조건에서 <b>3번 이상 반복</b>해 평균을 내면 우연의 영향을 줄여 <b>신뢰도(reliability)</b>가 올라갑니다. 다만 반복은 신뢰도만 올립니다 — 통제를 잘못했다면 <b>타당도(validity)</b>는 오르지 않습니다.",
+   "b_en": "<b>% error = |measured − predicted| ÷ predicted × 100</b>. Example: predicted 40 cm, measured 34 cm → |34 − 40| ÷ 40 × 100 = 15%. When the error is large, say the data <b>partly</b> support the hypothesis. <b>Three or more repeats</b> under the same conditions and a mean reduce chance effects and raise <b>reliability</b>. Repeating raises reliability only — if the variables were not controlled, <b>validity</b> does not improve."
+  },
+  {
+   "h_ko": "④ 타당도 · 신뢰도 · 한계 — Criterion C가 요구하는 문장",
+   "h_en": "④ Validity, reliability and limitations — the sentences Criterion C asks for",
+   "b_ko": "<b>Validity(타당도)</b>: 독립변인만 바꾸고 나머지를 통제해, 측정한 값이 정말 그 원인을 보여 주는가. <b>Reliability(신뢰도)</b>: 같은 조건에서 반복했을 때 같은 값이 나오는가. <b>Limitation(한계)</b> 예: '시간이 짧아 추세의 평평한 구간을 못 봤다' · '눈금을 눈대중으로 읽었다'. <b>Improvement(개선)</b>: 한계마다 하나씩 — '측정 간격을 더 촘촘히' · '3회 이상 반복' · '센서 사용'. 좋은 결론 문장: \"The data <u>support</u> the hypothesis <u>to some extent</u>, because …; however, the … could be improved by …\".",
+   "b_en": "<b>Validity</b>: only the independent variable changed, everything else controlled — does the measurement really show that cause? <b>Reliability</b>: do repeats under the same conditions give the same value? <b>Limitation</b> — e.g. 'the time was too short to see the plateau' or 'the scale was read by eye'. <b>Improvement</b>: one per limitation — 'smaller measurement intervals', 'three or more repeats', 'use a sensor'. A good conclusion sentence: \"The data <u>support</u> the hypothesis <u>to some extent</u>, because …; however, the … could be improved by …\"."
+  }
+ ],
+ "khan": [
+  {
+   "title_ko": "Khan Academy · Data and statistics (6학년 자료 — 평균 · 그래프)",
+   "title_en": "Khan Academy · Data and statistics (grade 6)",
+   "desc_ko": "평균 · 중앙값 · 범위와 자료 표시 — 1 · 2장면의 바탕",
+   "desc_en": "Mean, median, range and data displays — the base for scenes 1 and 2",
+   "url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-data-statistics"
+  },
+  {
+   "title_ko": "Khan Academy · 과학적 탐구와 변인 통제",
+   "title_en": "Khan Academy · The scientific method & variables",
+   "desc_ko": "독립 · 종속 · 통제 변인과 공정한 시험 — 3장면 타당도 체크의 근거",
+   "desc_en": "Independent, dependent and controlled variables and fair tests — the validity checks in scene 3",
+   "url": "https://www.khanacademy.org/science/biology/intro-to-biology/science-of-biology"
+  },
+  {
+   "title_ko": "Khan Academy · Middle School Biology (자료 해석)",
+   "title_en": "Khan Academy · Middle School Biology (data interpretation)",
+   "desc_ko": "식물 · 세포 자료를 그래프로 읽는 중등 생물학 단원",
+   "desc_en": "Reading plant and cell data as graphs — the middle-school biology unit",
+   "url": "https://www.khanacademy.org/science/ms-biology"
+  }
+ ],
+ "youtube": [
+  {
+   "title_ko": "The Scientific Method (Crash Course Biology #2, 약 10분)",
+   "title_en": "The Scientific Method (Crash Course Biology #2, ~10m)",
+   "desc_ko": "가설 검증과 반복 실험 · 자료 해석의 흐름 — Criterion C 전에 한 번",
+   "desc_en": "Hypothesis testing, repeats and data interpretation — watch once before Criterion C",
+   "url": "https://www.youtube.com/watch?v=xOLcZMw0hd4"
+  },
+  {
+   "title_ko": "Nature of Science (Amoeba Sisters, 약 8분)",
+   "title_en": "Nature of Science (Amoeba Sisters, ~8m)",
+   "desc_ko": "변인(DRY MIX)과 증거에 근거한 과학적 사고 정리",
+   "desc_en": "Variables (DRY MIX) and evidence-based scientific thinking",
+   "url": "https://www.youtube.com/watch?v=3nAETHZTObk"
+  }
+ ],
+ "links": [
+  {
+   "title_ko": "Khan Academy · 6th grade math — Data and statistics",
+   "title_en": "Khan Academy · 6th grade math — Data and statistics",
+   "desc_ko": "표 · 점그림 · 그래프로 자료를 읽는 연습으로 이어 가는 링크",
+   "desc_en": "Continue with tables, dot plots and graphs of data",
+   "url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-data-statistics"
+  }
+ ],
+ "questions": [
+  {
+   "q_en": "A group measures a plant's height five times: 12.1 cm, 12.3 cm, 12.0 cm, 18.9 cm, 12.2 cm. (a) Which value is an outlier and how do you know? (b) What should the group report as the result — mean or median — and why? (c) What should they do about the 18.9 cm reading before deciding?",
+   "q_ko": "(이상값 1 — 다섯 값 중 18.9 cm: 이상값이라 판단하는 근거, 평균 vs 중앙값 중 무엇을 보고할지, 18.9를 버리기 전에 할 일)",
+   "a_en": "<b>① (a) Find the outlier</b><br>Four readings cluster tightly around 12.1–12.3 cm (12.0, 12.1, 12.2, 12.3). 18.9 cm sits about <u>6.7 cm above</u> the median — far outside that cluster, so it is the <u>outlier</u>.<br><br><b>② (b) Mean or median — and why</b><br>Mean of all five = (12.1 + 12.3 + 12.0 + 18.9 + 12.2) ÷ 5 = 67.5 ÷ 5 = <u>13.5 cm</u> — pulled up by the outlier.<br>Median of all five = <u>12.2 cm</u> (middle of 12.0, 12.1, 12.2, 12.3, 18.9).<br>Mean of the four consistent readings = 48.6 ÷ 4 = <u>12.15 cm</u>.<br>Report the <b>median (12.2 cm)</b> — or the mean of the four, <b>with the number of repeats</b>, e.g. 'mean 12.15 ± 0.15 cm (n = 4)'. The median is not dragged by one strange value.<br><br><b>③ (c) Before dropping 18.9</b><br>1. Go back to the <u>raw data sheet</u>: could it be a recording error (18.9 written for 12.9, or the wrong unit)?<br>2. Check the setup: did the ruler slip, was the plant bent, was it measured against another plant?<br>3. If possible, <u>re-measure</u> and see whether the new value joins the cluster.<br>4. Exclude it only if a <u>clear cause is found</u>, and write one line in the report: '18.9 cm excluded — reading error (measured from the pot rim)' . Never just delete it.<br><br><b>④ The trap that costs the mark</b><br>\"18.9 is an outlier, so I throw it away\" with no reason. A scientist must <u>document</u> an exclusion — or report both: median 12.2 cm and mean 13.5 cm with the outlier included.<br><br><b>⑤ Rubric words</b><br><u>outlier</u>, <u>mean dragged by an extreme value</u>, <u>median (robust)</u>, <u>range</u>, <u>number of repeats (n)</u>, <u>documented exclusion</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> this is the outlier question on Criterion C — and the same judgement you make in a VEX test log when one run misses because the start line was mis-set.",
+   "a_ko": "① (a) 이상값 찾기<br>네 값은 12.0~12.3 cm로 촘촘히 모여 있고, 18.9 cm는 중앙값보다 약 <b>6.7 cm 위</b> — 모임 밖으로 크게 떨어져 있어 <b>이상값</b>.<br><br>② (b) 평균이냐 중앙값이냐<br>다섯 값의 평균 = 67.5 ÷ 5 = <b>13.5 cm</b> — 이상값에 끌려 올라갔습니다. 중앙값 = <b>12.2 cm</b>(12.0, 12.1, 12.2, 12.3, 18.9의 가운데). 일관된 네 값의 평균 = 48.6 ÷ 4 = <b>12.15 cm</b>. 보고는 <b>중앙값 12.2 cm</b> — 또는 네 값의 평균을 <b>반복 수와 함께</b>: '평균 12.15 ± 0.15 cm (n = 4)'. 중앙값은 이상값 하나에 끌리지 않습니다.<br><br>③ (c) 18.9를 버리기 전에<br>1) <b>원자료</b>로 돌아가 기록 오류인지(12.9를 18.9로 썼는지, 단위를 잘못 읽었는지) 확인. 2) 자나 줄자가 미끄러졌는지, 식물이 휘었는지, 다른 화분을 쟀는지 확인. 3) 가능하면 <b>다시 측정</b>해 모임에 합류하는지 봅니다. 4) <b>원인이 확인될 때만</b> 빼고, 보고서에 한 줄 적기: '18.9 cm 제외 — 자를 화분 입에서 잰 판독 오류'. 그냥 지우면 안 됩니다.<br><br>④ 점수를 잃는 함정<br>'이상값이니 버린다'에서 끝내는 것 — 과학은 <b>이유를 기록</b>해야 합니다. 또는 둘 다 보고: 중앙값 12.2, 이상값을 포함한 평균 13.5.<br><br>⑤ 루브릭 키워드<br>outlier · mean dragged by an extreme value · median (robust) · range · number of repeats (n) · documented exclusion.<br><br><b>↗ 목표 공대 · VEX 연결:</b> Criterion C의 이상값 문항이자, VEX 시험 기록에서 한 번이 크게 빗나갔을 때(출발선을 잘못 그음) 하는 판단과 같습니다."
+  },
+  {
+   "q_en": "A student tested how the height of a ramp (10, 20, 30, 40 cm) changes the distance a toy car rolls (52, 71, 88, 102 cm). (a) Which variable goes on each axis, with units? (b) Why must the scale be equal-interval and start at 0? (c) The student joins the points dot-to-dot with a jagged line. What should they do instead, and why?",
+   "q_ko": "(축 · 그래프 2 — 램프 높이(10~40 cm) → 자동차 거리(52~102 cm): 각 축에 무엇을 단위와 함께, 등간격·0의 이유, 꺾은선 대신 무엇을 왜)",
+   "a_en": "<b>① (a) Which variable on which axis</b><br>x-axis (the one I changed): <u>Ramp height (cm)</u> — the independent variable, 10, 20, 30, 40.<br>y-axis (the one I measured): <u>Distance rolled (cm)</u> — the dependent variable, 52, 71, 88, 102.<br>Both axes carry <u>label + unit</u>. (Not the other way round: I changed the ramp, the car's distance is the result.)<br><br><b>② (b) Why equal intervals and start at 0</b><br>Equal intervals: a gap of 10 cm must be the same number of squares everywhere, otherwise the shape of the line lies — the steepness on paper stops meaning the real change.<br>Start at 0: so the graph shows the true size of the change (0 → 52 cm) and the <u>slope = rise ÷ run</u> reads directly as cm of distance per cm of ramp height. If 0 cannot be shown, put a <u>break mark (//)</u> on the axis and say so.<br><br><b>③ (c) Dot-to-dot or best-fit line?</b><br>They should draw a <u>best-fit line</u> — one straight line through the middle of the points, with about as many points above as below.<br>Why: the points are measurements with small random errors, not an exact path. A jagged dot-to-dot line says the car really slowed down and sped up between the tested heights — that is <u>noise</u>, not a trend. The straight line shows the overall relationship: distance rises with ramp height (about 1.7 cm per 1 cm of height, from (102 − 52) ÷ (40 − 10) = 50 ÷ 30 ≈ 1.67).<br><br><b>④ Check the trend sentence</b><br>'As the ramp height increases from 10 to 40 cm, the distance rolled increases from 52 to 102 cm — roughly 1.7 cm more distance per extra cm of height, but the gain gets slightly smaller, suggesting a <u>limiting factor</u> may appear at higher ramps.'<br><br><b>⑤ Rubric words</b><br><u>independent variable</u>, <u>dependent variable</u>, <u>axis label with units</u>, <u>equal intervals</u>, <u>origin (0, 0)</u>, <u>best-fit line</u>, <u>trend</u>, <u>random error</u>, <u>limiting factor</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> a graph with axis names, units, equal intervals and a best-fit line is the exact Criterion C “process data” band — and the same graph for a VEX distance–time trial.",
+   "a_ko": "① (a) 어느 변인을 어느 축에<br>x축(내가 바꾼 것): <b>Ramp height (cm)</b> — 독립변인, 10 · 20 · 30 · 40. y축(내가 측정한 것): <b>Distance rolled (cm)</b> — 종속변인, 52 · 71 · 88 · 102. 두 축 모두 <b>이름 + 단위</b>. 반대로 하면 안 됩니다 — 내가 바꾼 것은 램프이고, 자동차 거리는 결과입니다.<br><br>② (b) 등간격과 0의 이유<br>등간격: 10 cm 차이는 어디서나 같은 칸 수여야 합니다. 아니면 종이 위 직선의 기울기가 거짓말을 합니다. 0에서 시작: 그래프가 실제 변화 크기(0 → 52 cm)를 그대로 보여 주고, <b>기울기 = rise ÷ run</b>이 '램프 높이 1 cm당 거리 cm'로 바로 읽힙니다. 0을 못 보여 주면 축에 <b>끊김 표시(//)</b>를 하고 그 사실을 적습니다.<br><br>③ (c) 점 이어 붙이기 vs 가장 잘 맞는 직선<br><b>best-fit line(가장 잘 맞는 직선)</b> — 점들 가운데를 지나며 위아래 점 수가 비슷한 직선 하나를 그립니다. 이유: 점은 작은 무작위 오차를 가진 측정값이지 정확한 경로가 아닙니다. 꺾은선은 시험한 높이 사이에서 자동차가 정말 느려졌다 빨라졌다고 말하지만 그것은 <b>노이즈</b>이지 추세가 아닙니다. 직선은 전체 관계를 보여 줍니다 — 높이 1 cm당 약 1.7 cm((102 − 52) ÷ (40 − 10) = 50 ÷ 30 ≈ 1.67).<br><br>④ 추세 문장<br>'램프 높이가 10 → 40 cm로 커지면 거리는 52 → 102 cm로 늘고, 높이 1 cm당 약 1.7 cm씩 늘지만 그 이득은 조금씩 작아진다 — 더 높은 램프에서는 <b>제한 요인</b>이 나타날 수 있다.'<br><br>⑤ 루브릭 키워드<br>independent variable · dependent variable · axis label with units · equal intervals · origin (0, 0) · best-fit line · trend · random error · limiting factor.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 축 이름 · 단위 · 등간격 · best-fit line이 Criterion C의 '자료 처리' 밴드 그 자체이고, VEX 거리–시간 시험 그래프도 같은 형식입니다."
+  },
+  {
+   "q_en": "A prediction says a 10 cm wheel with a 3:1 gear ratio (driven ÷ driver = 3) and a 60 rpm motor will travel 31.4 cm in 3 seconds. The measured distance is 28.0 cm. (a) Calculate the % error. (b) Does the data support the prediction? (c) Give one possible source of error and one improvement.",
+   "q_ko": "(% 오차 3 — 예측 31.4 cm vs 측정 28.0 cm: (a) % 오차 (b) 가설을 지지하는가 (c) 오차 원인 하나와 개선 하나)",
+   "a_en": "<b>① (a) Calculate the % error</b><br>% error = |measured − predicted| ÷ predicted × 100<br>= |28.0 − 31.4| ÷ 31.4 × 100<br>= 3.4 ÷ 31.4 × 100 ≈ <b>10.8%</b>.<br>(Prediction from the model: v = πd ÷ 3 = 10.47 cm/s → 10.47 × 3 = 31.4 cm ✓)<br><br><b>② (b) Does the data support it?</b><br>The measured value (28.0 cm) is <u>lower</u> than predicted, by about 11%. It is the right order of magnitude and points the right way, so say the result is <b>partially supported</b> — not 'proven'.<br>Only one trial was given, so we cannot yet say whether 28.0 is a stable value. Repeat at least 3 times and compare the mean.<br><br><b>③ (c) A source of error and an improvement</b><br>Possible sources:<br>· <u>Wheel slip</u> on the floor — the wheel turns but the robot does not go the full circumference.<br>· <u>Timing</u> — a person starts a stopwatch late or early (reaction time ~0.2 s).<br>· <u>Measuring</u> — start and finish lines not aligned with the wheel.<br>· <u>Motor speed</u> — the battery is low, so 60 rpm is only stated; the real speed is lower.<br>Improvement (match one source): run over a <u>longer distance/time</u> (e.g. 10 s) so a 0.2 s timing error matters less; <u>repeat 3+ times</u> and take the mean; use tape marks for the exact start and finish; fully charge the battery; use a light gate or video timer if available.<br><br><b>④ A top-band sentence</b><br>\"The measured distance (28.0 cm) was about 11% below the model's 31.4 cm, so the prediction is <u>partially supported</u>. However, one trial cannot show reliability; repeating three times and using a longer run would reduce the effect of timing error and test whether wheel slip or a low battery explains the shortfall.\"<br><br><b>⑤ Rubric words</b><br><u>% error</u>, <u>predicted value</u>, <u>partially supported</u>, <u>repeat for reliability</u>, <u>wheel slip</u>, <u>reaction time</u>, <u>limitation → improvement</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> the % error calculation is identical to the VEX design-verification card; at MIT and Caltech “quantify the error and say how you would improve” is what faculty say they look for in research.",
+   "a_ko": "① (a) % 오차 계산<br>% error = |측정 − 예측| ÷ 예측 × 100 = |28.0 − 31.4| ÷ 31.4 × 100 = 3.4 ÷ 31.4 × 100 ≈ <b>10.8%</b>. (모형 예측: v = πd ÷ 3 = 10.47 cm/s → × 3 s = 31.4 cm ✓)<br><br>② (b) 데이터가 지지하는가<br>측정값 28.0 cm는 예측보다 약 11% <b>작지만</b> 자릿수와 방향은 맞으므로 <b>부분적으로 지지</b>한다고 말합니다 — '증명됐다'는 아닙니다. 시험이 한 번뿐이라 28.0이 안정적인 값인지 알 수 없습니다. 3번 이상 반복해 평균과 비교하세요.<br><br>③ (c) 오차 원인 하나 + 개선 하나<br>가능한 원인: <b>바퀴 미끄러짐</b>(바퀴는 돌지만 그만큼 못 감) · <b>시간 재기</b>(스톱워치 반응 시간 ~0.2초) · <b>측정선</b>이 바퀴와 맞지 않음 · <b>모터 속도</b>(배터리가 약하면 60 rpm이 아님).<br>개선(원인과 짝): <b>더 긴 거리·시간</b>으로 재기(0.2초 오차의 영향이 작아짐) · <b>3번 이상 반복</b>해 평균 · 시작·끝 선을 테이프로 표시 · 배터리 완충 · 가능하면 빛 센서·영상 타이머.<br><br>④ 상위 밴드 문장<br>'측정 거리 28.0 cm는 모형의 31.4 cm보다 약 11% 작아 예측이 <b>부분적으로 지지</b>된다. 그러나 한 번의 시험으로는 신뢰도를 알 수 없으므로, 세 번 반복하고 더 긴 구간에서 측정하면 시간 오차의 영향을 줄이고 미끄러짐·배터리 부족이 원인인지 시험할 수 있다.'<br><br>⑤ 루브릭 키워드<br>% error · predicted value · partially supported · repeat for reliability · wheel slip · reaction time · limitation → improvement.<br><br><b>↗ 목표 공대 · VEX 연결:</b> % 오차 계산은 VEX 설계 검증 카드와 같은 식입니다. MIT·칼텍은 '오차를 수치로 말하고 어떻게 개선할지'를 연구에서 본다고 말합니다."
+  },
+  {
+   "q_en": "Explain the difference between validity and reliability. For each, give one thing a student can do to improve it in a 'fertilizer and plant height' experiment.",
+   "q_ko": "(타당도 vs 신뢰도 4 — 둘의 차이를 설명하고, '비료와 식물 키' 실험에서 각각을 높이는 방법 한 가지씩)",
+   "a_en": "<b>① Validity — does the test measure what it claims?</b><br>Validity is about <u>the cause</u>: in a fair test, only the independent variable changes and everything else is controlled, so the result can really be credited to that variable. A valid experiment answers the question it set out to answer.<br>How to improve it (fertilizer experiment): <u>change only the amount of fertilizer</u> — keep water, light, temperature, soil, pot size, plant species and age the same; and include a <u>control group</u> with 0 g of fertilizer to compare against.<br><br><b>② Reliability — do repeats give the same value?</b><br>Reliability is about <u>consistency</u>: if you repeat the same measurement under the same conditions, do you get nearly the same number? Random errors (a shaky ruler, a bad day for one plant) make results inconsistent.<br>How to improve it: <u>repeat each fertilizer level with several plants</u> (at least 3) and measure height the same way each time (same ruler, same time of day, from soil to tip); take the <u>mean</u> and report the range.<br><br><b>③ The difference in one line</b><br>Validity = 'is the test fair — is it measuring the right cause?' Reliability = 'is the test repeatable — do the numbers agree?'<br>You can be <u>reliable but not valid</u>: five careful repeats of height changes when both fertilizer AND light were changed give consistent numbers, yet the conclusion about fertilizer is wrong.<br><br><b>④ The sentence that earns the mark</b><br>\"To improve validity, I keep every variable constant except the fertilizer amount and include a 0 g control group. To improve reliability, I use three plants per level, measure in the same way and report the mean and range.\"<br><br><b>⑤ Rubric words</b><br><u>validity</u>, <u>fair test</u>, <u>control group</u>, <u>controlled variables</u>, <u>reliability</u>, <u>repeat trials</u>, <u>mean and range</u>, <u>random error</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> validity ≈ fair test (Criterion B), reliability ≈ repeats (Criterion C); the VEX engineering notebook uses the same two words when a judge asks “how do you trust that number?”.",
+   "a_ko": "① 타당도 — 시험이 주장한 것을 재는가<br>타당도는 <b>원인</b>에 관한 것입니다. 공정한 시험에서는 독립변인만 바뀌고 나머지가 통제되어야, 결과를 그 변인의 몫으로 돌릴 수 있습니다. 타당한 실험은 자기가 세운 질문에 답합니다. 높이는 방법(비료 실험): <b>비료의 양만 바꾸고</b> 물 · 빛 · 온도 · 흙 · 화분 크기 · 식물 종류와 나이를 같게 유지, 그리고 비료 0 g인 <b>대조군</b>을 둡니다.<br><br>② 신뢰도 — 반복하면 같은 값이 나오는가<br>신뢰도는 <b>일관성</b>입니다. 같은 조건에서 같은 측정을 반복했을 때 거의 같은 수가 나오는가? 무작위 오차(흔들리는 자, 유독 나쁜 날의 식물 하나)가 결과를 들쭉날쭉하게 만듭니다. 높이는 방법: <b>비료 양마다 식물 여러 개</b>(최소 3개)로 반복하고, 매번 같은 방법으로 키를 잽니다(같은 자, 같은 시각, 흙에서 끝까지). <b>평균</b>과 범위를 보고합니다.<br><br>③ 한 줄 차이<br>타당도 = '공정한 시험인가 — 맞는 원인을 측정하는가'. 신뢰도 = '반복 가능한가 — 숫자가 서로 맞는가'. <b>신뢰도는 높은데 타당도는 낮은</b> 경우가 있습니다: 비료와 빛을 함께 바꾼 채 키만 다섯 번 잘 재면 숫자는 일관되지만 비료에 대한 결론은 틀립니다.<br><br>④ 점수를 받는 문장<br>'타당도를 높이려면 비료 양만 바꾸고 나머지를 일정하게 두며 0 g 대조군을 포함한다. 신뢰도를 높이려면 각 수준에서 식물 3개를 쓰고 같은 방법으로 재어 평균과 범위를 보고한다.'<br><br>⑤ 루브릭 키워드<br>validity · fair test · control group · controlled variables · reliability · repeat trials · mean and range · random error.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 타당도 ≈ 공정한 시험(Criterion B), 신뢰도 ≈ 반복(Criterion C). VEX 엔지니어링 노트북도 심사가 '그 숫자를 어떻게 믿나요?'라고 물을 때 같은 두 단어를 씁니다."
+  },
+  {
+   "q_en": "Write a two-sentence conclusion a top-band Criterion C answer needs for a data table that shows a clear trend but only two repeats per group. Use the words 'support', 'however', 'improve' and a number from the data.",
+   "q_ko": "(결론 문장 5 — 추세는 뚜렷하지만 반복이 두 번뿐인 표: support · however · improve와 데이터의 숫자를 넣어 두 문장으로)",
+   "a_en": "<b>① What Criterion C wants in a conclusion</b><br>A conclusion must (1) state clearly whether the data <u>support</u> the hypothesis, (2) use a <u>number from the data</u> as evidence, (3) name a <u>limitation</u> and (4) say how to <u>improve</u> it — not just 'the experiment worked'.<br><br><b>② A model answer (example data: 0 g → 18 cm, 5 g → 24 cm, 10 g → 25 cm)</b><br>\"The data <u>support</u> the hypothesis that fertilizer increases plant height <u>to some extent</u>: height rose from 18 cm at 0 g to 24 cm at 5 g, a gain of 6 cm. <u>However</u>, adding another 5 g (to 10 g) gave only +1 cm, and with only two repeats per level the <u>reliability</u> is low, so <u>improve</u> the test by using three or more plants per level and three levels between 5 and 10 g to see where the gain levels off.\"<br><br><b>③ Why each part earns the mark</b><br>· '<u>support</u> … to some extent' — a claim with a number (18 → 24 cm, +6 cm) is evidence. · '<u>however</u> +1 cm' — uses a second number to notice the <u>flattening</u> (a limiting factor). · '<u>improve</u>' + a concrete change gives the improvement.<br><br><b>④ Common weak endings to avoid</b><br>· 'The experiment was successful' — no number, no claim.<br>· 'The data prove the hypothesis' — science says <u>support</u>, not prove.<br>· Listing a limitation with no improvement (or the other way round) — the rubric asks for both.<br><br><b>⑤ Rubric words</b><br><u>support (partially)</u>, <u>evidence from the data</u>, <u>however</u>, <u>limitation</u>, <u>reliability</u>, <u>improve</u>, <u>limiting factor</u>, <u>repeat</u>.<br><br><b>↗ Where this goes — goal schools:</b> the two-sentence conclusion is the Criterion C top band (7–8) — a miniature of the lab report a DP science course and an MIT/Caltech research programme will ask for again.",
+   "a_ko": "① Criterion C가 결론에서 요구하는 것<br>결론에는 (1) 데이터가 가설을 <b>지지</b>하는지 분명히, (2) 데이터의 <b>숫자</b>를 근거로, (3) <b>한계</b>를 말하고, (4) 어떻게 <b>개선</b>할지 — '잘 됐다'로 끝내면 안 됩니다.<br><br>② 모범 답안 (예시 데이터: 0 g → 18 cm, 5 g → 24 cm, 10 g → 25 cm)<br>'데이터는 비료가 식물 키를 늘린다는 가설을 <b>부분적으로 지지</b>한다: 0 g에서 18 cm, 5 g에서 24 cm로 6 cm 늘었다. <b>그러나</b> 5 g을 더 줬을 때(10 g)는 1 cm만 늘었고, 각 수준의 반복이 두 번뿐이라 <b>신뢰도</b>가 낮으므로, 수준마다 식물 3개 이상으로, 그리고 5~10 g 사이에 세 수준을 더 두어 이득이 어디서 평평해지는지 보는 것으로 <b>개선</b>해야 한다.'<br><br>③ 각 부분이 점수를 받는 이유<br>· '<b>지지</b> … 부분적으로' + 숫자(18 → 24, +6 cm) = 근거 있는 주장. · '<b>그러나</b> +1 cm' = 두 번째 숫자로 <b>평평해짐</b>(제한 요인)을 포착. · '<b>개선</b>' + 구체적 방법.<br><br>④ 피해야 할 약한 결론<br>'실험이 성공했다' — 숫자도 주장도 없음. '데이터가 가설을 증명한다' — 과학은 <b>지지</b>라고 합니다. 한계만 말하고 개선은 빠뜨리기(또는 반대) — 루브릭은 둘 다 요구.<br><br>⑤ 루브릭 키워드<br>support (partially) · evidence from the data · however · limitation · reliability · improve · limiting factor · repeat.<br><br><b>↗ 목표 공대 연결:</b> 두 문장 결론은 Criterion C 최상위 밴드(7~8) — DP 과학과 MIT·칼텍 리서치 프로그램이 다시 요구할 실험 보고서의 축소판입니다."
+  }
+ ]
+},
+{
+ "id": "other-vex-design-verify-20261225",
+ "sk": "other",
+ "date": "2026-12-25",
+ "isNew": true,
+ "take_ko": "설계는 '빠르다'를 숫자로 증명하는 일입니다 — 예측(기어비 × 바퀴 둘레) → 시험(거리 · 시간 측정) → % 오차 → 무엇을 바꿀지. 엔지니어링 노트북은 이 과정을 Claim–Evidence–Reasoning으로 남기는 기록장입니다.",
+ "take_en": "Design means proving 'it is fast' with numbers: predict (gear ratio × wheel circumference) → test (measure distance and time) → % error → what to change. The engineering notebook is where that process is recorded as Claim–Evidence–Reasoning.",
+ "title_ko": "VEX IQ 내셔널 · 설계 검증 — 기어비 · 바퀴 둘레 · 시험 데이터로 로봇 설명하기",
+ "title_en": "VEX IQ Nationals · Design Verification — explaining your robot with gear ratio, wheel circumference and test data",
+ "sub_ko": "1/23~24 VEX IQ 내셔널(SFS 중등부) 준비 · 로보틱스 학습 챕터 · 5문항 · 위젯 없음",
+ "sub_en": "For the Jan 23–24 VEX IQ Nationals (SFS MS) · robotics learning chapter · 5 questions",
+ "ctx_ko": "1/23(토)~24(일) VEX IQ 내셔널(SFS 중등부 — 12/12 송도 EJ Cup Build Award로 진출, 3723F Unnamed)을 앞두고, 로봇의 설계 주장을 숫자와 증거로 설명하는 연습입니다. ① 설계 주기(Ask → Imagine → Plan → Create → Test → Improve) ② Claim–Evidence–Reasoning ③ 기어비 · 바퀴 둘레 · % 오차 계산 ④ 공정한 시험과 반복. 정규 수업 과제가 아닌 피클이 만든 로보틱스 학습 챕터입니다(영문 기본 + 괄호 한글).",
+ "ctx_en": "Ahead of the Jan 23–24 VEX IQ Nationals (SFS middle school — qualified via the Build Award at the Songdo EJ Cup on Dec 12, team 3723F Unnamed), this chapter practises explaining a design with numbers and evidence: ① the design cycle (Ask → Imagine → Plan → Create → Test → Improve), ② Claim–Evidence–Reasoning, ③ gear ratio, wheel circumference and % error, ④ fair tests and repeats. It is Pickle's robotics learning chapter, not a class assignment — English first, Korean points in brackets.",
+ "vocab": [
+  "Design cycle: Ask → Imagine → Plan → Create → Test → Improve (설계 주기)",
+  "Claim–Evidence–Reasoning (주장–근거–추론)",
+  "Gear ratio = driven ÷ driver (기어비)",
+  "Driver / driven gear (구동 · 종동 기어)",
+  "Circumference C = πd (원의 둘레)",
+  "Fair test (공정한 시험)",
+  "% error = |measured − predicted| ÷ predicted × 100 (백분율 오차)",
+  "Iteration (반복 개선)"
+ ],
+ "guide": [
+  {
+   "h_ko": "① 설계 주기 — 한 바퀴 돌 때마다 무엇을 남기나",
+   "h_en": "① The design cycle — what you record on every turn",
+   "b_ko": "설계 주기는 <b>Ask(문제 정의) → Imagine(아이디어) → Plan(설계도 · 부품) → Create(제작) → Test(측정) → Improve(수정)</b>를 반복합니다. 좋은 노트북은 <b>바꾼 것 → 무엇이 일어났나(숫자) → 다음에 무엇을 해 볼까</b>를 한 묶음으로 남깁니다. 예: '바퀴 지름 6 → 10 cm로 바꾸자 3초 이동 거리 28 → 47 cm'처럼 <u>숫자 두 개</u>로 말합니다. Build Award처럼 설계 과정을 보는 상은 이 기록의 <u>일관성</u>을 봅니다.",
+   "b_en": "The design cycle repeats <b>Ask → Imagine → Plan → Create → Test → Improve</b>. A good notebook keeps one bundle per change: <b>what we changed → what happened (a number) → what we will try next</b>. Example: 'wheel 6 → 10 cm gave 28 → 47 cm in 3 s' — always <u>two numbers</u>. An award that looks at the design process, like the Build Award, looks at the <u>consistency</u> of this record."
+  },
+  {
+   "h_ko": "② Claim–Evidence–Reasoning — '빠르다'를 증거로",
+   "h_en": "② Claim–Evidence–Reasoning — turning 'it is fast' into evidence",
+   "b_ko": "<b>Claim(주장)</b>: 한 문장, 비교할 수 있게. '<b>10 cm 바퀴가 6 cm 바퀴보다 3초에 19 cm 더 간다.</b>' <b>Evidence(근거)</b>: 데이터 — '3초 이동 거리 평균 47.0 cm(3회) vs 28.0 cm(3회)'. <b>Reasoning(추론)</b>: 왜 — 'v = πd ÷ 기어비이므로 지름이 1.67배면 속도도 1.67배(10/6).' 주장만 있으면 의견이고, 근거만 있으면 데이터 나열입니다. 셋이 붙어야 설계 설명입니다.",
+   "b_en": "<b>Claim</b>: one sentence you can compare — 'The 10 cm wheel travels 19 cm farther than the 6 cm wheel in 3 s.' <b>Evidence</b>: the data — '3 s distance, mean 47.0 cm (3 runs) vs 28.0 cm (3 runs).' <b>Reasoning</b>: why — 'v = πd ÷ gear ratio, so 1.67× the diameter gives 1.67× the speed (10/6).' A claim alone is an opinion; evidence alone is a list of numbers. The three together are a design explanation."
+  },
+  {
+   "h_ko": "③ 기어비 · 바퀴 둘레 · 속도 — 같은 공식 세 번",
+   "h_en": "③ Gear ratio, wheel circumference, speed — one formula, three uses",
+   "b_ko": "<b>기어비 = driven ÷ driver</b>(36T ÷ 12T = 3 → 모터 3회전에 바퀴 1회전). <b>둘레 C = πd</b>(10 cm 바퀴 → 31.4 cm/회전). <b>속도 = 모터 회전수 × C ÷ 기어비</b> — 모터가 60 rpm(초당 1회전)이면 <b>v = πd ÷ 기어비</b> cm/s. <b>예측 거리 = v × 시간</b>. 시험에서 잰 거리와 비교해 <b>% 오차 = |측정 − 예측| ÷ 예측 × 100</b>으로 적습니다. 세 공식은 모두 '한 바퀴에 얼마'라는 단위 비율 한 가지입니다.",
+   "b_en": "<b>Gear ratio = driven ÷ driver</b> (36T ÷ 12T = 3 → one wheel turn per three motor turns). <b>Circumference C = πd</b> (a 10 cm wheel → 31.4 cm per turn). <b>Speed = motor turns per second × C ÷ gear ratio</b> — with a 60 rpm motor (one turn per second), <b>v = πd ÷ gear ratio</b> cm/s. <b>Predicted distance = v × time</b>. Compare with the measured distance and write <b>% error = |measured − predicted| ÷ predicted × 100</b>. All three are the same 'how far per one turn' unit rate."
+  },
+  {
+   "h_ko": "④ 공정한 시험과 반복 — 숫자를 믿게 만드는 조건",
+   "h_en": "④ Fair tests and repeats — what makes a number believable",
+   "b_ko": "① <b>하나만 바꾸기</b>: 바퀴를 바꾸면 기어비 · 모터 · 배터리 · 바닥은 그대로. ② <b>3번 이상 반복</b>하고 평균과 범위를 적기. ③ <b>같은 출발선 · 같은 거리</b>에서 재기(테이프 표시). ④ <b>배터리 충전 상태</b>를 맞추기 — 모터 속도가 바뀌면 비교가 무너집니다. ⑤ 측정 오차를 줄이려 <b>더 긴 시간(예: 5초)</b>으로 재기. 이 다섯 가지를 노트북에 적어 두면, 심사나 면담에서 '그 숫자를 어떻게 믿나요?'라는 질문에 바로 답할 수 있습니다.",
+   "b_en": "① <b>Change one thing</b>: if you change the wheel, keep the gear ratio, motor, battery and floor the same. ② <b>Repeat 3+ times</b> and record the mean and range. ③ Measure from the <b>same start line and distance</b> (tape marks). ④ Match the <b>battery charge</b> — a different motor speed breaks the comparison. ⑤ Use a <b>longer time (e.g. 5 s)</b> to shrink timing error. Write these five in the notebook and you can answer 'how do you trust that number?' on the spot."
+  }
+ ],
+ "khan": [
+  {
+   "title_ko": "Khan Academy · Unit 1: Ratios (비율 · 단위 비율 — 기어비 계산의 바탕)",
+   "title_en": "Khan Academy · Unit 1: Ratios (the base for gear ratio work)",
+   "desc_ko": "동치비 · 비율표 · 단위 비율로 '기어비 3:1'을 다시 확인",
+   "desc_en": "Equivalent ratios, tables and unit rates — re-check 'gear ratio 3:1'",
+   "url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-ratios-prop-topic"
+  },
+  {
+   "title_ko": "Khan Academy · Graphing lines and slope (속도 = 기울기)",
+   "title_en": "Khan Academy · Graphing lines and slope (speed = slope)",
+   "desc_ko": "거리–시간 그래프에서 속도를 기울기로 읽기",
+   "desc_en": "Reading speed as the slope of a distance–time graph",
+   "url": "https://www.khanacademy.org/math/algebra-basics/alg-basics-graphing-lines-and-slope"
+  },
+  {
+   "title_ko": "Khan Academy · The scientific method (공정한 시험)",
+   "title_en": "Khan Academy · The scientific method (fair tests)",
+   "desc_ko": "변인 통제 — 시험에서 바뀌는 것 하나만 남기기",
+   "desc_en": "Controlling variables — leaving only one thing different in a test",
+   "url": "https://www.khanacademy.org/science/biology/intro-to-biology/science-of-biology"
+  }
+ ],
+ "youtube": [
+  {
+   "title_ko": "Ratios and rates (기존 링크뱅크 영상)",
+   "title_en": "Ratios and rates (existing link-bank video)",
+   "desc_ko": "기어비를 '비율'로 읽는 기본 — 3장면 전에 한 번",
+   "desc_en": "Reading a gear ratio as a ratio — watch once before the formulas",
+   "url": "https://www.youtube.com/watch?v=RQ2nYUBVvqI"
+  },
+  {
+   "title_ko": "Finding the slope of a line from its graph (Khan Academy, 4:39)",
+   "title_en": "Finding the slope of a line from its graph (Khan Academy, 4:39)",
+   "desc_ko": "거리–시간 그래프의 기울기(=속도)를 읽는 실제 풀이",
+   "desc_en": "A worked example of reading speed as slope on a distance–time graph",
+   "url": "https://www.youtube.com/watch?v=R948Tsyq4vA"
+  }
+ ],
+ "links": [
+  {
+   "title_ko": "「주원이 IB 트랙」 Unit 3: Rates, Slope & Linear Models (짝 카드)",
+   "title_en": "IB Track · Unit 3: Rates, Slope & Linear Models (companion card)",
+   "desc_ko": "같은 공식을 위젯 3장면으로 조작하며 연습하는 짝 카드",
+   "desc_en": "The companion card that lets you move the same formula in a 3-scene widget",
+   "url": "https://www.khanacademy.org/math/algebra-basics/alg-basics-graphing-lines-and-slope"
+  }
+ ],
+ "questions": [
+  {
+   "q_en": "A team says: 'Our robot is fast because it has a 3:1 gear ratio.' Rewrite this as a Claim–Evidence–Reasoning explanation. (You may invent reasonable numbers, but label them as example data.)",
+   "q_ko": "(CER 1 — '3:1 기어비라서 빠르다'를 Claim–Evidence–Reasoning 세 문장으로 바꿔 보세요. 예시 숫자는 example이라고 표시)",
+   "a_en": "<b>① What is wrong with the original sentence</b><br>'Fast because of a 3:1 gear ratio' is a <u>claim with no comparison and no number</u>. Fast compared with what? And a 3:1 gear ratio actually makes the wheel turn <u>slower</u> than the motor (more torque) — the word 'fast' needs the wheel size and the motor speed.<br><br><b>② Claim — one comparable sentence</b><br>\"Our robot with the 10 cm wheel and the 3:1 gear ratio travels farther in 3 s than our earlier 6 cm-wheel robot.\"<br><br><b>③ Evidence — the numbers</b><br>\"3 s distance, mean of 3 runs: 47.0 cm (10 cm wheel) vs 28.0 cm (6 cm wheel) — 19.0 cm more, about 1.67 times.\" (example data)<br><br><b>④ Reasoning — the science that links them</b><br>\"Speed = πd ÷ gear ratio. With the gear ratio the same (3), the speed is proportional to the wheel diameter: 10 ÷ 6 = 1.67, so the larger wheel covers 1.67 times the distance in the same time — 28.0 × 1.67 ≈ 47 cm, matching the test.\"<br><br><b>⑤ Check</b><br>· Claim: can be true or false? ✓ (measured).<br>· Evidence: numbers with units and repeats? ✓ (mean of 3 runs).<br>· Reasoning: a principle, not a restatement? ✓ (v = πd ÷ G).<br><br><b>⑥ Traps</b><br>· Writing 'the gear ratio makes it fast' — a 3:1 ratio reduces speed; a 1:3 ratio increases it.<br>· Evidence with one run and no units.<br>· 'Reasoning' that just repeats the number ('it is faster because 47 > 28') — that is not reasoning.<br><br><b>⑦ Rubric words</b><br><u>claim</u>, <u>evidence</u>, <u>reasoning</u>, <u>proportional to diameter</u>, <u>gear ratio</u>, <u>mean of 3 runs</u>, <u>units</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> Claim–Evidence–Reasoning is the same structure Criterion C asks for, and the “collaborative, making real things” spirit MIT’s What we look for names; it is also how a VEX judge hears a design explanation.",
+   "a_ko": "① 원래 문장의 문제<br>'3:1 기어비라서 빠르다'는 <b>비교 대상도 숫자도 없는 주장</b>입니다. 무엇보다 빠른가? 또 3:1 기어비는 바퀴를 모터보다 <b>느리게</b> 돕니다(토크 ↑) — '빠르다'를 말하려면 바퀴 크기와 모터 속도가 필요합니다.<br><br>② Claim — 비교할 수 있는 한 문장<br>'10 cm 바퀴와 3:1 기어비의 우리 로봇은 3초에 이전 6 cm 바퀴 로봇보다 더 멀리 간다.'<br><br>③ Evidence — 숫자<br>'3초 이동 거리, 3회 평균: 47.0 cm(10 cm 바퀴) vs 28.0 cm(6 cm 바퀴) — 19.0 cm 더, 약 1.67배.' (예시 데이터)<br><br>④ Reasoning — 둘을 잇는 원리<br>'속도 = πd ÷ 기어비. 기어비가 같으므로(3) 속도는 바퀴 지름에 비례: 10 ÷ 6 = 1.67 → 큰 바퀴는 같은 시간에 1.67배 거리 — 28.0 × 1.67 ≈ 47 cm가 시험과 맞는다.'<br><br>⑤ 확인<br>· Claim: 참·거짓을 가릴 수 있나? ✓ · Evidence: 단위와 반복이 있나? ✓(3회 평균) · Reasoning: 원리인가, 숫자 반복이 아닌가? ✓(v = πd ÷ G)<br><br>⑥ 함정<br>· '기어비 때문에 빠르다' — 3:1은 속도를 줄이고, 1:3이 늘립니다.<br>· 한 번 측정하고 단위 없는 근거.<br>· '47 > 28이라서 빠르다'는 추론이 아니라 숫자 반복입니다.<br><br>⑦ 루브릭 키워드<br>claim · evidence · reasoning · proportional to diameter · gear ratio · mean of 3 runs · units.<br><br><b>↗ 목표 공대 · VEX 연결:</b> Claim–Evidence–Reasoning은 Criterion C가 요구하는 구조이고, MIT 'What we look for'가 말하는 '함께 실제로 만드는 정신'이며, VEX 심사가 설계 설명을 듣는 방식입니다."
+  },
+  {
+   "q_en": "A 12-tooth driving gear turns a 36-tooth driven gear. The wheel is 10 cm in diameter and the motor turns at 60 rpm. Show that the robot's speed is about 10.5 cm/s and the distance in 4 s is about 42 cm.",
+   "q_ko": "(계산 2 — 12 → 36 이빨, 지름 10 cm, 모터 60 rpm: 속도 ≈ 10.5 cm/s와 4초 거리 ≈ 42 cm를 식으로 보이세요)",
+   "a_en": "<b>① Gear ratio</b><br>gear ratio = driven ÷ driver = 36 ÷ 12 = <b>3</b> → the wheel turns once for every 3 turns of the motor.<br><br><b>② Wheel turns each second</b><br>60 rpm = 60 motor turns per minute = 60 ÷ 60 = <u>1 motor turn per second</u>.<br>wheel turns per second = 1 ÷ 3 = <u>1/3 turn per second</u>.<br><br><b>③ Circumference</b><br>C = πd = π × 10 ≈ <u>31.4 cm per wheel turn</u>.<br><br><b>④ Speed</b><br>v = (wheel turns per second) × C = (1/3) × 31.4 = <u>10.47 cm/s</u> ≈ <b>10.5 cm/s</b> ✓<br>Same formula: v = πd ÷ gear ratio × (rpm ÷ 60) = 31.4 ÷ 3 × 1.<br><br><b>⑤ Distance in 4 s</b><br>d = v × t = 10.47 × 4 = <u>41.9 cm</u> ≈ <b>42 cm</b> ✓<br><br><b>⑥ Sanity checks</b><br>· In one second the wheel turns 1/3 — only about a third of its 31.4 cm circle — so about 10.5 cm. Makes sense.<br>· Distance in 4 s = 4 × 10.5 = 42 cm; 10 times that for 40 s = 420 cm.<br><br><b>⑦ Traps</b><br>· Using 1 turn per second as wheel turns → 31.4 cm/s, three times too fast.<br>· Using radius 5 cm in C = πd → half the answer.<br>· Forgetting 'πd ÷ 3' and writing 'πd × 3' (multiplying by the gear ratio instead of dividing).<br><br><b>⑧ Rubric words</b><br><u>gear ratio = driven ÷ driver</u>, <u>rpm → turns per second</u>, <u>circumference</u>, <u>speed = distance ÷ time</u>, <u>unit rate</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> this is the calculation for the Jan 23–24 VEX IQ Nationals pit — a 3:1 on a 10 cm wheel = 10.5 cm/s; the same numbers drive the rate widget in the math card.",
+   "a_ko": "① 기어비<br>driven ÷ driver = 36 ÷ 12 = <b>3</b> → 모터 3회전에 바퀴 1회전.<br><br>② 1초당 바퀴 회전수<br>60 rpm = 분당 60회전 = <b>초당 1회전</b>. 바퀴 회전 = 1 ÷ 3 = <b>1/3 회전/초</b>.<br><br>③ 둘레<br>C = πd = π × 10 ≈ <b>한 바퀴 31.4 cm</b>.<br><br>④ 속도<br>v = (초당 바퀴 회전수) × C = (1/3) × 31.4 = <b>10.47 cm/s</b> ≈ 10.5 cm/s ✓ 같은 식: v = πd ÷ 기어비 × (rpm ÷ 60) = 31.4 ÷ 3 × 1.<br><br>⑤ 4초 거리<br>d = v × t = 10.47 × 4 = <b>41.9 cm</b> ≈ 42 cm ✓<br><br>⑥ 검산<br>· 1초에 바퀴가 1/3바퀴(31.4 cm의 1/3)만 돌므로 약 10.5 cm — 말이 됩니다. 4초면 42 cm, 40초면 420 cm.<br><br>⑦ 함정<br>· 초당 1회전을 바퀴 회전수로 씀 → 31.4 cm/s, 세 배 과대.<br>· C = πd에 반지름 5 cm를 넣음 → 절반.<br>· 기어비를 곱하기(πd × 3) — 나눠야 합니다.<br><br>⑧ 루브릭 키워드<br>gear ratio = driven ÷ driver · rpm → turns per second · circumference · speed = distance ÷ time · unit rate.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 1/23~24 VEX IQ 내셔널 피트에서 쓰는 계산 — 10 cm 바퀴에 3:1 = 10.5 cm/s. 수학 카드의 rate 위젯과 같은 숫자입니다."
+  },
+  {
+   "q_en": "A team predicts 1.20 m for a 5-second run. Two runs measure 1.05 m and 1.08 m. (a) Compute the mean and the % error. (b) What would you do next, and why? (c) Write the one notebook line that links what you changed, what happened and what you will try.",
+   "q_ko": "(시험 데이터 3 — 예측 1.20 m, 측정 1.05 · 1.08 m: (a) 평균과 % 오차 (b) 다음에 할 일과 이유 (c) 바꾼 것 → 숫자 → 다음 시도 한 줄)",
+   "a_en": "<b>① (a) Mean and % error</b><br>mean = (1.05 + 1.08) ÷ 2 = <u>1.065 m</u> (≈ 1.07 m).<br>% error = |measured − predicted| ÷ predicted × 100<br>= |1.065 − 1.20| ÷ 1.20 × 100<br>= 0.135 ÷ 1.20 × 100 ≈ <b>11.3%</b>.<br>(Both runs are below the prediction — the miss is in the same direction, not random scatter.)<br><br><b>② (b) What to do next, and why</b><br>1. <u>Repeat</u> — two runs is too few: add at least one more (3+ runs), then report the mean and the range (1.05–1.08 m, range 0.03 m).<br>2. <u>Find the cause of the shortfall</u> — both runs are ~11–12% short, which suggests a <u>systematic</u> cause rather than luck: wheel slip, a low battery (motor slower than the assumed 60 rpm), or the distance being measured from the wrong start line.<br>3. <u>Check the model</u> — recalculate πd ÷ gear ratio; maybe the gear ratio or diameter used in the prediction was wrong.<br>4. Change <u>one thing at a time</u> (e.g. fully charge the battery first) and test again — that is the design cycle's Improve step.<br><br><b>③ (c) The notebook line</b><br>\"Changed: charged the battery to full (everything else the same) → Result: mean 5 s distance 1.065 m before, 1.18 m after the change (3 runs each) → Next: adjust the predicted speed to the measured 10.5 cm/s and test the next change.\"<br><br><b>④ Why it is 'systematic', not 'random'</b><br>A random error would sometimes be above and sometimes below the prediction. Two runs both below 1.20 m by a similar amount points to a cause built into the system — that is exactly the kind of conclusion a good test report states.<br><br><b>⑤ Rubric words</b><br><u>mean</u>, <u>% error</u>, <u>systematic vs random error</u>, <u>repeat (n = 3+)</u>, <u>range</u>, <u>change one variable at a time</u>, <u>improve</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> % error plus systematic vs random is the Caltech/MIT lab habit — and the exact question a VEX judge asks: “how do you know your robot does that?”",
+   "a_ko": "① (a) 평균과 % 오차<br>평균 = (1.05 + 1.08) ÷ 2 = <b>1.065 m</b>(≈ 1.07 m).<br>% error = |측정 − 예측| ÷ 예측 × 100 = |1.065 − 1.20| ÷ 1.20 × 100 = 0.135 ÷ 1.20 × 100 ≈ <b>11.3%</b>. 두 측정 모두 예측보다 작습니다 — 무작위 흩어짐이 아니라 같은 방향의 어긋남.<br><br>② (b) 다음에 할 일과 이유<br>1) <b>반복</b>: 두 번은 너무 적음 — 최소 한 번 더(3회 이상), 평균과 범위(1.05~1.08 m, 범위 0.03 m) 보고.<br>2) <b>부족의 원인 찾기</b>: 두 번 다 11~12% 작다는 것은 운이 아니라 <b>계통적</b> 원인 — 바퀴 미끄러짐, 배터리 약함(모터가 60 rpm이 아님), 시작선 측정 오류.<br>3) <b>모형 확인</b>: πd ÷ 기어비를 다시 계산 — 예측에 쓴 기어비나 지름이 틀렸을 수 있음.<br>4) <b>한 번에 하나만</b> 바꿔 다시 시험(예: 배터리 완충 먼저) — 설계 주기의 Improve 단계.<br><br>③ (c) 노트북 한 줄<br>'바꿈: 배터리 완충(나머지 동일) → 결과: 5초 거리 평균 1.065 m → 1.18 m(각 3회) → 다음: 예측 속도를 측정값 10.5 cm/s로 맞추고 다음 변경 시험.'<br><br>④ 왜 '계통적'인가<br>무작위 오차라면 예측보다 클 때도 작을 때도 있습니다. 두 번 다 1.20 m보다 비슷한 만큼 작다는 것은 시스템에 원인이 있다는 신호 — 좋은 시험 보고서가 말하는 결론입니다.<br><br>⑤ 루브릭 키워드<br>mean · % error · systematic vs random error · repeat (n = 3+) · range · change one variable at a time · improve.<br><br><b>↗ 목표 공대 · VEX 연결:</b> % 오차와 계통적·무작위 오차 구분은 칼텍·MIT의 실험실 습관이고, VEX 심사가 묻는 '로봇이 그렇게 한다는 걸 어떻게 아나요?'에 대한 정확한 답입니다."
+  },
+  {
+   "q_en": "Team A has a 6 cm wheel and Team B a 10 cm wheel; both have the same gear ratio of 3 and the same 60 rpm motor. (a) How much farther per motor turn does Team B travel, and by what factor? (b) If Team A keeps its 6 cm wheel, what gear ratio would let it match Team B's speed?",
+   "q_ko": "(비교 4 — A 6 cm · B 10 cm, 기어비 3 · 60 rpm: (a) 모터 1회전당 몇 배 더 먼가 (b) A가 6 cm 바퀴를 유지하며 B 속도에 맞추려면 어떤 기어비인가)",
+   "a_en": "<b>① (a) Distance per motor turn</b><br>per motor turn = circumference ÷ gear ratio = πd ÷ 3.<br>Team A: π × 6 ÷ 3 = 6.28 cm per motor turn.<br>Team B: π × 10 ÷ 3 = 10.47 cm per motor turn.<br>B goes 10.47 − 6.28 ≈ <u>4.19 cm farther</u> per motor turn.<br>Factor: 10.47 ÷ 6.28 = <b>1.67</b> (= 10 ÷ 6).<br><br><b>② Why the factor is exactly 10 ÷ 6</b><br>v = πd ÷ G. The same π and the same G = 3 cancel, so the ratio of the distances is the ratio of the diameters — the speed is <u>proportional to the wheel diameter</u>.<br><br><b>③ (b) What gear ratio makes A match B?</b><br>Want A's speed = B's: π × 6 ÷ G = π × 10 ÷ 3<br>→ 6 ÷ G = 10 ÷ 3 → G = 6 × 3 ÷ 10 = <u>1.8</u>.<br>So Team A needs a gear ratio of about <b>1.8</b> (driven ÷ driver) — a larger driven gear relative to the driver than 3:1, i.e. a smaller speed reduction.<br>Check: π × 6 ÷ 1.8 = 10.47 cm/s ✓ (same as Team B).<br><br><b>④ Practical note</b><br>Gears come in fixed tooth counts, so '1.8' may not be available exactly — choose the closest pair (for example, a ratio of 1.67 gives 11.3 cm/s, slightly fast) and then <u>test</u> it; that is the Improve step. (A smaller wheel with a lower gear ratio also has less torque, so check it can still climb.)<br><br><b>⑤ Traps</b><br>· Saying A can match B just by changing the motor — the question fixes the motor at 60 rpm.<br>· Setting the two gear ratios equal instead of solving for A's unknown G.<br>· Multiplying by G instead of dividing — a larger gear ratio slows the wheel.<br><br><b>⑥ Rubric words</b><br><u>proportional to diameter</u>, <u>per motor turn</u>, <u>solve for the gear ratio</u>, <u>G ≈ 1.8</u>, <u>closest available gear pair → test</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> the speed-vs-torque trade-off shows up in VEX gearing and in physics (power = force × speed); the algebra is G = d_A · G_A ÷ d_B.",
+   "a_ko": "① (a) 모터 1회전당 이동 거리<br>모터 1회전당 = 둘레 ÷ 기어비 = πd ÷ 3. A: π × 6 ÷ 3 = 6.28 cm. B: π × 10 ÷ 3 = 10.47 cm. B가 <b>4.19 cm 더</b> 멉니다. 몇 배: 10.47 ÷ 6.28 = <b>1.67</b>(= 10 ÷ 6).<br><br>② 왜 정확히 10 ÷ 6인가<br>v = πd ÷ G. π와 G = 3이 같아 약분되므로 거리의 비 = 지름의 비 — 속도는 <b>바퀴 지름에 비례</b>.<br><br>③ (b) A를 B 속도에 맞추는 기어비<br>π × 6 ÷ G = π × 10 ÷ 3 → 6 ÷ G = 10 ÷ 3 → G = 6 × 3 ÷ 10 = <b>1.8</b>. 즉 A는 기어비 약 1.8(driven ÷ driver) — 3:1보다 감속이 작은 큰 종동 기어. 검산: π × 6 ÷ 1.8 = 10.47 cm/s ✓<br><br>④ 실제 참고<br>기어는 이빨 수가 정해져 있어 1.8이 정확히 없을 수 있습니다 — 가장 가까운 짝(예: 1.67이면 11.3 cm/s, 조금 빠름)을 골라 <b>시험</b>하는 것이 Improve 단계입니다(작은 바퀴 + 낮은 기어비는 토크가 줄어 오르기 힘들 수 있으니 확인).<br><br>⑤ 함정<br>· 모터만 바꾸면 된다고 답 — 문제는 60 rpm 고정. · 두 기어비를 같다고 두고 A의 G를 구하지 않기. · G를 곱하기 — 큰 기어비는 바퀴를 느리게.<br><br>⑥ 루브릭 키워드<br>proportional to diameter · per motor turn · solve for the gear ratio · G ≈ 1.8 · closest available gear pair → test.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 속도 대 토크 맞바꿈은 VEX 기어링과 물리(일률 = 힘 × 속도)에서 다시 나옵니다. 식은 G = d_A · G_A ÷ d_B."
+  },
+  {
+   "q_en": "The robot fails to climb the ramp at the competition. Write the three notebook entries (what we changed → what happened → what we will try next) and say how you would test the next change fairly.",
+   "q_ko": "(다음 시도 5 — 램프 오르기 실패: '바꾼 것 → 일어난 일 → 다음 시도' 세 항목 노트북 기록과, 다음 변경을 공정하게 시험하는 법)",
+   "a_en": "<b>① Entry 1 — what we changed</b><br>\"Changed: wheel 6 cm → 10 cm (gear ratio, motor, battery and ramp unchanged).\"<br><br><b>② Entry 2 — what happened (a number, not a feeling)</b><br>\"Result: the 10 cm wheel climbed 3 of 5 tries; the 6 cm wheel climbed 5 of 5. The robot is faster but stalls about halfway up — the larger wheel needs more <u>torque</u> than the motor gives at 3:1.\"<br><br><b>③ Entry 3 — what we will try next</b><br>\"Next: keep the 10 cm wheel and change the gear ratio from 3:1 to 2:1 (more torque), then repeat the climb test — 5 tries, same ramp, fully charged battery.\"<br><br><b>④ How to test the next change fairly</b><br>· <u>Change one thing</u>: only the gear ratio; keep wheel, ramp angle, start position, battery and driver the same.<br>· <u>Repeat</u>: 5 attempts each setting and compare success out of 5 (or the height reached in cm).<br>· <u>Same measurement</u>: mark the ramp height reached with tape; same starting line.<br>· <u>Record both results</u> — the 2:1 result and the 3:1 result — so the comparison is visible.<br><br><b>⑤ The reasoning behind the trade-off</b><br>speed vs torque: v = πd ÷ G — a smaller G (2:1) makes the wheel turn faster per motor turn, but the <u>torque</u> at the wheel also falls as G falls. A bigger wheel raises speed but needs more torque to climb. Choosing between them is a <u>trade-off</u> that must be tested, not guessed.<br><br><b>⑥ Rubric words</b><br><u>change one variable</u>, <u>repeat trials</u>, <u>torque vs speed trade-off</u>, <u>gear ratio</u>, <u>evidence from the test</u>, <u>iterate</u>, <u>fair test</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> the Improve box is the last step of the design cycle — the same loop as MIT’s “make, test, improve” and a Build Award engineering notebook.",
+   "a_ko": "① 항목 1 — 바꾼 것<br>'바꿈: 바퀴 6 cm → 10 cm(기어비 · 모터 · 배터리 · 램프는 그대로).'<br><br>② 항목 2 — 일어난 일(느낌이 아니라 숫자)<br>'결과: 10 cm 바퀴는 5번 중 3번 올랐고, 6 cm 바퀴는 5번 중 5번. 더 빠르지만 중간쯤에서 멈춤 — 큰 바퀴는 3:1에서 모터가 주는 것보다 더 많은 <b>토크</b>가 필요하다.'<br><br>③ 항목 3 — 다음 시도<br>'다음: 10 cm 바퀴는 두고 기어비를 3:1 → 2:1(토크 ↑)로 바꿔 오르기 시험을 반복 — 5회, 같은 램프, 배터리 완충.'<br><br>④ 다음 변경을 공정하게 시험하려면<br>· <b>하나만 바꾸기</b>: 기어비만; 바퀴 · 램프 각도 · 출발 위치 · 배터리 · 운전자는 그대로.<br>· <b>반복</b>: 설정마다 5회 시도해 5번 중 성공 수(또는 오른 높이 cm)를 비교.<br>· <b>같은 측정</b>: 램프에 도달 높이를 테이프로 표시, 같은 출발선.<br>· <b>두 결과 모두 기록</b> — 2:1과 3:1을 나란히 남겨 비교가 보이게.<br><br>⑤ 맞바꿈의 논리<br>속도 vs 토크: v = πd ÷ G — G가 작아지면(2:1) 모터 1회전당 바퀴가 더 빨리 돌지만, 바퀴의 <b>토크</b>도 G가 작아질수록 줄어듭니다. 큰 바퀴는 속도를 올리지만 오르려면 더 많은 토크가 필요 — 어느 쪽을 고를지는 추측이 아니라 <b>시험</b>으로 정하는 <b>맞바꿈</b>입니다.<br><br>⑥ 루브릭 키워드<br>change one variable · repeat trials · torque vs speed trade-off · gear ratio · evidence from the test · iterate · fair test.<br><br><b>↗ 목표 공대 · VEX 연결:</b> Improve는 설계 주기의 마지막 칸 — MIT의 '만들고, 시험하고, 고친다'와 Build Award 엔지니어링 노트북의 같은 고리입니다."
+  }
+ ]
+},
     ],
     "notices": [
       {
@@ -4864,7 +5276,24 @@
         "chapters": [
           "iands-hist-exhibitions-20261220"
         ]
-      }
+      },
+{
+  "id": "w-deep-modeling",
+  "ico": "📈",
+  "tag_ko": "④ 확장 · 수학 · 과학 · 설계 검증",
+  "tag_en": "④ Deep-dive · maths, science & design verification",
+  "title_ko": "변화율 · 데이터 처리 · 기어비 설계 검증 16문항",
+  "title_en": "Rates, data processing and gear-ratio design verification — 16 questions",
+  "when_ko": "겨울방학 자율 심화 · 위젯 2개(기울기 실험실 · 데이터 실험실)",
+  "when_en": "Winter self-study deep-dive · 2 widgets (rate lab · data lab)",
+  "desc_ko": "Unit 1 비율 → Unit 2 식을 잇는 기울기 · 변화율(6문항, 위젯 rate), Criterion C 표 → 그래프 → 이상값 → % 오차(5문항, 위젯 datalab), 1/23~24 VEX IQ 내셔널 대비 설계 검증(5문항). 학교 새 공지가 아닌 자율 심화 팩.",
+  "desc_en": "Slope and rate bridging Unit 1 ratios to Unit 2 algebra (6 questions, rate widget), Criterion C table → graph → outlier → % error (5 questions, data lab widget), and design verification for the Jan 23–24 VEX IQ Nationals (5 questions). A self-study pack, not a school notice.",
+  "chapters": [
+    "math-unit3-rate-slope-20261225",
+    "sci-crit-c-data-20261225",
+    "other-vex-design-verify-20261225"
+  ]
+}
     ],
   };
   var PREP_TODO_KEY='prep_done:', PREP_SEEN_KEY='prep_seen:';
@@ -4925,7 +5354,7 @@
     var title=isEn()? c.title_en : c.title_ko;
     var sub=isEn()? c.sub_en : c.sub_ko;
     var ctx=isEn()? c.ctx_en : c.ctx_ko;
-    var vocab=(c.vocab||[]).map(function(v){ return '<span>'+esc(v)+'</span>'; }).join('');
+    var vocab=(c.vocab||[]).map(function(v){ return '<span>'+esc(isEn()? stripKoParens(v) : v)+'</span>'; }).join('');
     var khan=(c.khan||[]).map(function(r){ return prepLinkHTML(r,'khan'); }).join('') ||
       '<div class="p-ctx" style="font-size:11.5px">'+
       T('이 단원은 아래 영문 유튜브·개념 설명 중심으로 예습합니다.','Focus on the video and concept notes below.')+'</div>';
@@ -4939,6 +5368,8 @@
     else if(c.widget==='bento') w3dBox = '<div class="p-sec-box"><div class="p-lbl">🍱 '+T('벤토 박스 실험실 — 증거 격자 · PEEL 빌더 · 비교 도식','Bento lab — evidence grid · PEEL builder · compare')+'</div><div data-be-mount></div></div>';
     else if(c.widget==='improv') w3dBox = '<div class="p-sec-box"><div class="p-lbl">🎭 '+T('즉흥극 연습장 — 분기 · 비트 곡선 · 무대 지위','Improv lab — branches · beat curve · stage status')+'</div><div data-im-mount></div></div>';
     else if(c.widget==='histex') w3dBox = '<div class="p-sec-box"><div class="p-lbl">🏛️ '+T('Historical Exhibitions 준비 보드 — 4단계 체크리스트','Historical Exhibitions prep board — 4-stage checklist')+'</div><div data-hx-mount></div></div>';
+    else if(c.widget==='rate') w3dBox = '<div class="p-sec-box"><div class="p-lbl">📈 '+T('기울기·변화율 실험실 — 그래프 · 기어 · 예측','Interactive rate lab — graph · gears · predict')+'</div><div data-rl-mount></div></div>';
+    else if(c.widget==='datalab') w3dBox = '<div class="p-sec-box"><div class="p-lbl">📊 '+T('데이터 처리 실험실 — 표 · 그래프 · 오차','Interactive data lab — table · graph · error')+'</div><div data-dl-mount></div></div>';
     var guideBox = (c.guide||[]).length
       ? '<div class="p-sec-box"><div class="p-lbl">📖 '+T('단원 가이드 — 원리 · 예시 · 함정 · 연결','Study guide — principle · example · trap · link')+'</div><div class="p-guide">'+
         (c.guide||[]).map(function(g){
@@ -6368,6 +6799,519 @@
       if(el.getAttribute('data-ar-ready')==='1') return;
       el.setAttribute('data-ar-ready','1');
       ARA.live.push(arMount(el));
+    });
+  }
+
+  /* ══════════════════════════════════════════════════════════════════════
+     📈 기울기·변화율 실험실 — PREP_DATA 챕터의 widget:"rate" 카드에 붙는다.
+     ① 거리–시간 그래프: 기울기 = rise ÷ run = 속도
+     ② 기어비 · 바퀴 둘레: v = πd ÷ gear ratio   (모터 60 rpm = 초당 1회전)
+     ③ 표 → 식 d = vt → 예측 (1 m는 몇 초?)
+     외부 CDN 없이 순수 DOM + Canvas 2D. 세 장면이 같은 슬라이더로 함께 움직인다.
+     ══════════════════════════════════════════════════════════════════════ */
+  var RLA = { store:{ d:10, g:3, t:4, scene:1 }, live:[] };
+  function rlC(st){ return Math.PI*st.d; }
+  function rlV(st){ return rlC(st)/st.g; }
+  function rlX(st, t){ return rlV(st)*(t==null? st.t : t); }
+  function rlN(v, d){ var p=Math.pow(10, d==null?1:d); return (Math.round(v*p)/p).toFixed(d==null?1:d); }
+  function rlNice(v){
+    if(!(v>0)) return 10;
+    var e=Math.pow(10, Math.floor(Math.log(v)/Math.LN10)), n=v/e;
+    var m=n<=1?1:(n<=2?2:(n<=5?5:10));
+    return m*e;
+  }
+  function rlTabs(st){
+    var t=[[1, T('① 그래프','① Graph')],[2, T('② 기어·바퀴','② Gears & wheel')],[3, T('③ 표 → 예측','③ Table → predict')]];
+    return '<div class="pf-tabs">'+t.map(function(x){
+      return '<button type="button" class="pf-tab'+(st.scene===x[0]?' on':'')+'" data-rls="'+x[0]+'">'+esc(x[1])+'</button>';
+    }).join('')+'</div>';
+  }
+  function rlSliders(st){
+    var sp={ d:[4,16,1,'cm'], g:[1,5,1,'×'], t:[0,8,0.5,'s'] };
+    var lab={ d: T('바퀴 지름','Wheel d'), g: T('기어비','Gear ratio'), t: T('시간','Time') };
+    return '<div class="pf-dims">'+['d','g','t'].map(function(k){
+      var a=sp[k];
+      return '<label class="pf-dim"><span>'+esc(lab[k])+'</span>'+
+        '<input type="range" min="'+a[0]+'" max="'+a[1]+'" step="'+a[2]+'" value="'+st[k]+'" data-rl-dim="'+k+'" aria-label="'+esc(lab[k])+'">'+
+        '<b data-rl-val="'+k+'">'+(k==='t'? rlN(st[k],1) : st[k])+'</b><i>'+a[3]+'</i></label>';
+    }).join('')+'</div>';
+  }
+  function rlTake(st){
+    var v=rlV(st), c=rlC(st), x=rlX(st);
+    if(isEn()){
+      if(st.scene===2) return 'Circumference C = π × '+st.d+' = <b>'+rlN(c,1)+' cm</b>; gear ratio '+st.g+' → <b>'+rlN(v,1)+' cm/s</b> (πd ÷ '+st.g+'). One motor turn moves the robot '+rlN(v,1)+' cm; the wheel turns once every '+st.g+' motor turns.';
+      if(st.scene===3) return 'd = v t = <b>'+rlN(v,1)+' t</b> (cm). At t = '+rlN(st.t,1)+' s → <b>'+rlN(x,1)+' cm</b>. To travel 100 cm: t = 100 ÷ '+rlN(v,1)+' ≈ <b>'+rlN(100/v,1)+' s</b>. Wheel ×2 → speed ×2; gear ratio ×2 → speed ÷2.';
+      return 'Slope = rise ÷ run = <b>'+rlN(v,1)+' cm ÷ 1 s = '+rlN(v,1)+' cm/s</b>. At t = '+rlN(st.t,1)+' s the point is ('+rlN(st.t,1)+' s, <b>'+rlN(x,1)+' cm</b>). A straight line through (0, 0): d = '+rlN(v,1)+' t.';
+    }
+    if(st.scene===2) return '둘레 C = π × '+st.d+' = <b>'+rlN(c,1)+' cm</b>, 기어비 '+st.g+' → <b>'+rlN(v,1)+' cm/s</b>(πd ÷ '+st.g+'). 모터 1회전에 '+rlN(v,1)+' cm 이동, 바퀴는 모터가 '+st.g+'번 돌 때 1번 돕니다.';
+    if(st.scene===3) return 'd = v t = <b>'+rlN(v,1)+' t</b>(cm). t = '+rlN(st.t,1)+' s일 때 <b>'+rlN(x,1)+' cm</b>. 100 cm 가는 시간: t = 100 ÷ '+rlN(v,1)+' ≈ <b>'+rlN(100/v,1)+' s</b>. 바퀴 ×2 → 속도 ×2, 기어비 ×2 → 속도 ÷2.';
+    return '기울기 = rise ÷ run = <b>'+rlN(v,1)+' cm ÷ 1 s = '+rlN(v,1)+' cm/s</b>. t = '+rlN(st.t,1)+' s의 점은 ('+rlN(st.t,1)+' s, <b>'+rlN(x,1)+' cm</b>). (0, 0)을 지나는 직선: d = '+rlN(v,1)+' t.';
+  }
+  function rlAria(st){
+    var v=rlV(st), x=rlX(st);
+    if(st.scene===2){
+      return isEn()? 'Two meshed gears — driver 12 teeth, driven '+Math.round(12*st.g)+' teeth — and a '+st.d+' centimetre wheel. Speed is '+rlN(v,1)+' centimetres per second.'
+                   : '맞물린 기어 두 개 — 구동 12이빨, 종동 '+Math.round(12*st.g)+'이빨 — 과 지름 '+st.d+' cm 바퀴. 속도는 '+rlN(v,1)+' cm/s.';
+    }
+    return isEn()? 'Distance–time graph: a straight line with slope '+rlN(v,1)+' centimetres per second. At '+rlN(st.t,1)+' seconds the distance is '+rlN(x,1)+' centimetres.'
+                 : '거리–시간 그래프: 기울기 '+rlN(v,1)+' cm/s인 직선. '+rlN(st.t,1)+'초일 때 거리 '+rlN(x,1)+' cm.';
+  }
+  function rlDraw1(cv, st){
+    if(!cv || !cv.getContext) return;
+    var box=cv.parentNode, W=(box&&box.clientWidth)||0, H=(box&&box.clientHeight)||0;
+    if(!W||!H) return;
+    var dpr=Math.min(window.devicePixelRatio||1,2);
+    if(cv.width!==Math.round(W*dpr)) cv.width=Math.round(W*dpr);
+    if(cv.height!==Math.round(H*dpr)) cv.height=Math.round(H*dpr);
+    var ctx=cv.getContext('2d'); ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    var dark=w3dDark();
+    var ink=dark?'#f2efe7':'#1a1916', ink2=dark?'#b3aea2':'#57544c', ink3=dark?'#9a9487':'#69655b';
+    var acc=dark?'#f08a5e':'#b5431a';
+    var gridc=dark?'rgba(224,215,201,.16)':'rgba(26,25,22,.10)';
+    var v=rlV(st), ymax=rlNice(v*8*1.08);
+    var L=46, Rp=14, Tp=22, Bp=30;
+    var w=Math.max(10, W-L-Rp), h=Math.max(10, H-Tp-Bp);
+    function X(t){ return L + w*(t/8); }
+    function Y(y){ return Tp + h*(1 - y/ymax); }
+    function fnt(px,wt){ return (wt||600)+' '+px+'px -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif'; }
+    ctx.fillStyle=dark?'rgba(184,176,164,.06)':'rgba(26,25,22,.025)';
+    ctx.fillRect(L,Tp,w,h);
+    ctx.strokeStyle=gridc; ctx.lineWidth=1; ctx.font=fnt(11,600); ctx.fillStyle=ink3;
+    var ys=[0, ymax/2, ymax];
+    ys.forEach(function(y){
+      ctx.beginPath(); ctx.moveTo(L,Y(y)); ctx.lineTo(L+w,Y(y)); ctx.stroke();
+      ctx.textAlign='right'; ctx.textBaseline='middle';
+      ctx.fillText(rlN(y, y<10?1:0), L-5, Y(y));
+    });
+    for(var i=0;i<=8;i+=2){
+      ctx.beginPath(); ctx.moveTo(X(i),Tp); ctx.lineTo(X(i),Tp+h); ctx.stroke();
+      ctx.textAlign='center'; ctx.textBaseline='top'; ctx.fillText(String(i), X(i), Tp+h+5);
+    }
+    ctx.font=fnt(11,800); ctx.fillStyle=ink3;
+    ctx.textAlign='left'; ctx.textBaseline='top'; ctx.fillText(T('거리 (cm)','distance (cm)'), 4, 2);
+    ctx.textAlign='right'; ctx.fillText(T('시간 (s)','time (s)'), L+w, Tp+h+18);
+    /* 직선 d = v t */
+    ctx.strokeStyle=acc; ctx.lineWidth=2.2; ctx.lineJoin='round';
+    ctx.beginPath(); ctx.moveTo(X(0), Y(0)); ctx.lineTo(X(8), Y(Math.min(ymax, v*8))); ctx.stroke();
+    /* rise / run 삼각형 (0 → 1 s) */
+    ctx.save(); ctx.setLineDash([4,4]); ctx.strokeStyle=ink3; ctx.lineWidth=1.3;
+    ctx.beginPath(); ctx.moveTo(X(0), Y(0)); ctx.lineTo(X(1), Y(0)); ctx.lineTo(X(1), Y(v)); ctx.stroke(); ctx.restore();
+    ctx.font=fnt(11,800); ctx.fillStyle=ink2; ctx.textAlign='left'; ctx.textBaseline='bottom';
+    ctx.fillText('run 1 s', X(0.5)+4, Y(0)-4);
+    ctx.textAlign='left'; ctx.textBaseline='middle';
+    ctx.fillText('rise '+rlN(v,1), X(1)+4, Y(v/2));
+    /* 지금 점 (t, v t) */
+    var px=X(st.t), py=Y(v*st.t);
+    ctx.beginPath(); ctx.arc(px, py, 5.5, 0, Math.PI*2); ctx.fillStyle=acc; ctx.fill();
+    ctx.strokeStyle=dark?'#1c1c1e':'#ffffff'; ctx.lineWidth=2; ctx.stroke();
+    ctx.font=fnt(11,800); ctx.fillStyle=ink;
+    ctx.textAlign = st.t>5 ? 'right' : 'left'; ctx.textBaseline='bottom';
+    ctx.fillText('('+rlN(st.t,1)+' s, '+rlN(v*st.t,1)+' cm)', px + (st.t>5? -7 : 7), py - 6);
+    ctx.font=fnt(12,800); ctx.fillStyle=acc; ctx.textAlign='right'; ctx.textBaseline='top';
+    ctx.fillText(T('기울기 = ','slope = ')+rlN(v,1)+' cm/s', L+w, 4);
+    cv.setAttribute('aria-label', rlAria(st));
+  }
+  function rlDraw2(cv, st){
+    if(!cv || !cv.getContext) return;
+    var box=cv.parentNode, W=(box&&box.clientWidth)||0, H=(box&&box.clientHeight)||0;
+    if(!W||!H) return;
+    var dpr=Math.min(window.devicePixelRatio||1,2);
+    if(cv.width!==Math.round(W*dpr)) cv.width=Math.round(W*dpr);
+    if(cv.height!==Math.round(H*dpr)) cv.height=Math.round(H*dpr);
+    var ctx=cv.getContext('2d'); ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    var dark=w3dDark();
+    var ink=dark?'#f2efe7':'#1a1916', ink2=dark?'#b3aea2':'#57544c', ink3=dark?'#9a9487':'#69655b';
+    var acc=dark?'#f08a5e':'#b5431a';
+    var accSoft=dark?'rgba(240,138,94,.16)':'rgba(181,67,26,.09)';
+    function fnt(px,wt){ return (wt||600)+' '+px+'px -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif'; }
+    function gear(cx, cy, r, teeth, col){
+      ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI*2);
+      ctx.fillStyle=accSoft; ctx.fill();
+      ctx.strokeStyle=col; ctx.lineWidth=2; ctx.stroke();
+      for(var i=0;i<teeth;i++){
+        var a=i/teeth*Math.PI*2;
+        var x1=cx+Math.cos(a)*r, y1=cy+Math.sin(a)*r;
+        var x2=cx+Math.cos(a)*(r+5), y2=cy+Math.sin(a)*(r+5);
+        ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2); ctx.strokeStyle=col; ctx.lineWidth=2.2; ctx.stroke();
+      }
+      ctx.beginPath(); ctx.arc(cx, cy, Math.max(2, r*0.16), 0, Math.PI*2); ctx.fillStyle=col; ctx.fill();
+    }
+    var r1=Math.max(14, 6*Math.sqrt(12));
+    var r2=Math.max(10, 6*Math.sqrt(12*st.g));
+    var maxR=Math.max(r1, r2, 30);
+    var sc=Math.min(1, Math.min(H*0.36, W*0.2)/maxR);
+    var R1=r1*sc, R2=r2*sc;
+    var cy=H*0.46;
+    var cx1=W*0.27, cx2=W*0.27 + R1 + R2 + 2;
+    gear(cx1, cy, R1, 12, ink3);
+    gear(cx2, cy, R2, Math.round(12*st.g), acc);
+    ctx.font=fnt(11,800); ctx.fillStyle=ink2; ctx.textAlign='center'; ctx.textBaseline='top';
+    ctx.fillText(T('구동 12T','driver 12T'), cx1, cy+R1+9);
+    ctx.fillText(T('종동 ','driven ')+Math.round(12*st.g)+'T', cx2, cy+R2+9);
+    /* 바퀴 (지름 비례) */
+    var wr=Math.min(H*0.26, Math.max(12, st.d*3.2));
+    var wx=W*0.78, wy=H*0.5;
+    ctx.beginPath(); ctx.arc(wx, wy, wr, 0, Math.PI*2); ctx.strokeStyle=ink; ctx.lineWidth=2.4; ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(wx-wr, wy); ctx.lineTo(wx+wr, wy); ctx.setLineDash([4,4]); ctx.strokeStyle=ink3; ctx.lineWidth=1.3; ctx.stroke(); ctx.setLineDash([]);
+    ctx.font=fnt(11,800); ctx.fillStyle=ink; ctx.textAlign='center'; ctx.textBaseline='bottom';
+    ctx.fillText('d = '+st.d+' cm', wx, wy - 4);
+    ctx.font=fnt(11,700); ctx.fillStyle=ink2; ctx.textBaseline='top';
+    ctx.fillText('C = πd = '+rlN(rlC(st),1)+' cm', wx, wy + wr + 8);
+    /* 위쪽 식 */
+    ctx.textAlign='left'; ctx.textBaseline='top'; ctx.font=fnt(12,800); ctx.fillStyle=acc;
+    ctx.fillText(T('모터 1회전 → 바퀴 1/','1 motor turn → wheel 1/')+st.g+T(' 회전',' turn'), 8, 6);
+    ctx.fillStyle=ink2; ctx.font=fnt(11,700);
+    ctx.fillText(T('v = πd ÷ 기어비 = ','v = πd ÷ gear ratio = ')+rlN(rlV(st),1)+' cm/s', 8, 24);
+    cv.setAttribute('aria-label', rlAria(st));
+  }
+  function rlDraw(cv, st){
+    if(st.scene===2) rlDraw2(cv, st);
+    else rlDraw1(cv, st);
+  }
+  function rlS2Read(st){
+    var c=rlC(st), v=rlV(st);
+    return '<div class="pf-rowline"><span>'+T('둘레 C = π × 지름','C = π × diameter')+'</span><b>'+rlN(c,1)+' cm</b></div>'+
+      '<div class="pf-rowline"><span>'+T('모터 1회전당 이동 = C ÷ 기어비','Distance per motor turn = C ÷ gear ratio')+'</span><b>'+rlN(v,1)+' cm</b></div>'+
+      '<div class="pf-rowline"><span>'+T('속도 (모터 60 rpm = 초당 1회전)','Speed (60 rpm = 1 turn/s)')+'</span><b>'+rlN(v,1)+' cm/s</b></div>'+
+      '<p class="pf-hint">'+(isEn()
+        ? 'Gear ratio = driven ÷ driver. '+st.g+':1 means the wheel turns once for every '+st.g+' motor turns — so distance per motor turn is the circumference divided by '+st.g+'. Try doubling the wheel diameter (speed ×2) and then doubling the gear ratio (speed ÷2).'
+        : '기어비 = driven ÷ driver. '+st.g+':1은 모터가 '+st.g+'번 돌 때 바퀴가 1번 → 모터 1회전당 거리는 둘레를 '+st.g+'로 나눈 값입니다. 바퀴 지름을 2배(속도 ×2), 기어비를 2배(속도 ÷2)로 해 보세요.')+'</p>';
+  }
+  function rlS3Read(st){
+    var v=rlV(st), x=rlX(st), rows='';
+    for(var i=0;i<=6;i+=2){
+      rows+='<tr><td class="num">'+i+'</td><td class="num">'+rlN(v*i,1)+'</td></tr>';
+    }
+    var tTo100=100/v;
+    return '<div class="tbl-scroll"><table class="rl-tbl"><thead><tr><th>'+T('시간 (s)','time (s)')+'</th><th>'+T('거리 (cm)','distance (cm)')+'</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
+      '<div class="pf-rowline"><span>'+T('식 (기울기 = 속도)','Equation (slope = speed)')+'</span><b>d = '+rlN(v,1)+' t</b></div>'+
+      '<div class="pf-rowline"><span>t = '+rlN(st.t,1)+' s → d = '+rlN(v,1)+' × '+rlN(st.t,1)+'</span><b>'+rlN(x,1)+' cm</b></div>'+
+      '<div class="pf-rowline"><span>'+T('100 cm 가는 시간 = 100 ÷ v','Time for 100 cm = 100 ÷ v')+'</span><b>'+rlN(tTo100,1)+' s</b></div>'+
+      '<p class="pf-hint">'+(isEn()
+        ? 'Check: two rows give the same slope — (d₂ − d₁) ÷ (t₂ − t₁) = '+rlN(v,1)+' cm/s. What if the wheel diameter doubles? v ×2. What if the gear ratio doubles? v ÷2.'
+        : '검산: 두 줄에서 같은 기울기 — (d₂ − d₁) ÷ (t₂ − t₁) = '+rlN(v,1)+' cm/s. 바퀴 지름이 2배면 v ×2, 기어비가 2배면 v ÷2.')+'</p>';
+  }
+  function rlBody(st){
+    if(st.scene===2) return '<div class="pf-stage"><canvas role="img" aria-label="'+esc(rlAria(st))+'"></canvas></div>'+rlSliders(st)+'<div data-rl-s2>'+rlS2Read(st)+'</div>';
+    if(st.scene===3) return rlSliders(st)+'<div data-rl-s3>'+rlS3Read(st)+'</div>';
+    return '<div class="pf-stage"><canvas role="img" aria-label="'+esc(rlAria(st))+'"></canvas></div>'+rlSliders(st)+
+      '<p class="pf-hint" data-rl-live>'+rlLive1(st)+'</p>';
+  }
+  function rlLive1(st){
+    var v=rlV(st), x=rlX(st);
+    if(isEn()) return 'At t = '+rlN(st.t,1)+' s the line is at <b>'+rlN(x,1)+' cm</b>. rise ÷ run = '+rlN(v,1)+' ÷ 1 = <b>'+rlN(v,1)+' cm/s</b> — the slope is the speed.';
+    return 't = '+rlN(st.t,1)+' s에서 직선은 <b>'+rlN(x,1)+' cm</b>. rise ÷ run = '+rlN(v,1)+' ÷ 1 = <b>'+rlN(v,1)+' cm/s</b> — 기울기가 곧 속도입니다.';
+  }
+  function rlMount(el){
+    var st=RLA.store, cv=null, ro=null, mo=null, mq=null, resizeFn=null;
+    function build(){
+      el.innerHTML='<div class="pf rl"><div class="pf-take" data-rl-take>💡 '+(isEn()? 'Takeaway · ':'한 줄 요약 · ')+rlTake(st)+'</div>'+
+        rlTabs(st)+rlBody(st)+'</div>';
+      cv=el.querySelector('canvas');
+      if(cv) rlDraw(cv, st);
+    }
+    function sync(){
+      var tk=el.querySelector('[data-rl-take]');
+      if(tk) tk.innerHTML='💡 '+(isEn()? 'Takeaway · ':'한 줄 요약 · ')+rlTake(st);
+      var vals=el.querySelectorAll('[data-rl-val]');
+      Array.prototype.forEach.call(vals,function(b){
+        var k=b.getAttribute('data-rl-val');
+        b.textContent=(k==='t'? rlN(st.t,1) : st[k]);
+      });
+      var lv=el.querySelector('[data-rl-live]');
+      if(lv) lv.innerHTML=rlLive1(st);
+      var s2=el.querySelector('[data-rl-s2]'); if(s2) s2.innerHTML=rlS2Read(st);
+      var s3=el.querySelector('[data-rl-s3]'); if(s3) s3.innerHTML=rlS3Read(st);
+      if(cv) rlDraw(cv, st);
+    }
+    el.addEventListener('input', function(e){
+      var t=e.target;
+      if(!t || !t.getAttribute) return;
+      var k=t.getAttribute('data-rl-dim');
+      if(k){ st[k]=parseFloat(t.value); sync(); }
+    });
+    el.addEventListener('change', function(e){
+      var t=e.target;
+      if(!t || !t.getAttribute) return;
+      var k=t.getAttribute('data-rl-dim');
+      if(k){ st[k]=parseFloat(t.value); sync(); }
+    });
+    el.addEventListener('click', function(e){
+      var t=e.target.closest ? e.target.closest('[data-rls]') : null;
+      if(!t) return;
+      st.scene=parseInt(t.getAttribute('data-rls'),10)||1;
+      build();
+    });
+    resizeFn=function(){ if(cv) rlDraw(cv, st); };
+    if(window.ResizeObserver){ ro=new ResizeObserver(resizeFn); ro.observe(el); }
+    else window.addEventListener('resize', resizeFn);
+    if(window.MutationObserver){
+      mo=new MutationObserver(resizeFn);
+      mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+    }
+    if(window.matchMedia){
+      mq=window.matchMedia('(prefers-color-scheme: dark)');
+      if(mq.addEventListener) mq.addEventListener('change', resizeFn);
+      else if(mq.addListener) mq.addListener(resizeFn);
+    }
+    build();
+    if(window.requestAnimationFrame) requestAnimationFrame(function(){ if(cv) rlDraw(cv, st); });
+    return { el:el, kill:function(){
+      if(ro) ro.disconnect();
+      if(mo) mo.disconnect();
+      if(mq){ if(mq.removeEventListener) mq.removeEventListener('change', resizeFn); else if(mq.removeListener) mq.removeListener(resizeFn); }
+      window.removeEventListener('resize', resizeFn);
+    }};
+  }
+  function rlInit(root){
+    RLA.live=RLA.live.filter(function(m){ if(m.el.isConnected) return true; m.kill(); return false; });
+    var els=(root||document).querySelectorAll('[data-rl-mount]');
+    Array.prototype.forEach.call(els,function(el){
+      if(el.getAttribute('data-rl-ready')==='1') return;
+      el.setAttribute('data-rl-ready','1');
+      RLA.live.push(rlMount(el));
+    });
+  }
+
+  /* ══════════════════════════════════════════════════════════════════════
+     📊 데이터 처리 실험실 — PREP_DATA 챕터의 widget:"datalab" 카드에 붙는다.
+     ① 표 → 그래프: 5번 측정값 산점도(축 이름·단위·등간격)
+     ② 이상값: 평균 vs 중앙값, 18.9 cm를 '문서화하고 제외'하면?
+     ③ % 오차와 타당도 체크리스트
+     외부 CDN 없이 순수 DOM + Canvas 2D. 예시 데이터는 수업용으로 만든 가상의 측정값.
+     ══════════════════════════════════════════════════════════════════════ */
+  var DLA = { store:{ scene:1, drop:0, pred:40, meas:34, chk:{ one:1, rep:1, same:1 } }, live:[] };
+  var DL_DATA = [ {tr:1, v:12.1}, {tr:2, v:12.3}, {tr:3, v:12.0}, {tr:4, v:18.9}, {tr:5, v:12.2} ];
+  var DL_OUT = 3;   /* index of the outlier (trial 4, 18.9 cm) */
+  function dlVals(st){
+    var out=[];
+    DL_DATA.forEach(function(o, i){ if(st.drop && i===DL_OUT) return; out.push(o.v); });
+    return out;
+  }
+  function dlMean(st){
+    var a=dlVals(st), s=0; a.forEach(function(x){ s+=x; });
+    return s/a.length;
+  }
+  function dlMedian(st){
+    var a=dlVals(st).slice().sort(function(p,q){ return p-q; });
+    var n=a.length;
+    return n%2 ? a[(n-1)/2] : (a[n/2-1]+a[n/2])/2;
+  }
+  function dlRange(st){
+    var a=dlVals(st).slice().sort(function(p,q){ return p-q; });
+    return a[a.length-1]-a[0];
+  }
+  function dlErr(st){
+    return Math.abs(st.meas-st.pred)/st.pred*100;
+  }
+  function dlChkN(st){ return (st.chk.one?1:0)+(st.chk.rep?1:0)+(st.chk.same?1:0); }
+  function dlTabs(st){
+    var t=[[1, T('① 표 → 그래프','① Table → graph')],[2, T('② 이상값','② Outlier')],[3, T('③ % 오차 · 타당도','③ % error · validity')]];
+    return '<div class="pf-tabs">'+t.map(function(x){
+      return '<button type="button" class="pf-tab'+(st.scene===x[0]?' on':'')+'" data-dls="'+x[0]+'">'+esc(x[1])+'</button>';
+    }).join('')+'</div>';
+  }
+  function dlTake(st){
+    var m=dlMean(st), md=dlMedian(st), r=dlRange(st);
+    if(isEn()){
+      if(st.scene===2) return st.drop ? 'Documented outlier excluded (18.9 cm, n = 4) → mean <b>'+m.toFixed(2)+'</b>, median '+md.toFixed(2)+', range '+r.toFixed(2)+' cm.' : 'All five kept → mean <b>'+m.toFixed(2)+'</b> vs median '+md.toFixed(2)+' — the outlier 18.9 drags the mean up.';
+      if(st.scene===3) return '% error = |'+st.meas+' − '+st.pred+'| ÷ '+st.pred+' × 100 = <b>'+dlErr(st).toFixed(1)+'%</b>. Validity checks '+dlChkN(st)+'/3 — '+(st.meas<st.pred?'measured below prediction: say “partially supported” and improve.':'measured close to prediction: say “supported”.');
+      return 'Five repeats of plant height: four cluster at 12.0–12.3 cm and one (18.9 cm) sits far above — an <b>outlier</b>. Plot each trial as a dot on a numbered axis with equal intervals: Trial number (x) vs Plant height (y, cm).';
+    }
+    if(st.scene===2) return st.drop ? '이상값 18.9 cm를 문서화하고 제외(n = 4) → 평균 <b>'+m.toFixed(2)+'</b> · 중앙값 '+md.toFixed(2)+' · 범위 '+r.toFixed(2)+' cm.' : '다섯 값 모두 → 평균 <b>'+m.toFixed(2)+'</b> vs 중앙값 '+md.toFixed(2)+' — 이상값 18.9가 평균을 끌어 올립니다.';
+    if(st.scene===3) return '% 오차 = |'+st.meas+' − '+st.pred+'| ÷ '+st.pred+' × 100 = <b>'+dlErr(st).toFixed(1)+'%</b>. 타당도 체크 '+dlChkN(st)+'/3 — '+(st.meas<st.pred?'측정값이 예측보다 작음: “부분적으로 지지”라고 말하고 개선.':'측정값이 예측에 가까움: “지지한다”고 말할 수 있음.')+'';
+    return '같은 식물 키를 5번 측정: 네 값은 12.0~12.3 cm에 모이고 18.9 cm 하나가 크게 떨어져 <b>이상값</b>. 시험 번호(x)와 식물 키(y, cm) 축에 등간격으로 점을 찍습니다.';
+  }
+  function dlAria(st){
+    return isEn()
+      ? 'Scatter plot of five plant-height trials: 12.1, 12.3, 12.0, 18.9 and 12.2 centimetres. The 18.9 value is an outlier.'
+      : '식물 키 5회 측정 산점도: 12.1, 12.3, 12.0, 18.9, 12.2 cm. 18.9 값이 이상값.';
+  }
+  function dlDraw1(cv, st){
+    if(!cv || !cv.getContext) return;
+    var box=cv.parentNode, W=(box&&box.clientWidth)||0, H=(box&&box.clientHeight)||0;
+    if(!W||!H) return;
+    var dpr=Math.min(window.devicePixelRatio||1,2);
+    if(cv.width!==Math.round(W*dpr)) cv.width=Math.round(W*dpr);
+    if(cv.height!==Math.round(H*dpr)) cv.height=Math.round(H*dpr);
+    var ctx=cv.getContext('2d'); ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    var dark=w3dDark();
+    var ink=dark?'#f2efe7':'#1a1916', ink2=dark?'#b3aea2':'#57544c', ink3=dark?'#9a9487':'#69655b';
+    var acc=dark?'#f08a5e':'#b5431a';
+    var good=dark?'#7fc79a':'#2f7d4f';
+    var gridc=dark?'rgba(224,215,201,.16)':'rgba(26,25,22,.10)';
+    var L=44, Rp=16, Tp=18, Bp=30;
+    var w=Math.max(10, W-L-Rp), h=Math.max(10, H-Tp-Bp);
+    function X(i){ return L + w*((i-0.5)/5); }
+    function Y(v){ return Tp + h*(1 - v/20); }
+    function fnt(px,wt){ return (wt||600)+' '+px+'px -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif'; }
+    ctx.fillStyle=dark?'rgba(184,176,164,.06)':'rgba(26,25,22,.025)';
+    ctx.fillRect(L,Tp,w,h);
+    ctx.strokeStyle=gridc; ctx.lineWidth=1; ctx.font=fnt(11,600); ctx.fillStyle=ink3;
+    [0,5,10,15,20].forEach(function(v){
+      ctx.beginPath(); ctx.moveTo(L,Y(v)); ctx.lineTo(L+w,Y(v)); ctx.stroke();
+      ctx.textAlign='right'; ctx.textBaseline='middle'; ctx.fillText(String(v), L-5, Y(v));
+    });
+    for(var i=1;i<=5;i++){
+      ctx.beginPath(); ctx.moveTo(X(i),Tp); ctx.lineTo(X(i),Tp+h); ctx.stroke();
+      ctx.textAlign='center'; ctx.textBaseline='top'; ctx.fillText(String(i), X(i), Tp+h+5);
+    }
+    ctx.font=fnt(11,800); ctx.fillStyle=ink3;
+    ctx.textAlign='left'; ctx.textBaseline='top'; ctx.fillText(T('식물 키 (cm)','plant height (cm)'), 3, 1);
+    ctx.textAlign='right'; ctx.fillText(T('시험 번호','trial number'), L+w, Tp+h+18);
+    /* 평균선 (제외 여부에 따라) */
+    var m=dlMean(st);
+    ctx.save(); ctx.setLineDash([5,5]); ctx.strokeStyle=good; ctx.lineWidth=1.6;
+    ctx.beginPath(); ctx.moveTo(L, Y(m)); ctx.lineTo(L+w, Y(m)); ctx.stroke(); ctx.restore();
+    ctx.font=fnt(11,800); ctx.fillStyle=good; ctx.textAlign='left'; ctx.textBaseline='bottom';
+    ctx.fillText(T('평균 ','mean ')+m.toFixed(2), L+4, Y(m)-3);
+    /* 점 */
+    DL_DATA.forEach(function(o, i){
+      var isOut=(i===DL_OUT);
+      var px=X(o.tr), py=Y(o.v);
+      if(isOut && st.drop){
+        ctx.beginPath(); ctx.arc(px, py, 5, 0, Math.PI*2); ctx.strokeStyle=ink3; ctx.lineWidth=1.6; ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(px-4, py+4); ctx.lineTo(px+4, py-4); ctx.stroke();
+        ctx.font=fnt(10,700); ctx.fillStyle=ink3; ctx.textAlign='left'; ctx.textBaseline='middle';
+        ctx.fillText(T('제외됨(기록)','excluded (documented)'), px+8, py);
+      } else {
+        ctx.beginPath(); ctx.arc(px, py, isOut? 6 : 4.5, 0, Math.PI*2);
+        ctx.fillStyle=isOut? acc : ink; ctx.fill();
+        if(isOut){
+          ctx.font=fnt(11,800); ctx.fillStyle=acc; ctx.textAlign='center'; ctx.textBaseline='bottom';
+          ctx.fillText(T('이상값?','outlier?')+' 18.9', px, py-7);
+        }
+      }
+    });
+    cv.setAttribute('aria-label', dlAria(st));
+  }
+  function dlSeg(st){
+    return '<div class="pf-seg">'+
+      '<button type="button" class="pf-segbtn'+(st.drop?'':' on')+'" data-dl-drop="0">'+T('다섯 값 모두 쓰기','Keep all 5')+'</button>'+
+      '<button type="button" class="pf-segbtn'+(st.drop?' on':'')+'" data-dl-drop="1">'+T('이상값 제외(원인 기록)','Exclude outlier (documented)')+'</button>'+
+      '</div>';
+  }
+  function dlS1Read(st){
+    var m=dlMean(st);
+    return '<div class="pf-rowline"><span>'+T('반복 수 n','repeats n')+'</span><b>'+(st.drop?4:5)+'</b></div>'+
+      '<div class="pf-rowline"><span>'+T('평균','mean')+'</span><b>'+m.toFixed(2)+' cm</b></div>'+
+      '<div class="pf-rowline"><span>'+T('중앙값','median')+'</span><b>'+dlMedian(st).toFixed(2)+' cm</b></div>'+
+      '<div class="pf-rowline"><span>'+T('범위 (max − min)','range (max − min)')+'</span><b>'+dlRange(st).toFixed(2)+' cm</b></div>'+
+      '<p class="pf-hint">'+(isEn()
+        ? 'x-axis: trial number (1–5). y-axis: plant height (cm), equal intervals 0 · 5 · 10 · 15 · 20. Each trial is one dot — no jagged line.'
+        : 'x축: 시험 번호(1~5). y축: 식물 키(cm), 0 · 5 · 10 · 15 · 20 등간격. 시험마다 점 하나 — 꺾은선 아님.')+'</p>';
+  }
+  function dlS2Read(st){
+    var allM=13.5, allMd=12.2, m=dlMean(st), md=dlMedian(st), r=dlRange(st);
+    return '<div class="pf-rowline"><span>'+T('다섯 값 모두 — 평균','all five — mean')+'</span><b>13.50 cm</b></div>'+
+      '<div class="pf-rowline"><span>'+T('다섯 값 모두 — 중앙값','all five — median')+'</span><b>12.20 cm</b></div>'+
+      '<div class="pf-rowline"><span>'+T('이상값 제외(n='+(st.drop?4:5)+') — 평균','after exclusion (n='+(st.drop?4:5)+') — mean')+'</span><b>'+m.toFixed(2)+' cm</b></div>'+
+      '<div class="pf-rowline"><span>'+T('이상값 제외 — 중앙값 · 범위','after exclusion — median · range')+'</span><b>'+md.toFixed(2)+' · '+r.toFixed(2)+' cm</b></div>'+
+      '<p class="pf-hint">'+(isEn()
+        ? (st.drop
+          ? 'Documented exclusion: 18.9 cm removed after checking the raw sheet (reading error) — state the reason and n = 4. The median ('+md.toFixed(2)+') and the mean of the four ('+m.toFixed(2)+') now agree.'
+          : 'With the outlier kept, the mean (13.50) is dragged 1.3 cm above the median (12.20). Report the median, or exclude the value only after finding and writing down a cause.')
+        : (st.drop
+          ? '문서화하고 제외: 원자료를 확인해 18.9 cm를 뺐다면(판독 오류) 이유와 n = 4를 적습니다. 이제 중앙값('+md.toFixed(2)+')과 네 값의 평균('+m.toFixed(2)+')이 같아집니다.'
+          : '이상값을 두면 평균(13.50)이 중앙값(12.20)보다 1.3 cm 끌려 올라갑니다. 원인을 찾아 기록한 뒤에만 빼거나, 중앙값을 보고합니다.'))+'</p>';
+  }
+  function dlCheckBtn(st, k, ko, en){
+    var on=!!st.chk[k];
+    return '<button type="button" class="dl-chk'+(on?' on':'')+'" data-dl-chk="'+k+'" role="switch" aria-checked="'+(on?'true':'false')+'">'+(on?'✓ ':'○ ')+esc(T(ko,en))+'</button>';
+  }
+  function dlS3Read(st){
+    var e=dlErr(st), n=dlChkN(st);
+    var verdict = st.meas<st.pred
+      ? (e>5 ? T('측정값이 예측보다 약 '+e.toFixed(1)+'% 작음 → “부분적으로 지지한다”고 말하고, 반복 · 원인 찾기 · 개선을 적습니다.','Measured is about '+e.toFixed(1)+'% below the prediction → say “partially supported” and add repeats, a cause and an improvement.')
+             : T('측정값이 예측에 가까움 → “지지한다”고 말할 수 있습니다.','Measured is close to the prediction → you can say “supported”.'))
+      : T('측정값이 예측보다 큼 → 예측 모형(πd ÷ 기어비)을 다시 확인하세요.','Measured is above the prediction → re-check the model (πd ÷ gear ratio).');
+    return '<div class="pf-dims">'+
+      '<label class="pf-dim"><span>'+T('예측 (cm)','Predicted')+'</span><input type="range" min="20" max="60" step="1" value="'+st.pred+'" data-dl-dim="pred" aria-label="'+esc(T('예측 (cm)','Predicted (cm)'))+'"><b data-dl-val="pred">'+st.pred+'</b><i>cm</i></label>'+
+      '<label class="pf-dim"><span>'+T('측정 (cm)','Measured')+'</span><input type="range" min="10" max="60" step="1" value="'+st.meas+'" data-dl-dim="meas" aria-label="'+esc(T('측정 (cm)','Measured (cm)'))+'"><b data-dl-val="meas">'+st.meas+'</b><i>cm</i></label>'+
+      '</div>'+
+      '<div class="pf-rowline"><span>|측정 − 예측| ÷ 예측 × 100</span><b>'+e.toFixed(1)+'%</b></div>'+
+      '<p class="pf-hint">'+verdict+'</p>'+
+      '<div class="dl-checks" role="group" aria-label="'+esc(T('타당도 · 신뢰도 체크리스트','Validity & reliability checks'))+'">'+
+        dlCheckBtn(st,'one','한 번에 하나만 바꿈(공정한 시험)','Only one variable changed (fair test)')+
+        dlCheckBtn(st,'rep','3번 이상 반복해 평균','3+ repeats and a mean')+
+        dlCheckBtn(st,'same','같은 방법 · 같은 단위로 측정','Same method and units')+
+      '</div>'+
+      '<p class="pf-hint">'+(isEn()
+        ? 'Validity & reliability: '+n+'/3. '+(n===3? 'All three are in place — the result is both reliable and valid.' : 'Each unticked box is a limitation to name and an improvement to suggest.')
+        : '타당도 · 신뢰도: '+n+'/3. '+(n===3? '세 가지가 모두 갖춰져 결과가 신뢰롭고 타당합니다.' : '체크되지 않은 항목이 곧 한계이고, 개선점입니다.'))+'</p>';
+  }
+  function dlBody(st){
+    if(st.scene===2) return dlSeg(st)+'<div data-dl-s2>'+dlS2Read(st)+'</div>';
+    if(st.scene===3) return '<div data-dl-s3>'+dlS3Read(st)+'</div>';
+    return '<div class="pf-stage"><canvas role="img" aria-label="'+esc(dlAria(st))+'"></canvas></div>'+dlSeg(st)+'<div data-dl-s1>'+dlS1Read(st)+'</div>';
+  }
+  function dlMount(el){
+    var st=DLA.store, cv=null, ro=null, mo=null, mq=null, resizeFn=null;
+    function build(){
+      el.innerHTML='<div class="pf dl"><div class="pf-take" data-dl-take>💡 '+(isEn()? 'Takeaway · ':'한 줄 요약 · ')+dlTake(st)+'</div>'+
+        dlTabs(st)+dlBody(st)+'</div>';
+      cv=el.querySelector('canvas');
+      if(cv) dlDraw1(cv, st);
+    }
+    function sync(){
+      var tk=el.querySelector('[data-dl-take]');
+      if(tk) tk.innerHTML='💡 '+(isEn()? 'Takeaway · ':'한 줄 요약 · ')+dlTake(st);
+      var vals=el.querySelectorAll('[data-dl-val]');
+      Array.prototype.forEach.call(vals,function(b){
+        var k=b.getAttribute('data-dl-val'); b.textContent=st[k];
+      });
+      var s1=el.querySelector('[data-dl-s1]'); if(s1) s1.innerHTML=dlS1Read(st);
+      var s2=el.querySelector('[data-dl-s2]'); if(s2) s2.innerHTML=dlS2Read(st);
+      var s3=el.querySelector('[data-dl-s3]'); if(s3) s3.innerHTML=dlS3Read(st);
+      if(cv) dlDraw1(cv, st);
+    }
+    el.addEventListener('input', function(e){
+      var t=e.target;
+      if(!t || !t.getAttribute) return;
+      var k=t.getAttribute('data-dl-dim');
+      if(k){ st[k]=parseFloat(t.value); sync(); }
+    });
+    el.addEventListener('change', function(e){
+      var t=e.target;
+      if(!t || !t.getAttribute) return;
+      var k=t.getAttribute('data-dl-dim');
+      if(k){ st[k]=parseFloat(t.value); sync(); }
+    });
+    el.addEventListener('click', function(e){
+      var t=e.target.closest ? e.target.closest('[data-dls],[data-dl-drop],[data-dl-chk]') : null;
+      if(!t) return;
+      if(t.hasAttribute('data-dls')){ st.scene=parseInt(t.getAttribute('data-dls'),10)||1; build(); return; }
+      if(t.hasAttribute('data-dl-drop')){ st.drop=parseInt(t.getAttribute('data-dl-drop'),10)||0; build(); return; }
+      if(t.hasAttribute('data-dl-chk')){ var k=t.getAttribute('data-dl-chk'); st.chk[k]=st.chk[k]?0:1; sync(); return; }
+    });
+    resizeFn=function(){ if(cv) dlDraw1(cv, st); };
+    if(window.ResizeObserver){ ro=new ResizeObserver(resizeFn); ro.observe(el); }
+    else window.addEventListener('resize', resizeFn);
+    if(window.MutationObserver){
+      mo=new MutationObserver(resizeFn);
+      mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+    }
+    if(window.matchMedia){
+      mq=window.matchMedia('(prefers-color-scheme: dark)');
+      if(mq.addEventListener) mq.addEventListener('change', resizeFn);
+      else if(mq.addListener) mq.addListener(resizeFn);
+    }
+    build();
+    if(window.requestAnimationFrame) requestAnimationFrame(function(){ if(cv) dlDraw1(cv, st); });
+    return { el:el, kill:function(){
+      if(ro) ro.disconnect();
+      if(mo) mo.disconnect();
+      if(mq){ if(mq.removeEventListener) mq.removeEventListener('change', resizeFn); else if(mq.removeListener) mq.removeListener(resizeFn); }
+      window.removeEventListener('resize', resizeFn);
+    }};
+  }
+  function dlInit(root){
+    DLA.live=DLA.live.filter(function(m){ if(m.el.isConnected) return true; m.kill(); return false; });
+    var els=(root||document).querySelectorAll('[data-dl-mount]');
+    Array.prototype.forEach.call(els,function(el){
+      if(el.getAttribute('data-dl-ready')==='1') return;
+      el.setAttribute('data-dl-ready','1');
+      DLA.live.push(dlMount(el));
     });
   }
 
@@ -8296,7 +9240,7 @@
     var DA=esc(T('드래그해서 순서 바꾸기 · 좌우로 밀어 보관','Drag to reorder · swipe sideways to archive'));
     return '<article class="tile t-winter" id="prepWinterSec">'+
       '<div class="tile-head"><div><h2>❄️ '+T('겨울방학·개학 대비 학습 팩','Winter Break · Back-to-School Pack')+'</h2>'+
-        '<p class="h-sub">'+T('학교 새 공지가 아닌 자율 학습 팩 3개 — 「Winter Prep Practice」','Three self-study packs, not new school notices — “Winter Prep Practice”')+'</p></div>'+
+        '<p class="h-sub">'+T('학교 새 공지가 아닌 자율 학습 팩 4개 — 「Winter Prep Practice」','Four self-study packs, not new school notices — “Winter Prep Practice”')+'</p></div>'+
         '<span class="cnt">'+T('12/20 ~ 1/22','Dec 20 – Jan 22')+'</span></div>'+
       '<div class="wpacks drag-list" id="winterPacks" data-drag-list="winter">'+arr.map(function(w){
         var chs=(w.chapters||[]);
@@ -8441,7 +9385,7 @@
     }
     var host=document.getElementById('prepContent');
     if(host) host.innerHTML=html;
-    if(host){ w3dInit(host); pfInit(host); arInit(host); soInit(host); beInit(host); imInit(host); hxInit(host); }
+    if(host){ w3dInit(host); pfInit(host); arInit(host); soInit(host); beInit(host); imInit(host); hxInit(host); rlInit(host); dlInit(host); }
     /* 완료분은 과목 안 아카이브로 옮겼으므로 페이지 맨 아래 전역 완료 목록은 비워 둔다 */
     var dw=document.getElementById('prepDoneWrap');
     if(dw) dw.innerHTML='';
