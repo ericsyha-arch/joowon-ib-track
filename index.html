@@ -2128,6 +2128,61 @@
   .es-sc-checks li{font-size:11.5px;line-height:1.45;color:var(--ink2)}
   .es-sc-seed{margin:0;padding:6px 8px;border-radius:9px;background:var(--card);border:1px dashed var(--line2);font-size:11.5px;line-height:1.45;color:var(--ink)}
   .es-note{margin:8px 2px 0;font-size:10.5px;color:var(--ink3);line-height:1.45}
+
+  /* ══════════════════════════════════════════════════════════════════════
+     ✍️ 에세이 · 심화 확장 (2026-12-25) — 글자수 목표 바 · 10개교 프롬프트 요약 카드 · 3축 보드
+     ══════════════════════════════════════════════════════════════════════ */
+  .es-wgoal{margin:0 0 8px;padding:7px 9px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+  .es-wgoal-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:11px;font-weight:700;color:var(--ink2);margin-bottom:5px}
+  .es-wgoal-top b{color:var(--ink);font-variant-numeric:tabular-nums}
+  .es-wgoal-track{position:relative;height:9px;border-radius:999px;background:var(--card2);border:1px solid var(--line);overflow:hidden}
+  .es-wgoal-zone{position:absolute;top:0;bottom:0;background:var(--good-bg);border-left:1px dashed var(--good);border-right:1px dashed var(--good)}
+  .es-wgoal-fill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--accent);opacity:.85;border-radius:999px;transition:width .2s ease}
+  .es-wgoal.ok .es-wgoal-fill{background:var(--good)}
+  .es-wgoal.over .es-wgoal-fill{background:var(--bad)}
+  .es-wgoal.over .es-wgoal-top{color:var(--bad)}
+  .es-wgoal.zero .es-wgoal-fill{width:0!important}
+  .es-wgoal-ticks{display:flex;justify-content:space-between;font-size:9.5px;color:var(--ink3);margin-top:2px;font-variant-numeric:tabular-nums}
+
+  .es-pc-list{display:grid;grid-template-columns:1fr;gap:6px}
+  @media(min-width:760px){ .es-pc-list{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  .es-pc{background:var(--bg);border:1px solid var(--line);border-radius:11px;min-width:0}
+  .es-pc[open]{border-color:var(--line2)}
+  .es-pc>summary{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-height:48px;padding:7px 10px;cursor:pointer;list-style:none}
+  .es-pc>summary::-webkit-details-marker{display:none}
+  .es-pc-name{font-family:var(--serif);font-size:15.5px;line-height:1.15;color:var(--ink)}
+  .es-pc-badge{font-size:9.5px;font-weight:800;padding:1px 6px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink2);white-space:nowrap}
+  .es-pc-badge.ok{border-color:var(--ok);color:var(--ok);background:var(--ok-tint)}
+  .es-pc-badge.cur{border-color:var(--accent);color:var(--acc-strong);background:var(--acc-tint)}
+  .es-pc-chev{margin-left:auto;color:var(--ink3);font-size:13px;transition:transform .18s ease}
+  .es-pc[open] .es-pc-chev{transform:rotate(90deg)}
+  .es-pc-slots{width:100%;font-size:10px;font-weight:700;color:var(--ink2);line-height:1.35}
+  .es-pc-body{padding:0 10px 10px;display:grid;gap:6px}
+  .es-pc-focus{margin:0;font-size:11.5px;line-height:1.5;color:var(--ink)}
+  .es-pc-qs{margin:0;padding:0 0 0 16px;display:grid;gap:4px}
+  .es-pc-qs li{font-size:11.5px;line-height:1.42;color:var(--ink2)}
+  .es-pc-en{display:block;color:var(--ink);font-weight:600}
+  .es-pc-ko{display:block;color:var(--ink2)}
+  .es-pc-seed{margin:0;padding:6px 8px;border-radius:9px;background:var(--card);border:1px dashed var(--line2);font-size:11.5px;line-height:1.45;color:var(--ink)}
+
+  .es-bgrid{display:grid;grid-template-columns:1fr;gap:8px}
+  @media(min-width:900px){ .es-bgrid{grid-template-columns:repeat(3,minmax(0,1fr))} }
+  .es-bcol{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:9px 10px;min-width:0;display:flex;flex-direction:column;gap:6px}
+  .es-bcol-top{display:flex;align-items:center;justify-content:space-between;gap:6px}
+  .es-bcol-top h3{margin:0;font-family:var(--serif);font-weight:400;font-size:15px;line-height:1.2;color:var(--ink)}
+  .es-bq{margin:0;font-size:11.5px;line-height:1.45;color:var(--ink)}
+  .es-bgoal{font-size:10px;font-weight:800;color:var(--acc-strong);letter-spacing:.01em}
+  .es-bseeds{display:flex;flex-direction:column;gap:4px}
+  .es-bseed{min-height:38px;text-align:left;padding:5px 8px;border:1px dashed var(--line2);border-radius:9px;background:var(--card);color:var(--ink2);font:inherit;font-size:10.5px;font-weight:600;line-height:1.35;cursor:pointer}
+  .es-bseed:hover{border-color:var(--accent);color:var(--ink)}
+  .es-blist{display:flex;flex-direction:column;gap:4px}
+  .es-bitem{display:flex;align-items:flex-start;gap:4px;padding:4px 4px 4px 9px;border:1px solid var(--line);border-radius:9px;background:var(--card)}
+  .es-bitem-t{flex:1 1 auto;min-width:0;font-size:11.5px;line-height:1.45;color:var(--ink);padding-top:4px;overflow-wrap:anywhere}
+  .es-bempty{margin:0;font-size:10.5px;color:var(--ink3);line-height:1.4}
+  .es-badd{display:flex;gap:4px;align-items:stretch;margin-top:auto}
+  .es-bin{flex:1 1 auto;min-width:0;min-height:42px;font:inherit;font-size:11.5px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:9px;padding:0 9px}
+  .es-badd .mini-btn{margin-left:0;flex:0 0 auto;min-height:42px}
+
 </style>
 </head>
 <body class="locked">
@@ -3345,7 +3400,7 @@
   }
   /* ═════════════ 📚 예습 과정 (Chapter Prep) — 새 챕터 선행·예습 트랙 ═════════════ */
   var PREP_DATA = {
-    updated: "2026-12-25 04:11 KST",
+    updated: "2026-12-25 20:03 KST",
     subjects: [
       { key:"science", ko:"과학 · MYP Science [4]", en:"Science · MYP [4]", ico:"🔬" },
       { key:"math",    ko:"수학 · MYP Math [6]",   en:"Math · MYP [6]",   ico:"📐" },
@@ -6159,6 +6214,357 @@
    "q_ko": "(재현 가능한 절차 — ① 5 g 설탕 · 20/40/60/80 °C · 3회 반복에 맞게 장비·양·번호 단계·기록 항목으로 다시 쓰기, ② 원래 문장의 Criterion B 밴드와 이유, ③ 재현 가능성 판정 문장 한 개)",
    "a_en": "<b>① (a) Reproducible method</b><br><u>Equipment</u>: hot plate, 250 mL beaker, thermometer (0–100 °C), stopwatch, measuring cylinder (100 mL), balance (0.1 g), heat-resistant gloves and goggles, 4 sugar cubes of 5.0 g each, distilled water.<br><br><u>Steps</u><br>1. Put on goggles and heat-resistant gloves.<br>2. Measure 100 mL of distilled water with the measuring cylinder and pour it into the beaker.<br>3. Heat on the hot plate to 20 °C, stirring gently with the thermometer; check on the thermometer every 15 s.<br>4. When the water is exactly 20 °C, drop in a 5.0 g sugar cube and start the stopwatch at the same moment.<br>5. Stop the stopwatch the moment the last visible crystal disappears; record the time to the nearest 0.1 s.<br>6. Repeat steps 2–5 <u>three times</u> at 20 °C (use fresh water and a fresh cube each time).<br>7. Repeat the whole procedure for 40 °C, 60 °C and 80 °C (3 trials each → 12 timed trials).<br>8. Repeat any trial whose value differs clearly from the other two, and record why (e.g. “crystal dropped in late”).<br>9. Record in a table: Water temperature (°C) | Trial 1 (s) | Trial 2 (s) | Trial 3 (s) | Mean (s).<br>10. Switch off the hot plate; let the water cool before disposal as the teacher directs.<br><br><u>Kept the same (CV)</u>: volume of water (100 mL), sugar mass (5.0 g), stirring (same gentle stir), beaker, thermometer, the moment timing starts and stops, same person.<br><br><b>② (b) Band for the original method: 1–2 (limited)</b><br>It names no variables, no quantities, no temperature values, no instrument, no repeats and no data to record. A fair test cannot be recognized from it: “some water”, “heat it”, “see how long” could be repeated differently by every student.<br><br><b>③ (c) The one-sentence test</b><br>“Could another student who has never seen my experiment read only this method and collect the same kind of data?”<br><br><b>④ Traps</b><br>· “Heat it to the right temperature” — write the exact values and the instrument (thermometer, check every 15 s).<br>· Same water reused for the next trial — the dissolved sugar stays, so each trial must be fresh.<br>· Measuring “when it looks dissolved” — define the end point (last visible crystal disappears) so everyone stops the stopwatch at the same moment.<br>· Forgetting to say which variables stay the same — repeat the CV list under the method.<br><br><b>⑤ Rubric words</b><br><u>reproducible method</u>, <u>equipment list</u>, <u>quantities</u>, <u>numbered steps</u>, <u>defined end point</u>, <u>repeat three times</u>, <u>data table</u>, <u>variables kept constant</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> a method another person can repeat is the definition of science — the same bar for a Caltech lab report and a VEX engineering notebook procedure. Programmers call the same idea “someone else runs your code without asking you”.",
    "a_ko": "① (a) 재현 가능한 절차<br><u>장비</u>: 핫플레이트, 250 mL 비커, 온도계(0–100 °C), 스톱워치, 눈금실린더(100 mL), 저울(0.1 g), 내열장갑·고글, 5.0 g 설탕 큐브 4개, 증류수.<br><br><u>단계</u><br>1. 고글과 내열장갑을 착용한다.<br>2. 눈금실린더로 증류수 100 mL를 재어 비커에 붓는다.<br>3. 핫플레이트에서 20 °C까지 가열하며 온도계로 가볍게 젓는다; 15초마다 온도계 확인.<br>4. 물이 정확히 20 °C일 때 5.0 g 설탕 큐브를 넣고 동시에 스톱워치 시작.<br>5. 마지막 눈에 보이는 결정이 사라지는 순간 스톱워치를 멈추고 0.1 s 단위로 기록.<br>6. 20 °C에서 2~5를 <b>세 번 반복</b>(매번 새 물과 새 큐브 사용).<br>7. 40 °C, 60 °C, 80 °C에서 전체 절차 반복(각 3회 → 12회 시험).<br>8. 다른 두 값과 크게 다른 값은 다시 시험하고 이유를 기록(예: “결정을 늦게 넣음”).<br>9. 표에 기록: Water temperature (°C) | Trial 1 (s) | Trial 2 (s) | Trial 3 (s) | Mean (s).<br>10. 핫플레이트를 끄고, 선생님 지시대로 식힌 뒤 처리.<br><br><u>같게 유지(CV)</u>: 물의 양(100 mL), 설탕 질량(5.0 g), 젓기(같은 세기), 비커, 온도계, 시계 시작·정지의 순간, 같은 사람.<br><br>② (b) 원래 문장의 밴드: 1–2 (limited)<br>변인도 양도 온도 값도 도구도 반복도 기록할 자료도 없습니다. 공정한 시험으로 인정할 수 없죠: “some water”, “heat it”, “see how long”은 학생마다 다르게 재현됩니다.<br><br>③ (c) 판정 문장 하나<br>“다른 학생이 내 실험을 한 번도 보지 못하고 이 절차만 읽고 똑같은 종류의 자료를 얻을 수 있는가?”<br><br>④ 함정<br>· “적당한 온도로 가열” — 정확한 값과 도구를 쓰세요(온도계, 15초마다 확인).<br>· 다음 회차에 같은 물 재사용 — 녹은 설탕이 남아 매번 새 물·새 큐브여야 합니다.<br>· “녹아 보이면” 재기 — 끝점을 정의(마지막 결정이 사라지는 순간)해 모두 같은 순간에 멈추게.<br>· 같게 두는 변인을 적지 않는 것 — 절차 아래에 CV 목록.<br><br>⑤ 루브릭 키워드<br>reproducible method · equipment list · quantities · numbered steps · defined end point · repeat three times · data table · variables kept constant.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 다른 사람이 재현할 수 있는 절차가 과학의 정의입니다 — 칼텍 실험 보고서와 VEX 엔지니어링 노트북 절차의 같은 기준. 프로그래머는 같은 뜻을 “다른 사람이 내 코드를 나에게 묻지 않고 돌릴 수 있는가”로 말합니다."
+  }
+ ]
+},
+{
+ "id": "amc8-error-clinic-geo-num-20261225",
+ "sk": "math",
+ "date": "2026-12-25",
+ "isNew": true,
+ "take_ko": "AMC 8 기하·수론은 ‘공식 암기’보다 ‘그림·단위 확인’에서 갈립니다: 사다리꼴은 ½×(윗변+아랫변)×높이, 닮음은 길이 ×k · 넓이 ×k², 원은 지름÷2 = 반지름, 넓이 단위 환산은 ×100² = 10,000. 3D는 면의 개수(열린 상자 = 5면)를 먼저 셉니다. 정수론은 소인수분해 → 약수 개수 (지수+1)의 곱, GCD는 작은 지수 · LCM은 큰 지수, 거듭제곱은 마지막 자리 4주기. 답을 낸 뒤 ‘단위’와 ‘크기 타당성’을 꼭 확인합니다.",
+ "take_en": "AMC 8 geometry and number theory are decided less by memorised formulas than by checking the picture and the units: trapezoid = ½ × (sum of parallel sides) × height; similarity scales length by k and area by k²; radius = diameter ÷ 2; an area conversion between m² and cm² multiplies by 100² = 10,000. In 3D, count the faces first (an open-top box has 5). Number theory: prime factorization → divisor count = product of (exponent + 1); GCD takes the smaller exponents, LCM the larger; powers repeat on a 4-step last-digit cycle. After solving, check the units and whether the size is reasonable.",
+ "title_ko": "AMC 8 Error Clinic 1 — Geometry · Number Theory Traps (1/22 D-28)",
+ "title_en": "AMC 8 Error Clinic 1 — Geometry & Number Theory Traps (Jan 22, D-28)",
+ "sub_ko": "2027-01-22(금) AMC 8 · 오답 유형 8가지 · 사다리꼴 · 닮음 넓이비 · 반원 · 단위 환산 · 열린 상자 · 약수 개수 · GCD 타일 · 거듭제곱 주기 · 8문항 · 전수 Python 검산",
+ "sub_en": "AMC 8 on Fri Jan 22 · 8 classic trap types · trapezoid · similar area ratio · semicircle · unit conversion · open box · divisor count · GCD tiling · power cycles · 8 questions · every answer checked in Python",
+ "ctx_ko": "AMC 8(2027-01-22 금 19:30~20:10, 입실 마감 19:00) 응시가 확정된 뒤의 두 번째 오답 클리닉입니다. Sprint A·B가 유형별 ‘개념 지도’였다면, 이 카드는 시험에서 가장 많이 틀리는 기하·수론의 함정 8가지를 한 문제씩 겨냥합니다 — ① 사다리꼴에서 ½을 빠뜨리거나 넓이와 둘레를 바꾸는 실수, ② 닮음비 k를 넓이에 그대로 곱하기, ③ 지름을 반지름으로 쓰기, ④ m² → cm² 환산에서 ×100만 하기, ⑤ 열린 상자에 6면 공식을 쓰기, ⑥ 약수 개수에서 +1을 빠뜨리기, ⑦ 타일 문제에서 GCD 대신 LCM 쓰기, ⑧ 거듭제곱 주기의 칸 수 잘못 세기. 모든 정답과 계산은 Python 스크립트로 전수 검산했습니다.",
+ "ctx_en": "The second error clinic after the AMC 8 was confirmed (Fri Jan 22, 19:30–20:10, doors close 19:00). Sprint A and B built the concept map; this card targets the eight geometry and number-theory traps that cost the most points — ① dropping ½ in a trapezoid or confusing area with perimeter, ② using the similarity ratio k directly on area, ③ using a diameter as a radius, ④ converting m² to cm² with ×100 only, ⑤ applying the six-face box formula to an open-top box, ⑥ forgetting the +1 in a divisor count, ⑦ choosing LCM where a tiling question needs GCD, ⑧ miscounting the place in a power cycle. Every answer and calculation was checked by a Python script.",
+ "vocab": [
+  "Trapezoid — area = ½(b₁ + b₂)h, where h is perpendicular to the parallel bases (사다리꼴)",
+  "Area vs perimeter — cm² vs cm; read which one the question asks (넓이 vs 둘레)",
+  "Slant side — found with the Pythagorean theorem, not the height (빗변·경사변)",
+  "Similar figures — length ×k, area ×k², volume ×k³ (닮음비)",
+  "Radius = diameter ÷ 2 · semicircle area = ½πr² (반지름 · 반원)",
+  "Semicircle perimeter = half the circumference + the diameter (반원의 둘레)",
+  "Unit conversion — 1 m = 100 cm → 1 m² = 10,000 cm² (단위 환산)",
+  "Surface area — count the faces of the net; open-top box has 5 faces (겉넓이)",
+  "Prime factorization — 720 = 2⁴ · 3² · 5 (소인수분해)",
+  "Divisor count — (a+1)(b+1)(c+1) for n = p^a q^b r^c (약수 개수)",
+  "GCD vs LCM — largest common piece vs first common meeting point (최대공약수 · 최소공배수)",
+  "Power cycle — last digit of 3ⁿ repeats 3, 9, 7, 1 every 4 (거듭제곱 주기)"
+ ],
+ "guide": [
+  {
+   "h_ko": "① 사다리꼴 — ½을 빠뜨리면 정확히 두 배가 됩니다",
+   "h_en": "① Trapezoid — drop the ½ and the answer doubles",
+   "b_ko": "<b>사다리꼴의 넓이 = ½ × (윗변 + 아랫변) × 높이.</b> ‘높이’는 두 평행변에 <u>수직</u>인 거리이고, 경사진 변(빗변)이 아닙니다. 대각선 하나로 두 삼각형으로 쪼개서 검산할 수 있습니다: ½·b₁·h + ½·b₂·h.<br><br>가장 흔한 오답 3종: ① <b>½ 빠뜨림</b> → (7+13)×6 = 120 (정답 60의 2배), ② <b>넓이 대신 둘레</b> — 문제의 단위가 cm인지 cm²인지 확인, ③ <b>경사변을 높이로</b> — 직각 표시가 없는 변은 높이가 아닙니다.<br><br>타당성 검사: 사다리꼴은 같은 밑변·높이의 직사각형 안에 들어가므로, 그 직사각형보다 큰 넓이가 나오면 틀린 것입니다.",
+   "b_en": "<b>Trapezoid area = ½ × (b₁ + b₂) × height.</b> The height is the distance <u>perpendicular</u> to the two parallel sides — not the slanted side. Split it with a diagonal to check: ½·b₁·h + ½·b₂·h.<br><br>The three usual wrong answers: ① <b>forgetting ½</b> → (7+13)×6 = 120 (twice the answer 60), ② <b>giving perimeter instead of area</b> — check whether the unit is cm or cm², ③ <b>using the slanted side as the height</b> — a side without a right-angle mark is not the height.<br><br>Sanity check: a trapezoid fits inside a rectangle with the same height and the longer base, so an area larger than that rectangle is wrong."
+  },
+  {
+   "h_ko": "② 닮음과 원 — k는 길이에, k²는 넓이에",
+   "h_en": "② Similar figures and circles — k to length, k² to area",
+   "b_ko": "<b>닮음비 k</b>이면 길이(둘레·변)는 <b>×k</b>, 넓이는 <b>×k²</b>, 부피는 <b>×k³</b>입니다. 넓이 24 cm²를 3/2배로 키우면 24 × (3/2)² = 54 cm² — 24 × 3/2 = 36은 ‘길이만 키운’ 오답입니다.<br><br><b>원</b>은 지름이 주어지면 먼저 <u>÷2</u>: 반지름 r = d ÷ 2. 반원의 넓이 = ½πr², 반원의 둘레 = ½πd + d — <u>직선 지름도 둘레의 일부</u>입니다.<br><br>흔한 함정: 지름 20을 반지름으로 써서 ½π(20)² = 628 (정답 157의 4배), 둘레에서 지름을 빼먹고 31.4만 쓰기.",
+   "b_en": "<b>Similar figures with scale factor k</b>: lengths (perimeter, sides) scale by <b>×k</b>, area by <b>×k²</b>, volume by <b>×k³</b>. Enlarging an area of 24 cm² by 3/2 gives 24 × (3/2)² = 54 cm² — 24 × 3/2 = 36 is the classic “scaled the length only” wrong answer.<br><br>For a <b>circle</b>, halve the diameter first: r = d ÷ 2. Semicircle area = ½πr²; semicircle perimeter = ½πd + d — <u>the straight diameter is part of the boundary</u>.<br><br>Usual traps: using diameter 20 as the radius gives ½π(20)² = 628 (4× the answer 157); giving only 31.4 for the perimeter and forgetting the diameter."
+  },
+  {
+   "h_ko": "③ 단위 환산과 3D — 면을 먼저 세고, 넓이는 제곱으로 환산",
+   "h_en": "③ Units and 3D — count faces first; area conversions are squared",
+   "b_ko": "<b>1 m = 100 cm → 1 m² = 100 × 100 = 10,000 cm².</b> 길이에서 ×100을 했으면 넓이에서는 ×100²입니다. 0.96 m² = 9,600 cm²이지 96 cm²가 아닙니다. 가장 안전한 방법은 <u>cm로 바꾼 뒤 곱하기</u>: 1.2 m × 0.8 m = 120 cm × 80 cm = 9,600 cm².<br><br><b>3D 겉넓이</b>는 전개도의 <u>면 개수</u>부터 셉니다. 뚜껑 없는 열린 상자는 5면: 밑면 + 옆면 4개. 닫힌 상자 공식 2(lw+lh+wh)를 그대로 쓰면 뚜껑만큼(96 cm²) 더 나옵니다. 부피(lwh, cm³)와 겉넓이(cm²)는 단위부터 다릅니다.",
+   "b_en": "<b>1 m = 100 cm → 1 m² = 100 × 100 = 10,000 cm².</b> A ×100 conversion on length becomes ×100² on area: 0.96 m² = 9,600 cm², not 96 cm². The safest route is to <u>convert to cm first, then multiply</u>: 1.2 m × 0.8 m = 120 cm × 80 cm = 9,600 cm².<br><br>For a <b>3D surface area</b>, count the faces of the net first. An open-top box has 5 faces: the bottom and four sides. Using the closed-box formula 2(lw+lh+wh) adds the missing lid (96 cm²). Volume (lwh, cm³) and surface area (cm²) differ from the unit on."
+  },
+  {
+   "h_ko": "④ 정수론 — 소인수분해 하나면 약수·GCD·LCM·주기가 보입니다",
+   "h_en": "④ Number theory — one prime factorization gives divisors, GCD, LCM and cycles",
+   "b_ko": "<b>약수 개수</b>: n = p^a q^b r^c이면 (a+1)(b+1)(c+1). +1은 ‘그 소수를 하나도 안 쓰기(지수 0)’를 세는 것입니다 — 빼먹으면 720 = 2⁴·3²·5에서 4×2×1 = 8이라는 오답이 나옵니다(정답 30). <b>짝수 약수</b>는 2의 지수를 1 이상으로 고정: 4×3×2 = 24, 또는 전체 30 − 홀수 약수 6 = 24.<br><br><b>GCD</b> = 공통 소인수를 작은 지수로(큰 정사각형 타일의 한 변), <b>LCM</b> = 모든 소인수를 큰 지수로(두 반복 사건이 다시 만나는 시각). 타일·자르기 문제는 GCD, 종·신호가 다시 겹치는 문제는 LCM입니다.<br><br><b>거듭제곱 주기</b>: 3ⁿ의 일의 자리는 3, 9, 7, 1을 4개 주기로 돕니다. 지수 2027을 4로 나눈 나머지가 <u>3</u>이면 주기의 3번째 → 7. (mod 5는 3, 4, 2, 1 주기 → 2.)",
+   "b_en": "<b>Divisor count</b>: if n = p^a q^b r^c, the count is (a+1)(b+1)(c+1). The +1 counts “not using that prime at all (exponent 0)” — skip it and 720 = 2⁴·3²·5 turns into 4×2×1 = 8 (the answer is 30). <b>Even divisors</b> fix the exponent of 2 at 1 or more: 4×3×2 = 24, or 30 minus the 6 odd divisors = 24.<br><br><b>GCD</b> takes shared primes with the smaller exponent (side of the largest square tile); <b>LCM</b> takes all primes with the larger exponent (when two repeating events line up again). Tiling and cutting problems use GCD; bells and signals that meet again use LCM.<br><br><b>Power cycle</b>: the units digit of 3ⁿ runs 3, 9, 7, 1 on a 4-step cycle. 2027 gives remainder <u>3</u> mod 4 → the 3rd entry → 7. (Mod 5: cycle 3, 4, 2, 1 → 2.)"
+  },
+  {
+   "h_ko": "⑤ 시험장 체크리스트 — 단위·타당성·묻는 단어",
+   "h_en": "⑤ Test-day checklist — units, reasonableness, the word that asks",
+   "b_ko": "답을 내고 30초만 씁니다. ① <b>단위</b>: cm²인가 cm인가, mm인가 m인가. ② <b>타당성</b>: 넓이가 직사각형보다 큰가? 확률이 1을 넘나? ③ <b>묻는 단어</b>: area/perimeter, radius/diameter, even/odd, GCD/LCM, ‘at least/only’. ④ <b>움직일 시간이 남았는가</b> — 90초를 넘기면 표시하고 다음으로. 다 풀고 나면 모형 문장을 소리 내어 한 번 말해 봅니다: ‘사다리꼴은 ½ × 평행변 합 × 높이.’",
+   "b_en": "Spend 30 seconds after each answer. ① <b>Units</b>: cm² or cm, mm or m. ② <b>Reasonableness</b>: is the area larger than its bounding rectangle? Is a probability above 1? ③ <b>The asking word</b>: area/perimeter, radius/diameter, even/odd, GCD/LCM, ‘at least/only’. ④ <b>Time check</b> — past 90 seconds, mark it and move on. At the end, say the model sentence aloud once: “A trapezoid is ½ × (sum of parallel sides) × height.”"
+  }
+ ],
+ "khan": [
+  {
+   "title_ko": "Khan Academy · Geometry (area, surface area, circles)",
+   "title_en": "Khan Academy · Geometry (area, surface area, circles)",
+   "desc_ko": "사다리꼴 · 원 · 겉넓이 단원 — 이 카드의 모든 도형 도구",
+   "desc_en": "Trapezoids, circles and surface area — every geometry tool on this card",
+   "url": "https://www.khanacademy.org/math/geometry-home"
+  },
+  {
+   "title_ko": "Khan Academy · 8th grade math (피타고라스 · 닮음 · 부피)",
+   "title_en": "Khan Academy · 8th grade math (Pythagoras · similarity · volume)",
+   "desc_ko": "빗변 길이 구하기(√72), 닮음비와 넓이비 — 1번·2번·3번 문항의 도구",
+   "desc_en": "Finding a slanted side (√72) and similarity ratios — the tools for Q1–Q3",
+   "url": "https://www.khanacademy.org/math/cc-eighth-grade-math"
+  },
+  {
+   "title_ko": "Khan Academy · Factors and multiples (pre-algebra)",
+   "title_en": "Khan Academy · Factors and multiples (pre-algebra)",
+   "desc_ko": "소인수분해 · 약수 개수 · GCD/LCM — 6번·7번·8번 문항의 도구",
+   "desc_en": "Prime factorization, divisor count, GCD/LCM — the tools for Q6–Q8",
+   "url": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-factors-multiples"
+  },
+  {
+   "title_ko": "Little Red Math · AMC 8 free lessons & timed papers",
+   "title_en": "Little Red Math · AMC 8 free lessons & timed papers",
+   "desc_ko": "AMC 8 유형별 무료 강의와 시간 재는 기출 — 클리닉 뒤 실전 연습",
+   "desc_en": "Free AMC 8 lessons and timed papers — timed practice after the clinic",
+   "url": "https://littleredmath.com/amc8/"
+  }
+ ],
+ "youtube": [
+  {
+   "title_ko": "Math Antics — The Pythagorean Theorem (약 13분)",
+   "title_en": "Math Antics — The Pythagorean Theorem (~13m)",
+   "desc_ko": "경사변(빗변) 길이 구하기 — 1번 (b)의 √72",
+   "desc_en": "Finding the slanted side — the √72 in Q1(b)",
+   "url": "https://www.youtube.com/watch?v=WqhlG3Vakw8"
+  },
+  {
+   "title_ko": "6th Grade Math — GCF and LCM (Education Galaxy, 약 6분)",
+   "title_en": "6th Grade Math — GCF and LCM (Education Galaxy, ~6m)",
+   "desc_ko": "GCD와 LCM을 언제 쓰는지 — 7번 타일 문항",
+   "desc_en": "When to use GCD and when LCM — the tiling question Q7",
+   "url": "https://www.youtube.com/watch?v=l7otn1nCbc8"
+  },
+  {
+   "title_ko": "CA Geometry: Similar triangles 1 (Khan Academy, 약 13분)",
+   "title_en": "CA Geometry: Similar triangles 1 (Khan Academy, ~13m)",
+   "desc_ko": "닮음비와 대응변 — 2번 문항의 k²",
+   "desc_en": "Similarity ratio and corresponding sides — the k² in Q2",
+   "url": "https://www.youtube.com/watch?v=bWTtHKSEcdI"
+  },
+  {
+   "title_ko": "Math Antics — Volume (~12m)",
+   "title_en": "Math Antics — Volume (~12m)",
+   "desc_ko": "겉넓이와 부피의 차이 — 5번 열린 상자 문항",
+   "desc_en": "Surface area versus volume — the open-box question Q5",
+   "url": "https://www.youtube.com/watch?v=qJwecTgce6c"
+  }
+ ],
+ "links": [
+  {
+   "title_ko": "Khan Academy · 8th grade math (복습 링크)",
+   "title_en": "Khan Academy · 8th grade math (review link)",
+   "desc_ko": "이 카드의 기하·수론을 연습문제로 이어 가는 코스",
+   "desc_en": "Continue the geometry and number theory of this card with practice",
+   "url": "https://www.khanacademy.org/math/cc-eighth-grade-math"
+  }
+ ],
+ "questions": [
+  {
+   "q_en": "A right trapezoid has parallel sides of length 7 cm and 13 cm, and the side perpendicular to both parallel sides has length 6 cm. (a) What is the area of the trapezoid? (b) What is its perimeter, rounded to the nearest tenth of a centimetre? (c) Explain why 7 × 13 is not the area.",
+   "q_ko": "(사다리꼴 함정 — ① 평행한 두 변 7 cm·13 cm, 높이 6 cm인 직각사다리꼴의 넓이, ② 둘레(소수 첫째 자리까지), ③ 7×13이 넓이가 아닌 이유)",
+   "a_en": "<b>① (a) Area = 60 cm²</b><br>Area of a trapezoid = ½ × (b₁ + b₂) × h = ½ × (7 + 13) × 6 = ½ × 20 × 6 = <u>60 cm²</u>.<br>Split check: a diagonal makes two triangles, ½·13·6 = 39 and ½·7·6 = 21 → 39 + 21 = 60 ✓.<br><br><b>② (b) Perimeter ≈ 34.5 cm</b><br>Drop a perpendicular from the short base to the long base: the extra piece on the base is 13 − 7 = 6 cm and the height is 6 cm, so the slanted side = √(6² + 6²) = √72 = 6√2 ≈ 8.49 cm.<br>Perimeter = 7 + 13 + 6 + 8.49 = <u>34.5 cm</u> (nearest tenth).<br><br><b>③ (c) Why 7 × 13 is not the area</b><br>7 × 13 multiplies the two parallel sides — that is the area of a 7-by-13 rectangle, not a trapezoid. A trapezoid’s area uses the <u>average</u> of the bases times the height: ½(7 + 13)(6) = 60. And 7 × 13 = 91 is impossible on sight: the trapezoid sits inside a 13 × 6 rectangle of area 78. Check the size before you choose.<br><br><b>④ Traps</b><br>· Forgetting ½: (7 + 13) × 6 = 120 — exactly twice 60.<br>· Giving the perimeter when the question asks for area (watch cm vs cm²).<br>· Using the slanted side 6√2 as the height — only the perpendicular side 6 is the height.<br>· Adding 7 + 13 + 6 and calling it the perimeter — you still need the slanted side.<br><br><b>⑤ Rubric words</b><br><u>trapezoid</u>, <u>parallel bases</u>, <u>height perpendicular to the bases</u>, <u>A = ½(b₁+b₂)h</u>, <u>square units (cm²)</u>, <u>slant side vs height</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> a trapezoid is half of a rectangle plus a triangle — the same decomposition MIT’s geometry problems ask for. In VEX, a trapezoidal ramp plate or chassis gusset is cut with this exact ½(b₁+b₂)h formula; the slanted edge (6√2) is what you measure for the bumper.",
+   "a_ko": "<b>① (a) 넓이 = 60 cm²</b><br>사다리꼴의 넓이 = ½ × (b₁ + b₂) × h = ½ × (7 + 13) × 6 = ½ × 20 × 6 = <u>60 cm²</u>.<br>대각선으로 쪼개 검산: ½·13·6 = 39, ½·7·6 = 21 → 39 + 21 = 60 ✓.<br><br><b>② (b) 둘레 ≈ 34.5 cm</b><br>짧은 밑변 끝에서 긴 밑변에 수선을 내리면 밑변의 남는 조각은 13 − 7 = 6 cm, 높이는 6 cm → 경사변 = √(6² + 6²) = √72 = 6√2 ≈ 8.49 cm.<br>둘레 = 7 + 13 + 6 + 8.49 = <u>34.5 cm</u>(소수 첫째 자리).<br><br><b>③ (c) 7 × 13이 넓이가 아닌 이유</b><br>7 × 13은 두 평행변을 곱한 것 — 7×13 직사각형의 넓이이지 사다리꼴이 아닙니다. 사다리꼴의 넓이는 두 밑변의 <u>평균</u> × 높이: ½(7 + 13)(6) = 60. 게다가 7 × 13 = 91은 보자마자 불가능합니다: 이 사다리꼴은 13 × 6 직사각형(넓이 78) 안에 들어가니까요. 고르기 전에 크기를 확인하세요.<br><br><b>④ 함정</b><br>· ½ 빠뜨림: (7 + 13) × 6 = 120 — 정확히 60의 두 배.<br>· 넓이를 묻는데 둘레를 답함(cm와 cm² 확인).<br>· 경사변 6√2를 높이로 씀 — 수직인 변 6만 높이.<br>· 7 + 13 + 6을 둘레라 함 — 경사변이 빠졌습니다.<br><br><b>⑤ 루브릭 키워드</b><br>trapezoid · parallel bases · height perpendicular to the bases · A = ½(b₁+b₂)h · square units (cm²) · slant side vs height.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 사다리꼴은 직사각형 반 + 삼각형 — MIT 기하 문제가 요구하는 분해 그대로입니다. VEX에서는 사다리꼴 경사판·섀시 거셋(gusset)을 이 ½(b₁+b₂)h로 자르고, 범퍼 길이를 잴 때 경사변 6√2를 씁니다."
+  },
+  {
+   "q_en": "Triangle ABC is similar to triangle DEF. The sides of DEF are 3/2 times the corresponding sides of ABC. (a) If the area of ABC is 24 cm², what is the area of DEF? (b) If the perimeter of ABC is 18 cm, what is the perimeter of DEF? (c) A student answered 36 cm² for (a). What mistake did the student make?",
+   "q_ko": "(닮음 넓이비 — ① ABC 넓이 24 cm²일 때 DEF 넓이, ② ABC 둘레 18 cm일 때 DEF 둘레, ③ (a)에 36 cm²라고 답한 학생의 실수)",
+   "a_en": "<b>① (a) Area of DEF = 54 cm²</b><br>Similar figures: length ratio k, area ratio k². Here k = 3/2, so area ratio = (3/2)² = 9/4.<br>Area = 24 × 9/4 = <u>54 cm²</u>.<br><br><b>② (b) Perimeter of DEF = 27 cm</b><br>Perimeter is a length, so it scales by k only: 18 × 3/2 = <u>27 cm</u>.<br><br><b>③ (c) The student’s mistake</b><br>36 = 24 × 3/2 — the student multiplied the area by the length ratio k. Area is two-dimensional, so it needs k²: 24 × 9/4 = 54. (In the other direction, 40.5 = 18 × 9/4 is the mirror error: squaring the ratio for the perimeter.)<br><br><b>④ Traps</b><br>· Area × k instead of area × k² (36).<br>· Rising the ratio upside down — DEF is the larger triangle, so the ratio is 3/2, not 2/3.<br>· Perimeter × k² (40.5) — perimeter is a length.<br>· Forgetting the unit: cm² for area, cm for perimeter.<br><br><b>⑤ Rubric words</b><br><u>similar</u>, <u>scale factor k</u>, <u>corresponding sides</u>, <u>length ×k · area ×k² · volume ×k³</u>, <u>k = 3/2</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> “scale drawings” in engineering follow the same rule: double the length of a plate — its area (and mass) grows 4×, its volume 8×. In VEX, when you scale a robot drawing by 1.5 you cannot multiply the mass by 1.5; you multiply it by (1.5)² and the volume by (1.5)³.",
+   "a_ko": "<b>① (a) DEF의 넓이 = 54 cm²</b><br>닮은 도형: 길이비 k, 넓이비 k². 여기서 k = 3/2 → 넓이비 = (3/2)² = 9/4.<br>넓이 = 24 × 9/4 = <u>54 cm²</u>.<br><br><b>② (b) DEF의 둘레 = 27 cm</b><br>둘레는 길이라 k만 곱합니다: 18 × 3/2 = <u>27 cm</u>.<br><br><b>③ (c) 학생의 실수</b><br>36 = 24 × 3/2 — 넓이에 길이비 k를 그대로 곱했습니다. 넓이는 2차원이라 k²가 필요: 24 × 9/4 = 54. (반대 방향의 거울 실수는 40.5 = 18 × 9/4 — 둘레에 k²를 쓴 것.)<br><br><b>④ 함정</b><br>· 넓이 × k (36).<br>· 비를 거꾸로 — DEF가 큰 삼각형이므로 3/2, 2/3이 아님.<br>· 둘레 × k² (40.5) — 둘레는 길이.<br>· 단위 잊기: 넓이는 cm², 둘레는 cm.<br><br><b>⑤ 루브릭 키워드</b><br>similar · scale factor k · corresponding sides · length ×k · area ×k² · volume ×k³ · k = 3/2.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 공학 도면의 ‘축척 도면’도 같은 규칙 — 판의 길이를 2배로 하면 넓이(질량)는 4배, 부피는 8배. VEX에서 로봇 도면을 1.5배로 키우면 질량은 1.5배가 아니라 (1.5)²배, 부피는 (1.5)³배입니다."
+  },
+  {
+   "q_en": "A semicircle has a diameter of 20 cm. Use π ≈ 3.14. (a) What is the area of the semicircle? (b) What is the perimeter of the semicircle? (c) What is the area of the full circle with the same radius — and why is that not the answer to (a)?",
+   "q_ko": "(반원 — 지름 20 cm, π≈3.14 · ① 반원의 넓이, ② 반원의 둘레, ③ 같은 반지름의 ‘온원’ 넓이, 그리고 (a)와 다른 이유)",
+   "a_en": "<b>① (a) Area = 157 cm²</b><br>r = d ÷ 2 = 20 ÷ 2 = 10 cm.<br>Area = ½πr² = ½ × 3.14 × 10² = ½ × 314 = <u>157 cm²</u>.<br><br><b>② (b) Perimeter = 51.4 cm</b><br>The boundary is the curved arc <u>plus the diameter</u>: arc = ½πd = ½ × 3.14 × 20 = 31.4 cm; perimeter = 31.4 + 20 = <u>51.4 cm</u>.<br><br><b>③ (c) Full circle = 314 cm² — twice the semicircle</b><br>A full circle has area πr² = 3.14 × 100 = 314 cm². The semicircle is exactly half of it: 314 ÷ 2 = 157 cm². “Semicircle” means half the circle area and half the arc — the straight diameter is added only to the perimeter.<br><br><b>④ Traps</b><br>· Using the diameter as the radius: ½π(20)² = 628 cm² (4× too big).<br>· Leaving the diameter out of the perimeter: 31.4 cm is the arc only.<br>· Using πd for the area (circumference formula).<br>· Forgetting the unit: cm² for area, cm for perimeter.<br><br><b>⑤ Rubric words</b><br><u>diameter</u>, <u>radius = d ÷ 2</u>, <u>semicircle area = ½πr²</u>, <u>arc = ½πd</u>, <u>closed boundary includes the diameter</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> “find the perimeter of the region” is a standard AMC phrasing — always list every piece of the boundary (arc + straight). In VEX, a half-disc wheel guard or a semicircle gauge plate uses ½πr² for material and ½πd + d for the border strip.",
+   "a_ko": "<b>① (a) 넓이 = 157 cm²</b><br>r = d ÷ 2 = 20 ÷ 2 = 10 cm.<br>넓이 = ½πr² = ½ × 3.14 × 10² = ½ × 314 = <u>157 cm²</u>.<br><br><b>② (b) 둘레 = 51.4 cm</b><br>경계는 곡선 호 <u>+ 지름</u>: 호 = ½πd = ½ × 3.14 × 20 = 31.4 cm → 둘레 = 31.4 + 20 = <u>51.4 cm</u>.<br><br><b>③ (c) 온원 = 314 cm² — 반원의 두 배</b><br>온원의 넓이 = πr² = 3.14 × 100 = 314 cm². 반원은 정확히 그 절반: 314 ÷ 2 = 157 cm². ‘반원’은 원 넓이의 절반·호의 절반이고, 직선 지름은 둘레에만 더합니다.<br><br><b>④ 함정</b><br>· 지름을 반지름으로: ½π(20)² = 628 cm²(4배).<br>· 둘레에서 지름 빼먹고 31.4만.<br>· 넓이에 πd(원주 공식)를 씀.<br>· 단위 잊기: 넓이 cm², 둘레 cm.<br><br><b>⑤ 루브릭 키워드</b><br>diameter · radius = d ÷ 2 · semicircle area = ½πr² · arc = ½πd · closed boundary includes the diameter.<br><br><b>↗ 목표 공대 · VEX 연결:</b> ‘이 영역의 둘레를 구하라’는 AMC 단골 문장 — 경계 조각을 전부 나열하세요(호 + 직선). VEX의 반원형 바퀴 가드·반원 각도판은 재료를 ½πr², 테두리 스트립을 ½πd + d로 계산합니다."
+  },
+  {
+   "q_en": "A rectangular poster measures 1.2 m by 0.8 m. (a) What is its area in square centimetres? (b) It is covered exactly with identical 20 cm by 40 cm tiles. How many tiles are used? (c) Explain why converting 0.96 m² to 96 cm² is wrong.",
+   "q_ko": "(단위 환산 — 1.2 m × 0.8 m 포스터 · ① cm² 넓이, ② 20 cm × 40 cm 타일 개수, ③ 0.96 m² → 96 cm²가 왜 틀렸나)",
+   "a_en": "<b>① (a) 9,600 cm²</b><br>Convert first, then multiply: 1.2 m = 120 cm and 0.8 m = 80 cm → 120 × 80 = <u>9,600 cm²</u>.<br>(Or in m²: 1.2 × 0.8 = 0.96 m², and 0.96 × 10,000 = 9,600 cm² ✓.)<br><br><b>② (b) 12 tiles</b><br>One tile: 20 × 40 = 800 cm². Count: 9,600 ÷ 800 = <u>12 tiles</u>.<br>Fit check: 120 ÷ 20 = 6 across, 80 ÷ 40 = 2 rows → 6 × 2 = 12 ✓.<br><br><b>③ (c) Why 96 cm² is wrong</b><br>1 m = 100 cm, so 1 m² = 100 × 100 = 10,000 cm². Multiplying by 100 converts a length, not an area; area converts with 100². So 0.96 m² = <u>9,600 cm²</u>, not 96 cm².<br><br><b>④ Traps</b><br>· ×100 instead of ×10,000 (96 cm²) — forgot that BOTH length and width change units.<br>· Converting only one side: 120 × 0.8 hours-style slip.<br>· Multiplying 1.2 × 0.8 = 0.96 and calling it cm².<br>· Counting tiles by area only without checking that the tile fits whole in both directions.<br><br><b>⑤ Rubric words</b><br><u>unit conversion</u>, <u>1 m = 100 cm</u>, <u>1 m² = 10,000 cm²</u>, <u>square units</u>, <u>convert before multiplying</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> engineering drawings switch between mm, cm and m every day — area conversions are squared. In VEX, a field tile is 30 cm × 30 cm (900 cm²); counting how many tiles cover a practice mat is this exact question.",
+   "a_ko": "<b>① (a) 9,600 cm²</b><br>먼저 단위를 바꾼 뒤 곱하기: 1.2 m = 120 cm, 0.8 m = 80 cm → 120 × 80 = <u>9,600 cm²</u>.<br>(m²로: 1.2 × 0.8 = 0.96 m² → 0.96 × 10,000 = 9,600 cm² ✓.)<br><br><b>② (b) 타일 12개</b><br>타일 한 개: 20 × 40 = 800 cm² → 9,600 ÷ 800 = <u>12개</u>.<br>끼워 맞추기 확인: 120 ÷ 20 = 6, 80 ÷ 40 = 2줄 → 6 × 2 = 12 ✓.<br><br><b>③ (c) 96 cm²가 틀린 이유</b><br>1 m = 100 cm → 1 m² = 100 × 100 = 10,000 cm². ×100은 길이 환산이고, 넓이는 100²로 환산합니다. 0.96 m² = <u>9,600 cm²</u>.<br><br><b>④ 함정</b><br>· ×100만 해서 96 cm² — 가로·세로 <u>둘 다</u> 바뀌는 것을 잊음.<br>· 한 변만 환산.<br>· 1.2 × 0.8 = 0.96을 cm²라 부름.<br>· 타일이 두 방향 모두 정수로 들어가는지 확인하지 않고 넓이만 나눔.<br><br><b>⑤ 루브릭 키워드</b><br>unit conversion · 1 m = 100 cm · 1 m² = 10,000 cm² · square units · convert before multiplying.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 공학 도면은 mm·cm·m를 오갑니다 — 넓이 환산은 제곱. VEX 필드 타일은 30 cm × 30 cm(900 cm²); 연습 매트를 덮는 타일 수가 이 문제 그대로입니다."
+  },
+  {
+   "q_en": "An open-top box (no lid) is made from cardboard. It is 12 cm long, 8 cm wide, and 5 cm tall. (a) How many square centimetres of cardboard are needed? (b) How many more square centimetres would a closed box of the same size need? (c) What is the volume of the box?",
+   "q_ko": "(열린 상자 — 12×8×5 cm, 뚜껑 없음 · ① 필요한 판지 넓이, ② 닫힌 상자라면 더 필요한 넓이, ③ 부피)",
+   "a_en": "<b>① (a) 296 cm²</b><br>An open-top box has <u>5 faces</u>: bottom 12 × 8 = 96; two 12 × 5 sides = 120; two 8 × 5 sides = 80.<br>Total = 96 + 120 + 80 = <u>296 cm²</u>.<br><br><b>② (b) 96 cm² more</b><br>A closed box adds the lid 12 × 8 = <u>96 cm²</u> → 296 + 96 = 392 cm².<br>Closed-box check: 2(lw + lh + wh) = 2(96 + 60 + 40) = 392 ✓.<br><br><b>③ (c) Volume = 480 cm³</b><br>V = l × w × h = 12 × 8 × 5 = <u>480 cm³</u>.<br><br><b>④ Traps</b><br>· Using the closed-box formula for an open box (392 instead of 296).<br>· Forgetting the bottom, or counting it twice.<br>· Mixing up surface area (cm²) and volume (cm³).<br>· Counting 4 side faces only (200) — the bottom is needed too.<br><br><b>⑤ Rubric words</b><br><u>net</u>, <u>faces</u>, <u>surface area</u>, <u>open-top = 5 faces</u>, <u>cm² vs cm³</u>, <u>V = lwh</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> a robot tray or a chassis without a lid is the same question — count the faces before computing. In CAD you can read the face count; on paper, sketch the net and mark each piece once.",
+   "a_ko": "<b>① (a) 296 cm²</b><br>열린 상자는 <u>5면</u>: 밑면 12 × 8 = 96, 12 × 5 옆면 둘 = 120, 8 × 5 옆면 둘 = 80.<br>합 = 96 + 120 + 80 = <u>296 cm²</u>.<br><br><b>② (b) 96 cm² 더</b><br>닫힌 상자는 뚜껑 12 × 8 = <u>96 cm²</u>가 더 붙어 296 + 96 = 392 cm².<br>닫힌 상자 검산: 2(lw + lh + wh) = 2(96 + 60 + 40) = 392 ✓.<br><br><b>③ (c) 부피 = 480 cm³</b><br>V = l × w × h = 12 × 8 × 5 = <u>480 cm³</u>.<br><br><b>④ 함정</b><br>· 열린 상자에 닫힌 상자 공식(392 vs 296).<br>· 밑면을 빼먹거나 두 번 셈.<br>· 겉넓이(cm²)와 부피(cm³) 혼동.<br>· 옆면 4개만(200) — 밑면도 필요.<br><br><b>⑤ 루브릭 키워드</b><br>net · faces · surface area · open-top = 5 faces · cm² vs cm³ · V = lwh.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 뚜껑 없는 로봇 트레이·섀시도 같은 질문 — 계산 전에 면을 세세요. CAD에서는 면 개수를 읽고, 종이에서는 전개도를 그려 조각마다 한 번씩 표시합니다."
+  },
+  {
+   "q_en": "Let N = 720. (a) Write the prime factorization of 720. (b) How many positive divisors does 720 have? (c) How many of those divisors are even? (d) A student said 720 has 8 divisors because 4 × 2 × 1 = 8. What did the student forget?",
+   "q_ko": "(약수 개수 — 720 · ① 소인수분해, ② 양의 약수 개수, ③ 그중 짝수 약수 개수, ④ 4×2×1=8이라 답한 학생이 잊은 것)",
+   "a_en": "<b>① (a) 720 = 2⁴ · 3² · 5</b><br>72 × 10 = (2³ · 3²)(2 · 5) = 2⁴ · 3² · 5. Check: 16 × 9 × 5 = 720 ✓.<br><br><b>② (b) 30 divisors</b><br>A divisor is 2^a · 3^b · 5^c with a ∈ {0,1,2,3,4}, b ∈ {0,1,2}, c ∈ {0,1}.<br>Count = (4+1)(2+1)(1+1) = 5 × 3 × 2 = <u>30</u>.<br><br><b>③ (c) 24 even divisors</b><br>Even means a ≥ 1 → 4 choices for a, 3 for b, 2 for c → 4 × 3 × 2 = <u>24</u>.<br>Check by complement: total 30 − odd divisors (divisors of 3² · 5) = 30 − (3 × 2) = 30 − 6 = 24 ✓.<br><br><b>④ (d) What the student forgot</b><br>The +1. For each prime you may also choose <u>exponent 0</u> (not using that prime), so every exponent gets one extra choice: (4+1)(2+1)(1+1) = 30, not 4 × 2 × 1 = 8.<br><br><b>④ Traps</b><br>· Forgetting +1 → 8 (the student’s answer).<br>· Saying “half of 30 is 15 are even” — it is 24, because odd divisors are rare.<br>· Forgetting the exponent 1 on 5, or writing 720 = 2⁴ · 3 · 5.<br>· Counting 1 as even — it is odd (a = 0).<br><br><b>⑤ Rubric words</b><br><u>prime factorization</u>, <u>exponent</u>, <u>divisor count (a+1)(b+1)(c+1)</u>, <u>even divisors: fix a ≥ 1</u>, <u>complementary counting</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> divisor counting is the number-theory favourite of AMC 8–12 and MIT problem sets. In VEX, simplifying a gear ratio 36:24 ÷ 12 = 3:2 is the same prime-factor skill — pull out common primes first.",
+   "a_ko": "<b>① (a) 720 = 2⁴ · 3² · 5</b><br>72 × 10 = (2³ · 3²)(2 · 5) = 2⁴ · 3² · 5. 검산: 16 × 9 × 5 = 720 ✓.<br><br><b>② (b) 약수 30개</b><br>약수는 2^a · 3^b · 5^c (a ∈ {0..4}, b ∈ {0..2}, c ∈ {0,1}).<br>개수 = (4+1)(2+1)(1+1) = 5 × 3 × 2 = <u>30</u>.<br><br><b>③ (c) 짝수 약수 24개</b><br>짝수면 a ≥ 1 → a 4가지, b 3가지, c 2가지 → 4 × 3 × 2 = <u>24</u>.<br>여사건 검산: 전체 30 − 홀수 약수(3²·5의 약수 = 3 × 2 = 6) = 24 ✓.<br><br><b>④ (d) 학생이 잊은 것</b><br>+1. 각 소수는 <u>지수 0</u>(그 소수를 안 씀)도 고를 수 있으므로 지수마다 선택지가 하나 더 있습니다: (4+1)(2+1)(1+1) = 30, 4 × 2 × 1 = 8이 아님.<br><br><b>④ 함정</b><br>· +1 빠뜨림 → 8.<br>· ‘30의 절반 15가 짝수 약수’ — 실제는 24(홀수 약수가 드묾).<br>· 5의 지수 1을 빠뜨리거나 720 = 2⁴ · 3 · 5로 씀.<br>· 1을 짝수로 셈 — 1은 홀수(a = 0).<br><br><b>⑤ 루브릭 키워드</b><br>prime factorization · exponent · divisor count (a+1)(b+1)(c+1) · even divisors: fix a ≥ 1 · complementary counting.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 약수 개수는 AMC 8~12와 MIT 문제집의 수론 단골. VEX에서는 기어비 36:24 ÷ 12 = 3:2로 약분할 때 같은 소인수 기술 — 먼저 공통 소수를 뽑아냅니다."
+  },
+  {
+   "q_en": "A rectangular hallway floor measures 96 cm by 60 cm. It is to be covered exactly — no cutting, no gaps — with identical square tiles of the largest possible side length. (a) What is the side length of each tile? (b) How many tiles are needed? (c) Why is the least common multiple of 96 and 60 not the answer to (a)?",
+   "q_ko": "(타일 — 96 cm × 60 cm 바닥을 자르지 않고 같은 정사각형 타일로 · ① 타일 한 변의 최댓값, ② 타일 개수, ③ LCM이 (a)의 답이 아닌 이유)",
+   "a_en": "<b>① (a) 12 cm</b><br>The tile side must divide both 96 and 60, and we want the largest — that is GCD(96, 60).<br>96 = 2⁵ · 3, 60 = 2² · 3 · 5 → shared primes with the smaller exponents = 2² · 3 = <u>12 cm</u>.<br>Check: 96 ÷ 12 = 8 and 60 ÷ 12 = 5, both whole numbers ✓.<br><br><b>② (b) 40 tiles</b><br>8 tiles along the length × 5 tiles along the width = <u>40 tiles</u>.<br>Area check: 12² × 40 = 144 × 40 = 5,760 = 96 × 60 ✓.<br><br><b>③ (c) Why not LCM</b><br>LCM(96, 60) = 2⁵ · 3 · 5 = 480 cm — longer than the whole floor! A tile side that fits the floor must be a <u>common divisor</u> of both side lengths; “largest possible” makes it the <u>greatest</u> common divisor. LCM answers “when do two repeating events meet again”, not “how do I cut a length into equal pieces”.<br><br><b>④ Traps</b><br>· Using LCM (480) or the product (5,760) for the tile side.<br>· Dividing the area by a guessed tile size.<br>· Checking only one side: 96 ÷ 12 works but you must check 60 ÷ 12 too.<br>· Confusing “largest square tile” (GCD) with “least number of tiles” (you still use the largest tile to get the fewest).<br><br><b>⑤ Rubric words</b><br><u>greatest common divisor</u>, <u>largest square tile</u>, <u>exact cover</u>, <u>divides both sides</u>, <u>LCM for ‘together again’</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> “evenly spaced bolts on a plate” or “equal wheel spacings” is the same GCD question. In VEX, the largest equal spacing that fits a 96 cm rail and a 60 cm frame is 12 cm — and the same idea returns in number-theory proofs at MIT and Caltech.",
+   "a_ko": "<b>① (a) 12 cm</b><br>타일 한 변은 96과 60을 모두 나누어야 하고 최대를 원하므로 GCD(96, 60).<br>96 = 2⁵ · 3, 60 = 2² · 3 · 5 → 공통 소인수를 작은 지수로 = 2² · 3 = <u>12 cm</u>.<br>확인: 96 ÷ 12 = 8, 60 ÷ 12 = 5 모두 정수 ✓.<br><br><b>② (b) 타일 40개</b><br>길이 방향 8개 × 너비 방향 5개 = <u>40개</u>.<br>넓이 검산: 12² × 40 = 144 × 40 = 5,760 = 96 × 60 ✓.<br><br><b>③ (c) LCM이 답이 아닌 이유</b><br>LCM(96, 60) = 2⁵ · 3 · 5 = 480 cm — 바닥보다 깁니다! 바닥에 맞는 타일 한 변은 두 변의 <u>공약수</u>여야 하고, ‘최대’이므로 <u>최대</u>공약수입니다. LCM은 ‘두 반복 사건이 다시 만나는 때’의 답이지 ‘길이를 같은 조각으로 자르는’ 답이 아닙니다.<br><br><b>④ 함정</b><br>· 타일 한 변에 LCM(480)이나 곱(5,760)을 씀.<br>· 넓이를 추측한 타일 크기로 나눔.<br>· 한 변만 확인: 96 ÷ 12는 되지만 60 ÷ 12도 확인해야 함.<br>· ‘가장 큰 정사각형 타일’(GCD)과 ‘최소 타일 수’(큰 타일이 가장 적음)를 혼동.<br><br><b>⑤ 루브릭 키워드</b><br>greatest common divisor · largest square tile · exact cover · divides both sides · LCM for ‘together again’.<br><br><b>↗ 목표 공대 · VEX 연결:</b> ‘판에 일정 간격 볼트’·‘같은 바퀴 간격’도 같은 GCD 질문. VEX에서 96 cm 레일과 60 cm 프레임에 맞는 최대 등간격은 12 cm — 같은 생각이 MIT·칼텍의 수론 증명으로 이어집니다."
+  },
+  {
+   "q_en": "Consider the number 3^2027. (a) What is its units (ones) digit? (b) What is the remainder when 3^2027 is divided by 5? (c) Explain how the cycle length lets you answer without computing 3^2027.",
+   "q_ko": "(거듭제곱 주기 — 3^2027 · ① 일의 자리 숫자, ② 5로 나눈 나머지, ③ 주기의 길이로 계산 없이 답하는 법)",
+   "a_en": "<b>① (a) Units digit = 7</b><br>3¹ = 3, 3² = 9, 3³ = 27, 3⁴ = 81 — the units digits run 3, 9, 7, 1, then repeat every 4.<br>2027 = 4 × 506 + 3 → remainder 3 → the 3rd entry of the cycle → <u>7</u>.<br><br><b>② (b) Remainder mod 5 = 2</b><br>Remainders of 3ⁿ when divided by 5: 3¹→3, 3²=9→4, 3³=27→2, 3⁴=81→1, then the same four repeat (period 4, because 3⁴ ≡ 1 mod 5).<br>2027 ≡ 3 (mod 4) → the 3rd remainder → <u>2</u>.<br><br><b>③ (c) Why the cycle is enough</b><br>Multiplying by 3 modulo 10 (or modulo 5) cycles through at most 4 values and returns to 1 after 3⁴ ≡ 1. So 3^n only depends on n mod 4. Find 2027 mod 4 = 3 and read the third value — no need to compute 3^2027 at all.<br><br><b>④ Traps</b><br>· Rounding 2027 ÷ 4 ≈ 507 and reading the 4th entry (→ 1) — use the remainder 3, not the quotient.<br>· Counting from 3⁰ = 1 as the first term (→ 9).<br>· Copying the mod-10 answer (7) for the mod-5 question — different cycle: 2.<br>· Writing 2027 is divisible by 4 (it is not: 2027 = 4·506 + 3).<br><br><b>⑤ Rubric words</b><br><u>units digit</u>, <u>cycle / period 4</u>, <u>3⁴ ≡ 1 (mod 10)</u>, <u>2027 = 4·506 + 3</u>, <u>remainder mod 5</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> modular exponentiation (repeated squaring on remainders) is how modern encryption keeps secrets — the number-theory heart of computer science. In VEX, encoder ticks wrap around on a fixed cycle; predicting a reading after thousands of ticks is this same modular arithmetic.",
+   "a_ko": "<b>① (a) 일의 자리 = 7</b><br>3¹ = 3, 3² = 9, 3³ = 27, 3⁴ = 81 — 일의 자리는 3, 9, 7, 1을 4개 주기로 반복.<br>2027 = 4 × 506 + 3 → 나머지 3 → 주기의 3번째 → <u>7</u>.<br><br><b>② (b) 5로 나눈 나머지 = 2</b><br>3ⁿ을 5로 나눈 나머지: 3¹→3, 3²=9→4, 3³=27→2, 3⁴=81→1, 다시 반복(3⁴ ≡ 1 mod 5, 주기 4).<br>2027 ≡ 3 (mod 4) → 3번째 나머지 → <u>2</u>.<br><br><b>③ (c) 주기의 길이로 답하는 법</b><br>3을 곱하기 mod 10(또는 mod 5)은 최대 4개 값을 돌고 3⁴ ≡ 1 뒤 제자리로 돌아옵니다. 그래서 3^n은 n mod 4만으로 정해집니다. 2027 mod 4 = 3을 구해 세 번째 값을 읽으면 3^2027을 계산할 필요가 없습니다.<br><br><b>④ 함정</b><br>· 2027 ÷ 4 ≈ 507로 반올림해 4번째 값(→ 1) — 몫이 아니라 나머지 3.<br>· 3⁰ = 1을 첫 항으로 세기(→ 9).<br>· mod 5에 mod 10의 답(7)을 옮겨 씀 — 다른 주기: 2.<br>· 2027이 4의 배수라 착각(4·506 + 3).<br><br><b>⑤ 루브릭 키워드</b><br>units digit · cycle / period 4 · 3⁴ ≡ 1 (mod 10) · 2027 = 4·506 + 3 · remainder mod 5.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 모듈러 거듭제곱(나머지의 반복 제곱)은 현대 암호가 비밀을 지키는 원리 — 컴퓨터과학의 수론 심장입니다. VEX에서는 엔코더 틱이 일정 주기로 감기므로, 수천 틱 뒤의 값을 예측하는 일이 이 같은 모듈러 산술입니다."
+  }
+ ]
+},
+{
+ "id": "amc8-error-clinic-prob-logic-20261225",
+ "sk": "math",
+ "date": "2026-12-25",
+ "isNew": true,
+ "take_ko": "확률·조합·논리는 ‘무엇을 세지 말아야 하는지’가 핵심입니다: ‘적어도 하나’는 여사건(1 − 아닐 확률), 순서가 없으면 조합 C(n,2), 같은 글자가 있으면 중복을 나누고(5!/(2!2!)), 비복원이면 분모가 하나씩 줄고, ‘주어졌을 때(given)’가 나오면 표본 공간을 조건에 맞는 경우로 좁힙니다. 비둘기집은 최악의 경우를 먼저 세고, ‘또는’은 더한 뒤 겹치는 것을 한 번 뺍니다. 답이 아니라 ‘왜 그렇게 세는가’를 한 줄로 설명할 수 있어야 합니다.",
+ "take_en": "Probability, counting and logic turn on knowing what NOT to count: “at least one” is a complement (1 − probability of none); when order does not matter it is a combination C(n,2); repeated letters are divided out (5!/(2!2!)); without replacement the denominator drops by one each draw; and “given that” shrinks the sample space to the conditioned outcomes. Pigeonhole counts the worst case first, and “or” adds then subtracts the overlap once. You should be able to explain in one line why you counted that way.",
+ "title_ko": "AMC 8 Error Clinic 2 — Probability · Counting · Logic Traps (1/22 D-28)",
+ "title_en": "AMC 8 Error Clinic 2 — Probability, Counting & Logic Traps (Jan 22, D-28)",
+ "sub_ko": "2027-01-22(금) AMC 8 · 오답 유형 8가지 · 여사건 · 중복 순열 · 비복원 추출 · 비둘기집 최악의 경우 · 포함-배제 · 조건부 확률 · 리그전 조합 · 두 집합 논리 · 8문항 · 전수 Python 검산",
+ "sub_en": "AMC 8 on Fri Jan 22 · 8 classic trap types · complement · repeated letters · without replacement · pigeonhole worst case · inclusion–exclusion · conditional probability · round-robin combinations · two-set logic · 8 questions · every answer checked in Python",
+ "ctx_ko": "AMC 8(2027-01-22 금 19:30~20:10, 입실 마감 19:00) 오답 클리닉의 두 번째 카드 — 확률·조합·논리 함정 8가지입니다. ① ‘적어도 하나’를 더하기로 계산해 (6,6)을 두 번 세는 실수, ② 같은 글자가 있는 단어의 배열에서 중복 나누기를 빠뜨리기, ③ 비복원 추출을 복원처럼 계산하기, ④ 비둘기집에서 ‘최악의 경우’를 세지 않기, ⑤ ‘또는’에서 겹침을 빼지 않기, ⑥ ‘주어졌을 때’ 조건에서 분모 36을 그대로 쓰기, ⑦ 순서 없는 쌍에서 6×5로 두 번 세기, ⑧ 두 집합에서 ‘둘 다’와 ‘~만’을 뒤섞기. 모든 정답과 경우의 수는 Python으로 전수 나열·검산했습니다.",
+ "ctx_en": "The second card of the AMC 8 (Fri Jan 22, 19:30–20:10, doors close 19:00) error clinic — eight probability, counting and logic traps: ① adding probabilities for “at least one” and double-counting (6,6), ② forgetting to divide out repeated letters, ③ treating a without-replacement draw as if it were replaced, ④ not counting the worst case in a pigeonhole question, ⑤ forgetting to subtract the overlap in an “or” count, ⑥ keeping 36 as the denominator after “given that…”, ⑦ counting 6×5 for unordered pairs, ⑧ mixing up “both” and “only” in a two-set problem. Every answer and outcome count was enumerated and checked in Python.",
+ "vocab": [
+  "Complement — P(at least one) = 1 − P(none) (여사건)",
+  "Independent events — multiply for ‘and’ (독립사건)",
+  "Ordered pairs — two dice give 6 × 6 = 36 equally likely outcomes (순서쌍)",
+  "Distinguishable arrangements — n! ÷ (factorials of repeated items) (중복 순열)",
+  "Without replacement — the denominator drops by 1 each draw (비복원 추출)",
+  "Pigeonhole principle — worst case first, then +1 (비둘기집 원리)",
+  "Inclusion–exclusion — |A ∪ B| = |A| + |B| − |A ∩ B| (포함-배제)",
+  "Conditional probability — P(A|B) = P(A∩B) / P(B), the sample space shrinks (조건부 확률)",
+  "Combination — C(n,2) = n(n−1)/2 counts unordered pairs (조합)",
+  "Permutation — n(n−1) counts ordered pairs (home and away) (순열)",
+  "Venn diagram — both = |A| + |B| − total; only A = |A| − both (벤 다이어그램)",
+  "‘At least one’ vs ‘only’ — read the exact wording (적어도·만)"
+ ],
+ "guide": [
+  {
+   "h_ko": "① ‘적어도 하나’는 반대로 센다 — 더하기 전에 겹침을 빼기",
+   "h_en": "① “At least one” is counted backwards — or subtract the overlap",
+   "b_ko": "‘적어도 하나(at least one)’가 나오면 <b>여사건</b>: P(적어도 하나) = 1 − P(하나도 없음). 주사위 두 개라면 P(6 없음) = (5/6)² = 25/36 → 1 − 25/36 = <b>11/36</b>.<br><br>직접 세면 P(A∪B) = P(A) + P(B) − P(A∩B) = 6/36 + 6/36 − 1/36 = 11/36. 1/6 + 1/6 = 1/3은 (6,6)을 <u>두 번</u> 센 12/36와 같은 값입니다.<br><br>‘둘 다 아닐 확률’도 같은 도구로 바로 나옵니다: (5/6)² = 25/36.",
+   "b_en": "Whenever “at least one” appears, use the <b>complement</b>: P(at least one) = 1 − P(none). For two dice, P(no 6) = (5/6)² = 25/36 → 1 − 25/36 = <b>11/36</b>.<br><br>Counting directly: P(A∪B) = P(A) + P(B) − P(A∩B) = 6/36 + 6/36 − 1/36 = 11/36. Adding 1/6 + 1/6 = 1/3 counts (6,6) <u>twice</u> (12/36).<br><br>The same tool gives “neither”: (5/6)² = 25/36."
+  },
+  {
+   "h_ko": "② 중복 순열 — 똑같은 글자는 나누어 준다",
+   "h_en": "② Repeated letters — divide out the identical copies",
+   "b_ko": "같은 글자가 있는 단어의 배열 수 = n! ÷ (같은 글자 개수의 팩토리얼들). <b>LEVEL</b>은 L 2개, E 2개, V 1개 → 5! ÷ (2!·2!) = 120 ÷ 4 = <b>30</b>.<br><br>두 L을 맞바꿔도 같은 단어이므로 5! = 120은 4배(<u>2! × 2!</u>) 과대 계산입니다. 5!/2 = 60은 한 글자만 처리한 오답.<br><br>‘L로 시작하고 L로 끝’처럼 조건이 붙으면 <b>자리를 먼저 고정</b>하고 나머지만 셉니다: 가운데 E, E, V → 3!/2! = 3.",
+   "b_en": "Arrangements of a word with repeats = n! ÷ (factorials of the repeated counts). <b>LEVEL</b> has two L’s, two E’s, one V → 5! ÷ (2!·2!) = 120 ÷ 4 = <b>30</b>.<br><br>Swapping the two L’s gives the same word, so 5! = 120 overcounts by 4× (<u>2! × 2!</u>). 5!/2 = 60 handles only one repeated letter.<br><br>If there is a condition (“starts and ends with L”), <b>fix those positions first</b> and count only what is left: E, E, V → 3!/2! = 3."
+  },
+  {
+   "h_ko": "③ 비복원 추출과 조건부 확률 — 분모가 바뀐다",
+   "h_en": "③ Without replacement and conditional probability — the denominator changes",
+   "b_ko": "<b>비복원(without replacement)</b>: 첫 장을 꺼내면 공이 하나 줄어 분모가 9로 바뀝니다. 빨 4 · 파 6에서 둘 다 빨강: 4/10 × 3/9 = 12/90 = <b>2/15</b>. 복원이라면 4/10 × 4/10 = 4/25 — 더 큽니다(두 번째에도 빨강이 4개 그대로).<br>‘하나씩(one of each)’은 <u>두 순서(RB, BR)</u>를 더합니다: 2 × (4/10 × 6/9) = 48/90 = 8/15.<br><br><b>조건부(‘given that …’)</b>: 조건이 붙으면 표본 공간이 줄어듭니다. ‘합이 짝수’ 조건이면 36이 아니라 18가지가 전체 — 합 8은 (2,6),(3,5),(4,4),(5,3),(6,2) 5가지 → <b>5/18</b>. 5/36은 조건을 무시한 값입니다.",
+   "b_en": "<b>Without replacement</b>: after the first draw the bag has one fewer marble, so the denominator becomes 9. From 4 red and 6 blue, P(both red) = 4/10 × 3/9 = 12/90 = <b>2/15</b>. With replacement it would be 4/10 × 4/10 = 4/25 — larger, because all 4 red remain for the second draw.<br>“One of each” adds <u>both orders</u> (RB and BR): 2 × (4/10 × 6/9) = 48/90 = 8/15.<br><br><b>Conditional (“given that…”)</b>: the sample space shrinks. Given an even sum, the whole is 18 outcomes, not 36 — sum 8 has (2,6),(3,5),(4,4),(5,3),(6,2), five outcomes → <b>5/18</b>. 5/36 ignores the condition."
+  },
+  {
+   "h_ko": "④ 비둘기집·포함-배제·두 집합 — 최악과 겹침을 먼저 생각",
+   "h_en": "④ Pigeonhole, inclusion–exclusion and two sets — worst case and overlap first",
+   "b_ko": "<b>비둘기집(최악의 경우)</b>: ‘같은 색 한 켤레를 확실히’는 색깔 수(4)만큼 하나씩 뽑는 최악을 먼저 세고 +1 → 5. ‘빨간 양말 한 켤레를 확실히’는 빨강이 아닌 것을 <u>전부</u> 먼저 뽑는 최악(4+3+2 = 9) + 2 → 11.<br><br><b>포함-배제</b>: 1~200에서 3 또는 5의 배수 = 66 + 40 − 13 = 93. 곱하는 것(15)이 아니라 <u>개수</u>(13)를 뺍니다.<br><br><b>두 집합</b>: ‘둘 다’ = 18 + 15 − 30 = 3. ‘축구만’ = 18 − 3 = 15, ‘농구만’ = 15 − 3 = 12. ‘both’와 ‘only’를 바꿔 쓰면 확률이 통째로 틀립니다.",
+   "b_en": "<b>Pigeonhole (worst case)</b>: to be sure of a same-colour pair, first imagine one sock of each colour (4), then +1 → 5. To be sure of a RED pair, imagine every non-red sock first (4+3+2 = 9), then 2 red → 11.<br><br><b>Inclusion–exclusion</b>: multiples of 3 or 5 from 1 to 200 = 66 + 40 − 13 = 93 — subtract the <u>count</u> of multiples of 15 (13), not 15 itself.<br><br><b>Two sets</b>: both = 18 + 15 − 30 = 3; soccer only = 18 − 3 = 15; basketball only = 15 − 3 = 12. Mixing up “both” and “only” changes the probability completely."
+  },
+  {
+   "h_ko": "⑤ 조합 vs 순열 — ‘한 번씩’이면 나누고, ‘홈·원정’이면 곱한다",
+   "h_en": "⑤ Combination vs permutation — divide for ‘once’, multiply for ‘home and away’",
+   "b_ko": "<b>순서가 상관없으면 조합</b>: 6팀 리그전(각 쌍 한 번) = C(6,2) = 6×5/2 = <b>15</b>. 6×5 = 30은 A vs B와 B vs A를 두 번 센 것입니다.<br><b>순서가 다르면 순열</b>: 홈·원정 두 번 = 6×5 = <b>30</b>.<br><br>같은 문장으로 외웁니다: ‘각 쌍을 한 번’ → 나누기 2, ‘왕복’ → 그대로. 손잡이·대각선·쌍은 모두 C(n,2)입니다.",
+   "b_en": "<b>Order does not matter → combination</b>: a 6-team round robin (each pair once) = C(6,2) = 6×5/2 = <b>15</b>. 6×5 = 30 counts A-vs-B and B-vs-A as two games.<br><b>Order matters → permutation</b>: home and away = 6×5 = <b>30</b>.<br><br>One sentence to remember: “each pair once” → divide by 2; “there and back” → leave it. Handshakes, diagonals and pairs are all C(n,2)."
+  }
+ ],
+ "khan": [
+  {
+   "title_ko": "Khan Academy · Counting, permutations & combinations",
+   "title_en": "Khan Academy · Counting, permutations & combinations",
+   "desc_ko": "순열·조합·중복 순열 — 2번·7번 문항의 도구",
+   "desc_en": "Permutations, combinations, repeated items — the tools for Q2 and Q7",
+   "url": "https://www.khanacademy.org/math/statistics-probability/counting-permutations-and-combinations"
+  },
+  {
+   "title_ko": "Khan Academy · Data and statistics (6th grade)",
+   "title_en": "Khan Academy · Data and statistics (6th grade)",
+   "desc_ko": "확률의 기초와 경우 세기 — 1번·3번·6번 문항",
+   "desc_en": "The basics of probability and counting outcomes — Q1, Q3, Q6",
+   "url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-data-statistics"
+  },
+  {
+   "title_ko": "Khan Academy · 7th grade probability & statistics",
+   "title_en": "Khan Academy · 7th grade probability & statistics",
+   "desc_ko": "비복원 추출·조건부 확률 — 3번·6번 문항의 도구",
+   "desc_en": "Without replacement and conditional probability — the tools for Q3 and Q6",
+   "url": "https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-probability-statistics"
+  },
+  {
+   "title_ko": "Little Red Math · AMC 8 free lessons & timed papers",
+   "title_en": "Little Red Math · AMC 8 free lessons & timed papers",
+   "desc_ko": "AMC 8 유형별 무료 강의와 시간 재는 기출 — 클리닉 뒤 실전 연습",
+   "desc_en": "Free AMC 8 lessons and timed papers — timed practice after the clinic",
+   "url": "https://littleredmath.com/amc8/"
+  }
+ ],
+ "youtube": [
+  {
+   "title_ko": "Combination formula (Khan Academy, 약 11분)",
+   "title_en": "Combination formula (Khan Academy, ~11m)",
+   "desc_ko": "C(n,2)와 순서 나누기 — 7번 리그전 문항",
+   "desc_en": "C(n,2) and dividing out order — the round-robin question Q7",
+   "url": "https://www.youtube.com/watch?v=p8vIcmr_Pqo"
+  },
+  {
+   "title_ko": "What Is the Pigeonhole Principle? (Spanning Tree, 약 8분)",
+   "title_en": "What Is the Pigeonhole Principle? (Spanning Tree, ~8m)",
+   "desc_ko": "비둘기집 원리와 최악의 경우 — 4번 양말 문항",
+   "desc_en": "Pigeonhole and the worst case — the sock question Q4",
+   "url": "https://www.youtube.com/watch?v=B2A2pGrDG8I"
+  },
+  {
+   "title_ko": "The pigeonhole principle (Howie Hua, 약 1분)",
+   "title_en": "The pigeonhole principle (Howie Hua, ~1m)",
+   "desc_ko": "1분 요약 — ‘+1’이 붙는 이유",
+   "desc_en": "A one-minute summary — why the “+1” appears",
+   "url": "https://www.youtube.com/watch?v=RI7wvc4AOp0"
+  }
+ ],
+ "links": [
+  {
+   "title_ko": "Khan Academy · Counting, permutations & combinations (복습 링크)",
+   "title_en": "Khan Academy · Counting, permutations & combinations (review link)",
+   "desc_ko": "이 카드의 조합·확률을 연습문제로 이어 가는 코스",
+   "desc_en": "Continue the counting and probability of this card with practice",
+   "url": "https://www.khanacademy.org/math/statistics-probability/counting-permutations-and-combinations"
+  }
+ ],
+ "questions": [
+  {
+   "q_en": "Two fair six-sided dice are rolled. (a) What is the probability that at least one die shows a 6? (b) A student added 1/6 + 1/6 = 1/3. What went wrong? (c) What is the probability that neither die shows a 6?",
+   "q_ko": "(적어도 하나 = 여사건 — 주사위 두 개 · ① 적어도 하나는 6일 확률, ② 1/6+1/6=1/3이라 한 학생의 실수, ③ 둘 다 6이 아닐 확률)",
+   "a_en": "<b>① (a) P(at least one 6) = 11/36</b><br>Complement: P(no 6 on one die) = 5/6, so P(no 6 on both) = (5/6)² = 25/36.<br>P(at least one 6) = 1 − 25/36 = <u>11/36</u>.<br>Direct count: 6 pairs with a 6 on the first die + 6 with a 6 on the second − 1 (the pair (6,6) counted twice) = 11 of 36 ✓.<br><br><b>② (b) What went wrong</b><br>1/6 + 1/6 = 1/3 = 12/36 counts the pair (6,6) <u>twice</u> — once as “6 on the first die” and once as “6 on the second die”. Inclusion–exclusion: 6/36 + 6/36 − 1/36 = 11/36.<br><br><b>③ (c) Neither shows a 6</b><br>(5/6)² = <u>25/36</u>.<br>Check: 11/36 + 25/36 = 1 ✓.<br><br><b>④ Traps</b><br>· Adding the probabilities without subtracting the overlap (12/36 = 1/3).<br>· Saying “2 out of 6” or “1/6”.<br>· Forgetting that the dice are independent and distinct — there are 36 ordered outcomes.<br>· Answering 25/36 to (a) — that is the complement (“neither”).<br><br><b>⑤ Rubric words</b><br><u>complement</u>, <u>at least one</u>, <u>independent events</u>, <u>(5/6)²</u>, <u>P(A∪B) = P(A) + P(B) − P(A∩B)</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> “at least one” is the single most repeated AMC probability idea, and the complement trick is how engineers estimate reliability (“probability that at least one of two sensors detects the line = 1 − (1 − p)²”).",
+   "a_ko": "<b>① (a) P(적어도 하나 6) = 11/36</b><br>여사건: P(한 주사위에 6 없음) = 5/6 → P(둘 다 6 없음) = (5/6)² = 25/36.<br>P(적어도 하나 6) = 1 − 25/36 = <u>11/36</u>.<br>직접 세기: 첫 주사위 6인 6쌍 + 둘째 주사위 6인 6쌍 − (6,6) 1쌍 = 36개 중 11개 ✓.<br><br><b>② (b) 무엇이 잘못됐나</b><br>1/6 + 1/6 = 1/3 = 12/36은 (6,6)을 <u>두 번</u> 셈 — ‘첫 주사위가 6’과 ‘둘째 주사위가 6’ 양쪽에 들어갑니다. 포함-배제: 6/36 + 6/36 − 1/36 = 11/36.<br><br><b>③ (c) 둘 다 6이 아닐 확률</b><br>(5/6)² = <u>25/36</u>. 검산: 11/36 + 25/36 = 1 ✓.<br><br><b>④ 함정</b><br>· 겹침을 빼지 않고 더함(12/36 = 1/3).<br>· ‘6개 중 2개’·‘1/6’이라 답함.<br>· 주사위가 독립이고 구별된다는 것 — 순서쌍 36가지.<br>· (a)에 25/36 — 그건 여사건(‘둘 다 아님’).<br><br><b>⑤ 루브릭 키워드</b><br>complement · at least one · independent events · (5/6)² · P(A∪B) = P(A) + P(B) − P(A∩B).<br><br><b>↗ 목표 공대 · VEX 연결:</b> ‘적어도 하나’는 AMC 확률에서 가장 자주 반복되는 아이디어이고, 여사건은 공학자가 신뢰도를 추정하는 방식이기도 합니다(‘두 센서 중 적어도 하나가 라인을 감지할 확률 = 1 − (1 − p)²’)."
+  },
+  {
+   "q_en": "How many distinct arrangements can be made using all five letters of the word LEVEL? (a) How many in total? (b) How many of those arrangements start and end with L? (c) Why is 5! = 120 not the answer?",
+   "q_ko": "(중복 순열 — LEVEL · ① 서로 다른 배열의 수, ② L로 시작하고 L로 끝나는 배열의 수, ③ 5!=120이 답이 아닌 이유)",
+   "a_en": "<b>① (a) 30 arrangements</b><br>LEVEL has 5 letters: L twice, E twice, V once.<br>Number of distinct arrangements = 5! ÷ (2! · 2!) = 120 ÷ 4 = <u>30</u>.<br><br><b>② (b) 3 arrangements</b><br>Fix L at both ends. The remaining middle three letters are E, E, V → 3! ÷ 2! = <u>3</u> (EEV, EVE, VEE).<br>Check: LEEVL, LEVEL, LVEEL ✓.<br><br><b>③ (c) Why not 120</b><br>5! counts the two L’s as different and the two E’s as different. Swapping the L’s, or the E’s, does not change the word — so 120 counts every word 2! × 2! = 4 times: 120 ÷ 4 = 30.<br><br><b>④ Traps</b><br>· 5! = 120 (treating repeats as distinct).<br>· 5!/2 = 60 (dividing by only one repeated letter).<br>· Dividing by 3 (number of repeated letters) instead of 2!·2!.<br>· In (b), forgetting to fix the two ends first and starting from 5! again.<br><br><b>⑤ Rubric words</b><br><u>distinct arrangements</u>, <u>repeated letters</u>, <u>5! ÷ (2!2!)</u>, <u>divide by factorials of repeats</u>, <u>fix positions first</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> the same “divide by repeats” formula solves MISSISSIPPI-style AMC problems. In VEX, the number of distinct colour sequences you can build from 3 red and 2 blue game pieces is the same multinomial count.",
+   "a_ko": "<b>① (a) 서로 다른 배열 30가지</b><br>LEVEL은 5글자: L 2개, E 2개, V 1개.<br>서로 다른 배열 = 5! ÷ (2! · 2!) = 120 ÷ 4 = <u>30</u>.<br><br><b>② (b) 3가지</b><br>양 끝을 L로 고정. 가운데 세 글자는 E, E, V → 3! ÷ 2! = <u>3</u>(EEV, EVE, VEE).<br>확인: LEEVL, LEVEL, LVEEL ✓.<br><br><b>③ (c) 120이 답이 아닌 이유</b><br>5!은 두 L과 두 E를 각각 다른 글자로 셉니다. L끼리, E끼리 자리를 바꿔도 같은 단어 — 120은 모든 단어를 2! × 2! = 4번씩 셈: 120 ÷ 4 = 30.<br><br><b>④ 함정</b><br>· 5! = 120(중복을 다른 글자로 셈).<br>· 5!/2 = 60(한 글자 중복만 처리).<br>· 3(중복 글자 종류 수)으로 나눔 — 2!·2!이어야 함.<br>· (b)에서 양 끝을 고정하지 않고 5!부터 다시 셈.<br><br><b>⑤ 루브릭 키워드</b><br>distinct arrangements · repeated letters · 5! ÷ (2!2!) · divide by factorials of repeats · fix positions first.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 같은 ‘중복 나누기’ 공식이 MISSISSIPPI형 AMC 문제를 풉니다. VEX에서 빨간 게임 피스 3개·파란 피스 2개로 만들 수 있는 서로 다른 색 배열의 수도 같은 다항계수 셈법입니다."
+  },
+  {
+   "q_en": "A bag contains 4 red marbles and 6 blue marbles. Two marbles are drawn at random, one after the other, without replacement. (a) What is the probability that both are red? (b) What is the probability that one is red and one is blue? (c) How would the answer to (a) change if the first marble were replaced before the second draw?",
+   "q_ko": "(비복원 추출 — 빨강 4 · 파랑 6 · ① 둘 다 빨강일 확률, ② 빨강 하나·파랑 하나일 확률, ③ 복원 추출이면 (a)가 어떻게 바뀌나)",
+   "a_en": "<b>① (a) P(both red) = 2/15</b><br>First red: 4/10. After removing one red, 3 red remain out of 9 → 3/9.<br>P(both red) = 4/10 × 3/9 = 12/90 = <u>2/15</u>.<br><br><b>② (b) P(one red, one blue) = 8/15</b><br>Two orders: red then blue = 4/10 × 6/9 = 24/90; blue then red = 6/10 × 4/9 = 24/90.<br>Total = 48/90 = <u>8/15</u>.<br>Check: P(BB) = 6/10 × 5/9 = 30/90 = 1/3 → 2/15 + 8/15 + 5/15 = 1 ✓.<br><br><b>③ (c) With replacement: 4/25</b><br>If the first marble goes back, the bag is unchanged: 4/10 × 4/10 = 16/100 = <u>4/25</u> (≈ 0.16 vs 2/15 ≈ 0.133). Replacement makes “both red” slightly more likely.<br><br><b>④ Traps</b><br>· Using 4/10 × 4/10 without replacement (4/25) — the numerator and denominator both drop.<br>· Forgetting the ×2 for “one of each” (24/90 instead of 48/90).<br>· Subtracting 1 from the numerator but not the denominator (4/10 × 3/10).<br>· Not simplifying 48/90 to 8/15.<br><br><b>⑤ Rubric words</b><br><u>without replacement</u>, <u>dependent events</u>, <u>denominator drops to 9</u>, <u>4/10 × 3/9</u>, <u>two orders for ‘one of each’</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> drawing cards or balls without replacement is the standard AMC setup. In VEX, pulling two parts from a bin without returning the first changes the odds that the second matches — the same shrinking denominator.",
+   "a_ko": "<b>① (a) P(둘 다 빨강) = 2/15</b><br>첫 번째 빨강: 4/10. 빨강 하나를 빼면 9개 중 빨강 3개 → 3/9.<br>P(둘 다 빨강) = 4/10 × 3/9 = 12/90 = <u>2/15</u>.<br><br><b>② (b) P(빨강 하나·파랑 하나) = 8/15</b><br>두 순서: 빨강→파랑 = 4/10 × 6/9 = 24/90; 파랑→빨강 = 6/10 × 4/9 = 24/90.<br>합 = 48/90 = <u>8/15</u>.<br>검산: P(BB) = 6/10 × 5/9 = 30/90 = 1/3 → 2/15 + 8/15 + 5/15 = 1 ✓.<br><br><b>③ (c) 복원 추출이면 4/25</b><br>첫 구슬을 되돌리면 가방이 그대로: 4/10 × 4/10 = 16/100 = <u>4/25</u>(≈0.16 vs 2/15 ≈ 0.133). 복원 추출이 ‘둘 다 빨강’을 조금 더 크게 만듭니다.<br><br><b>④ 함정</b><br>· 비복원인데 4/10 × 4/10(4/25) — 분자와 분모가 모두 줄어듦.<br>· ‘하나씩’의 ×2를 빠뜨림(24/90 vs 48/90).<br>· 분자만 1 줄이고 분모는 그대로(4/10 × 3/10).<br>· 48/90을 8/15로 약분하지 않음.<br><br><b>⑤ 루브릭 키워드</b><br>without replacement · dependent events · denominator drops to 9 · 4/10 × 3/9 · two orders for ‘one of each’.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 카드·구슬을 비복원으로 뽑는 것은 AMC 표준 설정입니다. VEX에서 부품을 하나 뽑아 되돌리지 않고 두 번째를 뽑을 때 ‘같은 것일 확률’이 바뀌는 이유가 이 줄어드는 분모입니다."
+  },
+  {
+   "q_en": "A drawer holds 5 red, 4 blue, 3 green and 2 white socks, all mixed. You pull socks out in the dark. (a) How many socks must you pull to be certain of having a pair of the same colour? (b) How many must you pull to be certain of having a red pair? (c) Explain your reasoning for (a) with the worst case.",
+   "q_ko": "(비둘기집 최악의 경우 — 양말 빨5·파4·초3·흰2, 어둠 속 · ① 같은 색 한 켤레를 확실히 보장하는 최소 개수, ② 빨간 양말 한 켤레를 확실히 보장하는 최소 개수, ③ (a)의 최악의 경우 설명)",
+   "a_en": "<b>① (a) 5 socks</b><br>Worst case: you draw one sock of each colour — R, B, G, W — 4 socks and still no pair. The 5th sock must match one of the 4 colours → <u>5 socks</u>.<br><br><b>② (b) 11 socks</b><br>To be sure of a RED pair, the worst case draws every non-red sock first: 4 + 3 + 2 = 9, then the next two are red → 9 + 2 = <u>11 socks</u>.<br><br><b>③ (c) The worst case for (a)</b><br>With 4 colours as the “pigeonholes”, 5 socks force two into the same colour hole — the pigeonhole principle. 4 socks are not enough because one of each colour is still possible; so 5 is the smallest guaranteed number.<br><br><b>④ Traps</b><br>· Answering 4 for (a) — one of each colour is exactly the worst case with no pair.<br>· Answering 6 or 7 by “half the socks” — the worst case is about colours, not totals.<br>· For (b), saying 6 (=4+2) — the 3 green and 2 white can all come first, so it is 9 + 2 = 11.<br>· Mixing up “any colour pair” with “red pair”.<br><br><b>⑤ Rubric words</b><br><u>pigeonhole principle</u>, <u>worst case</u>, <u>guarantee</u>, <u>one of each colour first</u>, <u>9 + 2 = 11</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> pigeonhole’s “worst case” is how you prove a claim for sure, not just usually. In VEX, “how many colour-sensor readings guarantee that some reading repeats?” is the same worst-case count.",
+   "a_ko": "<b>① (a) 양말 5개</b><br>최악의 경우: 색마다 하나씩 — R, B, G, W — 4개를 뽑아도 짝이 없습니다. 5번째는 반드시 4색 중 하나와 같음 → <u>5개</u>.<br><br><b>② (b) 양말 11개</b><br>빨간 한 켤레를 확실히 하려면 최악은 빨강이 아닌 것을 먼저 전부: 4 + 3 + 2 = 9개, 다음 둘이 빨강 → 9 + 2 = <u>11개</u>.<br><br><b>③ (c) (a)의 최악의 경우</b><br>4가지 색이 ‘비둘기집’ — 양말 5개가 두 개를 같은 색 집에 밀어 넣습니다(비둘기집 원리). 4개로는 색마다 하나씩 가능하므로 부족 → 5가 최소 보장 수.<br><br><b>④ 함정</b><br>· (a)에 4 — 색마다 하나씩이 짝 없는 정확한 최악.<br>· ‘전체의 절반’으로 6이나 7 — 최악은 색 수에서 나옴.<br>· (b)에 6(= 4 + 2) — 초록 3·흰 2가 먼저 다 나올 수 있어 9 + 2 = 11.<br>· ‘아무 색 켤레’와 ‘빨간 켤레’를 섞음.<br><br><b>⑤ 루브릭 키워드</b><br>pigeonhole principle · worst case · guarantee · one of each colour first · 9 + 2 = 11.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 비둘기집의 ‘최악의 경우’는 ‘보통’이 아니라 ‘반드시’를 증명하는 방법입니다. VEX에서 ‘몇 번의 색 센서 읽기가 어떤 값의 반복을 보장하나?’도 같은 최악의 경우 세기입니다."
+  },
+  {
+   "q_en": "How many integers from 1 through 200 are divisible by 3 or divisible by 5? (a) How many are divisible by 3? By 5? By both? (b) Answer the question. (c) Why is 66 + 40 = 106 wrong?",
+   "q_ko": "(포함-배제 — 1~200 · ① 3의 배수, 5의 배수, 15의 배수(둘 다) 개수, ② 3 또는 5의 배수 개수, 106이 왜 틀렸나)",
+   "a_en": "<b>① (a) 66, 40 and 13</b><br>Multiples of 3: ⌊200 ÷ 3⌋ = 66. Multiples of 5: ⌊200 ÷ 5⌋ = 40. Multiples of both = multiples of 15: ⌊200 ÷ 15⌋ = 13.<br><br><b>② (b) 93 integers</b><br>|A ∪ B| = |A| + |B| − |A ∩ B| = 66 + 40 − 13 = <u>93</u>.<br><br><b>③ (c) Why 106 is wrong</b><br>66 + 40 = 106 counts the 13 multiples of 15 twice — once as multiples of 3 and once as multiples of 5. Subtract the overlap once: 106 − 13 = 93.<br><br><b>④ Traps</b><br>· Forgetting to subtract the overlap (106).<br>· Subtracting 15 instead of 13 — you subtract the <u>count</u> of multiples of 15, not 15 itself.<br>· Rounding 200 ÷ 3 = 66.67 up to 67.<br>· Counting “both” as 200 ÷ 15 = 13.33 → 13 ✓ (floor).<br><br><b>⑤ Rubric words</b><br><u>inclusion–exclusion</u>, <u>|A ∪ B| = |A| + |B| − |A ∩ B|</u>, <u>multiples of 15</u>, <u>floor division</u>, <u>counted twice, subtracted once</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> “counted twice → subtract once” is a core counting idea of AMC 8–12 and combinatorics. In VEX, counting samples that trigger either sensor without double counting the ones that trigger both is the same set formula.",
+   "a_ko": "<b>① (a) 66, 40, 13</b><br>3의 배수: ⌊200 ÷ 3⌋ = 66. 5의 배수: ⌊200 ÷ 5⌋ = 40. 둘 다 = 15의 배수: ⌊200 ÷ 15⌋ = 13.<br><br><b>② (b) 93개</b><br>|A ∪ B| = |A| + |B| − |A ∩ B| = 66 + 40 − 13 = <u>93</u>.<br><br><b>③ (c) 106이 틀린 이유</b><br>66 + 40 = 106은 15의 배수 13개를 두 번 셈 — 3의 배수로 한 번, 5의 배수로 한 번. 겹침을 한 번 빼면 106 − 13 = 93.<br><br><b>④ 함정</b><br>· 겹침 빼기를 빠뜨림(106).<br>· 13이 아니라 15를 뺌 — 빼야 하는 건 15의 배수의 <u>개수</u> 13.<br>· 200 ÷ 3 = 66.67을 올려 67.<br>· ‘둘 다’를 200 ÷ 15 = 13.33 → 13 ✓(내림).<br><br><b>⑤ 루브릭 키워드</b><br>inclusion–exclusion · |A ∪ B| = |A| + |B| − |A ∩ B| · multiples of 15 · floor division · counted twice, subtracted once.<br><br><b>↗ 목표 공대 · VEX 연결:</b> ‘두 번 센 것은 한 번 뺀다’는 AMC 8~12와 조합론의 핵심 셈법입니다. VEX에서 두 센서 중 하나라도 반응한 샘플을 셀 때 둘 다 반응한 것을 두 번 세지 않는 것도 같은 집합 공식입니다."
+  },
+  {
+   "q_en": "A fair six-sided die is rolled twice. (a) Given that the sum of the two rolls is even, what is the probability that the sum is 8? (b) How many of the 36 ordered outcomes have an even sum? (c) Why is 5/36 wrong here?",
+   "q_ko": "(조건부 확률 — 주사위 두 개 · ① 합이 짝수라는 조건에서 합이 8일 확률, ② 합이 짝수인 순서쌍의 수, ③ 5/36이 왜 틀렸나)",
+   "a_en": "<b>① (a) P(sum = 8 | sum is even) = 5/18</b><br>Given an even sum, the sample space shrinks to the 18 even-sum ordered pairs.<br>Pairs summing to 8: (2,6), (3,5), (4,4), (5,3), (6,2) — 5 pairs, all with an even sum.<br>Probability = 5/18.<br><br><b>② (b) 18 outcomes</b><br>Same parity: odd + odd (3 × 3 = 9) or even + even (3 × 3 = 9) → <u>18</u> of 36.<br><br><b>③ (c) Why 5/36 is wrong</b><br>5/36 is the unconditional probability (out of all 36 outcomes). “Given that the sum is even” replaces the whole with the 18 even-sum outcomes, so the denominator is 18, not 36: 5/18.<br><br><b>④ Traps</b><br>· Keeping 36 as the denominator after a “given” condition (5/36).<br>· Listing sum-8 pairs wrongly — missing (2,6) or (6,2), or counting (4,4) twice.<br>· Thinking the sum-8 pairs must be filtered out because they are even — they are all even, so none are removed.<br>· Writing P = 5/36 ÷ 1/2 → 5/18 ✓ (the same as dividing by P(even) = 1/2).<br><br><b>⑤ Rubric words</b><br><u>conditional probability</u>, <u>sample space shrinks</u>, <u>given that</u>, <u>P(A|B) = P(A∩B)/P(B)</u>, <u>ordered pairs</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> conditional probability is how test accuracy (false positives) is computed. In VEX, “given that the robot is on the line, what is the probability the sensor reads dark?” — the denominator is the lines seen, not every reading.",
+   "a_ko": "<b>① (a) P(합 8 | 합 짝수) = 5/18</b><br>합이 짝수라는 조건에서 표본 공간은 짝수 합 순서쌍 18가지로 줄어듭니다.<br>합 8인 쌍: (2,6), (3,5), (4,4), (5,3), (6,2) — 5쌍, 모두 합이 짝수.<br>확률 = 5/18.<br><br><b>② (b) 18가지</b><br>같은 홀짝: 홀+홀(3 × 3 = 9) 또는 짝+짝(3 × 3 = 9) → 36개 중 <u>18</u>개.<br><br><b>③ (c) 5/36이 틀린 이유</b><br>5/36은 조건 없는 확률(36가지 전체). ‘합이 짝수라면’은 전체를 짝수 합 18가지로 바꾸므로 분모가 36이 아니라 18 → 5/18.<br><br><b>④ 함정</b><br>· ‘주어졌을 때’ 뒤에도 36을 분모로 씀(5/36).<br>· 합 8 쌍을 잘못 나열 — (2,6)·(6,2) 빠뜨림, (4,4) 두 번.<br>· 합 8 쌍이 짝수라 걸러져야 한다고 착각 — 모두 짝수라 하나도 빠지지 않음.<br>· P = 5/36 ÷ 1/2 → 5/18 ✓(P(짝수) = 1/2로 나눈 것과 같음).<br><br><b>⑤ 루브릭 키워드</b><br>conditional probability · sample space shrinks · given that · P(A|B) = P(A∩B)/P(B) · ordered pairs.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 조건부 확률은 검사 정확도(위양성)를 계산하는 방법입니다. VEX에서 ‘로봇이 선 위에 있을 때 센서가 검게 읽힐 확률’의 분모는 모든 읽기가 아니라 선을 본 경우입니다."
+  },
+  {
+   "q_en": "Six teams take part in a round-robin tournament: every team plays every other team exactly once. (a) How many games are played? (b) The next season each pair plays twice (one home, one away). How many games then? (c) Why is 6 × 5 = 30 wrong for (a)?",
+   "q_ko": "(리그전 — 6팀, 각 팀이 모든 팀과 한 번씩 · ① 경기 수, ② 홈·원정 두 번씩이면 경기 수, ③ (a)에 6×5=30이 왜 틀렸나)",
+   "a_en": "<b>① (a) 15 games</b><br>Choose 2 teams from 6; order does not matter (A vs B is the same game as B vs A) → C(6,2) = 6 × 5 ÷ 2 = <u>15</u>.<br><br><b>② (b) 30 games</b><br>Home and away: order matters (A hosting B is a different game from B hosting A) → 6 × 5 = <u>30</u> (or 2 × 15).<br><br><b>③ (c) Why 30 is wrong for (a)</b><br>6 × 5 counts every game twice — once when A chooses B and once when B chooses A. Divide by 2 → 15.<br><br><b>④ Traps</b><br>· Using 6 × 5 = 30 for “once each” (double count).<br>· 6 × 6 = 36 (a team cannot play itself).<br>· 6! = 720 (order of games does not matter).<br>· Mixing up “once each” with “home and away”.<br><br><b>⑤ Rubric words</b><br><u>combination vs permutation</u>, <u>order does not matter</u>, <u>C(n,2) = n(n−1)/2</u>, <u>each pair counted twice</u>, <u>home and away = ordered</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> handshakes, round-robin games and diagonals of a polygon are all C(n,2). In VEX, the number of possible two-team alliances from 6 teams in a finals bracket is the same C(6,2) = 15.",
+   "a_ko": "<b>① (a) 경기 15개</b><br>6팀 중 2팀 고르기, 순서 무관(A vs B = B vs A) → C(6,2) = 6 × 5 ÷ 2 = <u>15</u>.<br><br><b>② (b) 경기 30개</b><br>홈·원정: 순서가 다름(A 홈 vs B는 B 홈 vs A와 다른 경기) → 6 × 5 = <u>30</u>(또는 2 × 15).<br><br><b>③ (c) (a)에 30이 틀린 이유</b><br>6 × 5는 모든 경기를 두 번 셈 — A가 B를 고를 때와 B가 A를 고를 때. 2로 나누면 15.<br><br><b>④ 함정</b><br>· ‘한 번씩’에 6 × 5 = 30(이중 계산).<br>· 6 × 6 = 36(자기 자신과 경기 불가).<br>· 6! = 720(경기 순서는 상관없음).<br>· ‘한 번씩’과 ‘홈·원정’을 섞음.<br><br><b>⑤ 루브릭 키워드</b><br>combination vs permutation · order does not matter · C(n,2) = n(n−1)/2 · each pair counted twice · home and away = ordered.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 악수·리그전·다각형 대각선은 모두 C(n,2). VEX에서 결승 브래킷에 6팀 중 2팀 연합을 만드는 경우의 수도 C(6,2) = 15입니다."
+  },
+  {
+   "q_en": "In a class of 30 students, 18 play soccer, 15 play basketball, and every student plays at least one of the two. (a) How many play both? (b) How many play soccer but not basketball? (c) If one student is chosen at random, what is the probability that the student plays only basketball?",
+   "q_ko": "(두 집합 논리 — 30명 중 축구 18·농구 15, 모두가 최소 하나 · ① 둘 다 하는 사람, ② 축구만 하는 사람, ③ 무작위로 고른 학생이 ‘농구만’ 할 확률)",
+   "a_en": "<b>① (a) 3 play both</b><br>|A ∩ B| = |A| + |B| − |A ∪ B| = 18 + 15 − 30 = <u>3</u>.<br><br><b>② (b) 15 play soccer only</b><br>18 − 3 = <u>15</u>.<br>(Basketball only = 15 − 3 = 12; check 15 + 12 + 3 = 30 ✓.)<br><br><b>③ (c) P(only basketball) = 2/5</b><br>12 students play only basketball → 12/30 = <u>2/5</u>.<br><br><b>④ Traps</b><br>· Giving 15/30 for “only basketball” — 15 is the soccer-only number; the basketball-only number is 12.<br>· Thinking 18 + 15 = 33 &gt; 30 means the data is impossible — the 3 who play both are counted twice.<br>· Answering 3 for “soccer only” (that is “both”).<br>· Forgetting “at least one” means the union is all 30, not some unknown number.<br><br><b>⑤ Rubric words</b><br><u>Venn diagram</u>, <u>|A∩B| = |A| + |B| − |A∪B|</u>, <u>only A = |A| − |A∩B|</u>, <u>at least one</u>, <u>two-way table</u>.<br><br><b>↗ Where this goes — goal schools & VEX:</b> two-way tables are the arithmetic behind precision and recall in machine learning. In VEX, “teams that reached the finals or won an award, and teams that did both” is the same Venn diagram.",
+   "a_ko": "<b>① (a) 둘 다 3명</b><br>|A ∩ B| = |A| + |B| − |A ∪ B| = 18 + 15 − 30 = <u>3</u>.<br><br><b>② (b) 축구만 15명</b><br>18 − 3 = <u>15</u>.<br>(농구만 = 15 − 3 = 12; 검산 15 + 12 + 3 = 30 ✓.)<br><br><b>③ (c) P(농구만) = 2/5</b><br>농구만 12명 → 12/30 = <u>2/5</u>.<br><br><b>④ 함정</b><br>· ‘농구만’에 15/30 — 15는 축구만의 수, 농구만은 12.<br>· 18 + 15 = 33 &gt; 30이라 자료가 불가능하다고 생각 — 둘 다 하는 3명이 두 번 셈된 것.<br>· ‘축구만’에 3(그건 ‘둘 다’).<br>· ‘적어도 하나’ = 합집합이 전체 30이라는 것을 잊음.<br><br><b>⑤ 루브릭 키워드</b><br>Venn diagram · |A∩B| = |A| + |B| − |A∪B| · only A = |A| − |A∩B| · at least one · two-way table.<br><br><b>↗ 목표 공대 · VEX 연결:</b> 이원표(교차표)는 머신러닝의 정밀도·재현율 뒤의 산수입니다. VEX에서 ‘결승에 오르거나 상을 받은 팀, 그리고 둘 다 한 팀’도 같은 벤 다이어그램입니다."
   }
  ]
 },
@@ -10978,14 +11384,16 @@
       }).join('')+'</div>'+
     '</article>';
   }
-  /* ⑤ 초심화 팩 — 2026-12-25 추가된 겨울방학 심화 5챕터(36문항)를 한 번에 모아 보는 퀵점프 타일.
-     · 칩을 누르면 그 챕터로 바로 점프(data-wjump), 「5챕터 한 번에 모아 보기」(data-pdeep)는 5챕터만 필터해 보여 준다. */
-  var PREP_DEEP_IDS=['eng-academic-arg-20261225','ins-source-eval-opcvl-20261225','amc8-final-sprint-a-20261225','amc8-final-sprint-b-20261225','sci-crit-b-design-20261225'];
+  /* ⑤ 초심화 팩 — 2026-12-25 추가된 겨울방학 심화 7챕터(52문항)를 한 번에 모아 보는 퀵점프 타일.
+     · 칩을 누르면 그 챕터로 바로 점프(data-wjump), 「7챕터 한 번에 모아 보기」(data-pdeep)는 7챕터만 필터해 보여 준다. */
+  var PREP_DEEP_IDS=['eng-academic-arg-20261225','ins-source-eval-opcvl-20261225','amc8-final-sprint-a-20261225','amc8-final-sprint-b-20261225','amc8-error-clinic-geo-num-20261225','amc8-error-clinic-prob-logic-20261225','sci-crit-b-design-20261225'];
   var PREP_DEEP_META={
     'eng-academic-arg-20261225':{ico:'✍️', ko:'영어 · 아카데믹 논증', en:'English · Academic argument', q:7},
     'ins-source-eval-opcvl-20261225':{ico:'🗂', ko:'I&S · OPCVL 사료 평가', en:'I&S · OPCVL sources', q:7},
     'amc8-final-sprint-a-20261225':{ico:'🔢', ko:'수학 · AMC 8 Sprint A', en:'Math · AMC 8 Sprint A', q:8},
     'amc8-final-sprint-b-20261225':{ico:'📐', ko:'수학 · AMC 8 Sprint B', en:'Math · AMC 8 Sprint B', q:8},
+    'amc8-error-clinic-geo-num-20261225':{ico:'📏', ko:'수학 · AMC 8 Clinic 1 (기하·수론)', en:'Math · AMC 8 Clinic 1 (Geometry · Number Theory)', q:8},
+    'amc8-error-clinic-prob-logic-20261225':{ico:'🎲', ko:'수학 · AMC 8 Clinic 2 (확률·논리)', en:'Math · AMC 8 Clinic 2 (Probability · Logic)', q:8},
     'sci-crit-b-design-20261225':{ico:'🧪', ko:'과학 · Criterion B 설계', en:'Science · Criterion B design', q:6}
   };
   function prepDeepChapters(){
@@ -11001,7 +11409,7 @@
     arr.forEach(function(c){ if(prepDone(c.id)) doneN++; qN+=((PREP_DEEP_META[c.id]||{}).q)||0; });
     return '<article class="tile t-deep" id="prepDeepSec">'+
       '<div class="tile-head"><div><h2>⑤ '+T('초심화 팩','Deep Pack')+'</h2>'+
-        '<p class="h-sub">'+T('12/25 추가 · 겨울방학 자율 심화 5챕터 · '+qN+'문항','Added Dec 25 · 5 winter deep-dive chapters · '+qN+' questions')+'</p></div>'+
+        '<p class="h-sub">'+T('12/25 추가 · 겨울방학 자율 심화 7챕터 · '+qN+'문항','Added Dec 25 · 7 winter deep-dive chapters · '+qN+' questions')+'</p></div>'+
         '<span class="cnt'+(doneN===arr.length?'':' hot')+'">'+doneN+' / '+arr.length+'</span></div>'+
       '<div class="deep-chips">'+arr.map(function(c){
         var m=PREP_DEEP_META[c.id]||{}, done=prepDone(c.id);
@@ -11013,7 +11421,7 @@
         '</button>';
       }).join('')+'</div>'+
       '<div class="deep-foot"><span class="deep-note">'+T('학교 공지가 아닌 자율 심화 — 위젯 2개(Argument Tree · Combinatorics Pack) 포함','Self-study, not school notices — includes 2 widgets (Argument Tree · Combinatorics Pack)')+'</span>'+
-        '<button type="button" class="mini-btn" data-pdeep="1">'+T('5챕터 한 번에 모아 보기','Show all 5 together')+' ›</button></div>'+
+        '<button type="button" class="mini-btn" data-pdeep="1">'+T('7챕터 한 번에 모아 보기','Show all 7 together')+' ›</button></div>'+
     '</article>';
   }
   function prepSubjectsTileHTML(){
@@ -11114,7 +11522,7 @@
         ((PREP_DATA.notices && PREP_DATA.notices.length)? prepNoticesHTML() : '') +
       '</section>';
     }else{
-      if(prepState.deepOnly) html+='<div class="es-deepbar" id="esDeepBar"><b>'+T('⑤ 초심화 팩','⑤ Deep Pack')+'</b> '+T('12/25 추가 5챕터 · 36문항만 모아 보는 중입니다.','Showing only the 5 chapters · 36 questions added Dec 25.')+' <button type="button" class="p-back-subj" data-pdeep="1">'+T('전체로 돌아가기','Show all')+'</button></div>';
+      if(prepState.deepOnly) html+='<div class="es-deepbar" id="esDeepBar"><b>'+T('⑤ 초심화 팩','⑤ Deep Pack')+'</b> '+T('12/25 추가 7챕터 · 52문항만 모아 보는 중입니다.','Showing only the 7 chapters · 52 questions added Dec 25.')+' <button type="button" class="p-back-subj" data-pdeep="1">'+T('전체로 돌아가기','Show all')+'</button></div>';
       prepSubjects().forEach(function(s){
         if(prepState.subj!=='all' && s.key!==prepState.subj) return;
         var mine=all.filter(function(c){ return c.sk===s.key; });
@@ -11571,7 +11979,90 @@
     { k:'val', ko:'⑤ 10개교 가치(메이커·지적 활력 등)와 연결', en:'⑤ Links to a value of the 10 engineering schools' }
   ];
 
-  var esState = { week:0, filter:'all', editing:null, exportMode:'' };
+  /* ═════════════ ✍️ 에세이 · 심화 확장 (2026-12-25 저녁) ═════════════
+     ⑤ 2026–27 10개교 최신 프롬프트 요약 카드 — 전체 DB는 downloads/joowon_essays_10schools_db_2026-12-25.html
+     ⑥ 에세이 브레인스토밍 3축 보드(호기심 · 실패·재설계 · 공동체) — 저장 essay:bb_<axis> (JSON, ≤6000자)
+     ③ 주간 드릴 글자수 목표 바 — ES_GOAL[week]=[min,max]. */
+  var ES_PROMPTS=[{"k":"mit","ko":"MIT","en":"MIT","st":"ok","slots_ko":"에세이 4(100–200) + 단답 4(40–50) + 추가정보 1 · 활동 4개만","slots_en":"4 essays (100–200) + 4 short answers (40–50) + optional info · 4 activities only","focus_ko":"Mens et Manus — 손으로 만드는 창의성 · 협업 · 주도성 · 리스크. 에세이는 글쓰기 시험이 아니라 솔직함을 본다.","focus_en":"Mens et Manus — hands-on making, collaboration, initiative, risk. Not a writing test: MIT reads for honesty.","qs":[{"en":"What field of study appeals to you the most right now? Reflect on what has led you to this interest.","ko":"가장 끌리는 분야와 관심의 원천 (100–200)"},{"en":"In what ways have you done something different than what was expected in your educational journey?","ko":"예상 밖의 길을 택한 경험 (100–200)"},{"en":"How did you manage a situation or challenge that you didn’t expect? What did you learn from it?","ko":"예상 못 한 도전의 관리와 배움 (100–200)"},{"en":"Short answers (40–50 words): What do you do just for fun? · Who is someone you admire? · A topic you could talk about for hours? · Generalist or specialist?","ko":"단답 4: 재미 · 존경하는 사람 · 몇 시간이고 할 주제 · 일반주의자 vs 전문가"}],"seed_ko":"VEX 3723F ‘바꾼 것 → 움직인 숫자 → 다음 시도’ 3줄 · AMC 8 90초 규칙 · 광합성 제한 요인(bottleneck)","seed_en":"VEX 3723F “changed → number → next try”; the AMC 8 90-second rule; the bottleneck in the photosynthesis lab"},{"k":"stan","ko":"스탠퍼드","en":"Stanford","st":"ok","slots_ko":"Short Q 5(3–50) + Short Essays 3(100–250) + Common App","slots_en":"5 short questions (3–50) + 3 short essays (100–250) + Common App","focus_ko":"Intellectual Vitality — 진심으로 흥분하는 배움. ‘친구·미래의 룸메이트·반 친구를 알린다’는 마음으로 쓴다.","focus_en":"Intellectual Vitality — what genuinely excites you about learning, written as if for a friend and future roommate.","qs":[{"en":"Reflect on an idea or experience that makes you genuinely excited about learning. (100–250)","ko":"진심으로 설레는 배움의 순간 하나 (100–250)"},{"en":"Write a note to your future roommate that reveals something about you. (100–250)","ko":"미래의 룸메이트에게 보내는 편지 (100–250)"},{"en":"What aspects of your life experiences, interests, and character would help you make a distinctive contribution to Stanford? (100–250)","ko":"나만의 독특한 기여 (100–250)"},{"en":"Short questions (3–50 words): a challenge society faces · how you spent your last two summers · a historical moment · an activity or responsibility · five things important to you","ko":"단답 5: 사회의 도전 · 지난 두 여름 · 보고 싶은 역사적 순간 · 활동 하나 · 중요한 것 다섯"}],"seed_ko":"광합성 제한 요인에서 ‘병목’을 처음 본 순간 · 로봇 부품이 널린 책상 · VEX에서 설계 노트를 가르친 일","seed_en":"The moment the bottleneck showed up in the photosynthesis lab; a desk of robot parts; teaching the design notebook in VEX"},{"k":"cal","ko":"칼텍","en":"Caltech","st":"ok","slots_ko":"STEM 관심 1(150–200) + Scholarly Character 1/2(≤200) + Scientific Drive 2/3(≤200) + Fun(100–150)","slots_en":"STEM interest 1 (150–200) + Scholarly Character 1 of 2 (≤200) + Scientific Drive 2 of 3 (≤200) + Fun (100–150)","focus_ko":"세 자질 — Capacity for Caltech Rigor · Scholarly Character · Scientific Drive. “STEM 얘기는 아무리 많이 해도 과하지 않다.”","focus_en":"Three qualities — Capacity for Caltech Rigor, Scholarly Character, Scientific Drive. “No way to write about too much STEM.”","qs":[{"en":"Why did you choose your proposed area of interest? (150–200)","ko":"관심 분야와 그 이유 (150–200)"},{"en":"Scholarly Character — COLLABORATION or PROCESS: how do you learn when there is no easy answer? (choose 1, ≤200)","ko":"Scholarly Character: 협력 vs 과정 중 1 선택 (≤200)"},{"en":"Scientific Drive — LEARNING · PURSUING · MAKING: a STEM rabbit hole, a question you’ve pursued, something you built (pick 2, ≤200 each)","ko":"Scientific Drive: 토끼굴 · 오래 붙든 질문 · 만든 것 중 2 선택 (각 ≤200)"},{"en":"Fun Question: What is something you would be excited to do, share, teach, make, start, or contribute as part of the Caltech community? (100–150)","ko":"Caltech 공동체에서 해 보고 싶은 것 (100–150)"}],"seed_ko":"VEX 기어비·바퀴 둘레 재설계 · AMC 8 오답 클리닉(1·3·7·14일) · ‘왜 빛을 더 줘도 광합성이 안 빨라지나’","seed_en":"Redesigning the VEX gear ratio and wheel circumference; the 1·3·7·14-day AMC 8 error clinic; “why doesn’t more light speed up photosynthesis?”"},{"k":"cmu","ko":"카네기멜런","en":"Carnegie Mellon","st":"cur","slots_ko":"보충 단답 3 (각 ≤300) + Common App · 단과대 직접 선택","slots_en":"3 short answers (≤300 each) + Common App · apply directly to a college","focus_ko":"열정의 출처 · 배움의 성공 정의 · “Tell us, don’t show us.” 가치: 공감·포용·영향력·협업·청렴·창의성·자기주도 학습·비판적 사고.","focus_en":"Where the passion came from · how you define success in learning · “Tell us, don’t show us.” Values: empathy, inclusion, impact, collaboration, integrity, creativity, self-directed learning, critical thinking.","qs":[{"en":"What passion or inspiration led you to choose this area of study? (≤300)","ko":"전공 선택의 열정·영감 (≤300)"},{"en":"How will you define a successful college experience? (≤300)","ko":"대학 배움의 성공 정의 (≤300)"},{"en":"What do you personally want to emphasize about your application? Tell us, don’t show us (no websites please). (≤300)","ko":"지원서에서 꼭 강조할 한 가지 — 말로 (≤300)"}],"seed_ko":"‘구조를 찾는 일’(VEX 기어비 ↔ AMC 조합) · ‘내가 만든 것을 동료가 이해하고 고칠 수 있는 상태’","seed_en":"“Finding structure” (VEX gear ratios ↔ AMC counting); “success is when my teammate can understand and fix what I built”"},{"k":"ucb","ko":"UC버클리","en":"UC Berkeley","st":"ok","slots_ko":"PIQ 8 중 4 선택 (각 ≤350) — UC 지원서","slots_en":"Pick 4 of 8 PIQs (≤350 each) — UC application","focus_ko":"PIQ는 성적이 비슷한 지원자 사이의 차이를 보는 도구 — 주도성·리더십·다른 문화 경험·역경 대처. 문법보다 내용.","focus_en":"PIQs look for distinctions among similar records — initiative, leadership, experience with other cultures, how a barrier was met. Content over grammar.","qs":[{"en":"Leadership — positively influenced others, resolved disputes, or contributed to group efforts","ko":"리더십: 팀에 기여하고 분쟁을 해결 (≤350)"},{"en":"Creativity — how you express your creative side","ko":"창의성: 어떻게 표현하나 (≤350)"},{"en":"An academic subject that inspires you — how you furthered it inside or outside the classroom","ko":"학문적 관심의 심화 (≤350)"},{"en":"What have you done to make your school or your community a better place?","ko":"학교·공동체를 더 낫게 만든 일 (≤350)"}],"seed_ko":"VEX 설계 회의 주도 · 만화(Mandarin·PHE)로 생각 그리기 · 후배 로봇 입문 도우미","seed_en":"Leading the VEX design meeting; drawing ideas (Mandarin comic, PHE tactics); a robot buddy for younger students"},{"k":"gt","ko":"조지아텍","en":"Georgia Tech","st":"ok","slots_ko":"학교별 보충 에세이 없음(2026–27 폐지) — Common App 1편(250–650)","slots_en":"No school-specific supplement (dropped in 2026–27) — one Common App essay (250–650)","focus_ko":"Common App 개인 에세이 + ‘Contribution to Community’(3–5개 활동에 깊이)가 사실상 전부. 평가: authenticity & self-awareness.","focus_en":"The Common App essay plus Contribution to Community (depth in 3–5 activities) is almost everything. Evaluated for authenticity and self-awareness.","qs":[{"en":"First-year applicants choose one of seven Common App essay prompts (250–650). No Georgia Tech supplemental essay in 2026–27.","ko":"Common App 개인 에세이 7개 중 1개 (250–650) — 학교별 에세이 없음"},{"en":"Strong essays often: demonstrate authenticity & self-awareness · deepen our understanding of you · answer the prompt completely","ko":"평가: 진정성·자기 인식 · 나를 더 깊게 · 문항에 완전하게 답하기"},{"en":"Contribution to Community: 3–5 activities in depth — commitment, initiative, leadership, intellectual curiosity","ko":"공동체 기여: 활동 3–5개에 깊이 — 헌신·주도성·리더십·지적 호기심"},{"en":"SAT/ACT required · legacy not considered","ko":"SAT/ACT 필수 · 레거시 미고려"}],"seed_ko":"Build Award(12/12 송도) 이후 라운드에서 진 날 — ‘팀이 함께 고친 방식’ · 활동 3–5개","seed_en":"The round lost after the Songdo Build Award — “how the team fixed it together”; 3–5 activities in depth"},{"k":"uiuc","ko":"UIUC","en":"UIUC","st":"cur","slots_ko":"Illinois 에세이 2–3 (각 약 150) + Common App (250–650)","slots_en":"2–3 Illinois essays (~150 each) + Common App (250–650)","focus_ko":"“We admit by major” — 1지망 전공 관련 경험(3~4년 내)과 졸업 후 목표를 전공에 연결. Grainger: calculus preferred, physics expected.","focus_en":"“We admit by major” — an experience from the past 3–4 years tied to your first-choice major, and goals linked to it. Grainger: calculus preferred and physics expected.","qs":[{"en":"Explain, in detail, an experience you’ve had in the past 3 to 4 years related to your first-choice major. (~150)","ko":"1지망 전공 관련 3~4년 내 경험 (~150)"},{"en":"Describe your personal and/or career goals after graduating and how your major will help. (~150)","ko":"졸업 후 목표와 전공의 연결 (~150)"},{"en":"Second-choice major: explain your interest (~150, if you list one)","ko":"2지망에 관심 설명 (~150, 2지망 시)"},{"en":"Undeclared: future goals + 2–3 majors you’re considering and why (~150 each)","ko":"Undeclared: 목표 + 고려 중인 전공 2–3개와 이유"}],"seed_ko":"VEX IQ 3723F에서 기어비·바퀴 둘레를 바꿔 주기를 줄인 일(숫자 포함) · ‘로봇을 가르칠 수 있는 엔지니어’","seed_en":"Changing the gear ratio and wheel circumference in VEX 3723F to cut the cycle time (with numbers); “an engineer who can teach robots”"},{"k":"um","ko":"미시간","en":"Michigan","st":"cur","slots_ko":"UM 질문 2 (100–300 / 100–550) + Common App + 선택(250)","slots_en":"2 U-M questions (100–300 / 100–550) + Common App + optional (250)","focus_ko":"2026–27 1번 문항이 ‘공동체’에서 ‘리더·시민’으로 교체. 2번(100–550)은 ‘왜 이 단과대·커리큘럼인가’ — 분량이 가장 큰 비중.","focus_en":"The 2026–27 Q1 replaced the community essay with leadership and citizenship. Q2 (100–550) is “why this college and curriculum” — the biggest weight.","qs":[{"en":"How are you prepared to contribute to “leaders and citizens who will challenge the present and enrich the future”? (100–300)","ko":"리더·시민으로 기여할 준비 — 사람·장소·경험·포부 (100–300)"},{"en":"Describe the unique qualities that attract you to the specific college or school. How would that curriculum support your interests? (100–550)","ko":"지원 단과대·커리큘럼과 내 관심 (100–550)"},{"en":"Optional: Common App Challenges and Circumstances (≤250)","ko":"선택: Challenges and Circumstances (≤250)"}],"seed_ko":"VEX ‘설계 노트 문화’를 팀 원칙으로 만든 일 · Michigan Engineering의 전공 미선언 → 3학기 내 선언 구조","seed_en":"Making the design-notebook habit a team rule in VEX; Michigan Engineering’s undeclared path — declare by the third term"},{"k":"corn","ko":"코넬","en":"Cornell","st":"ok","slots_ko":"Long 2 (200) + Short 4 (100) — Duffield Engineering","slots_en":"2 long essays (200) + 4 short answers (100) — Duffield Engineering","focus_ko":"왜 공학인가 · 왜 Duffield Engineering인가(장문 2) + 사람됨(단답 4: 기쁨 · 독특한 목소리 · 의미 있는 활동 · 가장 의미 있는 수상).","focus_en":"Why engineering and why Duffield Engineering (2 long) plus character (4 short: joy · unique voice · one meaningful activity · one meaningful award).","qs":[{"en":"Fundamentally, engineering is the application of math, science, and technology to solve complex problems. Why do you want to study engineering? (200)","ko":"왜 공학을 공부하고 싶은가 (200)"},{"en":"Why do you think you would love to study at Duffield Engineering? (200)","ko":"왜 Duffield Engineering인가 (200)"},{"en":"What brings you joy? (100) · What unique voice will you bring? (100)","ko":"기쁨 (100) · 독특한 목소리·기여 (100)"},{"en":"One activity that is especially meaningful (100) · one award that meant the most (100)","ko":"가장 의미 있는 활동 (100) · 가장 의미 있는 수상 (100)"}],"seed_ko":"송도 EJ Cup Build Award(12/12) · ‘밤 11시 로봇이 드디어 라인을 따라갈 때’ · 설계 노트가 상이 된 이야기","seed_en":"The Songdo EJ Cup Build Award (Dec 12); “11 p.m., the robot finally follows the line”; the notebook that won the award"},{"k":"prin","ko":"프린스턴","en":"Princeton","st":"ok","slots_ko":"B.S.E. 에세이(≤250) + Your Voice 2(400–500 / ≤250) + 단답 3(≤50) + Graded Written Paper","slots_en":"B.S.E. essay (≤250) + 2 Your Voice essays (400–500 / ≤250) + 3 short answers (≤50) + Graded Written Paper","focus_ko":"왜 공학인가(공학 경험·노출) · lived experience가 교실·식당 대화를 어떻게 바꾸는가 · 서비스·시민 참여 + 채점된 영어 에세이(GWP) 필수.","focus_en":"Why engineering (exposure included) · how lived experience changes classroom and dining-hall conversations · service and civic engagement + a graded written paper required.","qs":[{"en":"Why are you interested in studying engineering at Princeton? Include your experiences in or exposure to engineering. (≤250)","ko":"왜 Princeton에서 공학인가 — 공학 경험·노출 (≤250)"},{"en":"Your Voice 1: How has your lived experience shaped you? How will it impact the conversations in the classroom or dining hall? (400–500)","ko":"Your Voice: 살아온 경험이 교실·식당 대화를 어떻게 바꾸나 (400–500)"},{"en":"Your Voice 2: service and civic engagement — how does your story intersect with these ideals? (≤250)","ko":"서비스·시민 참여와 내 이야기 (≤250)"},{"en":"More About You (≤50 each): a new skill · what brings you joy · the song of your life right now","ko":"단답 3: 새로 배울 기술 · 기쁨 · 지금 내 인생의 노래 (각 ≤50)"}],"seed_ko":"한국어로 생각하고 영어로 설명하며 기어비를 두 번 다르게 설명하던 순간 · 후배 로봇 팀 도우미 · G6부터 영어 에세이 원문 보관","seed_en":"Thinking in Korean and explaining a gear ratio two different ways in English; a robot buddy for younger students; saving graded English essays from G6"}];
+  var ES_BOARD=[{"k":"cur","ko":"호기심","en":"Curiosity","ico":"🔍","q_ko":"멈추지 않고 돌아오는 질문 하나 — 어디서 시작됐고, 무엇을 시도했나?","q_en":"A question you keep coming back to — where did it start, what have you tried?","seeds_ko":["광합성 실험: 빛이 25 klx를 넘어도 O₂가 안 늘던 순간 — 왜?","격자 경로 수 C(m+n,m) — 왜 이건 순서가 없는 세기일까?","1500L 책 1권에서 ‘내 주장 1문장 + 근거 1개’"],"seeds_en":["Photosynthesis lab: past 25 klx the O₂ stopped rising — why?","Grid paths C(m+n,m) — why is this counting without order?","From one 1500L book: “my claim in one sentence + one piece of evidence”"],"goal_ko":"G6–G7: 질문 3개 + 장면 1개씩","goal_en":"G6–G7: 3 questions, one scene each"},{"k":"res","ko":"실패·재설계","en":"Failure & Redesign","ico":"♻️","q_ko":"무엇이 잘못됐고, 무엇을 바꿨나? — 결과가 아니라 ‘바꾼 것’을 적는다.","q_en":"What went wrong, and what did you change? Record the change, not just the result.","seeds_ko":["AMC 8 모의고사에서 한 문제에 5분 — 90초 규칙으로 바꾼 과정","VEX 로봇이 예선 중 멈춘 날 — 배터리·바퀴·코드를 하나씩 분리해 원인 찾기","Build Award를 받은 대회에서도 라운드는 졌다 — 다음에 바꾼 것"],"seeds_en":["Five minutes on one AMC 8 question — and the 90-second rule that fixed it","The day the VEX robot stopped in a qualifier — isolating battery, wheel, code one by one","We lost rounds even at the Build Award event — what we changed next"],"goal_ko":"G6–G7: 장면 3개 — 실패 → 바꾼 것 → 배운 것","goal_en":"G6–G7: 3 scenes — failure → change → lesson"},{"k":"com","ko":"공동체","en":"Community","ico":"🤝","q_ko":"누구를 도왔고, 그 사람에게 무엇이 달라졌나?","q_en":"Who did you help, and what changed for them?","seeds_ko":["후배에게 VEX 설계 노트·기어비를 가르친 로봇 입문 도우미","VEX 팀 3723F에서 아이디어 충돌을 ‘테스트 데이터로 결정’하자고 제안한 일","Mandarin Unit 2 만화 프로젝트에서 그림·이야기 역할 나누기"],"seeds_en":["A robot buddy for younger students — teaching the design notebook and gear ratios","Proposing in VEX 3723F that idea conflicts be settled by test data","Dividing drawing and story roles in the Mandarin Unit 2 comic project"],"goal_ko":"G6–G7: 장면 3개 — 문제 → 내가 한 일 → 달라진 것","goal_en":"G6–G7: 3 scenes — problem → what I did → what changed"}];
+  var ES_GOAL={"1":[100,150],"2":[120,180],"3":[120,180],"4":[100,150],"5":[120,180],"6":[120,180],"7":[120,180],"8":[150,200]};
+
+  function esPromptCard(s){
+    var st = s.st==='ok'
+      ? '<span class="es-pc-badge ok">'+T('공식 확인 · 2026–27','Official · 2026–27')+'</span>'
+      : '<span class="es-pc-badge cur">'+T('공식 페이지 · 연도 표기 없음','Official page · year not printed')+'</span>';
+    var qs = (s.qs||[]).map(function(q){
+      return '<li><span class="es-pc-en">'+esc(q.en)+'</span>'+(isEn()? '' : '<span class="es-pc-ko">'+esc(q.ko)+'</span>')+'</li>';
+    }).join('');
+    return '<details class="es-pc" data-es-pc="'+esc(s.k)+'">'+
+      '<summary><span class="es-pc-name">'+esc(isEn()? s.en : s.ko)+'</span>'+st+
+        '<span class="es-pc-chev" aria-hidden="true">›</span>'+
+        '<span class="es-pc-slots">'+esc(isEn()? s.slots_en : s.slots_ko)+'</span></summary>'+
+      '<div class="es-pc-body">'+
+        '<p class="es-pc-focus">'+esc(isEn()? s.focus_en : s.focus_ko)+'</p>'+
+        '<ul class="es-pc-qs">'+qs+'</ul>'+
+        '<p class="es-pc-seed"><span class="es-sc-lbl">'+T('지금 G6–G7 씨앗','SEED NOW (G6–G7)')+'</span>'+esc(isEn()? s.seed_en : s.seed_ko)+'</p>'+
+      '</div></details>';
+  }
+  function esPromptsHTML(){
+    var f=esState.pfilter||'all';
+    var list=ES_PROMPTS.filter(function(s){ return f==='all' || s.st===f; });
+    var nok=0, ncur=0; ES_PROMPTS.forEach(function(s){ if(s.st==='ok') nok++; else ncur++; });
+    var fb=[['all', T('전체 10','All 10')], ['ok', T('공식 확인 '+nok,'Official '+nok)], ['cur', T('연도 표기 없음 '+ncur,'Year not printed '+ncur)]];
+    return '<article class="tile e-tile" id="esPrompts">'+
+      '<div class="tile-head"><div><h2>'+T('⑤ 2026–27 10개교 최신 프롬프트 요약','⑤ 2026–27 Latest Prompts — 10 Schools')+'</h2>'+
+      '<p class="h-sub">'+T('공식 입학처 원문 확인 2026-12-25 · 10개교 56문항 DB 요약 카드','Official admissions pages checked Dec 25 2026 · summary cards of the 56-prompt DB')+'</p></div>'+
+      '<span class="cnt">'+list.length+' / 10</span></div>'+
+      '<div class="es-matrix-tools">'+fb.map(function(x){ return '<button type="button" class="es-tog'+(f===x[0]?' on':'')+'" data-es-pfilter="'+x[0]+'">'+esc(x[1])+'</button>'; }).join('')+'</div>'+
+      '<div class="es-pc-list" id="esPcList">'+list.map(esPromptCard).join('')+'</div>'+
+      '<p class="es-note">'+T('※ 원문·분량·평가 의도·피할 클리셰·국제학생 포인트 전체는 downloads/joowon_essays_10schools_db_2026-12-25.html(단독 HTML DB)에 있습니다. 2032년 지원 사이클 문항은 해마다 바뀝니다.','※ Full verbatim prompts, limits, intent, clichés and international-student notes are in downloads/joowon_essays_10schools_db_2026-12-25.html. 2032-cycle prompts change every year.')+'</p>'+
+    '</article>';
+  }
+  function esBoardItems(k){ var o=esGetJSON('essay:bb_'+k, null); return (o && o.items && o.items.length)? o.items : []; }
+  function esBoardSave(k, arr){ esSetJSON('essay:bb_'+k, {items:arr}); }
+  function esBoardAdd(k, txt){
+    var inp=document.getElementById('esBIn_'+k);
+    var v=String(txt==null ? ((inp&&inp.value)||'') : txt).trim();
+    if(!v){ ibToast(T('메모를 한 줄 적어 주세요','Write a line first')); try{ if(inp) inp.focus(); }catch(e){} return; }
+    if(v.length>600) v=v.slice(0,600);
+    var arr=esBoardItems(k);
+    arr.push({id:'b'+Date.now().toString(36)+Math.floor(Math.random()*46656).toString(36), t:v});
+    esBoardSave(k, arr); renderEssay();
+    try{ var i2=document.getElementById('esBIn_'+k); if(i2) i2.focus(); }catch(e){}
+  }
+  function esBoardSeed(k, i){
+    var ax=null; ES_BOARD.forEach(function(a){ if(a.k===k) ax=a; }); if(!ax) return;
+    var seeds=isEn()? ax.seeds_en : ax.seeds_ko;
+    esBoardAdd(k, seeds[i]||'');
+  }
+  function esBoardDel(k, id){
+    esBoardSave(k, esBoardItems(k).filter(function(it){ return it.id!==id; })); renderEssay();
+  }
+  function esBoardHTML(){
+    var total=0; ES_BOARD.forEach(function(a){ total+=esBoardItems(a.k).length; });
+    var cols=ES_BOARD.map(function(a){
+      var items=esBoardItems(a.k), seeds=isEn()? a.seeds_en : a.seeds_ko;
+      var seedHtml=seeds.map(function(sd,i){ return '<button type="button" class="es-bseed" data-es-bseed="'+esc(a.k)+'" data-es-bseedn="'+i+'">＋ '+esc(sd)+'</button>'; }).join('');
+      var listHtml=items.length? items.map(function(it){ return '<div class="es-bitem"><span class="es-bitem-t">'+esc(it.t)+'</span><button type="button" class="es-icbtn" data-es-bdel="'+esc(a.k)+'" data-es-bitem="'+esc(it.id)+'" aria-label="'+esc(T('삭제','Delete'))+'" title="'+esc(T('삭제','Delete'))+'">🗑</button></div>'; }).join('') : '<p class="es-bempty">'+T('아직 메모가 없습니다 — 위 씨앗을 누르거나 한 줄 적어 보세요.','No notes yet — tap a seed above or write one line.')+'</p>';
+      return '<section class="es-bcol" data-es-bcol="'+esc(a.k)+'">'+
+        '<div class="es-bcol-top"><h3>'+a.ico+' '+esc(isEn()? a.en : a.ko)+'</h3><span class="cnt">'+items.length+T('메모',' notes')+'</span></div>'+
+        '<p class="es-bq">'+esc(isEn()? a.q_en : a.q_ko)+'</p>'+
+        '<div class="es-bgoal">'+esc(isEn()? a.goal_en : a.goal_ko)+'</div>'+
+        '<div class="es-bseeds">'+seedHtml+'</div>'+
+        '<div class="es-blist">'+listHtml+'</div>'+
+        '<div class="es-badd"><input type="text" id="esBIn_'+esc(a.k)+'" class="es-bin" maxlength="600" placeholder="'+esc(T('한 줄 메모 — 장면·숫자·바꾼 것','One line — a scene, a number, what changed'))+'" aria-label="'+esc(T('브레인스토밍 메모','Brainstorm note'))+'"><button type="button" class="mini-btn" data-es-badd="'+esc(a.k)+'">＋ '+T('추가','Add')+'</button></div>'+
+      '</section>';
+    }).join('');
+    return '<article class="tile e-tile" id="esBoard">'+
+      '<div class="tile-head"><div><h2>'+T('⑥ 에세이 브레인스토밍 3축 보드 — 호기심 · 실패·재설계 · 공동체','⑥ 3-Axis Essay Brainstorm Board — Curiosity · Failure/Redesign · Community')+'</h2>'+
+      '<p class="h-sub">'+T('실제 경험을 축마다 한 줄씩 모아 둡니다 — 에세이 초안이 아니라 장면 수집 · 저장 essay:bb_*','Collect one line per axis from real experience — scenes, not drafts · saved in essay:bb_*')+'</p></div>'+
+      '<span class="cnt">'+total+T('건',' notes')+'</span></div>'+
+      '<div class="es-bgrid">'+cols+'</div>'+
+      '<p class="es-note">'+T('※ 각 축에 장면 3개씩이면 G8 캠프 에세이부터 쓸 수 있습니다. 씨앗을 누르면 메모로 들어가고, 메모의 🗑 버튼으로 지웁니다.','※ Three scenes per axis is enough to start G8 summer-program essays. A seed tap becomes a note; delete it with the 🗑 button.')+'</p>'+
+    '</article>';
+  }
+
+  var esState = { week:0, filter:'all', pfilter:'all', editing:null, exportMode:'' };
   var esDraftTimer=null, esBound=false;
 
   function esAxisByK(k){ for(var i=0;i<ES_AXES.length;i++){ if(ES_AXES[i].k===k) return ES_AXES[i]; } return null; }
@@ -11737,7 +12228,7 @@
     return '<b>'+n+'/5</b><span>'+esc(band)+'</span>';
   }
   function esDrillHTML(){
-    var n=esState.week||1, w=esWeekByN(n), c=esChecks(n), draft=get('essay:dr_'+n,'');
+    var n=esState.week||1, w=esWeekByN(n), c=esChecks(n), draft=get('essay:dr_'+n,''); var g=ES_GOAL[n]||[100,150];
     var chips='';
     for(var k=1;k<=8;k++){
       var dn=esDrillDone(k);
@@ -11761,6 +12252,11 @@
       '</div>'+
       '<textarea class="es-draft" id="esDraft" rows="6" aria-label="'+esc(T('에세이 초안','Essay draft'))+'" placeholder="'+esc(T('여기에 씁니다 — 10분이면 충분합니다','Write here — about ten minutes is enough'))+'">'+esc(draft)+'</textarea>'+
       '<div class="es-wc"><span id="esWc">0</span><span>'+T('자동 저장 · 기기 간 동기화','Auto-saved · synced across devices')+'</span></div>'+
+      '<div class="es-wgoal zero" id="esWGoal" data-min="'+g[0]+'" data-max="'+g[1]+'">'+
+        '<div class="es-wgoal-top"><span>'+T('글자수 목표','Word goal')+' <b>'+g[0]+'–'+g[1]+T('단어',' words')+'</b></span><span id="esWGoalMsg"></span></div>'+
+        '<div class="es-wgoal-track"><div class="es-wgoal-zone" style="left:'+Math.round(g[0]/g[1]*100)+'%;width:'+Math.round((g[1]-g[0])/g[1]*100)+'%"></div><div class="es-wgoal-fill" id="esWGoalFill"></div></div>'+
+        '<div class="es-wgoal-ticks" aria-hidden="true"><span>0</span><span>'+g[0]+'</span><span>'+g[1]+'</span></div>'+
+      '</div>'+
       '<div class="es-rubric" id="esRubric">'+checks+'</div>'+
       '<div class="es-score" id="esScore">'+esScoreHTML(c)+'</div>'+
     '</article>';
@@ -11816,6 +12312,19 @@
     var ta=document.getElementById('esDraft'), el=document.getElementById('esWc'); if(!ta||!el) return;
     var n=((ta.value||'').trim().match(/\S+/g)||[]).length;
     el.textContent = isEn()? (n+(n===1?' word':' words')) : (n+'단어');
+    var gw=document.getElementById('esWGoal');
+    if(gw){
+      var mn=parseInt(gw.getAttribute('data-min'),10)||100, mx=parseInt(gw.getAttribute('data-max'),10)||150;
+      var st = n===0? 'zero' : (n<mn? 'low' : (n<=mx? 'ok' : 'over'));
+      gw.className='es-wgoal '+st;
+      var fill=document.getElementById('esWGoalFill');
+      if(fill) fill.style.width=Math.min(100, Math.round(n/mx*100))+'%';
+      var msg=document.getElementById('esWGoalMsg');
+      if(msg) msg.textContent = n===0? T('쓰기 시작하면 채워집니다','Start writing to fill the bar')
+        : (n<mn? T('목표까지 '+(mn-n)+'단어',''+(mn-n)+' words to go')
+        : (n<=mx? T('목표 범위 안 ✓','In the goal range ✓')
+        : T('목표보다 '+(n-mx)+'단어 많음 — 덜어내기',''+(n-mx)+' words over — trim')));
+    }
   }
   function renderEssay(){
     var view=document.getElementById('essayView'); if(!view) return;
@@ -11825,7 +12334,7 @@
     var body=document.getElementById('esBody');
     if(body){
       body.innerHTML='<section class="bento" id="esBento" aria-label="'+esc(T('에세이 · 심화 스튜디오','Essay Lab'))+'">'+
-        esRoadmapHTML()+esBankHTML()+esDrillHTML()+esMatrixHTML()+'</section>';
+        esRoadmapHTML()+esBankHTML()+esDrillHTML()+esMatrixHTML()+esPromptsHTML()+esBoardHTML()+'</section>';
     }
     esPaintWc();
   }
@@ -11910,6 +12419,10 @@
     if((t=e.target.closest('[data-es-ax]'))){ t.classList.toggle('on'); return; }
     if((t=e.target.closest('[data-es-sctog]'))){ t.classList.toggle('on'); return; }
     if((t=e.target.closest('[data-es-check]'))){ esToggleCheck(parseInt(t.getAttribute('data-es-check'),10)); return; }
+    if((t=e.target.closest('[data-es-pfilter]'))){ esState.pfilter=t.getAttribute('data-es-pfilter'); renderEssay(); return; }
+    if((t=e.target.closest('[data-es-badd]'))){ esBoardAdd(t.getAttribute('data-es-badd')); return; }
+    if((t=e.target.closest('[data-es-bseed]'))){ esBoardSeed(t.getAttribute('data-es-bseed'), parseInt(t.getAttribute('data-es-bseedn'),10)||0); return; }
+    if((t=e.target.closest('[data-es-bdel]'))){ esBoardDel(t.getAttribute('data-es-bdel'), t.getAttribute('data-es-bitem')); return; }
   }
   function esInit(){
     if(esBound) return; esBound=true;
