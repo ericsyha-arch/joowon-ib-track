@@ -1513,7 +1513,7 @@
   .hdr-ctrls{display:flex;align-items:center;gap:6px;margin-left:auto;flex:0 0 auto}
   .lang-toggle,.theme-toggle{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
   .lang-toggle button,.theme-toggle button{min-width:44px;min-height:40px;padding:0 8px;border-radius:999px;color:var(--ink2);font-size:11px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;letter-spacing:.02em;background:transparent;transition:background .18s ease,color .18s ease}
-  .lang-toggle button.on,.theme-toggle button.on{background:var(--ink);color:var(--bg)}
+
   .badges{margin-top:6px;gap:6px}
   .badge-link{font-size:11px;font-weight:700;color:var(--acc-strong);background:var(--acc-tint);border:1px solid var(--line);border-radius:999px;padding:3px 9px}
   .badge-ib{font-size:11px;font-weight:700;color:var(--ink2);background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px 9px}
@@ -1575,11 +1575,11 @@
   .stat.kpi.inv .kpi-bar{background:var(--inv-line)}
   .stat.kpi.inv .kpi-bar i{background:var(--inv-ink)}
   .kpi-val.tr-flow,.stat .n.tr-flow{font-size:clamp(19px,1.8vw,25px);letter-spacing:-.01em}
-  .stat.warn .n{color:var(--bad)}
+
 
   /* ── 과목 칩(헤어라인 + 색 점 · 활성은 잉크) ── */
   .chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;overflow:visible;padding:8px 0 2px;margin:0;-webkit-overflow-scrolling:touch}
-  .chips::-webkit-scrollbar{display:none}
+
   .chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;min-height:40px;padding:0 12px;border:1px solid var(--line)!important;border-radius:999px;background:var(--card)!important;color:var(--ink2)!important;font:inherit;font-size:12px;font-weight:700;white-space:nowrap;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
   .chip:hover{border-color:var(--line2)!important}
   .chips .chip:not(.on):hover{color:var(--ink)!important}
@@ -1721,7 +1721,7 @@
   .p-ctx{background:var(--bg);border:1px solid var(--line);border-radius:10px;font-size:12px;line-height:1.55}
   .p-vocab span{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 8px;font-size:10.5px}
   a.p-link{background:var(--bg);border:1px solid var(--line);border-radius:10px;font-size:11.5px;font-weight:700;color:var(--ink)}
-  a.p-link.khan{border-color:var(--sk-science-bd);background:var(--sk-science-bg);color:var(--sk-science-fg)}
+
   a.p-link small{font-size:10px;color:inherit;opacity:1}
   a.p-link .p-ext{opacity:1}
   details.p-qwrap{background:var(--bg);border:1px solid var(--line);border-radius:10px}
@@ -1733,7 +1733,7 @@
   .p-ans{font-size:11.5px;line-height:1.6;color:var(--ink2)}
   .p-ko{color:var(--ink)}
   .p-done{border:1px solid var(--good);background:var(--good-bg);color:var(--good);border-radius:999px;min-height:44px;padding:0 14px;font-size:11.5px;font-weight:800}
-  .p-done.on{border-color:var(--line);background:var(--bg);color:var(--ink2)}
+
   .p-done.on .chkbox{background:var(--good);color:var(--on-solid)}
   .p-undo{border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:999px;font-size:10.5px;font-weight:700}
   .p-guide{gap:8px}
@@ -1758,9 +1758,9 @@
   .hm-head{font-size:10.5px;color:var(--ink2)}
   .hm-subj{font-size:12px;font-weight:800}
   .hm-cell{border-radius:9px!important;padding:6px 2px;font-size:12px;font-weight:800;border:1px solid transparent!important;box-shadow:none!important;font-variant-numeric:tabular-nums}
-  .hm-cell.g{background:var(--good-bg);color:var(--good)}
-  .hm-cell.m{background:var(--mid-bg);color:var(--mid)}
-  .hm-cell.b{background:var(--bad-bg);color:var(--bad)}
+
+
+
   .hm-cell.n{background:var(--bg);color:var(--ink3);border-color:var(--line)!important}
   .focus-hdr{font-family:var(--serif);font-weight:400;font-size:16px;margin:12px 2px 6px;color:var(--ink)}
   .focus-grid{gap:6px}
@@ -1770,8 +1770,8 @@
   .subject-pill{font-size:10.5px;font-weight:800;padding:2px 8px;border-radius:999px;border:1px solid var(--line)}
   .badge{font-size:10px;font-weight:800;border-radius:999px;padding:1px 6px;border:1px solid transparent}
   .badge.g{background:var(--good-bg);color:var(--good);border-color:transparent}
-  .badge.m{background:var(--mid-bg);color:var(--mid)}
-  .badge.b{background:var(--bad-bg);color:var(--bad)}
+
+
   .badge.n{background:var(--bg);color:var(--ink3);border-color:var(--line);font-weight:700}
   .badge.open-hint{background:var(--acc-tint);color:var(--acc-strong);border-color:var(--accent)}
   .new-badge{background:var(--solid-bad);color:#fff}
@@ -1788,13 +1788,13 @@
   ol.tl{margin-top:8px}
   ol.tl:before{background:var(--line)}
   li.node:before{background:var(--card);border:2px solid var(--ink3);width:9px;height:9px;left:-18px;top:14px}
-  li.node.ok:before{border-color:var(--good);background:var(--good)}
-  li.node.need:before{border-color:var(--bad);background:var(--bad)}
-  li.node.note:before{border-color:var(--mid);background:var(--mid)}
+
+
+
   li.pending:before{border-color:var(--line2);background:var(--card);border-style:dashed}
   .nodebtn{padding:8px 8px 8px 6px;border-radius:10px}
-  .nodebtn:hover{background:var(--bg)}
-  .ndate{font-size:10.5px;color:var(--ink3);font-variant-numeric:tabular-nums}
+
+
   .ntitle{font-family:var(--serif);font-weight:400;font-size:15.5px;line-height:1.28;letter-spacing:-.015em;margin-top:2px;color:var(--ink)}
   .nodedetail{border-top:1px dashed var(--line);border-left:2px solid var(--line);margin:4px 0 12px 6px;padding:10px 0 4px 12px}
   .pendingbox{border:1px dashed var(--line2);border-radius:10px;color:var(--ink2);font-size:11px}
@@ -1838,7 +1838,7 @@
   .fb .fassign{font-size:12px;font-weight:700;color:var(--ink)}
   .fb details>summary{color:var(--acc-strong)}
   .done-btn{border:1px solid var(--good);background:var(--good-bg);color:var(--good);border-radius:10px;font-weight:800}
-  .done-btn.on{border-color:var(--line);background:var(--bg);color:var(--ink2)}
+
   .done-btn.on .chkbox{background:var(--good);color:var(--on-solid)}
 
   /* ── 성적 추이 ── */
@@ -1858,7 +1858,8 @@
   .tr-dmeta,.tr-ddate{color:var(--ink3);font-size:10px}
   .tr-dnote{color:var(--ink2);font-size:11px}
   .tr-dchip{background:var(--card2);color:var(--ink2);border:1px solid var(--line);border-radius:999px;font-size:10px}
-  .tr-dchip.up b{color:var(--good)} .tr-dchip.down b{color:var(--bad)}
+
+
   .tr-empty{color:var(--ink2);font-size:11px}
   details.tr-pend{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:12px}
   details.tr-pend>summary{font-size:12px;font-weight:800;color:var(--ink)}
@@ -1892,7 +1893,7 @@
   .w3d-total,.ar-total{background:var(--card2);border:1px solid var(--line);color:var(--ink);border-radius:9px}
   .w3d-total b,.ar-total b{color:var(--acc-strong)}
   .pf-tube,.pf-track,.so-track{background:var(--bg);border:1px solid var(--line)}
-  .pf-pipe.lim .pf-tube{border-color:var(--bad)}
+
   .pf-pipe.lim .pf-tube i{background:var(--bad)}
   .pf-badge{background:var(--bad-bg);color:var(--bad)}
   .so-lensbox,.so-note,.so-card,.be-para,.be-vc,.im-line,.so-cli{background:var(--bg);border:1px solid var(--line);border-radius:10px;color:var(--ink)}
@@ -1904,9 +1905,9 @@
   .hx-count{color:var(--ink2)}
   .hx-tab{color:var(--ink2);background:var(--card)}
   .hx-tab i{color:var(--ink3)}
-  .hx-tab.done{border-color:var(--good)}
+
   .hx-item{background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:10px}
-  .hx-item[aria-pressed="true"]{border-color:var(--good);background:var(--good-bg)}
+
   .hx-item[aria-pressed="true"] .hx-box{background:var(--good);border-color:var(--good);color:var(--on-solid)}
   .hx-en{color:var(--ink)}
   .hx-ko{color:var(--ink2)}
@@ -1915,10 +1916,10 @@
 
   /* ── 복습 채점 버튼 ── */
   .rvbtn{border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:10px;min-height:44px;min-width:104px;font-size:12px;font-weight:800}
-  .rvbtn.ok{color:var(--good);border-color:var(--good)}
-  .rvbtn.no{color:var(--bad);border-color:var(--bad)}
+
+
   .rvbtn.ok.on{background:var(--good);border-color:var(--good);color:var(--on-solid)}
-  .rvbtn.no.on{background:var(--solid-bad);border-color:var(--solid-bad);color:#fff}
+
   .rvnote{font-size:11px;font-weight:700;color:var(--ink3)}
   .rvbadge{font-size:10.5px;font-weight:800;background:var(--bg);color:var(--ink2);border:1px solid var(--line);padding:2px 8px}
   .rvbadge.half,.rvbadge.master{background:var(--acc-tint);color:var(--acc-strong);border-color:var(--accent);box-shadow:none}
@@ -2183,6 +2184,22 @@
   .es-bin{flex:1 1 auto;min-width:0;min-height:42px;font:inherit;font-size:11.5px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:9px;padding:0 9px}
   .es-badd .mini-btn{margin-left:0;flex:0 0 auto;min-height:42px}
 
+
+  /* ── 🎲 확률 트리(pt) · 📐 닮음·피타고라스(sg) · 🏃 운동 그래프(ml) · 🕐 모듈러 휠(mw) — 2026-12-27 ── */
+  .pt .pf-tab,.sg .pf-tab,.ml .pf-tab,.mw .pf-tab{min-height:48px}
+  .pt .pf-segbtn,.sg .pf-segbtn,.ml .pf-segbtn,.mw .pf-segbtn{min-height:48px}
+  .pt .pf-dim,.sg .pf-dim,.ml .pf-dim,.mw .pf-dim{min-height:48px}
+  .pt .pf-stage,.sg .pf-stage,.ml .pf-stage,.mw .pf-stage{height:250px}
+  .pt .pf-take,.sg .pf-take,.ml .pf-take,.mw .pf-take{line-height:1.62}
+  .mw-stmts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 0 8px}
+  .mw-stmts .pf-segbtn{font-size:11.5px;line-height:1.3;padding:7px 8px;text-align:left}
+  .ml-animrow{display:flex;gap:8px;margin-top:8px}
+  .ml-animrow .ml-play{flex:1 1 auto;min-height:48px}
+  @media (min-width:760px){
+    .pt .pf-stage,.sg .pf-stage,.ml .pf-stage,.mw .pf-stage{height:310px}
+    .mw-stmts .pf-segbtn{font-size:13px}
+  }
+
 </style>
 </head>
 <body class="locked">
@@ -2377,11 +2394,6 @@
     }
     return (+m[2])+'월 '+(+m[3])+'일';
   }
-  function daysAgo(d){
-    if(!d) return 9999;
-    var t=new Date(d+'T00:00:00'), n=new Date(); n.setHours(0,0,0,0);
-    return Math.round((n-t)/86400000);
-  }
 
   var state = {
     subject: 'all',
@@ -2478,27 +2490,6 @@
     return '<div class="rg"><h3>'+T('② 기준별 추이 (누적)','② Criterion Progress')+'</h3><div class="trend">'+rows+'</div></div>';
   }
 
-  function feedbackBox(k){
-    var byMail={};
-    cards().forEach(function(c){ byMail[c.id]=c; });
-    var list=recsOf(k).slice().sort(function(a,b){ return (b.date||'').localeCompare(a.date||''); });
-    if(!list.length) return '<div class="rg"><h3>피드백 이력</h3><div class="nolist">아직 쌓인 피드백이 없습니다.</div></div>';
-    var items=list.map(function(r){
-      var card=byMail[r.mail_id]||{};
-      var cm=card.comment||'', ko=card.ko||{};
-      var txt=[r.assignment, cm, r.criterion].join(' ').toLowerCase();
-      var rep=(r.repeated||[]).map(function(x){ return '<span class="rep">반복 지적 · '+esc(x)+'</span>'; }).join('');
-      return '<div class="fb" data-search="'+esc(txt)+'">'+
-        '<div class="fhead"><span>'+esc(fmtDate(r.date))+'</span>'+
-          '<span class="badge '+scoreClass(typeof r.score==='number'?r.score:null)+'">'+esc(r.criterion||'—')+' '+(typeof r.score==='number'?r.score+'/8':'—')+'</span>'+
-          deltaHTML(r)+'</div>'+
-        '<div class="fassign">'+esc(r.assignment||'')+'</div>'+ rep +
-        (cm? '<details><summary>코멘트 원문 보기</summary><blockquote>'+esc(cm)+'</blockquote></details>':'')+
-        ((ko.what||ko.next)? '<div class="koline">'+(ko.what?esc(ko.what):'')+(ko.next?' <b>→</b> '+esc(ko.next):'')+'</div>':'')+
-      '</div>';
-    }).join('');
-    return '<div class="rg"><h3>피드백 이력 (시간순)</h3>'+items+'</div>';
-  }
 
   function renderChrome(){
     document.documentElement.lang = isEn()? 'en' : 'ko';
@@ -2786,18 +2777,6 @@
     return out.join('');
   }
 
-  function resourceSection(c){
-    var refs=(c.archive||[]);
-    var nres=resourceBlocks(c).reduce(function(a,b){ return a+b.items.length; },0);
-    var archHTML = refs.length? refs.map(archiveItemHTML).join('') :
-      '<div class="empty">이 과목에 붙일 아카이브 자료를 찾지 못했습니다.</div>';
-    return '<details class="sec" data-card="'+esc(c.id)+'">'+
-      '<summary><span class="caret">▶</span>부족 지점 보완 콘텐츠 '+
-        '<span class="hint">개념·유튜브 '+nres+' · 기출·연습 '+refs.length+'</span></summary>'+
-      '<div class="rg"><h3>③ 핵심 개념 · 수준별 유튜브</h3>'+resourceItems(c)+'</div>'+
-      '<div class="rg"><h3>④ 아카이브 연습 · 패스트페이퍼 · 문제뱅크</h3>'+archHTML+'</div>'+
-    '</details>';
-  }
 
   function fmtAns(s){
     var safe=esc(s||'');
@@ -3110,20 +3089,6 @@
     '</li>';
   }
 
-  function criterionBank(s){
-    if(!(s.criteria||[]).length) return '';
-    var items=(s.criteria||[]).map(function(x){
-      var res=(x.resources||[]);
-      var body = res.length? res.map(function(r){
-        return '<a class="item" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+
-          '<div class="ititle">'+esc(r.title)+'<span class="kind">'+esc(r.kind||'')+(r.length?' · '+esc(r.length):'')+'</span></div>'+
-          '<div class="isub">'+esc(r.channel||'')+'</div><div class="inote">'+esc(r.note||'')+'</div></a>';
-      }).join('') : '<div class="empty">'+(DATA&&DATA.empty_note?esc(DATA.empty_note):'자료 준비 중')+'</div>';
-      return '<div class="rg"><div class="crithead">'+esc(x.key)+' · '+esc(x.name)+'</div>'+body+'</div>';
-    }).join('');
-    return '<details class="sec"><summary><span class="caret">▶</span>기준별 보완 자료 (기준 단위 은행)'+
-      '<span class="hint">A~D</span></summary>'+items+'</details>';
-  }
 
   function subjectIbBlock(s){
     if(!(s.criteria||[]).length){
@@ -3144,11 +3109,6 @@
       (noKoText(s.note,'')?'<p class="note">'+esc(s.note)+'</p>':'')+(noKoText(s.bands,'')?'<p class="bands">'+esc(s.bands)+'</p>':'')+pdf+'</details>';
   }
 
-  function subjectArchiveBlock(s){
-    var refs=s.archive||[];
-    if(!refs.length) return '';
-    return '<div class="rg"><h3>④ 아카이브 연습 · 패스트페이퍼 · 문제뱅크</h3>'+refs.map(archiveItemHTML).join('')+'</div>';
-  }
 
   function subjectTrack(s){
     var list=subjCards(s.key);
@@ -3400,7 +3360,7 @@
   }
   /* ═════════════ 📚 예습 과정 (Chapter Prep) — 새 챕터 선행·예습 트랙 ═════════════ */
   var PREP_DATA = {
-    updated: "2026-12-25 20:03 KST",
+    updated: "2026-12-27 02:38 KST",
     subjects: [
       { key:"science", ko:"과학 · MYP Science [4]", en:"Science · MYP [4]", ico:"🔬" },
       { key:"math",    ko:"수학 · MYP Math [6]",   en:"Math · MYP [6]",   ico:"📐" },
@@ -6568,6 +6528,10 @@
   }
  ]
 },
+{"id": "math-probtree-ev-20261227", "sk": "math", "date": "2026-12-27", "isNew": true, "widget": "probtree", "take_ko": "확률 트리는 ‘가지를 따라 곱하고, 결과를 모아 더한다’가 전부입니다. 비복원이면 두 번째 분모가 하나 줄어들고, 첫 성공까지의 기대 횟수는 E[X] = 1/p, 양성 판정 뒤의 진짜 확률은 TP ÷ (TP+FP) — 기저율이 결정합니다.", "take_en": "A probability tree is just this: multiply along a branch, add across outcomes. Without replacement the second denominator drops by one; the wait until first success has E[X] = 1/p; after a positive test the real probability is TP ÷ (TP+FP) — the base rate decides it.", "title_ko": "확률 트리 · 기대값 · 베이즈 — 조건이 바뀌면 모든 가지가 다시 계산된다 (위젯 3장면 · 4문항)", "title_en": "Probability Trees, Expected Value & Bayes — change a condition, every branch recomputes (3-scene widget · 4 questions)", "sub_ko": "12/27 심화 · 확률 트리(복원/비복원) · 기하분포 E[X]=1/p · 베이즈 자연빈도 1,000명 · 4문항 · Python 전수 검산", "sub_en": "Dec 27 deep dive · tree (with / without replacement) · geometric E[X] = 1/p · Bayes natural frequencies (1,000 people) · 4 questions · Python-checked", "ctx_ko": "AMC 8 확률·논리 클리닉에서 다룬 여사건·조건부 확률·비복원 추출을 직접 만져 보는 실험입니다. ① 장면 1 — 빨강 R·파랑 B를 바꾸고 복원/비복원을 토글하면 첫 가지 P(R)=R/(R+B)와 두 번째 조건부 확률의 분모가 함께 바뀌는 것이 보입니다. 비복원이면 공이 하나 줄어 분모가 N−1이 되고, 복원이면 그대로입니다. ② 장면 2 — 성공 확률 p=k/6을 바꾸면 기하분포 막대 P(X=k)=(1−p)^(k−1)p가 기하급수적으로 줄고, 막대들의 무게중심 E[X]=1/p가 빨간 점선으로 움직입니다. ③ 장면 3 — 1,000명 중 병이 있는 사람(유병률)·민감도·위양성률을 바꾸면 ‘양성 판정자 중 진짜 병’ P(병|양성)=TP÷(TP+FP)가 얼마나 놀랍게 낮을 수 있는지 보여 줍니다. 슬라이더를 움직일 때마다 분수·확률·그래프가 즉시 다시 계산됩니다.", "ctx_en": "This lab makes the AMC 8 probability clinic concrete: complement, conditional probability and sampling without replacement, all under your fingers. ① Scene 1 — change red R and blue B and toggle with/without replacement: the first branch P(R) = R/(R+B) and the denominator of the second (conditional) branch change together. Without replacement the bag loses a ball, so the denominator becomes N−1; with replacement it stays N. ② Scene 2 — change p = k/6 and the geometric bars P(X = k) = (1−p)^(k−1)p shrink exponentially while their balance point E[X] = 1/p moves as a dashed line. ③ Scene 3 — change prevalence, sensitivity and the false-positive rate in 1,000 people and watch P(sick | positive) = TP ÷ (TP+FP) fall surprisingly low. Every slider recomputes the fractions, probabilities and graph instantly.", "vocab": ["Probability tree — multiply along branches, add across outcomes (확률 트리)", "Without replacement — the second denominator is one smaller (비복원)", "Conditional probability P(A | B) — the probability of A given that B is known (조건부 확률)", "Complement — P(at least one) = 1 − P(none) (여사건)", "Geometric distribution P(X = k) = (1−p)^(k−1)·p (기하분포)", "Expected value E[X] = Σ x·P(x); time to first success E[X] = 1/p (기대값)", "Base rate / prevalence — how common a condition is in the population (기저율·유병률)", "Sensitivity P(positive | sick) vs false-positive rate P(positive | healthy) (민감도·위양성률)", "P(sick | positive) = TP ÷ (TP + FP) — the question a test result really asks (양성 뒤의 진짜 확률)"], "guide": [{"h_ko": "① 가지는 곱하고, 잎은 더한다", "h_en": "① Multiply along a branch, add across leaves", "b_ko": "확률 트리에서 한 결과의 확률은 <b>길을 따라가며 곱한 값<\/b>입니다. 예: 빨강 3·파랑 2에서 빨강을 먼저 꺼내고(3/5) 이어서 또 빨강을 꺼낼 조건부 확률(2/4)을 곱해 P(RR)=3/5×2/4=<b>3/10<\/b>. ‘정확히 빨강 1개’는 두 갈래(RB, BR)이므로 각각 구해서 <b>더합니다<\/b>: 6/20+6/20=3/5. 네 잎을 모두 더하면 반드시 1 — 합 검산은 항상 해 보세요.<br><br>기호로는 P(A 그리고 B) = P(A) × P(B | A). 첫 번째 P(A)와 두 번째 <u>조건부<\/u> 확률 P(B | A)를 섞지 않는 것이 핵심입니다.", "b_en": "In a probability tree the probability of one outcome is the product along its path. Example: 3 red, 2 blue — the first red is 3/5, and the conditional chance of a second red is 2/4, so P(RR) = 3/5 × 2/4 = <b>3/10<\/b>. “Exactly one red” has two branches (RB and BR), so compute each and <b>add<\/b>: 6/20 + 6/20 = 3/5. All four leaves must add to 1 — always run that check.<br><br>In symbols, P(A and B) = P(A) × P(B | A). The key is to keep the first P(A) separate from the <u>conditional<\/u> P(B | A)."}, {"h_ko": "② 비복원 — 분모가 변하는 순간", "h_en": "② Without replacement — the denominator changes", "b_ko": "꺼낸 공을 다시 넣지 않으면 주머니에는 공이 하나 줄어 있습니다. 빨강을 꺼낸 뒤 남은 빨강은 R−1, 전체는 N−1. 그래서 P(두 번째 빨강 | 첫 번째 빨강) = (R−1)/(N−1)입니다. 위 예에서 2/4인 이유입니다. 반대로 <b>복원<\/b>이면 매번 같은 주머니이므로 두 번째 확률은 그대로 R/(R+B) — P(RR) = (3/5)² = 9/25.<br><br>‘비복원’은 단어 한 마디에 분모가 바뀌는 문제입니다. 문제를 읽을 때 ‘put back / without replacement’를 먼저 표시하세요.", "b_en": "If the first ball is not put back, the bag has one fewer ball. After a red is drawn there are R−1 red left out of N−1 in total, so P(second red | first red) = (R−1)/(N−1) — that is the 2/4 in the example. With <b>replacement<\/b> the bag is unchanged, so the second probability stays R/(R+B): P(RR) = (3/5)² = 9/25.<br><br>“Without replacement” is a one-phrase switch that changes the denominator. Underline “put back / without replacement” before you compute."}, {"h_ko": "③ E[X] = 1/p — 평균이지 약속이 아니다", "h_en": "③ E[X] = 1/p — an average, not a promise", "b_ko": "성공 확률이 매번 p로 같은 독립 시도에서 첫 성공까지 걸리는 <b>기대 횟수<\/b>는 1/p입니다. p=1/6(주사위 6)이면 6번. 확률 P(X=k)는 k−1번 실패하고 k번째 성공하므로 (1−p)^(k−1)·p — 해가 갈수록 기하급수적으로 작아지는 막대가 됩니다.<br><br>그러나 E[X]는 오래 반복했을 때의 <u>평균<\/u>입니다. p=1/6에서 6번 안에 성공할 확률은 1−(5/6)^6 ≈ 66.5%이고, <b>33.5%는 6번을 넘겨서<\/b> 기다립니다. ‘기대값이 6이니까 6번 안에 반드시’는 틀린 말입니다.", "b_en": "When independent trials succeed with the same probability p, the <b>expected number<\/b> of trials until the first success is 1/p. For p = 1/6 (a die showing 6) that is 6. The probability P(X = k) means k−1 failures then a success: (1−p)^(k−1)·p — bars that shrink exponentially.<br><br>But E[X] is a long-run <u>average<\/u>. With p = 1/6, P(success within 6 trials) = 1 − (5/6)^6 ≈ 66.5%, so <b>33.5% of the time you wait beyond 6<\/b>. “E[X] = 6, so 6 trials always contain a success” is false."}, {"h_ko": "④ 베이즈 — 양성이어도 대부분이 위양성일 수 있다", "h_en": "④ Bayes — most positives can be false positives", "b_ko": "검사 결과가 양성일 때 ‘실제로 병일 확률’은 P(병|양성)=TP÷(TP+FP)입니다. 이를 계산하려면 1,000명 같은 <b>자연빈도<\/b>로 펼쳐 보는 것이 가장 쉽습니다. 예: 1,000명 중 10명이 병, 민감도 90%, 위양성률 5% → 진짜 양성 9명, 건강한 990명 중 위양성 49.5명 → P(병|양성)=9÷58.5≈<b>15.4%<\/b>.<br><br>민감도 90%는 P(양성|병)입니다. P(병|양성)과는 다른 질문이지요. 병이 드물면(기저율이 낮으면) 건강한 무리가 커서 위양성이 진짜 양성을 압도합니다.", "b_en": "When a test is positive, the chance of really being sick is P(sick | positive) = TP ÷ (TP + FP). The easiest way to compute it is to expand a <b>natural frequency<\/b> such as 1,000 people. Example: 10 sick in 1,000, sensitivity 90%, false-positive rate 5% → 9 true positives, and 49.5 false positives among 990 healthy → P(sick | positive) = 9 ÷ 58.5 ≈ <b>15.4%<\/b>.<br><br>Sensitivity 90% is P(positive | sick), a different question from P(sick | positive). When the disease is rare (low base rate) the healthy group is huge and its false positives swamp the true ones."}, {"h_ko": "⑤ 함정 정리 · 어디에 쓰나", "h_en": "⑤ Traps · where this is used", "b_ko": "· ‘적어도 하나’를 더하기로 계산해 겹침을 두 번 세기(1/6+1/6) → 여사건 1−P(없음).<br>· 조건부 확률의 분모를 그대로 두기(비복원인데 N을 그대로) → N−1.<br>· RB와 BR을 한 갈래로 세기 → 순서가 있는 두 갈래를 따로 더하기.<br>· ‘기대값 = 보장’으로 읽기 → 평균임을 기억.<br>· P(양성|병)과 P(병|양성)을 바꿔 읽기 → 자연빈도로 분자·분모를 직접 세기.<br><br>AMC 8(2027-01-22) 확률·논리 클리닉의 여사건·조건부 확률·비복원 문제와 같은 도구이고, 중·고교 확률, IB Math AA/AI의 확률 트리, 그리고 대학의 통계·베이즈 추론으로 그대로 이어집니다.", "b_en": "· Adding probabilities and double-counting the overlap (1/6 + 1/6) → use the complement 1 − P(none).<br>· Leaving the denominator unchanged in a without-replacement problem → N−1.<br>· Counting RB and BR as one branch → add the two ordered branches separately.<br>· Reading the expected value as a guarantee → it is an average.<br>· Swapping P(positive | sick) and P(sick | positive) → count numerator and denominator in natural frequencies.<br><br>These are the same tools as the AMC 8 (Jan 22, 2027) probability and logic clinic — complements, conditional probability, sampling without replacement — and they carry into middle- and high-school probability, IB Math probability trees, and university Bayesian reasoning."}], "khan": [{"title_ko": "Khan Academy · Conditional probability tree diagram example (영상, 10:44)", "title_en": "Khan Academy · Conditional probability tree diagram example (video, 10:44)", "desc_ko": "약물 검사 양성 결과에서 실제 복용 확률을 트리로 구하는 예 — 장면 3 베이즈와 같은 계산", "desc_en": "A drug-test positive worked out with a tree — the same calculation as Scene 3 (Bayes)", "url": "https://www.khanacademy.org/math/statistics-probability/probability-library/conditional-probability-independence/v/conditional-probability-tree-diagram-example"}, {"title_ko": "Khan Academy · Counting, permutations & combinations (코스)", "title_en": "Khan Academy · Counting, permutations & combinations (course)", "desc_ko": "경우의 수·순열·조합 — 확률 분모를 세는 기본기", "desc_en": "Counting, permutations and combinations — the base for counting outcomes", "url": "https://www.khanacademy.org/math/statistics-probability/counting-permutations-and-combinations"}, {"title_ko": "Khan Academy · 7th grade probability & statistics (코스)", "title_en": "Khan Academy · 7th grade probability & statistics (course)", "desc_ko": "확률의 기본 — 표본공간, 사건, 여사건, 기대값 맛보기", "desc_en": "Probability basics — sample space, events, complement, a first look at expected value", "url": "https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-probability-statistics"}], "youtube": [{"title_ko": "Conditional probability tree diagram example (Khan Academy, 10:44)", "title_en": "Conditional probability tree diagram example (Khan Academy, 10:44)", "desc_ko": "장면 3의 베이즈 계산을 10,000명 자연빈도로 푸는 영상 — 위젯을 만지기 전에 한 번", "desc_en": "Scene 3's Bayes calculation solved with 10,000 people in natural frequencies — watch once before the widget", "url": "https://www.youtube.com/watch?v=hxEdXUB_IdQ"}, {"title_ko": "Combination formula (Khan Academy, ~11분)", "title_en": "Combination formula (Khan Academy, ~11 min)", "desc_ko": "순서가 없는 경우의 수 C(n,k) — 확률 문제의 분모를 세는 도구", "desc_en": "Unordered counting C(n,k) — the tool for counting a probability denominator", "url": "https://www.youtube.com/watch?v=p8vIcmr_Pqo"}], "questions": [{"q_en": "Two balls are drawn from a bag of 3 red and 2 blue balls without replacement. (a) Use the tree to find P(RR), P(BB) and P(exactly one red). (b) Explain why the denominator of the second draw is 4, not 5. (c) If each ball is put back before the next draw (with replacement), what is P(RR) now?", "q_ko": "(확률 트리 · 비복원 — 빨강 3·파랑 2에서 공 2개, ① P(RR)·P(BB)·정확히 빨강 1개, ② 두 번째 분모가 4인 이유, ③ 복원이면 P(RR)은?)", "a_en": "<b>① (a) Leaf probabilities<\/b><br>P(R) = 3/5, then P(R | R) = 2/4 → P(RR) = 3/5 × 2/4 = 6/20 = <u>3/10<\/u>.<br>P(BB) = 2/5 × 1/4 = 2/20 = <u>1/10<\/u>.<br>Exactly one red = P(RB) + P(BR) = (3/5 × 2/4) + (2/5 × 3/4) = 6/20 + 6/20 = <u>3/5<\/u>.<br>Check: 3/10 + 3/5 + 1/10 = 1 ✓.<br><br><b>② (b) Why the denominator is 4<\/b><br>The first ball was not put back, so the bag now holds N − 1 = 4 balls. If a red was drawn, only R − 1 = 2 red remain: P(R | R) = 2/4. If a blue was drawn, the red count is unchanged (3 of 4): P(R | B) = 3/4.<br><br><b>③ (c) With replacement<\/b><br>The bag is unchanged each time: P(RR) = (3/5)² = <u>9/25<\/u> = 0.36 (bigger than 3/10 = 0.3, because the red ball can be drawn twice).<br><br><b>④ Traps<\/b><br>· Adding 3/5 + 2/4 instead of multiplying along a branch.<br>· Using 5 as the second denominator (forgetting “without replacement”).<br>· Treating RB and BR as one outcome and forgetting to add both orders.<br>· Computing 3/5 × 2/5 = 6/25 (wrong conditional probability).<br><br><b>⑤ Rubric words<\/b><br><u>probability tree<\/u>, <u>multiply along branches<\/u>, <u>add across outcomes<\/u>, <u>conditional probability<\/u>, <u>without replacement<\/u>, <u>denominator<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> the same tree is the engine of AMC 8 probability items and of IB Math probability. In VEX match strategy, “chance that at least one of two independent mechanisms fails” is a tree with two branches.", "a_ko": "① (a) 잎 확률<br>P(빨강)=3/5, 그리고 P(빨강|빨강)=2/4 → P(RR)=3/5×2/4=6/20=<u>3/10<\/u>.<br>P(BB)=2/5×1/4=2/20=<u>1/10<\/u>.<br>정확히 빨강 1개 = P(RB)+P(BR) = (3/5×2/4)+(2/5×3/4) = 6/20+6/20 = <u>3/5<\/u>.<br>검산: 3/10+3/5+1/10=1 ✓.<br><br>② (b) 분모가 4인 이유<br>첫 공을 다시 넣지 않았으므로 주머니에는 N−1=4개가 남았습니다. 빨강을 꺼냈다면 남은 빨강은 R−1=2개 → P(빨강|빨강)=2/4. 파랑을 꺼냈다면 빨강 수는 그대로 3/4입니다.<br><br>③ (c) 복원이면<br>매번 주머니가 그대로이므로 P(RR)=(3/5)²=<u>9/25<\/u>=0.36 (3/10=0.3보다 큼 — 같은 빨간 공을 두 번 뽑을 수 있으므로).<br><br>④ 함정<br>· 가지를 따라 곱하지 않고 3/5+2/4로 더하기.<br>· ‘비복원’을 놓쳐 두 번째 분모를 5로 두기.<br>· RB와 BR을 하나로 세고 두 순서를 더하지 않기.<br>· 조건부 확률을 틀려 3/5×2/5=6/25로 계산하기.<br><br>⑤ 루브릭 키워드<br>probability tree · multiply along branches · add across outcomes · conditional probability · without replacement · denominator.<br><br>↗ 목표 공대 · VEX 연결: 같은 트리가 AMC 8 확률 문항과 IB Math 확률의 엔진입니다. VEX 경기 전략에서 ‘독립된 두 장치 중 적어도 하나가 고장 날 확률’도 두 갈래 트리입니다."}, {"q_en": "In Scene 2 a free-throw shooter makes each shot independently with probability p = 1/3. (a) What is the probability that the first make is on the 3rd shot? (b) What is the expected number of shots until the first make? (c) What is P(at least one make in 4 shots)? (d) A student says “E[X] = 3, so 3 shots always contain a make.” Explain what is wrong with that using P(X > 3).", "q_ko": "(기하분포 — 자유투 p=1/3, ① 세 번째에 처음 성공할 확률, ② 기대 횟수, ③ 4번 안에 적어도 하나 성공, ④ ‘3번이면 반드시’라는 말의 오류를 P(X>3)으로)", "a_en": "<b>① (a) First make on the 3rd shot<\/b><br>Miss, miss, make: (1 − p)²·p = (2/3)² × (1/3) = 4/9 × 1/3 = <u>4/27<\/u> ≈ 0.148.<br><br><b>② (b) Expected number of shots<\/b><br>For a geometric distribution with success probability p, E[X] = 1/p = <u>3<\/u> shots. (The bars’ balance point is at 3.)<br><br><b>③ (c) At least one make in 4 shots<\/b><br>Complement: P(no make in 4) = (2/3)^4 = 16/81. So P(at least one) = 1 − 16/81 = <u>65/81<\/u> ≈ 0.802.<br><br><b>④ (d) What is wrong with the claim<\/b><br>E[X] = 3 is the long-run average of the waiting time, not a limit on it. P(X > 3) = P(three misses in a row) = (2/3)³ = 8/27 ≈ <u>29.6%<\/u>. So in almost 30% of sequences the first make comes after the 3rd shot — the average is pulled down by the many early successes.<br><br><b>⑤ Traps<\/b><br>· Answering 1/3 for (a) (that is P(make on any single shot), not on the 3rd after two misses).<br>· Computing P(at least one) as 4 × 1/3 = 4/3 > 1 (adding overlapping events).<br>· Saying “it is due” after misses — independent trials have no memory.<br>· Reading E[X] as the maximum or a guarantee.<br><br><b>⑥ Rubric words<\/b><br><u>geometric distribution<\/u>, <u>independent trials<\/u>, <u>complement<\/u>, <u>(1−p)^(k−1)·p<\/u>, <u>expected value 1/p<\/u>, <u>long-run average<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> “expected number of attempts until it works” is how engineers size retries and how AMC 8 asks probability. At MIT and Caltech problem sets, the same complement appears as P(at least one) = 1 − (1−p)^n.", "a_ko": "① (a) 세 번째에 처음 성공<br>실패·실패·성공: (1−p)²·p = (2/3)²×(1/3) = 4/9×1/3 = <u>4/27<\/u> ≈ 0.148.<br><br>② (b) 기대 횟수<br>성공 확률 p인 기하분포의 기대값은 E[X]=1/p=<u>3<\/u>번입니다(막대의 무게중심이 3).<br><br>③ (c) 4번 안에 적어도 하나<br>여사건: P(4번 모두 실패)=(2/3)^4=16/81 → P(적어도 하나)=1−16/81=<u>65/81<\/u> ≈ 0.802.<br><br>④ (d) ‘3번이면 반드시’의 오류<br>E[X]=3은 오래 반복했을 때의 평균이지 한계가 아닙니다. P(X>3)=P(세 번 연속 실패)=(2/3)³=8/27 ≈ <u>29.6%<\/u>. 거의 30%의 경우에는 세 번째 이후에야 첫 성공이 나옵니다 — 일찍 성공하는 경우가 많아 평균이 내려간 것입니다.<br><br>⑤ 함정<br>· (a)를 1/3로 답하기(그것은 어느 한 번의 성공 확률).<br>· P(적어도 하나)를 4×1/3=4/3로 계산하기(겹치는 사건을 더함).<br>· 실패하면 ‘이제 때가 됐다’고 말하기 — 독립 시도는 기억이 없습니다.<br>· E[X]를 최댓값이나 보장으로 읽기.<br><br>⑥ 루브릭 키워드<br>geometric distribution · independent trials · complement · (1−p)^(k−1)·p · expected value 1/p · long-run average.<br><br>↗ 목표 공대 · VEX 연결: ‘성공할 때까지의 기대 시도 횟수’는 공학에서 재시도 횟수를 정하는 방식이고 AMC 8 확률 문항의 단골입니다. MIT·칼텍 과제에서는 같은 여사건 P(적어도 하나)=1−(1−p)^n이 반복해서 나옵니다."}, {"q_en": "A disease affects 1% of a population. A test is 90% sensitive (positive when sick) and has a 5% false-positive rate (positive when healthy). (a) In 10,000 people, how many are sick, how many are healthy, and how many test positive in total? (b) What is P(sick | positive)? (c) A student says “the test is 90% accurate, so a positive result means a 90% chance of disease.” What is the mistake?", "q_ko": "(베이즈 — 유병률 1%·민감도 90%·위양성률 5%, ① 10,000명에서 병·건강·양성 총수, ② P(병|양성), ③ ‘90% 정확도니까 90%’라는 실수의 원인)", "a_en": "<b>① (a) Natural frequencies in 10,000 people<\/b><br>Sick: 1% of 10,000 = <u>100<\/u>. Healthy: <u>9,900<\/u>.<br>True positives: 90% of 100 = <u>90<\/u> (10 sick test negative).<br>False positives: 5% of 9,900 = <u>495<\/u>.<br>All positives: 90 + 495 = <u>585<\/u>.<br><br><b>② (b) P(sick | positive)<\/b><br>= TP ÷ (TP + FP) = 90 ÷ 585 = 6/39 = <u>2/13 ≈ 15.4%<\/u>.<br><br><b>③ (c) The mistake<\/b><br>The 90% is <u>P(positive | sick)<\/u> — the sensitivity — not <u>P(sick | positive)<\/u>. They are conditional probabilities with the condition on different sides: P(A | B) ≠ P(B | A). Because the disease is rare, the healthy group is 99 times larger; 5% of 9,900 is 495 false positives, more than five times the 90 true positives. The base rate (prevalence) is what makes a positive result mostly a false alarm here.<br><br><b>④ Traps<\/b><br>· Answering 90% (or 95%) by confusing the direction of the condition.<br>· Leaving the false positives out of the denominator: 90 ÷ 100 = 90%.<br>· Using 0.9 and 0.05 as percentages but mixing 1% with 0.01 in the same fraction.<br>· Thinking a sensitive test can never answer with a low probability — sensitivity and base-rate effects are separate.<br><br><b>⑤ Rubric words<\/b><br><u>base rate<\/u>, <u>prevalence<\/u>, <u>false positive<\/u>, <u>sensitivity<\/u>, <u>natural frequencies<\/u>, <u>P(A | B) ≠ P(B | A)<\/u>, <u>Bayes<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> judging whether a sensor reading is real is the same calculation in robotics and in medical testing, and Bayes’ rule is the backbone of data science, medicine and AI. Explaining this cleanly in a few sentences is a classic interview-quality idea.", "a_ko": "① (a) 10,000명으로 펼친 자연빈도<br>병: 10,000의 1% = <u>100<\/u>명. 건강: <u>9,900<\/u>명.<br>진짜 양성: 100의 90% = <u>90<\/u>명(병이 있는 10명은 음성).<br>위양성: 9,900의 5% = <u>495<\/u>명.<br>양성 판정 전체: 90+495 = <u>585<\/u>명.<br><br>② (b) P(병|양성)<br>= TP ÷ (TP+FP) = 90 ÷ 585 = 6/39 = <u>2/13 ≈ 15.4%<\/u>.<br><br>③ (c) 실수의 원인<br>90%는 <u>P(양성|병)<\/u> — 민감도 — 이고 <u>P(병|양성)<\/u>이 아닙니다. 조건이 반대쪽에 붙은 조건부 확률이지요: P(A|B) ≠ P(B|A). 병이 드물어 건강한 무리가 99배 크고, 9,900의 5%인 495명의 위양성이 진짜 양성 90명의 5배가 넘습니다. 기저율(유병률)이 양성 결과를 대부분 ‘오경보’로 만드는 것입니다.<br><br>④ 함정<br>· 조건의 방향을 바꿔 90%(또는 95%)라고 답하기.<br>· 분모에서 위양성을 빼고 90÷100=90%로 답하기.<br>· 1%와 0.01, 90%와 0.9를 한 분수 안에서 섞어 쓰기.<br>· 민감도가 높은 검사는 낮은 확률이 나올 수 없다고 생각하기 — 민감도와 기저율 효과는 별개입니다.<br><br>⑤ 루브릭 키워드<br>base rate · prevalence · false positive · sensitivity · natural frequencies · P(A|B) ≠ P(B|A) · Bayes.<br><br>↗ 목표 공대 · VEX 연결: 센서 값이 진짜인지 판정하는 일은 로봇 공학과 의학 검사에서 같은 계산이고, 베이즈 정리는 데이터 과학·의학·AI의 뼈대입니다. 이것을 몇 문장으로 또박또박 설명하는 능력은 면접에서도 빛나는 생각입니다."}, {"q_en": "A game costs $4 to play. You roll a fair six-sided die; a 6 pays $30, anything else pays nothing. (a) What is the expected payout? (b) Is the game fair? What is the expected profit for the player? (c) What payout for a 6 would make the game exactly fair? (d) In Scene 2 with p = 1/6, how often do you wait more than 6 rolls for the first 6?", "q_ko": "(기대값과 공정한 게임 — 4달러에 주사위, 6이 나오면 30달러, ① 기대 지급액, ② 공정한가, ③ 정확히 공정하려면 6의 상금, ④ p=1/6에서 6번 넘게 기다릴 확률)", "a_en": "<b>① (a) Expected payout<\/b><br>E[payout] = (1/6) × 30 + (5/6) × 0 = 30/6 = <u>$5<\/u>.<br><br><b>② (b) Fair or not<\/b><br>Expected profit = expected payout − cost = 5 − 4 = <u>+$1<\/u> per play for the player. The game is <u>not fair<\/u> — it favours the player (the host would lose $1 per play on average).<br><br><b>③ (c) Fair payout<\/b><br>A game is fair when expected payout = cost: (1/6)·P = 4 → P = <u>$24<\/u>. Check: (1/6)×24 = 4, profit 0.<br><br><b>④ (d) Waiting more than 6 rolls<\/b><br>P(X > 6) = P(six misses in a row) = (5/6)^6 = 15,625/46,656 ≈ <u>0.335<\/u>, about <u>33.5%<\/u>. So even though E[X] = 6, about one run in three waits longer than 6 rolls.<br><br><b>⑤ Traps<\/b><br>· Comparing $30 and $4 directly without multiplying by the probability.<br>· “You either win $30 or lose $4, so it is worth it” — the outcomes are not equally likely.<br>· Forgetting the cost in the profit: 5 is the payout, 5 − 4 = 1 is the profit.<br>· Reading E[X] = 6 as “it must happen by 6”.<br><br><b>⑥ Rubric words<\/b><br><u>expected value<\/u>, <u>fair game<\/u>, <u>Σ x·P(x)<\/u>, <u>expected profit<\/u>, <u>(5/6)^6<\/u>, <u>long-run average<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> expected value is how insurers price risk and how engineers decide whether a design is worth its cost. At MIT/Caltech and in IB Math, “fair” always means expected value zero — and the answer is stated as an equation, not a feeling.", "a_ko": "① (a) 기대 지급액<br>E[지급액] = (1/6)×30 + (5/6)×0 = 30/6 = <u>$5<\/u>.<br><br>② (b) 공정한가<br>기대 이익 = 기대 지급액 − 참가비 = 5−4 = <u>+$1<\/u>(참가자에게). <u>공정하지 않습니다<\/u> — 참가자에게 유리합니다(주최자는 한 판에 평균 $1 손해).<br><br>③ (c) 정확히 공정한 상금<br>기대 지급액 = 참가비: (1/6)·P=4 → P=<u>$24<\/u>. 검산: (1/6)×24=4, 이익 0.<br><br>④ (d) 6번을 넘겨 기다릴 확률<br>P(X>6) = P(6번 연속 실패) = (5/6)^6 = 15,625/46,656 ≈ <u>0.335<\/u>, 약 <u>33.5%<\/u>. E[X]=6이어도 세 번 중 한 번은 6번을 넘겨 기다립니다.<br><br>⑤ 함정<br>· 확률을 곱하지 않고 $30과 $4를 바로 비교하기.<br>· ‘30달러를 받거나 4달러를 잃으니 반반’ — 두 결과는 같은 확률이 아닙니다.<br>· 이익에서 참가비 빼는 것을 잊기: 5는 지급액, 5−4=1이 이익.<br>· E[X]=6을 ‘6번 안에 반드시’로 읽기.<br><br>⑥ 루브릭 키워드<br>expected value · fair game · Σ x·P(x) · expected profit · (5/6)^6 · long-run average.<br><br>↗ 목표 공대 · VEX 연결: 기대값은 보험사가 위험을 가격 매기는 방식이고, 공학자가 설계가 비용만큼의 가치가 있는지 판단하는 도구입니다. MIT·칼텍과 IB Math에서 ‘공정’은 언제나 기대값 0을 뜻하며, 답은 느낌이 아니라 식으로 씁니다."}]},
+{"id": "math-similarity-pythag-20261227", "sk": "math", "date": "2026-12-27", "isNew": true, "widget": "scalegeo", "take_ko": "피타고라스는 ‘두 변 위 정사각형을 합치면 빗변 위 정사각형’이라는 넓이의 사실입니다. 닮은 도형은 길이 ×k, 둘레 ×k, 넓이 ×k². 직각삼각형의 빗변에 높이를 내리면 h² = p·q. 넓이에 k를 곱하는 것이 가장 흔한 함정입니다.", "take_en": "Pythagoras is a statement about areas: the two squares on the legs add up to the square on the hypotenuse. Similar shapes scale lengths ×k, perimeters ×k and areas ×k². Dropping the altitude to the hypotenuse gives h² = p·q. Multiplying an area by k instead of k² is the classic trap.", "title_ko": "닮음 · 피타고라스 · 배율 k — 길이·넓이·높이가 함께 변하는 법 (위젯 3장면 · 4문항)", "title_en": "Similarity, Pythagoras & Scale — how k changes lengths, areas and altitudes (3-scene widget · 4 questions)", "sub_ko": "12/27 심화 · a²+b²=c² 세 정사각형 · 닮음 배율 k(넓이 ×k²) · 빗변의 높이 h²=p·q · 4문항 · Python 전수 검산", "sub_en": "Dec 27 deep dive · three squares a²+b²=c² · similar scale k (area ×k²) · altitude h²=p·q · 4 questions · Python-checked", "ctx_ko": "AMC 8 기하 클리닉(닮음 넓이비·피타고라스·반원)을 그림으로 직접 만지는 실험입니다. ① 장면 1 — 직각삼각형 두 변 a·b를 바꾸면 세 변 위 정사각형 a²·b²·c²가 함께 그려지고 a²+b²=c²가 넓이로 보입니다. 6·8·10 같은 피타고라스 세 쌍이면 c가 정수로 딱 떨어집니다. ② 장면 2 — 작은 정사각형 한 변 s와 배율 k를 바꾸면 큰 정사각형의 한 변은 s·k, 단위 정사각형 격자를 세어 본 넓이는 s²·k² — 길이는 k배, 넓이는 k²배. ③ 장면 3 — 빗변에 높이를 내리면 빗변이 a²/c와 b²/c 두 조각으로 나뉘고 h=ab/c, h²=p·q, ½ab=½ch가 한 화면에 보입니다. 세 장면 모두 슬라이더를 움직일 때마다 즉시 다시 그려집니다.", "ctx_en": "This lab makes the AMC 8 geometry clinic (similar area ratios, Pythagoras, semicircles) tangible. ① Scene 1 — change legs a and b and the three squares a², b², c² are drawn on the sides: a² + b² = c² as an area fact. For a Pythagorean triple such as 6-8-10, c is a whole number. ② Scene 2 — change the small square's side s and the scale k: the big side is s·k, and counting unit-square cells gives area s²·k² — lengths ×k, areas ×k². ③ Scene 3 — drop the altitude to the hypotenuse: the hypotenuse splits into a²/c and b²/c, with h = ab/c, h² = p·q and ½ab = ½ch on one screen. Every slider redraws all three scenes instantly.", "vocab": ["Hypotenuse — the side opposite the right angle, the longest side (빗변)", "Pythagorean theorem — a² + b² = c² for a right triangle (피타고라스 정리)", "Pythagorean triple — whole-number sides such as 3-4-5, 6-8-10, 7-24-25 (피타고라스 세 쌍)", "Similar figures — same shape, corresponding angles equal, sides in one ratio k (닮음)", "Scale factor k — every length is multiplied by k (배율 k)", "Area ratio of similar figures = k², perimeter ratio = k (닮음 도형의 넓이비 k²)", "Altitude to the hypotenuse h = ab ÷ c (빗변의 높이)", "Geometric mean — h² = p·q where p and q are the two pieces of the hypotenuse (기하평균)", "Area of a triangle = ½ × base × height — the same triangle gives ½ab = ½ch (삼각형의 넓이)"], "guide": [{"h_ko": "① 피타고라스 — 공식이 아니라 넓이의 등식", "h_en": "① Pythagoras — an area equation, not just a formula", "b_ko": "직각을 낀 두 변 위에 정사각형을 세우면 넓이는 각각 a², b²입니다. 빗변 위 정사각형의 넓이 c²는 두 정사각형을 잘라 붙인 것과 같아서 <b>a² + b² = c²<\/b>. 그래서 c = √(a²+b²)이고, 답은 c²이 아니라 <u>c<\/u>라는 점을 잊지 마세요.<br><br>정수로 떨어지는 세 쌍: 3-4-5, 5-12-13, 6-8-10, 7-24-25, 8-15-17, 9-12-15, 9-40-41. 6-8-10은 3-4-5의 2배입니다.", "b_en": "Squares on the two legs have areas a² and b²; the square on the hypotenuse has area c², equal to the two smaller squares rearranged, so <b>a² + b² = c²<\/b>. Hence c = √(a²+b²) — and the answer is <u>c<\/u>, not c².<br><br>Whole-number triples: 3-4-5, 5-12-13, 6-8-10, 7-24-25, 8-15-17, 9-12-15, 9-40-41. And 6-8-10 is just 3-4-5 doubled."}, {"h_ko": "② 닮음 — 길이는 k, 넓이는 k²", "h_en": "② Similarity — lengths ×k, areas ×k²", "b_ko": "닮은 도형은 모든 대응 변의 길이가 같은 배율 k로 커집니다. 둘레도 길이들의 합이므로 ×k. 그러나 넓이는 가로·세로 <u>두 방향<\/u>으로 커지므로 <b>×k²<\/b>입니다. 한 변 4 → 6(배율 1.5)이면 넓이 16 → 36(×2.25 = 1.5²).<br><br>넓이만 주어졌을 때 배율을 구하려면 <b>제곱근<\/b>을 씁니다: 넓이가 4배 → k = √4 = 2. “넓이 4배니까 길이 4배”가 대표적 함정입니다.", "b_en": "In similar figures every corresponding length is multiplied by the same factor k; the perimeter is a sum of lengths, so ×k. Area grows in <u>two<\/u> directions, so <b>×k²<\/b>. Side 4 → 6 (k = 1.5) gives area 16 → 36 (×2.25 = 1.5²).<br><br>If only the areas are given, take a <b>square root<\/b> to find k: 4 times the area → k = √4 = 2. “Four times the area means four times the sides” is the classic trap."}, {"h_ko": "③ 빗변의 높이 — 닮은 삼각형 세 개", "h_en": "③ Altitude to the hypotenuse — three similar triangles", "b_ko": "직각삼각형 ABC에서 빗변 c에 높이 h를 내리면 빗변은 p와 q 두 조각으로 나뉩니다. 이때 생기는 작은 삼각형 두 개는 원래 삼각형과 모두 닮음입니다. 그 비에서 <b>h² = p·q<\/b>(기하평균), <b>p = a²/c, q = b²/c, h = ab/c<\/b>가 나옵니다.<br><br>넓이를 두 가지로 계산하면 ½ab = ½ch — 같은 넓이를 두 밑변으로 본 것입니다. 6·8·10에서 h = 48/10 = 4.8, p = 3.6, q = 6.4이고 3.6×6.4 = 23.04 = 4.8² ✓.", "b_en": "In right triangle ABC, dropping the altitude h to hypotenuse c splits it into pieces p and q. The two small triangles are both similar to the original. From the ratios come <b>h² = p·q<\/b> (geometric mean), <b>p = a²/c, q = b²/c, h = ab/c<\/b>.<br><br>Two area formulas give ½ab = ½ch — the same area seen with two different bases. For 6-8-10: h = 48/10 = 4.8, p = 3.6, q = 6.4, and 3.6 × 6.4 = 23.04 = 4.8² ✓."}, {"h_ko": "④ 함정과 연결", "h_en": "④ Traps and connections", "b_ko": "· 빗변과 직각을 낀 변을 바꾸기: 사다리 25 ft가 빗변 → 높이 = √(25²−7²).<br>· 넓이에 k를 곱하기 → k².<br>· 넓이비에서 k를 구할 때 제곱근을 잊기.<br>· p와 q를 바꾸기: p는 변 a에 붙은 조각 a²/c.<br>· h = ab/c에서 ½을 넣거나 빼기 — ½ab = ½ch이므로 h = ab/c.<br><br>AMC 8 기하 클리닉, Unit 2 넓이 실험실(분해·공식·타일), 3D 도형(겉넓이·부피)과 같은 뿌리이고, IB Math의 삼각비·좌표기하·벡터 길이로 그대로 이어집니다.", "b_en": "· Swapping the hypotenuse and a leg: for a 25-ft ladder the hypotenuse is 25 → height = √(25²−7²).<br>· Multiplying an area by k → it must be k².<br>· Forgetting the square root when finding k from an area ratio.<br>· Swapping p and q: p is the piece next to leg a, a²/c.<br>· Putting ½ in or out of h = ab/c — since ½ab = ½ch, h = ab/c.<br><br>These are the roots of the AMC 8 geometry clinic, the Unit 2 area lab (decompose, formula, tiles) and 3D shapes (surface area and volume), and they lead directly into IB Math trigonometry, coordinate geometry and vector length."}], "khan": [{"title_ko": "Khan Academy · 8th grade math — Pythagorean theorem · similarity · volume (코스)", "title_en": "Khan Academy · 8th grade math — Pythagorean theorem · similarity · volume (course)", "desc_ko": "피타고라스 정리, 닮음, 넓이·부피 — 이번 카드의 세 장면 전체", "desc_en": "Pythagorean theorem, similarity, area and volume — all three scenes of this card", "url": "https://www.khanacademy.org/math/cc-eighth-grade-math"}, {"title_ko": "Khan Academy · Geometry — area, surface area, circles (코스)", "title_en": "Khan Academy · Geometry — area, surface area, circles (course)", "desc_ko": "도형의 넓이 공식과 복합 도형 — Unit 2 넓이 실험실과 이어서", "desc_en": "Area formulas and composite figures — continues the Unit 2 area lab", "url": "https://www.khanacademy.org/math/geometry-home"}], "youtube": [{"title_ko": "Math Antics — The Pythagorean Theorem (~13분)", "title_en": "Math Antics — The Pythagorean Theorem (~13 min)", "desc_ko": "a²+b²=c²가 넓이의 등식이라는 것을 그림으로 천천히 — 장면 1과 같은 순서", "desc_en": "a²+b²=c² as an area fact, drawn slowly — the same order as Scene 1", "url": "https://www.youtube.com/watch?v=WqhlG3Vakw8"}, {"title_ko": "CA Geometry: Similar triangles 1 (Khan Academy, ~13분)", "title_en": "CA Geometry: Similar triangles 1 (Khan Academy, ~13 min)", "desc_ko": "닮은 삼각형의 대응 변과 비 — 장면 2·3의 근거", "desc_en": "Corresponding sides and ratios in similar triangles — the basis of Scenes 2 and 3", "url": "https://www.youtube.com/watch?v=bWTtHKSEcdI"}], "questions": [{"q_en": "In Scene 3 the legs are a = 6 cm and b = 8 cm, with the right angle between them. (a) Find the hypotenuse c. (b) Find the altitude h to the hypotenuse and the two pieces p and q. (c) Check that h² = p·q and ½ab = ½ch. (d) Which piece is next to leg a?", "q_ko": "(빗변의 높이 — a=6·b=8, ① c, ② 높이 h와 두 조각 p·q, ③ h²=p·q와 ½ab=½ch 확인, ④ 어느 조각이 a에 붙었나)", "a_en": "<b>① (a) Hypotenuse<\/b><br>c² = a² + b² = 36 + 64 = 100 → c = <u>10 cm<\/u> (a 3-4-5 triple ×2).<br><br><b>② (b) Altitude and pieces<\/b><br>h = ab/c = 6×8 ÷ 10 = 48/10 = <u>4.8 cm<\/u>.<br>p = a²/c = 36/10 = <u>3.6 cm<\/u>; q = b²/c = 64/10 = <u>6.4 cm<\/u>. Check p + q = 10 = c ✓.<br><br><b>③ (c) Checks<\/b><br>h² = 4.8² = 23.04 and p·q = 3.6 × 6.4 = 23.04 ✓.<br>½ab = ½ × 6 × 8 = 24 cm² and ½ch = ½ × 10 × 4.8 = 24 cm² ✓.<br><br><b>④ (d) Which piece<\/b><br>p = a²/c = 3.6 cm is the piece of the hypotenuse next to leg a (the foot H lies on the side of a). The larger leg b is next to the larger piece q = 6.4 cm.<br><br><b>⑤ Traps<\/b><br>· Finding c = 14 (adding 6 + 8) or √(6+8).<br>· Taking h = ab = 48 (forgetting ÷ c) or h = c/2 = 5 (only true in an isosceles right triangle).<br>· Swapping p and q (p belongs to a, q to b).<br>· Using 24 as an answer to the altitude.<br><br><b>⑥ Rubric words<\/b><br><u>Pythagorean theorem<\/u>, <u>hypotenuse<\/u>, <u>altitude<\/u>, <u>similar triangles<\/u>, <u>geometric mean<\/u>, <u>h² = p·q<\/u>, <u>area of a triangle<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> the altitude-to-hypotenuse ratios are the elementary proof behind right-triangle trigonometry (sin, cos, tan) in IB Math, and ½ch is how engineers decompose sloped structures into triangles.", "a_ko": "① (a) 빗변<br>c² = 6²+8² = 36+64 = 100 → c = <u>10 cm<\/u> (3-4-5의 2배).<br><br>② (b) 높이와 두 조각<br>h = ab/c = 6×8÷10 = 48/10 = <u>4.8 cm<\/u>.<br>p = a²/c = 36/10 = <u>3.6 cm<\/u>, q = b²/c = 64/10 = <u>6.4 cm<\/u>. 검산: p+q = 10 = c ✓.<br><br>③ (c) 확인<br>h² = 4.8² = 23.04, p·q = 3.6×6.4 = 23.04 ✓.<br>½ab = ½×6×8 = 24 cm², ½ch = ½×10×4.8 = 24 cm² ✓.<br><br>④ (d) 어느 조각인가<br>p = a²/c = 3.6 cm가 변 a에 붙은 조각입니다(수선의 발 H가 a 쪽). 큰 변 b에는 큰 조각 q = 6.4 cm가 붙습니다.<br><br>⑤ 함정<br>· c = 6+8 = 14 또는 √(6+8)으로 답하기.<br>· h = ab = 48(÷c 누락) 또는 h = c/2 = 5(이등변 직각삼각형에서만 맞음).<br>· p와 q를 바꾸기(p는 a, q는 b).<br>· 높이로 24를 답하기.<br><br>⑥ 루브릭 키워드<br>Pythagorean theorem · hypotenuse · altitude · similar triangles · geometric mean · h² = p·q · area of a triangle.<br><br>↗ 목표 공대 · VEX 연결: 빗변의 높이 비는 IB Math의 직각삼각형 삼각비(sin·cos·tan)가 나오는 기본 증명이고, ½ch는 경사 구조를 삼각형으로 나눠 계산하는 공학의 방식입니다."}, {"q_en": "Triangles P and Q are similar. A side of P is 9 cm and the matching side of Q is 15 cm. (a) What is the scale factor from P to Q? (b) The area of P is 36 cm². Find the area of Q. (c) A student writes 36 × 5/3 = 60 cm². What went wrong? (d) The perimeter of P is 28 cm. What is the perimeter of Q?", "q_ko": "(닮음 배율 — 한 변 9→15, ① 배율 k, ② P 넓이 36일 때 Q 넓이, ③ 36×5/3=60의 오류, ④ 둘레 28일 때 Q의 둘레)", "a_en": "<b>① (a) Scale factor<\/b><br>k = 15 ÷ 9 = <u>5/3<\/u> ≈ 1.667.<br><br><b>② (b) Area of Q<\/b><br>The area ratio is k² = (5/3)² = 25/9. Area of Q = 36 × 25/9 = <u>100 cm²<\/u>.<br><br><b>③ (c) What went wrong<\/b><br>36 × 5/3 = 60 multiplies the <u>area<\/u> by the linear scale factor k. Area grows in two directions (length × width), so it must be multiplied by k² = 25/9. The correct factor 25/9 gives 100, not 60.<br><br><b>④ (d) Perimeter of Q<\/b><br>The perimeter is a sum of lengths, so it scales by k: 28 × 5/3 = <u>140/3 ≈ 46.7 cm<\/u>. (Check: if the sides were 9-… scaled by 5/3, each side ×5/3.)<br><br><b>⑤ Traps<\/b><br>· Multiplying area by k (60) instead of k² (100).<br>· Using 15 − 9 = 6 as an additive “scale”.<br>· Scaling perimeter by k² (28 × 25/9).<br>· Mixing up which triangle is the “before”: 36 × (3/5)² = 12.96 is the other direction.<br><br><b>⑥ Rubric words<\/b><br><u>similar<\/u>, <u>scale factor<\/u>, <u>corresponding sides<\/u>, <u>area ratio = k²<\/u>, <u>perimeter ratio = k<\/u>, <u>proportional<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> models, maps and engineering drawings are similar figures — reading a scale drawing's area correctly is the same k² rule. IB Math physics (scale models) and geometry use it constantly.", "a_ko": "① (a) 배율 k<br>k = 15÷9 = <u>5/3<\/u> ≈ 1.667.<br><br>② (b) Q의 넓이<br>넓이비 = k² = (5/3)² = 25/9. Q의 넓이 = 36×25/9 = <u>100 cm²<\/u>.<br><br>③ (c) 36×5/3=60의 오류<br>36×5/3=60은 <u>넓이<\/u>에 길이의 배율 k를 곱한 것입니다. 넓이는 가로·세로 두 방향으로 커지므로 k² = 25/9를 곱해야 합니다. 올바른 계수 25/9로 100이 나옵니다.<br><br>④ (d) Q의 둘레<br>둘레는 길이의 합이므로 k배: 28×5/3 = <u>140/3 ≈ 46.7 cm<\/u>.<br><br>⑤ 함정<br>· 넓이에 k를 곱하기(60) — k²을 곱해야 100.<br>· 15−9 = 6을 배율로 쓰기.<br>· 둘레에 k²을 곱하기(28×25/9).<br>· 어느 쪽이 ‘전’인지 헷갈려 36×(3/5)² = 12.96으로 답하기.<br><br>⑥ 루브릭 키워드<br>similar · scale factor · corresponding sides · area ratio = k² · perimeter ratio = k · proportional.<br><br>↗ 목표 공대 · VEX 연결: 모형·지도·설계도는 모두 닮은 도형입니다 — 축척 도면의 넓이를 읽는 일이 곧 k² 법칙입니다. IB Math 물리(축소 모형)와 기하에서 계속 씁니다."}, {"q_en": "A 25-ft ladder leans against a wall with its foot 7 ft from the wall. (a) How high up the wall does it reach? (b) A smaller 10-ft ladder is set at the same angle. How high does it reach, and how far is its foot from the wall? (c) Which side of the triangle is the hypotenuse, and which pair of facts did you use?", "q_ko": "(사다리 — 25 ft·밑 7 ft, ① 벽 높이, ② 같은 각도의 10 ft 사다리의 높이와 밑 거리, ③ 빗변은 어느 변이며 어떤 두 사실을 썼나)", "a_en": "<b>① (a) Height<\/b><br>The ladder is the hypotenuse (25), the wall height x and the 7-ft base are the legs:<br>x² + 7² = 25² → x² = 625 − 49 = 576 → x = <u>24 ft<\/u> (the 7-24-25 triple).<br><br><b>② (b) The 10-ft ladder at the same angle<\/b><br>Same angle → the two triangles are <u>similar<\/u> (AA). Scale factor from 25 to 10 is k = 10/25 = 2/5:<br>height = 24 × 2/5 = <u>9.6 ft<\/u>; base = 7 × 2/5 = <u>2.8 ft<\/u>.<br>Check: 2.8² + 9.6² = 7.84 + 92.16 = 100 = 10² ✓.<br><br><b>③ (c) Hypotenuse and facts<\/b><br>The ladder is opposite the right angle (between wall and ground), so it is the hypotenuse. I used (1) the <u>Pythagorean theorem<\/u> to get the height, and (2) <u>similar triangles<\/u> (same angle → corresponding sides proportional) to scale to the 10-ft ladder.<br><br><b>④ Traps<\/b><br>· Treating 25 as a leg: √(25² + 7²) — the ladder is the hypotenuse.<br>· Subtracting 25 − 7 = 18 (lengths are not additive here).<br>· Scaling the height by 10 − 25 (subtracting) instead of multiplying by 2/5.<br>· Mixing sides: the 7-ft base scales to 2.8 ft, not to 24 × … .<br><br><b>⑤ Rubric words<\/b><br><u>Pythagorean theorem<\/u>, <u>hypotenuse<\/u>, <u>similar triangles<\/u>, <u>scale factor<\/u>, <u>corresponding sides<\/u>, <u>same angle (AA)<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> ladders, ramps and robot lifts are all similar right triangles: the angle (slope) is fixed and the lengths scale. This is the geometry behind the Unit 3 rate card (slope = rise ÷ run) and IB Math trigonometry.", "a_ko": "① (a) 높이<br>사다리가 빗변(25), 벽 높이 x와 밑 7 ft가 직각을 낀 두 변입니다:<br>x²+7²=25² → x²=625−49=576 → x=<u>24 ft<\/u> (7-24-25 세 쌍).<br><br>② (b) 같은 각도의 10 ft 사다리<br>각이 같으면 두 삼각형은 <u>닮음<\/u>(AA). 25 → 10의 배율 k = 10/25 = 2/5:<br>높이 = 24×2/5 = <u>9.6 ft<\/u>, 밑 = 7×2/5 = <u>2.8 ft<\/u>.<br>검산: 2.8²+9.6² = 7.84+92.16 = 100 = 10² ✓.<br><br>③ (c) 빗변과 사용한 사실<br>사다리는 벽과 바닥이 만드는 직각의 맞은편이므로 빗변입니다. (1) <u>피타고라스 정리<\/u>로 높이를 구했고, (2) <u>닮은 삼각형<\/u>(같은 각 → 대응 변의 비가 같음)으로 10 ft 사다리에 비례를 적용했습니다.<br><br>④ 함정<br>· 25를 직각을 낀 변으로 보기: √(25²+7²) — 사다리는 빗변.<br>· 25−7=18로 빼기(길이는 이렇게 더하고 빼지 않습니다).<br>· 높이에 10−25(빼기)를 적용하기 — 2/5를 곱해야.<br>· 변이 뒤섞이기: 7 ft 밑은 2.8 ft가 됩니다.<br><br>⑤ 루브릭 키워드<br>Pythagorean theorem · hypotenuse · similar triangles · scale factor · corresponding sides · same angle (AA).<br><br>↗ 목표 공대 · VEX 연결: 사다리·경사로·로봇 리프트는 모두 닮은 직각삼각형입니다 — 각(기울기)이 같으면 길이가 비례합니다. Unit 3 기울기 카드(기울기 = 세로÷가로)와 IB Math 삼각비의 배경이 바로 이 기하입니다."}, {"q_en": "Rectangle A is 4 cm by 6 cm. (a) Find its perimeter and area. (b) Rectangle B is similar to A and has perimeter 50 cm. Find the scale factor and the area of B. (c) Rectangle C is similar to A and has area 96 cm². Find the scale factor and the perimeter of C. (d) Why does doubling every side multiply the area by 4, not 2?", "q_ko": "(닮은 직사각형 — 4×6, ① 둘레·넓이, ② B 둘레 50일 때 배율·넓이, ③ C 넓이 96일 때 배율·둘레, ④ 변을 2배 하면 넓이가 4배인 이유)", "a_en": "<b>① (a) Rectangle A<\/b><br>Perimeter = 2(4 + 6) = <u>20 cm<\/u>; area = 4 × 6 = <u>24 cm²<\/u>.<br><br><b>② (b) Rectangle B (perimeter 50)<\/b><br>k = 50 ÷ 20 = <u>2.5<\/u>. Area ratio = k² = 2.5² = 6.25 → area = 24 × 6.25 = <u>150 cm²<\/u>.<br>Check with sides: 4×2.5 = 10, 6×2.5 = 15 → 10×15 = 150 ✓.<br><br><b>③ (c) Rectangle C (area 96)<\/b><br>Area ratio = 96 ÷ 24 = 4 → k = √4 = <u>2<\/u> (take the square root!). Perimeter = 20 × 2 = <u>40 cm<\/u>.<br>Check: sides 8 and 12 → 2(8+12) = 40 ✓, area 96 ✓.<br><br><b>④ (d) Why 4, not 2<\/b><br>Area = length × width, and doubling the sides doubles <u>both<\/u> length and width: 2 × 2 = 4. A 2×2 grid of the original rectangle fits inside, so the area is 4 copies of the original.<br><br><b>⑤ Traps<\/b><br>· k = 50 − 20 or 50 ÷ 10 (using one side).<br>· Area × k = 60, or × k² for the wrong direction.<br>· Forgetting the square root in (c) and saying k = 4 → perimeter 80.<br>· “Doubling the sides doubles the area.”<br><br><b>⑥ Rubric words<\/b><br><u>similar<\/u>, <u>scale factor<\/u>, <u>perimeter ratio k<\/u>, <u>area ratio k²<\/u>, <u>square root<\/u>, <u>corresponding dimensions<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> field and arena areas, robot chassis plates and map scales all scale as k² — “double the wheelbase, four times the footprint”. This is the quantitative reasoning MIT asks for in engineering problems.", "a_ko": "① (a) 직사각형 A<br>둘레 = 2(4+6) = <u>20 cm<\/u>, 넓이 = 4×6 = <u>24 cm²<\/u>.<br><br>② (b) B — 둘레 50<br>k = 50÷20 = <u>2.5<\/u>. 넓이비 = k² = 2.5² = 6.25 → 넓이 = 24×6.25 = <u>150 cm²<\/u>.<br>검산: 변 4×2.5=10, 6×2.5=15 → 10×15=150 ✓.<br><br>③ (c) C — 넓이 96<br>넓이비 = 96÷24 = 4 → k = √4 = <u>2<\/u> (제곱근!). 둘레 = 20×2 = <u>40 cm<\/u>.<br>검산: 변 8과 12 → 2(8+12)=40 ✓, 넓이 96 ✓.<br><br>④ (d) 2배가 아니라 4배인 이유<br>넓이 = 가로×세로이고 변을 2배 하면 가로·세로 <u>둘 다<\/u> 2배: 2×2=4. 원래 직사각형이 2×2 격자로 4개 들어갑니다.<br><br>⑤ 함정<br>· k = 50−20 또는 50÷10으로 구하기.<br>· 넓이 ×k = 60, 또는 반대 방향으로 k²을 곱하기.<br>· (c)에서 제곱근을 잊고 k=4 → 둘레 80으로 답하기.<br>· ‘변을 2배 하면 넓이도 2배’.<br><br>⑥ 루브릭 키워드<br>similar · scale factor · perimeter ratio k · area ratio k² · square root · corresponding dimensions.<br><br>↗ 목표 공대 · VEX 연결: 경기장·필드 넓이, 로봇 섀시 판, 지도의 축척은 모두 k²로 커집니다 — ‘휠베이스 2배면 바닥 면적 4배’. MIT가 공학 문제에서 요구하는 정량적 추론이 바로 이것입니다."}]},
+{"id": "sci-motion-graph-lab-20261227", "sk": "science", "date": "2026-12-27", "isNew": true, "widget": "motionlab", "take_ko": "x–t 그래프의 기울기는 속도, v–t 그래프의 아래 면적은 이동 거리입니다. 속도가 변하면 v–t 면적은 직사각형 + 삼각형이 되어 x = v₀t + ½at²이 나옵니다. 실험에서는 한 번에 하나만 바꾸고(F 또는 m), 나머지는 통제해야 합니다.", "take_en": "The slope of an x–t graph is speed; the area under a v–t graph is distance. When speed changes, the v–t area is a rectangle plus a triangle — that is where x = v₀t + ½at² comes from. In an experiment change one variable at a time (F or m) and control the rest.", "title_ko": "운동 그래프 · 공정한 시험 — 기울기·면적·F=ma (위젯 3장면 · 4문항)", "title_en": "Motion Graphs & Fair Tests — slope, area and F = ma (3-scene widget · 4 questions)", "sub_ko": "12/27 심화 · 등속 x=v·t · 등가속 x=v₀t+½at² · v–t 면적=거리 · 독립·종속·통제 변인 · 4문항 · Python 전수 검산", "sub_en": "Dec 27 deep dive · constant v · constant acceleration · area = distance · independent / dependent / controlled variables · 4 questions · Python-checked", "ctx_ko": "MYP Science의 ‘탐구 설계’(독립·종속·통제 변인)와 수학의 ‘기울기 = 단위 비율’을 한 화면에 묶은 실험입니다. ① 장면 1 — 속도 v와 시간 t를 바꾸면 x–t는 기울기 v인 직선, v–t는 높이 v인 수평선이 되고 아래 색칠한 직사각형이 이동 거리 v·t입니다. ② 장면 2 — 가속도 a·처음 속도 v₀·시간 t를 바꾸면 x–t는 포물선, v–t는 오르는 직선이 됩니다. x–t의 접선 기울기가 그 순간의 속도 v = v₀+at이고, v–t 아래 면적(직사각형+삼각형)이 이동 거리 v₀t+½at²과 같아집니다. ▶ 버튼으로 시간을 흘려 볼 수 있습니다(모션 최소화 설정에서는 멈춤). ③ 장면 3 — 질량 m만 바꾸고 힘 F를 고정하면 a=F/m 곡선이 아래로 휩니다. ‘힘도 같이 키우기’로 바꾸면 a=F로 평평해져 질량의 효과가 가려집니다 — 통제 변인의 중요성을 직접 보여 줍니다.", "ctx_en": "This lab ties MYP Science inquiry design (independent, dependent and controlled variables) to the math of slope as a unit rate. ① Scene 1 — change speed v and time t: x–t is a straight line with slope v, v–t is a flat line at height v, and the shaded rectangle under it is the distance v·t. ② Scene 2 — change acceleration a, initial speed v₀ and time t: x–t becomes a curve, v–t a rising line. The tangent slope of x–t is the instantaneous speed v = v₀ + at, and the area under v–t (rectangle + triangle) equals the displacement v₀t + ½at². The ▶ button runs time for you (paused when reduced motion is on). ③ Scene 3 — change only mass m and keep force F fixed: the curve a = F/m bends down. Switch to “force grows too” and the line becomes flat at a = F, hiding the effect of mass — controlled variables in action.", "vocab": ["Independent variable — the one you change (독립 변인)", "Dependent variable — the one you measure (종속 변인)", "Controlled variable — kept the same in every trial (통제 변인)", "Fair test — change one variable, control everything else (공정한 시험)", "Speed v = distance ÷ time; slope of an x–t graph (속도, x–t 기울기)", "Acceleration a = Δv ÷ Δt; slope of a v–t graph (가속도, v–t 기울기)", "Distance = area under a v–t graph (v–t 아래 면적 = 이동 거리)", "x = v₀t + ½at² and v = v₀ + at (등가속도 공식)", "Newton’s second law F = ma → a = F ÷ m (뉴턴의 제2법칙)", "Inverse proportion — doubling m halves a when F is fixed (반비례)"], "guide": [{"h_ko": "① 두 그래프 — 기울기와 면적", "h_en": "① Two graphs — slope and area", "b_ko": "위치–시간(x–t) 그래프에서 <b>기울기 = 속도<\/b>입니다. 가로축이 시간, 세로축이 위치이므로 기울기 = 세로 변화 ÷ 가로 변화 = m ÷ s = m/s — 속도의 단위입니다. 속도–시간(v–t) 그래프에서 <b>아래 면적 = 이동 거리<\/b>입니다: 가로(s) × 세로(m/s) = m.<br><br>등속이면 x–t는 직선, v–t는 수평선이고 직사각형 넓이 v·t가 거리입니다. 등가속이면 x–t는 곡선(포물선), v–t는 직선이고 면적은 직사각형(v₀·t) + 삼각형(½·a·t²) = v₀t + ½at².", "b_en": "On a position–time (x–t) graph the <b>slope is the speed<\/b>: vertical change ÷ horizontal change = m ÷ s = m/s. On a velocity–time (v–t) graph the <b>area under the line is the distance<\/b>: s × m/s = m.<br><br>At constant speed x–t is a line and v–t is horizontal; the rectangle v·t is the distance. At constant acceleration x–t is a curve (a parabola) and v–t is a line; the area is the rectangle v₀·t plus the triangle ½·a·t² = v₀t + ½at²."}, {"h_ko": "② 곡선의 기울기 = 접선, 그 순간의 속도", "h_en": "② Slope of a curve = tangent = instantaneous speed", "b_ko": "x–t가 곡선이면 “기울기”는 한 점에서의 <u>접선<\/u>의 기울기입니다. 그 값이 그 순간의 속도 v = v₀ + at입니다. v–t 직선의 기울기는 가속도 a = Δv ÷ Δt.<br><br>이 ‘기울기와 면적이 서로를 낳는’ 관계가 미적분의 씨앗입니다: 위치를 미분하면 속도, 속도를 적분하면 위치. 9.8 m/s² 자유낙하도 같은 공식 — v = 9.8t, x = ½·9.8·t² = 4.9t².", "b_en": "When x–t is curved, the slope at a point is the slope of the <u>tangent<\/u> there — the instantaneous speed v = v₀ + at. The slope of the v–t line is the acceleration a = Δv ÷ Δt.<br><br>This “slope and area produce each other” relation is the seed of calculus: differentiating position gives velocity; integrating velocity gives position. Free fall at 9.8 m/s² uses the same formulas: v = 9.8t, x = ½·9.8·t² = 4.9t²."}, {"h_ko": "③ 공정한 시험 — 한 번에 하나만 바꾼다", "h_en": "③ Fair test — change one variable at a time", "b_ko": "F = ma에서 힘 F를 일정하게 두고 질량 m만 바꾸면 a = F ÷ m — 질량이 2배면 가속도는 절반(반비례). 질량을 바꾸는 시험이라면 힘은 모든 시험에서 똑같아야 합니다(같은 눈금까지 당긴 용수철, 같은 발사기, 같은 수레, 같은 바닥).<br><br>질량이 커질 때 힘도 같이 커지면 두 변인이 섞여(교란) a가 그대로 — ‘질량은 가속도에 영향 없다’는 틀린 결론이 나옵니다. 결론은 측정값으로만, 여러 번 반복한 평균으로 씁니다.", "b_en": "In F = ma, hold the force F fixed and change only mass m: a = F ÷ m — double the mass, halve the acceleration (inverse proportion). If mass is your variable, the force must be identical in every trial (spring pulled to the same mark, same launcher, same cart, same track).<br><br>If the force grows along with the mass, two variables are mixed (confounded) and a stays the same — leading to the false conclusion “mass does not affect acceleration”. Conclusions come only from measured values, averaged over repeated trials."}, {"h_ko": "④ 함정과 연결", "h_en": "④ Traps and connections", "b_ko": "· 등속이 아닌데 거리 = 속도×시간으로 계산하기 → v–t 면적(사다리꼴)로.<br>· 자유낙하에서 ½을 빠뜨려 x = v·t = 9.8·t²로 답하기 → 4.9t².<br>· 위치–시간과 속도–시간 그래프를 바꿔 읽기.<br>· 질량은 종속 변인, 힘은 독립 변인으로 이름 붙이기 → 바꾸는 것/재는 것/고정한 것을 구분.<br>· 시험 1회로 결론 내리기 → 반복과 평균.<br><br>Unit 3 ‘기울기·변화율’ 카드(기울기 = 단위 비율), Criterion B 실험 설계 카드, 화요일 VEX 주행 시험(속도 = πd ÷ 기어비)과 같은 도구입니다.", "b_en": "· Using distance = speed × time when speed is not constant → use the area under v–t (a trapezoid).<br>· Dropping ½ in free fall and answering 9.8t² → it is 4.9t².<br>· Mixing up position–time and velocity–time graphs.<br>· Naming mass the dependent variable or force the independent one → separate what changes, what is measured, what is held fixed.<br>· Concluding from a single trial → repeat and average.<br><br>The same tools as the Unit 3 slope card (slope = unit rate), the Criterion B experimental design card, and VEX driving tests (speed = πd ÷ gear ratio)."}], "khan": [{"title_ko": "Khan Academy · Newton’s second law — middle school physics (영상, 9:17)", "title_en": "Khan Academy · Newton’s second law — middle school physics (video, 9:17)", "desc_ko": "독립·종속·통제 변인으로 F=ma를 시험하는 실제 실험 — 장면 3과 같은 설계", "desc_en": "Testing F = ma with independent, dependent and controlled variables — the design of Scene 3", "url": "https://www.khanacademy.org/science/ms-physics/x1baed5db7c1bb50b:motion-and-forces/x1baed5db7c1bb50b:connecting-motion-and-forces/v/newtons-second-law"}, {"title_ko": "Khan Academy · The scientific method & variables (읽기)", "title_en": "Khan Academy · The scientific method & variables (article)", "desc_ko": "변인의 종류와 공정한 시험 — Criterion B 설계 카드와 같은 내용", "desc_en": "Variable types and fair tests — same content as the Criterion B design card", "url": "https://www.khanacademy.org/science/biology/intro-to-biology/science-of-biology/a/the-science-of-biology"}], "youtube": [{"title_ko": "Newton’s second law | Khan Academy (~9분)", "title_en": "Newton’s second law | Khan Academy (~9 min)", "desc_ko": "같은 힘으로 질량을 바꾸면 가속도가 어떻게 변하는지 그래프로 보여 주는 영상", "desc_en": "Changing mass with a fixed force and watching acceleration on a v–t graph", "url": "https://www.youtube.com/watch?v=EwGGh1dC3kQ"}, {"title_ko": "The Scientific Method (Crash Course Biology #2, ~13분)", "title_en": "The Scientific Method (Crash Course Biology #2, ~13 min)", "desc_ko": "질문 → 가설 → 변인 → 결론 — 통제 변인이 왜 중요한지", "desc_en": "Question → hypothesis → variables → conclusion — why controlled variables matter", "url": "https://www.youtube.com/watch?v=xOLcZMw0hd4"}], "questions": [{"q_en": "A car moves at a constant 6 m/s for 8 s, then speeds up steadily from 6 m/s to 14 m/s in 4 s. (a) How far does it travel at constant speed? (b) What is its acceleration in the second part? (c) How far does it travel during those 4 s? Show it two ways. (d) Describe the v–t graph and say what the total area means.", "q_ko": "(등속과 등가속 — 6 m/s로 8초, 그 뒤 4초 동안 6→14 m/s, ① 등속 거리, ② 가속도, ③ 4초 동안 거리 두 가지 방법, ④ v–t 그래프와 전체 넓이의 의미)", "a_en": "<b>① (a) Constant speed<\/b><br>Distance = v × t = 6 × 8 = <u>48 m<\/u> (rectangle under the flat v–t line).<br><br><b>② (b) Acceleration<\/b><br>a = Δv ÷ Δt = (14 − 6) ÷ 4 = 8 ÷ 4 = <u>2 m/s²<\/u>.<br><br><b>③ (c) Distance in the 4 s — two ways<\/b><br>Way 1, trapezoid area: ½(6 + 14) × 4 = ½ × 20 × 4 = <u>40 m<\/u>.<br>Way 2, rectangle + triangle: 6 × 4 + ½ × 4 × (14 − 6) = 24 + 16 = <u>40 m<\/u> ✓.<br>Also x = v₀t + ½at² = 6×4 + ½×2×16 = 24 + 16 = 40 m.<br><br><b>④ (d) The v–t graph<\/b><br>Horizontal line at 6 m/s from t = 0 to 8 s; then a straight line rising from (8, 6) to (12, 14). The total area = 48 + 40 = <u>88 m<\/u>, the total distance travelled.<br><br><b>⑤ Traps<\/b><br>· Using distance = speed × time for the speeding-up part: 14 × 4 = 56 m (too much).<br>· Averaging speeds wrongly: (6 + 14)/2 = 10 m/s is right only because acceleration is constant; then 10 × 4 = 40 m ✓.<br>· Forgetting that the 8 s and 4 s parts add.<br>· Reading the slope of the flat part as zero acceleration — yes, that part is a = 0.<br><br><b>⑥ Rubric words<\/b><br><u>constant speed<\/u>, <u>acceleration = Δv ÷ Δt<\/u>, <u>area under the v–t graph<\/u>, <u>trapezoid<\/u>, <u>v = v₀ + at<\/u>, <u>x = v₀t + ½at²<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> the area of a v–t graph is how engineers get stopping distance and how VEX autonomous routines are timed. In IB Physics, “distance is the area under v–t” is a standard criterion.", "a_ko": "① (a) 등속 거리<br>거리 = v×t = 6×8 = <u>48 m<\/u> (v–t의 수평선 아래 직사각형).<br><br>② (b) 가속도<br>a = Δv÷Δt = (14−6)÷4 = 8÷4 = <u>2 m/s²<\/u>.<br><br>③ (c) 4초 동안의 거리 — 두 가지 방법<br>방법 1, 사다리꼴 넓이: ½(6+14)×4 = ½×20×4 = <u>40 m<\/u>.<br>방법 2, 직사각형+삼각형: 6×4 + ½×4×(14−6) = 24+16 = <u>40 m<\/u> ✓.<br>x = v₀t+½at² = 6×4+½×2×16 = 24+16 = 40 m.<br><br>④ (d) v–t 그래프<br>t=0~8 s는 6 m/s 수평선, 그 뒤 (8,6)→(12,14)로 오르는 직선. 전체 넓이 = 48+40 = <u>88 m<\/u> — 총 이동 거리.<br><br>⑤ 함정<br>· 가속 구간에 거리=속도×시간를 써서 14×4=56 m로 답하기(과대).<br>· 평균 속도 (6+14)/2=10 m/s는 가속도가 일정해서 맞고, 10×4=40 m ✓.<br>· 8초 구간과 4초 구간을 합하는 것을 잊기.<br>· 수평 구간의 기울기를 가속도로 착각하기 — 그 구간은 a=0.<br><br>⑥ 루브릭 키워드<br>constant speed · acceleration = Δv ÷ Δt · area under the v–t graph · trapezoid · v = v₀ + at · x = v₀t + ½at².<br><br>↗ 목표 공대 · VEX 연결: v–t 그래프의 면적은 공학자가 제동 거리를 구하는 방식이고, VEX 자율 주행 시간을 정하는 도구입니다. IB Physics에서 ‘거리 = v–t 아래 면적’은 기준 항목입니다."}, {"q_en": "An object is dropped from rest and falls with constant acceleration 9.8 m/s² (ignore air resistance). (a) How fast is it falling after 3 s? (b) How far has it fallen in 3 s? (c) How far in the first second? Why isn’t the 3-second distance 3 times the 1-second distance? (d) What does the slope of the v–t graph represent?", "q_ko": "(자유낙하 — 9.8 m/s², ① 3초 뒤 속도, ② 3초 동안 거리, ③ 첫 1초 거리와 3배가 아닌 이유, ④ v–t 기울기의 의미)", "a_en": "<b>① (a) Speed after 3 s<\/b><br>v = v₀ + at = 0 + 9.8 × 3 = <u>29.4 m/s<\/u>.<br><br><b>② (b) Distance in 3 s<\/b><br>x = ½at² = ½ × 9.8 × 3² = ½ × 9.8 × 9 = <u>44.1 m<\/u>.<br>(Area of the triangle under v–t: ½ × 3 × 29.4 = 44.1 ✓.)<br><br><b>③ (c) First second and why not 3×<\/b><br>First second: ½ × 9.8 × 1² = <u>4.9 m<\/u>.<br>44.1 ÷ 4.9 = <u>9<\/u>, not 3 — the distance grows with the <u>square<\/u> of time (t²), because the triangle’s area depends on both the base (t) and the height (at). In 3 s the object is also moving much faster during the later seconds.<br><br><b>④ (d) Slope of v–t<\/b><br>The slope = Δv ÷ Δt = 9.8 m/s ÷ 1 s = <u>9.8 m/s²<\/u> — the acceleration (constant, so the graph is a straight line).<br><br><b>⑤ Traps<\/b><br>· Distance = v × t = 29.4 × 3 = 88.2 m (forgetting ½ — this treats the speed as constant at its final value).<br>· Saying “3 times as far” (that would be for constant speed).<br>· Using x = ½at = 14.7 (missing t²).<br>· Units: 9.8 m/s² not 9.8 m/s.<br><br><b>⑥ Rubric words<\/b><br><u>free fall<\/u>, <u>constant acceleration<\/u>, <u>v = at<\/u>, <u>x = ½at²<\/u>, <u>distance ∝ t²<\/u>, <u>slope of v–t = acceleration<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> free fall is the cleanest constant-acceleration model — the same quadratic the Unit 2 algebra and the motion lab use. Engineers use it for drop tests and impact speeds; IB Physics opens with exactly this graph.", "a_ko": "① (a) 3초 뒤 속도<br>v = v₀+at = 0+9.8×3 = <u>29.4 m/s<\/u>.<br><br>② (b) 3초 동안 거리<br>x = ½at² = ½×9.8×3² = ½×9.8×9 = <u>44.1 m<\/u>.<br>(v–t 삼각형 넓이: ½×3×29.4 = 44.1 ✓.)<br><br>③ (c) 첫 1초와 3배가 아닌 이유<br>첫 1초: ½×9.8×1² = <u>4.9 m<\/u>.<br>44.1÷4.9 = <u>9<\/u>, 3배가 아닙니다 — 거리는 시간의 <u>제곱<\/u>(t²)에 비례합니다. 삼각형 넓이가 밑변(t)과 높이(at) 둘 다에 달려 있기 때문이고, 3초 동안은 뒤쪽 초에 물체가 훨씬 빠릅니다.<br><br>④ (d) v–t 기울기<br>기울기 = Δv÷Δt = 9.8 m/s ÷ 1 s = <u>9.8 m/s²<\/u> — 가속도(일정하므로 직선).<br><br>⑤ 함정<br>· 거리 = v×t = 29.4×3 = 88.2 m(½ 누락 — 속도를 마지막 값으로 일정하게 본 것).<br>· ‘3배 멀리’(등속일 때만 참).<br>· x = ½at = 14.7(t² 누락).<br>· 단위: 9.8 m/s²이지 9.8 m/s가 아님.<br><br>⑥ 루브릭 키워드<br>free fall · constant acceleration · v = at · x = ½at² · distance ∝ t² · slope of v–t = acceleration.<br><br>↗ 목표 공대 · VEX 연결: 자유낙하는 가장 깨끗한 등가속 모델 — Unit 2 대수와 운동 실험실이 쓰는 같은 이차식입니다. 공학자는 낙하 시험과 충격 속도에 쓰고, IB Physics는 바로 이 그래프로 시작합니다."}, {"q_en": "Students test how mass affects acceleration. They use the same cart on the same track and pull it with a spring stretched to the same mark each time. Masses 1 kg, 2 kg, 3 kg give accelerations 6, 3, 2 m/s². (a) Name the independent, dependent and controlled variables. (b) What force did the spring supply? (c) Write the equation relating a and m and predict a for 4 kg. (d) Another group stretches the spring more for heavier masses. Why can’t they conclude “mass does not affect acceleration”?", "q_ko": "(공정한 시험 — 같은 수레·같은 용수철 눈금, 1·2·3 kg → 6·3·2 m/s², ① 독립·종속·통제 변인, ② 용수철의 힘, ③ a와 m의 관계식과 4 kg 예측, ④ 힘도 같이 키운 팀이 ‘질량은 영향 없다’고 결론 내릴 수 없는 이유)", "a_en": "<b>① (a) Variables<\/b><br>Independent (changed): <u>mass m<\/u>. Dependent (measured): <u>acceleration a<\/u>. Controlled (kept the same): the <u>force<\/u> (same spring stretch), the cart, the track and surface, the release method, and the number of trials.<br><br><b>② (b) Force<\/b><br>F = ma for each trial: 1×6 = 6 N; 2×3 = 6 N; 3×2 = 6 N → the spring supplied a constant <u>6 N<\/u>.<br><br><b>③ (c) Equation and prediction<\/b><br>a = F ÷ m = 6 ÷ m. For m = 4 kg: a = 6 ÷ 4 = <u>1.5 m/s²<\/u>. The pattern is <u>inverse proportion<\/u>: doubling the mass halves the acceleration (6 → 3 → 2).<br><br><b>④ (d) The other group’s mistake<\/b><br>They changed <u>two<\/u> variables at once — mass and force. If the force grows in proportion to the mass, then a = F ÷ m stays constant. The flat line does not show “mass has no effect”; it shows a <u>confounded<\/u> experiment where the two changes cancel. To test mass, the force must stay at 6 N for every mass.<br><br><b>⑤ Traps<\/b><br>· Calling mass the dependent variable (it is what they change).<br>· Saying the force is the independent variable when it was held constant.<br>· Concluding from one trial without repeats.<br>· Writing a = m ÷ F or a ∝ m instead of a ∝ 1/m.<br><br><b>⑥ Rubric words<\/b><br><u>independent variable<\/u>, <u>dependent variable<\/u>, <u>controlled variable<\/u>, <u>fair test<\/u>, <u>F = ma<\/u>, <u>inverse proportion<\/u>, <u>reliability (repeats)<\/u>, <u>valid conclusion<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> changing one variable at a time is the heart of every Criterion B design and every research project at MIT — a hypothesis is only a claim if the comparison is fair. In VEX, changing wheel size and gear ratio at once is the same confounded mistake.", "a_ko": "① (a) 변인<br>독립 변인(바꾸는 것): <u>질량 m<\/u>. 종속 변인(재는 것): <u>가속도 a<\/u>. 통제 변인(고정): <u>힘<\/u>(같은 용수철 눈금), 수레, 레일·바닥, 출발 방법, 반복 횟수.<br><br>② (b) 용수철의 힘<br>F = ma: 1×6 = 6 N, 2×3 = 6 N, 3×2 = 6 N → 용수철은 일정한 <u>6 N<\/u>을 주었습니다.<br><br>③ (c) 관계식과 예측<br>a = F÷m = 6÷m. m = 4 kg이면 a = 6÷4 = <u>1.5 m/s²<\/u>. <u>반비례<\/u> 패턴: 질량 2배 → 가속도 절반(6→3→2).<br><br>④ (d) 다른 팀의 실수<br>질량과 힘 <u>두 변인<\/u>을 동시에 바꿨습니다. 힘이 질량에 비례해 커지면 a = F÷m이 그대로 — 평평한 그래프는 ‘질량이 영향 없다’가 아니라 두 변화가 상쇄된 <u>교란<\/u> 실험입니다. 질량을 시험하려면 모든 질량에서 힘이 6 N으로 같아야 합니다.<br><br>⑤ 함정<br>· 질량을 종속 변인이라 부르기(바꾸는 것).<br>· 힘을 고정했는데 독립 변인이라 말하기.<br>· 반복 없이 한 번의 시도로 결론 내기.<br>· a = m÷F 또는 a∝m으로 쓰기 — a∝1/m.<br><br>⑥ 루브릭 키워드<br>independent variable · dependent variable · controlled variable · fair test · F = ma · inverse proportion · reliability (repeats) · valid conclusion.<br><br>↗ 목표 공대 · VEX 연결: 한 번에 하나만 바꾸는 것은 모든 Criterion B 설계와 MIT의 연구 프로젝트 중심입니다 — 비교가 공정해야 가설이 주장이 됩니다. VEX에서 바퀴 크기와 기어비를 동시에 바꾸는 것도 같은 교란 실수입니다."}, {"q_en": "A cyclist’s velocity–time graph goes from 0 to 8 m/s in 2 s, stays at 8 m/s for 6 s, then slows steadily to 0 m/s in 2 s. (a) Find the acceleration of each stage. (b) Find the total distance from the areas. (c) In which stage is the net force zero? (d) Why is the average speed not 8 m/s?", "q_ko": "(v–t 그래프 읽기 — 0→8 m/s(2초), 8 m/s 유지(6초), 0까지 감속(2초), ① 구간별 가속도, ② 넓이로 총 거리, ③ 알짜힘이 0인 구간, ④ 평균 속도가 8 m/s가 아닌 이유)", "a_en": "<b>① (a) Acceleration of each stage<\/b><br>Stage 1 (0–2 s): (8 − 0) ÷ 2 = <u>+4 m/s²<\/u>.<br>Stage 2 (2–8 s): (8 − 8) ÷ 6 = <u>0 m/s²<\/u>.<br>Stage 3 (8–10 s): (0 − 8) ÷ 2 = <u>−4 m/s²<\/u> (slowing down).<br><br><b>② (b) Total distance from areas<\/b><br>Stage 1 triangle: ½ × 2 × 8 = 8 m.<br>Stage 2 rectangle: 8 × 6 = 48 m.<br>Stage 3 triangle: ½ × 2 × 8 = 8 m.<br>Total = 8 + 48 + 8 = <u>64 m<\/u>.<br><br><b>③ (c) Net force zero<\/b><br>Stage 2, the constant-speed part: a = 0 so F = ma = 0. Net force is also zero in no other stage — in stage 1 and 3 the speed is changing, so a net force acts.<br><br><b>④ (d) Average speed<\/b><br>Average speed = total distance ÷ total time = 64 m ÷ 10 s = <u>6.4 m/s<\/u>, not 8. The starting and stopping triangles have less area than 8-m/s rectangles would (a full 10 s at 8 m/s would be 80 m).<br><br><b>⑤ Traps<\/b><br>· Area of a triangle as base × height (forgetting ½).<br>· Calling the slowing-down acceleration positive because “it is still moving forward”.<br>· Adding the accelerations 4 + 0 + (−4) = 0 as if something were wrong — each stage is separate.<br>· Saying the net force is zero while the cyclist accelerates.<br><br><b>⑥ Rubric words<\/b><br><u>acceleration<\/u>, <u>area under the graph<\/u>, <u>triangle and rectangle<\/u>, <u>net force = ma<\/u>, <u>uniform motion<\/u>, <u>average speed = total distance ÷ total time<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> reading a motion profile — accelerate, cruise, brake — is exactly how a robot’s autonomous run is planned: each segment is a trapezoid on the v–t graph. IB Physics and engineering design both start from this graph.", "a_ko": "① (a) 구간별 가속도<br>구간 1(0–2초): (8−0)÷2 = <u>+4 m/s²<\/u>.<br>구간 2(2–8초): (8−8)÷6 = <u>0 m/s²<\/u>.<br>구간 3(8–10초): (0−8)÷2 = <u>−4 m/s²<\/u>(감속).<br><br>② (b) 넓이로 총 거리<br>구간 1 삼각형: ½×2×8 = 8 m.<br>구간 2 직사각형: 8×6 = 48 m.<br>구간 3 삼각형: ½×2×8 = 8 m.<br>합계 = 8+48+8 = <u>64 m<\/u>.<br><br>③ (c) 알짜힘이 0인 구간<br>구간 2(등속): a=0이므로 F=ma=0. 구간 1·3은 속도가 변하므로 알짜힘이 작용합니다.<br><br>④ (d) 평균 속도<br>평균 속도 = 총 거리 ÷ 총 시간 = 64 m ÷ 10 s = <u>6.4 m/s<\/u>, 8이 아닙니다. 출발·정지 삼각형은 8 m/s 직사각형보다 넓이가 작습니다(10초 내내 8 m/s면 80 m).<br><br>⑤ 함정<br>· 삼각형 넓이를 밑×높이로(½ 누락).<br>· ‘아직 앞으로 가니’ 감속을 양수로 표시하기.<br>· 속도를 4+0+4=8로 더하기(안 됩니다).<br>· 가속 중인데 알짜힘이 0이라 말하기.<br><br>⑥ 루브릭 키워드<br>acceleration · area under the graph · triangle and rectangle · net force = ma · uniform motion · average speed = total distance ÷ total time.<br><br>↗ 목표 공대 · VEX 연결: 가속–순항–제동의 운동 프로필 읽기는 로봇 자율 주행을 계획하는 방식 그대로입니다 — 구간마다 v–t 위 사다리꼴. IB Physics와 공학 설계 모두 이 그래프에서 출발합니다."}]},
+{"id": "math-modular-logic-20261227", "sk": "math", "date": "2026-12-27", "isNew": true, "widget": "modwheel", "take_ko": "모듈러 연산은 ‘시계 위를 걷기’입니다. n칸 바퀴를 s칸씩 건너뛰면 주기는 n ÷ gcd(n, s), 거듭제곱의 나머지는 일정한 주기로 반복됩니다. 명제 p → q는 p가 참이고 q가 거짓일 때만 거짓이고, 반례 하나면 ‘모든 n’ 주장은 무너집니다.", "take_en": "Modular arithmetic is walking around a clock. Stepping s around an n-hour clock has cycle length n ÷ gcd(n, s), and powers repeat their remainders with a fixed period. An implication p → q is false only when p is true and q is false, and one counterexample kills a “for all n” claim.", "title_ko": "모듈러 휠 · 거듭제곱 주기 · 명제 — 나머지로 보는 주기와 논리 (위젯 3장면 · 4문항)", "title_en": "Modular Wheel, Power Cycles & Logic — seeing cycles and statements through remainders (3-scene widget · 4 questions)", "sub_ko": "12/27 심화 · 모듈러 휠 주기 n/gcd · a^k mod n 주기 · p→q·역·대우·반례 · 4문항 · Python 전수 검산", "sub_en": "Dec 27 deep dive · wheel cycle n/gcd · a^k mod n cycle · implication, converse, contrapositive, counterexample · 4 questions · Python-checked", "ctx_ko": "AMC 8 수론 클리닉(약수 개수·GCD 타일·거듭제곱 주기)과 논리 클리닉(두 집합·명제)을 눈으로 보는 실험입니다. ① 장면 1 — 바퀴 칸 n과 한 번에 건너뛸 칸 s를 바꾸면 시계 위 화살표가 0→s→2s→…로 돌고, 주기 = n ÷ gcd(n, s)를 보여 줍니다. gcd(n, s)=1이면 모든 칸을 돌고, 아니면 3·4·5처럼 일부만 돕니다. ‘오늘부터 100일 뒤’는 그냥 100 mod 7. ② 장면 2 — 밑 a·나눗수 n·지수 e를 바꾸면 a^k mod n의 나머지가 반복 주기를 가지며 막대로 그려지고, e를 주기로 줄여 계산하는 과정을 보여 줍니다(예: 3^2027의 끝자리). ③ 장면 3 — 네 명제(짝수→n² 짝수 · 6|n→3|n · 홀수→8|(n²−1) · 3|n→6|n)를 골라 n을 움직이면 진리표의 해당 행이 강조되고, p→q·역·대우의 진리값과 n=1…240의 반례가 즉시 표시됩니다.", "ctx_en": "This lab makes the AMC 8 number-theory clinic (divisor counts, GCD tiles, power cycles) and the logic clinic (two sets, statements) visible. ① Scene 1 — change the wheel size n and the step s: arrows run 0 → s → 2s → … around a clock, showing cycle length = n ÷ gcd(n, s). When gcd(n, s) = 1 the orbit hits every spot; otherwise it closes early (e.g. 8 and 4 → 0, 4 → 0). “100 days from today” is just 100 mod 7. ② Scene 2 — change base a, modulus n and exponent e: the remainders of a^k mod n repeat with a period, drawn as bars, and the widget reduces e by that period (for example the last digit of 3^2027). ③ Scene 3 — pick one of four statements (even → n² even · 6|n → 3|n · odd → 8|(n²−1) · 3|n → 6|n) and move n: the matching truth-table row highlights and the truth values of p → q, its converse and contrapositive, plus any counterexample among n = 1…240, appear at once.", "vocab": ["Remainder — what is left over after division (나머지)", "Modulus n — the size of the clock; numbers wrap at n (모듈러 n)", "a ≡ b (mod n) — a and b have the same remainder (합동)", "gcd(n, s) — greatest common divisor; if 1, n and s are coprime (최대공약수·서로소)", "Cycle length of stepping s on an n-wheel = n ÷ gcd(n, s) (주기)", "Period of a^k mod n — the remainders repeat in a cycle (거듭제곱 주기)", "Statement / implication p → q — “if p then q” (명제·함의)", "Converse q → p and contrapositive ¬q → ¬p (역·대우)", "Counterexample — one case that makes a “for all” claim false (반례)"], "guide": [{"h_ko": "① 모듈러 휠 — 시계 위의 덧셈", "h_en": "① The modular wheel — addition on a clock", "b_ko": "17시는 오후 5시입니다 — 17 mod 12 = 5. 이렇게 n칸 시계 위에서 숫자를 n으로 나눈 <b>나머지<\/b>만 남깁니다. 0에서 시작해 s씩 건너뛰면 0, s, 2s, … (mod n)을 도는데, 돌아오는 데 걸리는 칸 수는 <b>n ÷ gcd(n, s)<\/b>입니다.<br><br>gcd(8, 3)=1이면 8칸 모두를 돌고, gcd(8, 4)=4이면 8÷4=2 — 0, 4만 돕니다. ‘100일 뒤 무슨 요일’은 100 mod 7 = 2 → 일요일에서 이틀 뒤 화요일. 더해도 n이면 그대로: (a + n) mod n = a mod n.", "b_en": "17:00 is 5 p.m.: 17 mod 12 = 5. On an n-hour clock only the <b>remainder<\/b> after dividing by n remains. Starting at 0 and stepping s visits 0, s, 2s, … (mod n), and the number of spots before returning is <b>n ÷ gcd(n, s)<\/b>.<br><br>gcd(8, 3) = 1 → all 8 spots; gcd(8, 4) = 4 → 8 ÷ 4 = 2 → only 0 and 4. “What day is 100 days from Sunday?” is 100 mod 7 = 2 → Tuesday. Adding n changes nothing: (a + n) mod n = a mod n."}, {"h_ko": "② 거듭제곱의 주기 — 큰 지수를 작게", "h_en": "② Power cycles — shrinking a huge exponent", "b_ko": "a^k mod n의 나머지를 순서대로 적으면 반드시 <b>반복<\/b>이 생깁니다. 나머지는 0…n−1의 n가지뿐이라 n+1번째에는 이미 나온 값이 다시 나오기 때문입니다. 그때부터 전부 주기적으로 반복됩니다.<br><br>예: 3^k의 끝자리(3^k mod 10) = 3, 9, 7, 1, 3, 9, 7, 1 — 주기 4. 3^2027의 끝자리는 2027 mod 4 = 3 → 세 번째 7. 5^2026 mod 6은 5 ≡ −1이므로 (−1)^2026 = 1. 큰 지수도 주기로 줄이면 손으로 계산됩니다.", "b_en": "Write the remainders of a^k mod n in order and a <b>repeat<\/b> must appear: there are only n possible remainders 0…n−1, so by the (n+1)-th power a value repeats, and everything from there repeats with a period.<br><br>Example: last digit of 3^k (3^k mod 10) = 3, 9, 7, 1, 3, 9, 7, 1 — period 4. The last digit of 3^2027: 2027 mod 4 = 3 → the third in the cycle → 7. And 5^2026 mod 6: 5 ≡ −1 so (−1)^2026 = 1. A huge exponent becomes a small one once you know the period."}, {"h_ko": "③ 명제 — p → q, 역, 대우, 반례", "h_en": "③ Statements — p → q, converse, contrapositive, counterexample", "b_ko": "“p이면 q이다”(p → q)는 <b>p가 참이고 q가 거짓일 때만 거짓<\/b>입니다. p가 거짓이면 아무것도 약속하지 않으므로 참으로 칩니다(공허한 참). 진리표의 4행 중 F가 나오는 행은 (T, F) 하나뿐.<br><br>· <b>역<\/b> q → p — 화살표를 뒤집은 것. p → q가 참이어도 역은 거짓일 수 있습니다(6|n → 3|n은 참, 3|n → 6|n은 거짓, 반례 n=3).<br>· <b>대우<\/b> ¬q → ¬p — p → q와 진리값이 <u>항상 같습니다<\/u>.<br>· <b>반례<\/b> — “모든 n에 대해” 명제를 단 하나의 n으로 무너뜨립니다. 예: “모든 소수는 홀수다”는 n=2가 반례.", "b_en": "“If p then q” (p → q) is <b>false only when p is true and q is false<\/b>. When p is false the statement promises nothing, so it counts as true (vacuously true). Of the four rows of the truth table only (T, F) gives F.<br><br>· <b>Converse<\/b> q → p — flip the arrow. p → q can be true while its converse is false (6|n → 3|n is true; 3|n → 6|n is false, n = 3).<br>· <b>Contrapositive<\/b> ¬q → ¬p — always has the <u>same truth value<\/u> as p → q.<br>· <b>Counterexample<\/b> — one single n destroys a “for all n” claim. “Every prime is odd” has the counterexample n = 2."}, {"h_ko": "④ 함정과 연결", "h_en": "④ Traps and connections", "b_ko": "· 주기가 항상 n이라고 생각하기 → n ÷ gcd(n, s).<br>· 지수를 나머지로 줄일 때 어느 값이 주기의 몇 번째인지 세지 않기 → 표에 적어 순서로.<br>· 역과 대우를 바꿔 부르기 — 대우만 진리값이 같습니다.<br>· “모든 소수는 홀수”의 부정을 “모든 소수는 홀수가 아니다”로 쓰기 → 부정은 “홀수가 아닌 소수가 있다”(∃).<br>· 반례 하나를 예외로 넘기기 — “모든” 주장에서는 반례 하나로 끝.<br><br>AMC 8 수론·논리 클리닉(거듭제곱 주기·두 집합), I&S의 논증, 컴퓨터의 나머지 연산(%, 암호)으로 이어집니다.", "b_en": "· Assuming the cycle is always n → n ÷ gcd(n, s).<br>· Reducing an exponent without tracking which index of the cycle it lands on → write the cycle in order.<br>· Calling the converse the contrapositive — only the contrapositive shares the truth value.<br>· Negating “every prime is odd” as “no prime is odd” → the negation is “there is a prime that is not odd” (∃).<br>· Treating a counterexample as an exception — in a “for all” claim one counterexample ends it.<br><br>This continues into the AMC 8 number-theory and logic clinic (power cycles, two sets), I&S argument, and the remainder operator (%) in computing and cryptography."}], "khan": [{"title_ko": "Khan Academy · What is modular arithmetic? (읽기, 시계 그림)", "title_en": "Khan Academy · What is modular arithmetic? (article, clock pictures)", "desc_ko": "mod 연산을 시계로 보여 주는 글 — 장면 1의 바퀴 그림과 같은 설명", "desc_en": "The mod operator shown on clocks — the same picture as Scene 1", "url": "https://www.khanacademy.org/computing/computer-science/cryptography/modarithmetic/a/what-is-modular-arithmetic"}, {"title_ko": "Khan Academy · Factors and multiples (pre-algebra 코스)", "title_en": "Khan Academy · Factors and multiples (pre-algebra course)", "desc_ko": "약수·배수·GCD — 모듈러 주기와 gcd의 바탕", "desc_en": "Factors, multiples and GCD — the base for modular cycles and gcd", "url": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-factors-multiples"}], "youtube": [{"title_ko": "What is Modular Arithmetic — Introduction (Learn Math Tutorials, 4:47)", "title_en": "What is Modular Arithmetic — Introduction (Learn Math Tutorials, 4:47)", "desc_ko": "mod n 시계 위를 걷는 기본 — 장면 1을 만지기 전에 짧게", "desc_en": "Walking on a mod-n clock — a short watch before Scene 1", "url": "https://www.youtube.com/watch?v=Eg6CTCu8iio"}, {"title_ko": "What is an argument? (Khan Academy, ~5분)", "title_en": "What is an argument? (Khan Academy, ~5 min)", "desc_ko": "주장과 근거, 전제가 참일 때 결론 — 명제·함의의 배경", "desc_en": "Claims and reasons, and what follows when the premises hold — the background of implication", "url": "https://www.youtube.com/watch?v=NXO3KT8bne4"}], "questions": [{"q_en": "In Scene 1 a wheel has n = 8 spots and you step s = 3 each time, starting from 0. (a) List the spots in order and find the cycle length. (b) Now use s = 4: list the spots and find the cycle length. (c) How can you tell without listing whether every spot will be visited? (d) Today is Sunday. What day of the week is it 100 days later?", "q_ko": "(모듈러 휠 — n=8, ① s=3의 순서와 주기, ② s=4의 순서와 주기, ③ 나열하지 않고 모든 칸을 도는지 아는 법, ④ 오늘 일요일, 100일 뒤 무슨 요일?)", "a_en": "<b>① (a) n = 8, s = 3<\/b><br>0 → 3 → 6 → 1 → 4 → 7 → 2 → 5 → 0. All 8 spots, cycle length <u>8<\/u>.<br>(Check: gcd(8, 3) = 1 → 8 ÷ 1 = 8.)<br><br><b>② (b) n = 8, s = 4<\/b><br>0 → 4 → 0. Spots 0 and 4, cycle length <u>2<\/u>.<br>(Check: gcd(8, 4) = 4 → 8 ÷ 4 = 2.)<br><br><b>③ (c) Without listing<\/b><br>Cycle length = n ÷ gcd(n, s). Every spot is visited exactly when gcd(n, s) = 1 (n and s are <u>coprime<\/u>). gcd(8, 3) = 1 → full circle; gcd(8, 4) = 4 → only 2 of 8.<br><br><b>④ (d) 100 days later<\/b><br>100 ÷ 7 = 14 remainder 2 → 100 mod 7 = <u>2<\/u>. Sunday + 2 days = <u>Tuesday<\/u>.<br>(Check: 98 days is exactly 14 weeks, so 98 days later is Sunday; two more days is Tuesday.)<br><br><b>⑤ Traps<\/b><br>· Saying the cycle is always n (forgets gcd).<br>· Stepping by 8 − 3 = 5 instead of 3.<br>· Weekday: counting “today” as day 1 → off by one; 1 day later is Monday, 2 days later is Tuesday.<br>· Giving 100 mod 7 = 2 as the answer without converting to a weekday.<br><br><b>⑥ Rubric words<\/b><br><u>remainder<\/u>, <u>modulus<\/u>, <u>cycle length<\/u>, <u>gcd<\/u>, <u>coprime<\/u>, <u>a mod n<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> mod is how computers wrap angles (360°) and how VEX encoder positions are read modulo the gear teeth. In cryptography and hashing, everything is arithmetic mod n. AMC 8 asks the “day of the week” form directly.", "a_ko": "① (a) n=8, s=3<br>0→3→6→1→4→7→2→5→0. 8칸 모두, 주기 <u>8<\/u>.<br>(검산: gcd(8,3)=1 → 8÷1=8.)<br><br>② (b) n=8, s=4<br>0→4→0. 0과 4 두 칸, 주기 <u>2<\/u>.<br>(검산: gcd(8,4)=4 → 8÷4=2.)<br><br>③ (c) 나열 없이 알기<br>주기 = n ÷ gcd(n, s). 모든 칸을 도는 조건은 gcd(n, s)=1(<u>서로소<\/u>). gcd(8,3)=1 → 한 바퀴, gcd(8,4)=4 → 8칸 중 2칸.<br><br>④ (d) 100일 뒤<br>100÷7 = 14 나머지 2 → 100 mod 7 = <u>2<\/u>. 일요일 + 2일 = <u>화요일<\/u>.<br>(검산: 98일은 정확히 14주 → 그날은 일요일, 이틀 뒤는 화요일.)<br><br>⑤ 함정<br>· 주기가 늘 n이라 생각하기(gcd 누락).<br>· 3 대신 8−3=5씩 건너뛰기.<br>· 요일: 오늘을 1일째로 세면 하루 밀림 — 1일 뒤 월요일, 2일 뒤 화요일.<br>· 100 mod 7=2만 쓰고 요일로 바꾸지 않기.<br><br>⑥ 루브릭 키워드<br>remainder · modulus · cycle length · gcd · coprime · a mod n.<br><br>↗ 목표 공대 · VEX 연결: mod는 컴퓨터가 각도(360°)를 감는 방식이고 VEX 인코더 위치를 기어 톱니 수로 나눈 나머지로 읽는 방식입니다. 암호·해시도 전부 mod n 연산. AMC 8은 ‘무슨 요일’ 형태로 직접 묻습니다."}, {"q_en": "Use cycles to find (a) the last digit of 3^2027, (b) 5^2026 mod 6, (c) 2^100 mod 7. State the period you used in each case and explain the cycle method.", "q_ko": "(거듭제곱 주기 — ① 3^2027의 끝자리, ② 5^2026 mod 6, ③ 2^100 mod 7, 각각의 주기와 주기법 설명)", "a_en": "<b>① (a) Last digit of 3^2027 = 3^2027 mod 10<\/b><br>Powers of 3 mod 10: 3, 9, 7, 1 → period <u>4<\/u>.<br>2027 = 4 × 506 + 3 → the 3rd entry of the cycle is <u>7<\/u>.<br><br><b>② (b) 5^2026 mod 6<\/b><br>5 ≡ −1 (mod 6), so 5^2026 ≡ (−1)^2026 = <u>1<\/u> (the exponent is even). Period <u>2<\/u>: 5, 1, 5, 1, …<br><br><b>③ (c) 2^100 mod 7<\/b><br>Powers of 2 mod 7: 2, 4, 1 → period <u>3<\/u>.<br>100 = 3 × 33 + 1 → the 1st entry is <u>2<\/u>.<br><br><b>④ The cycle method<\/b><br>a^k mod n can only take the n values 0, 1, …, n−1, so the sequence must repeat. Write powers in order until the first repeat; the list between repeats is the cycle. Then a^e mod n = a^r mod n where r is the position of e in the cycle (e mod period, adjusted so r is 1…period).<br><br><b>⑤ Traps<\/b><br>· Using 2027 mod 4 = 3 and then taking 3³ = 27 → the last digit is 7 ✓ — but if the remainder is 0, the answer is the <u>last<\/u> entry of the cycle (1 here), not 3^0.<br>· Assuming period 4 for 2 mod 7 (it is 3).<br>· Thinking 5^2026 mod 6 needs big multiplication instead of 5 ≡ −1.<br>· Taking the remainder of the base instead of the exponent.<br><br><b>⑥ Rubric words<\/b><br><u>cycle / period<\/u>, <u>modular exponentiation<\/u>, <u>remainders repeat<\/u>, <u>a^k mod n<\/u>, <u>congruence<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> modular exponentiation is the engine of RSA encryption — one of the most-used algorithms on Earth. AMC 8 number-theory items ask the last-digit form; computer science asks why it is fast.", "a_ko": "① (a) 3^2027의 끝자리 = 3^2027 mod 10<br>3의 거듭제곱 mod 10: 3, 9, 7, 1 → 주기 <u>4<\/u>.<br>2027 = 4×506+3 → 주기의 세 번째 = <u>7<\/u>.<br><br>② (b) 5^2026 mod 6<br>5 ≡ −1 (mod 6) → 5^2026 ≡ (−1)^2026 = <u>1<\/u> (지수가 짝수). 주기 <u>2<\/u>: 5, 1, 5, 1, …<br><br>③ (c) 2^100 mod 7<br>2의 거듭제곱 mod 7: 2, 4, 1 → 주기 <u>3<\/u>.<br>100 = 3×33+1 → 첫 번째 = <u>2<\/u>.<br><br>④ 주기법<br>a^k mod n은 0…n−1의 n가지 값만 가지므로 반드시 반복됩니다. 거듭제곱을 순서대로 써서 처음 반복이 나올 때까지의 목록이 주기. 그러면 a^e mod n = a^r mod n, r은 주기 안에서 e의 위치(나머지가 0이면 주기의 마지막).<br><br>⑤ 함정<br>· 2027 mod 4 = 3으로 3³ = 27을 쓰면 끝자리 7 ✓ — 그러나 나머지가 0이면 답은 주기의 <u>마지막<\/u> 값(여기서는 1)이고 3^0이 아님.<br>· 2 mod 7의 주기를 4로 잘못 알기(3).<br>· 5^2026 mod 6을 큰 곱셈으로 하려 하기 — 5 ≡ −1이면 끝.<br>· 밑의 나머지를 쓰고 지수의 나머지를 안 쓰기.<br><br>⑥ 루브릭 키워드<br>cycle / period · modular exponentiation · remainders repeat · a^k mod n · congruence.<br><br>↗ 목표 공대 · VEX 연결: 모듈러 거듭제곱은 RSA 암호의 엔진 — 지구에서 가장 많이 쓰이는 알고리즘 중 하나입니다. AMC 8 수론은 끝자리 형태로 묻고, 컴퓨터 과학은 그것이 왜 빠른지를 묻습니다."}, {"q_en": "Say whether each statement is true or false; if false, give a counterexample. (a) If n is divisible by 6, then n is divisible by 3. (b) If n is divisible by 3, then n is divisible by 6. (c) Write the converse and the contrapositive of (a) and say which has the same truth value as (a). (d) Is “n² + n is even for every whole number n” true? Prove it.", "q_ko": "(명제와 반례 — ① 6|n→3|n, ② 3|n→6|n, ③ (a)의 역과 대우·같은 진리값, ④ ‘모든 자연수 n에서 n²+n은 짝수’의 참·거짓과 증명)", "a_en": "<b>① (a) True<\/b><br>If 6 | n then n = 6k = 3(2k), so 3 | n. (Every multiple of 6 is a multiple of 3.)<br><br><b>② (b) False — counterexample n = 3<\/b><br>3 is divisible by 3 but not by 6. (n = 9, 15, … also work.)<br><br><b>③ (c) Converse and contrapositive of (a)<\/b><br>Converse (q → p): “If 3 | n then 6 | n” — <u>false<\/u> (n = 3).<br>Contrapositive (¬q → ¬p): “If 6 does not divide n, then 3 does not divide n” — <u>true<\/u>, the same truth value as (a), because p → q ≡ ¬q → ¬p.<br><br><b>④ (d) n² + n is always even — True<\/b><br>n² + n = n(n + 1), a product of two consecutive whole numbers. One of them is even, so the product is even for every n (n = 1 → 2, n = 2 → 6, n = 3 → 12, n = 4 → 20).<br><br><b>⑤ Traps<\/b><br>· Thinking the converse of a true statement is automatically true.<br>· Giving n = 6 as a counterexample to (b) — it must satisfy p and fail q.<br>· Writing the contrapositive as “if 3 does not divide n then 6 does not divide n” (that swaps the parts).<br>· “Proving” (d) by checking only a few n without saying why it is always true.<br><br><b>⑥ Rubric words<\/b><br><u>implication<\/u>, <u>converse<\/u>, <u>contrapositive<\/u>, <u>counterexample<\/u>, <u>consecutive integers<\/u>, <u>even / odd<\/u>, <u>proof<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> the converse/contrapositive distinction is the backbone of IB Math proof and of I&S argument. In engineering, “if the sensor reads X then…” can only be reversed with care — the same logical discipline.", "a_ko": "① (a) 참<br>6|n이면 n = 6k = 3(2k)이므로 3|n. (6의 배수는 모두 3의 배수.)<br><br>② (b) 거짓 — 반례 n = 3<br>3은 3의 배수이지만 6의 배수가 아닙니다(n = 9, 15, …도 가능).<br><br>③ (c) (a)의 역과 대우<br>역(q → p): ‘3|n이면 6|n’ — <u>거짓<\/u>(n=3).<br>대우(¬q → ¬p): ‘6이 n을 나누지 않으면 3도 n을 나누지 않는다’ — <u>참<\/u>, (a)와 같은 진리값. p → q ≡ ¬q → ¬p이기 때문.<br><br>④ (d) n²+n은 항상 짝수 — 참<br>n²+n = n(n+1)은 연속한 두 자연수의 곱. 둘 중 하나는 짝수이므로 모든 n에서 곱이 짝수(n=1→2, n=2→6, n=3→12, n=4→20).<br><br>⑤ 함정<br>· 참인 명제의 역도 참이라고 생각하기.<br>· (b)의 반례로 n=6을 들기 — p는 참, q는 거짓이어야 함.<br>· 대우를 ‘3이 n을 나누지 않으면 6도 나누지 않는다’로 쓰기(자리 바꿈).<br>· (d)를 몇 개만 넣어 보고 ‘증명’했다고 하기 — 왜 항상 참인지 말해야.<br><br>⑥ 루브릭 키워드<br>implication · converse · contrapositive · counterexample · consecutive integers · even / odd · proof.<br><br>↗ 목표 공대 · VEX 연결: 역과 대우의 구분은 IB Math 증명과 I&S 논증의 뼈대입니다. 공학에서 ‘센서가 X를 읽으면…’ 역방향은 신중해야 합니다 — 같은 논리 규율입니다."}, {"q_en": "Here are four statements about whole numbers n. (a) “If n is odd, then n² − 1 is divisible by 8.” Test n = 3, 5, 7 and explain why it is always true. (b) “If n² is divisible by 9, then n is divisible by 3.” Is it true? Explain. (c) In the widget’s truth table, why is p → q counted as true when p is false? (d) Write the negation of “Every prime number is odd.”", "q_ko": "(증명·부정 — ① 홀수 n이면 8|(n²−1): 3·5·7 확인과 늘 참인 이유, ② 9|n²이면 3|n의 참거짓, ③ p가 거짓일 때 p→q가 참인 이유(진리표), ④ ‘모든 소수는 홀수다’의 부정)", "a_en": "<b>① (a) n odd → 8 | (n² − 1)<\/b><br>n = 3: 9 − 1 = 8 ✓; n = 5: 25 − 1 = 24 ✓; n = 7: 49 − 1 = 48 ✓.<br>Why always: n² − 1 = (n − 1)(n + 1). For odd n, n − 1 and n + 1 are two consecutive even numbers, so one is divisible by 4 and the other by 2 → the product is divisible by 8. <u>True.<\/u><br><br><b>② (b) 9 | n² → 3 | n — True<\/b><br>If 3 did not divide n, then n ≡ 1 or 2 (mod 3), so n² ≡ 1 (mod 3) — not divisible by 3, let alone by 9. So 9 | n² forces 3 | n (and in fact 9 | n² means 3 | n for a simple reason: 9 | n² → 3 | n² → 3 | n since 3 is prime).<br><br><b>③ (c) Why p → q is true when p is false<\/b><br>p → q is a promise about what happens <u>if p holds<\/u>: “if it rains, the ground is wet” is not broken by a dry day. Logically p → q ≡ ¬p ∨ q, so when p is false the statement is true regardless of q (vacuously true). It is false only when p is true and q is false.<br><br><b>④ (d) Negation of “Every prime is odd”<\/b><br>“<u>There exists<\/u> a prime number that is not odd” — i.e. some prime is even. This negation is <u>true<\/u>: 2 is a prime and even. (“No prime is odd” is not the negation.)<br><br><b>⑤ Traps<\/b><br>· Testing 3, 5, 7 and calling it a proof — you must use the structure (n−1)(n+1).<br>· Negating “every” as “none”.<br>· Thinking a false p makes the implication “not applicable” rather than true.<br>· Trying n = 3 for (b): 9 | 9 ✓ and 3 | 3 ✓ — it fits; the danger is assuming it from one case.<br><br><b>⑥ Rubric words<\/b><br><u>counterexample<\/u>, <u>implication<\/u>, <u>vacuous truth<\/u>, <u>¬p ∨ q<\/u>, <u>negation of “every” (∃)<\/u>, <u>consecutive even numbers<\/u>, <u>prime<\/u>.<br><br><b>↗ Where this goes — goal schools & VEX:<\/b> “check the structure, not just examples” is what competition math and research both reward. The negation of “every” (∀ → ∃) is the same move as looking for a counterexample — the core of the logic clinic and of any scientific claim.", "a_ko": "① (a) 홀수 n이면 8|(n²−1)<br>n=3: 9−1=8 ✓, n=5: 25−1=24 ✓, n=7: 49−1=48 ✓.<br>항상 참인 이유: n²−1 = (n−1)(n+1). 홀수 n이면 n−1과 n+1은 연속한 두 짝수 → 하나는 4의 배수, 다른 하나는 2의 배수 → 곱이 8의 배수. <u>참.<\/u><br><br>② (b) 9|n² → 3|n — 참<br>3이 n을 나누지 않으면 n ≡ 1 또는 2 (mod 3) → n² ≡ 1 (mod 3), 3의 배수조차 아니므로 9의 배수일 수 없습니다. 따라서 9|n²이면 3|n. (9|n² → 3|n² → 3|n, 3이 소수이기 때문.)<br><br>③ (c) p가 거짓일 때 p→q가 참인 이유<br>p→q는 ‘p가 성립한다면’에 대한 약속입니다: “비가 오면 땅이 젖는다”는 비가 오지 않은 날에 깨지지 않습니다. 논리적으로 p→q ≡ ¬p∨q이므로 p가 거짓이면 q와 무관하게 참(공허한 참). 거짓이 되는 경우는 p 참·q 거짓뿐.<br><br>④ (d) ‘모든 소수는 홀수다’의 부정<br>“<u>홀수가 아닌 소수가 존재한다<\/u>” — 즉 짝수인 소수가 있다. 이 부정은 <u>참<\/u>입니다: 2는 소수이고 짝수. (‘어떤 소수도 홀수가 아니다’는 부정이 아님.)<br><br>⑤ 함정<br>· 3·5·7을 확인하고 증명이라고 하기 — (n−1)(n+1) 구조를 써야.<br>· ‘모든’의 부정을 ‘아무도’로 쓰기.<br>· p가 거짓이면 명제가 ‘해당 없음’이라고 생각하기 — 참으로 칩니다.<br>· (b)에서 n=3만 보고 참이라 결론: 9|9 ✓, 3|3 ✓ — 한 사례로 일반화는 위험.<br><br>⑥ 루브릭 키워드<br>counterexample · implication · vacuous truth · ¬p ∨ q · negation of “every” (∃) · consecutive even numbers · prime.<br><br>↗ 목표 공대 · VEX 연결: ‘예시가 아니라 구조를 확인하라’는 경시 수학과 연구가 함께 보상하는 태도입니다. ‘모든’의 부정(∀→∃)은 반례를 찾는 것과 같은 동작 — 논리 클리닉과 모든 과학적 주장의 핵심입니다."}]},
     ],
     "notices": [
       {
@@ -6767,6 +6731,10 @@
     else if(c.widget==='datalab') w3dBox = '<div class="p-sec-box"><div class="p-lbl">📊 '+T('데이터 처리 실험실 — 표 · 그래프 · 오차','Interactive data lab — table · graph · error')+'</div><div data-dl-mount></div></div>';
     else if(c.widget==='argtree') w3dBox = '<div class="p-sec-box"><div class="p-lbl">🌳 '+T('논증 나무 실험실 — 주장 · 근거 · 추론 · 반론 → 예상 MYP 밴드','Argument Tree lab — claim · evidence · reasoning · counter → projected MYP band')+'</div><div data-ag-mount></div></div>';
     else if(c.widget==='combopack') w3dBox = '<div class="p-sec-box"><div class="p-lbl">🧮 '+T('경우의 수 팩 — 격자 경로 · C(n,k)·P(n,k) · 비둘기집','Combinatorics Pack — grid paths · C(n,k) vs P(n,k) · pigeonhole')+'</div><div data-cb-mount></div></div>';
+    else if(c.widget==='probtree') w3dBox = '<div class="p-sec-box"><div class="p-lbl">🎲 '+T('확률 트리·기대값 실험실 — 가지 곱 · 결과 합 · E[X]=1/p · 베이즈','Probability tree & E[X] lab — multiply branches · add outcomes · E[X]=1/p · Bayes')+'</div><div data-pt-mount></div></div>';
+    else if(c.widget==='scalegeo') w3dBox = '<div class="p-sec-box"><div class="p-lbl">📐 '+T('닮음·피타고라스 탐색기 — a²+b²=c² · 배율 k · 높이 h','Similarity & Pythagoras explorer — a²+b²=c² · scale k · altitude h')+'</div><div data-sg-mount></div></div>';
+    else if(c.widget==='motionlab') w3dBox = '<div class="p-sec-box"><div class="p-lbl">🏃 '+T('운동 그래프 실험실 — 기울기 · 면적 · F=ma 공정 시험','Motion graph lab — slope · area · fair F=ma test')+'</div><div data-ml-mount></div></div>';
+    else if(c.widget==='modwheel') w3dBox = '<div class="p-sec-box"><div class="p-lbl">🕐 '+T('모듈러 휠·명제 실험실 — 주기 · 거듭제곱 · 반례','Modular wheel & logic lab — cycles · powers · counterexamples')+'</div><div data-mw-mount></div></div>';
     var guideBox = (c.guide||[]).length
       ? '<div class="p-sec-box"><div class="p-lbl">📖 '+T('단원 가이드 — 원리 · 예시 · 함정 · 연결','Study guide — principle · example · trap · link')+'</div><div class="p-guide">'+
         (c.guide||[]).map(function(g){
@@ -8792,8 +8760,6 @@
     arr.sort(function(a,b){ return a[1]-b[1]; });
     return arr[0];
   }
-  function agWeakKey(st){ return agWeak(st)[0]; }
-  function agWeakLvl(st){ return agWeak(st)[1]; }
   function agTip(st){
     var wk=agWeak(st), lv=wk[1];
     var t=AG_TIPS[wk[0]] && AG_TIPS[wk[0]][lv];
@@ -9921,23 +9887,6 @@
     return { total:list.length, done:done, todo:list.length-done };
   }
   /* 예습 첫 화면의 과목 카드: 오른쪽에 할 예습 건수(NEW N) 또는 완료/0건 */
-  function prepSubjCardHTML(s){
-    var st=prepStat(s.key);
-    var full=isEn()? s.en : s.ko;
-    var tail=String(full||'').split(' · ').slice(1).join(' · ');
-    var meta=(tail? tail+' · ':'')+(st.total
-      ? T('완료 '+st.done+' / 전체 '+st.total, 'Done '+st.done+' / '+st.total)
-      : T('등록된 챕터 없음','No chapters yet'));
-    var badge = st.todo>0
-      ? '<span class="ps-badge">NEW '+st.todo+'</span>'
-      : (st.done>0 ? '<span class="ps-badge ok">'+T('완료','Done')+'</span>'
-                   : '<span class="ps-badge zero">'+T('0건','0')+'</span>');
-    return '<button type="button" class="p-subj" data-psk="'+esc(s.key)+'" data-sk="'+esc(s.key)+'">'+
-      '<span class="ps-ico">'+esc(s.ico||'•')+'</span>'+
-      '<span class="ps-main"><span class="ps-name">'+esc(prepShort(s.key))+'</span>'+
-        '<span class="ps-meta">'+esc(meta)+'</span></span>'+
-      badge+'<span class="ps-chev">›</span></button>';
-  }
   /* 그 과목 안의 완료 아카이브 — 완료 체크한 챕터가 여기로 모인다 */
   function prepDoneArchiveHTML(sk, list){
     var open=!!prepState.openDone[sk];
@@ -11384,9 +11333,1062 @@
       }).join('')+'</div>'+
     '</article>';
   }
-  /* ⑤ 초심화 팩 — 2026-12-25 추가된 겨울방학 심화 7챕터(52문항)를 한 번에 모아 보는 퀵점프 타일.
-     · 칩을 누르면 그 챕터로 바로 점프(data-wjump), 「7챕터 한 번에 모아 보기」(data-pdeep)는 7챕터만 필터해 보여 준다. */
-  var PREP_DEEP_IDS=['eng-academic-arg-20261225','ins-source-eval-opcvl-20261225','amc8-final-sprint-a-20261225','amc8-final-sprint-b-20261225','amc8-error-clinic-geo-num-20261225','amc8-error-clinic-prob-logic-20261225','sci-crit-b-design-20261225'];
+
+  /* ══════════════════════════════════════════════════════════════════════
+     2026-12-27 3B1B 인터랙티브 시뮬레이션 4종 (Zero-CDN · 순수 DOM + Canvas 2D)
+       ① probtree — 확률 트리 · 기하분포 기대값 · 베이즈 자연빈도
+       ② scalegeo — 피타고라스 세 정사각형 · 닮음 배율 k · 빗변의 높이
+       ③ motionlab — x–t 기울기 · v–t 면적 · F=ma 공정한 실험
+       ④ modwheel — 모듈러 휠 · 거듭제곱 주기 · 명제와 대우/반례
+     ══════════════════════════════════════════════════════════════════════ */
+  function ibPal(){
+    var d=w3dDark();
+    return { d:d,
+      ink:d?'#f2efe7':'#1a1916', ink2:d?'#b3aea2':'#57544c', ink3:d?'#9a9487':'#69655b',
+      acc:d?'#f08a5e':'#b5431a', accSoft:d?'rgba(240,138,94,.16)':'rgba(181,67,26,.09)',
+      blue:d?'#63d6cd':'#0d7a75', blueSoft:d?'rgba(99,214,205,.16)':'rgba(13,122,117,.09)',
+      bad:d?'#f08c7a':'#c2412f', badSoft:d?'rgba(240,140,122,.16)':'rgba(194,65,47,.09)',
+      grid:d?'rgba(224,215,201,.22)':'rgba(26,25,22,.14)',
+      box:d?'rgba(224,215,201,.08)':'rgba(26,25,22,.04)',
+      card:d?'#1d1b18':'#ffffff' };
+  }
+  function ibFnt(px,wt){ return (wt||700)+' '+px+'px -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif'; }
+  function ibStage(cv){
+    var box=cv.parentNode, W=(box&&box.clientWidth)||0, H=(box&&box.clientHeight)||0;
+    if(!W||!H) return null;
+    var dpr=Math.min(window.devicePixelRatio||1,2);
+    if(cv.width!==Math.round(W*dpr)) cv.width=Math.round(W*dpr);
+    if(cv.height!==Math.round(H*dpr)) cv.height=Math.round(H*dpr);
+    var ctx=cv.getContext('2d'); ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    return { ctx:ctx, W:W, H:H };
+  }
+
+  /* ══════════════════════════════════════════════════════════════════════
+     🎲 ① 확률 트리 · 기대값 실험실 (probtree)
+       Scene 1: 주머니에서 공 2개 — 복원/비복원 토글, R·B 슬라이더, 가지 곱 · 결과 합
+       Scene 2: 기하분포 막대 + 기대값 E[X] = 1/p 표시선
+       Scene 3: 베이즈 자연빈도(1,000명) — 유병률 · 민감도 · 위양성률
+     ══════════════════════════════════════════════════════════════════════ */
+  var PTA = { store:{ scene:1, R:3, B:2, rep:0, pk:1, prev:10, sens:90, fpr:5 }, live:[] };
+  function ptG(a,b){ a=Math.abs(a); b=Math.abs(b); while(b){ var t=a%b; a=b; b=t; } return a||1; }
+  function ptF(n,d){ if(d<0){ n=-n; d=-d; } var g=ptG(n,d); return [n/g, d/g]; }
+  function ptMul(a,b){ return ptF(a[0]*b[0], a[1]*b[1]); }
+  function ptAdd(a,b){ return ptF(a[0]*b[1]+b[0]*a[1], a[1]*b[1]); }
+  function ptStr(f){ return f[1]===1? String(f[0]) : f[0]+'/'+f[1]; }
+  function ptLeaves(st){
+    var R=st.R, B=st.B, N=R+B, rep=st.rep?1:0;
+    var pR=ptF(R,N), pB=ptF(B,N);
+    var r_r = rep? ptF(R,N) : ptF(R-1,N-1);
+    var b_r = rep? ptF(B,N) : ptF(B,N-1);
+    var r_b = rep? ptF(R,N) : ptF(R,N-1);
+    var b_b = rep? ptF(B,N) : ptF(B-1,N-1);
+    return { pR:pR, pB:pB, r_r:r_r, b_r:b_r, r_b:r_b, b_b:b_b,
+      RR:ptMul(pR,r_r), RB:ptMul(pR,b_r), BR:ptMul(pB,r_b), BB:ptMul(pB,b_b) };
+  }
+  function ptGeomProb(pk,k){ var p=pk/6; return Math.pow(1-p, k-1)*p; }
+  function ptBayes(st){
+    var N=1000, D=st.prev, H=N-D;
+    var TP=D*st.sens/100, FN=D-TP, FP=H*st.fpr/100, TN=H-FP;
+    var pos=TP+FP;
+    return { N:N, D:D, H:H, TP:TP, FN:FN, FP:FP, TN:TN, pos:pos, ppv: pos? TP/pos : 0 };
+  }
+  function ptTabs(st){
+    var t=[[1, T('① 확률 트리','① Tree')],[2, T('② 기대값 1/p','② E[X] = 1/p')],[3, T('③ 베이즈','③ Bayes')]];
+    return '<div class="pf-tabs">'+t.map(function(x){
+      return '<button type="button" class="pf-tab'+(st.scene===x[0]?' on':'')+'" data-pt-scene="'+x[0]+'">'+esc(x[1])+'</button>';
+    }).join('')+'</div>';
+  }
+  function ptSliders(st){
+    if(st.scene===1){
+      return '<div class="pf-dims">'+
+        '<label class="pf-dim"><span>'+esc(T('빨강 R','Red R'))+'</span><input type="range" min="1" max="6" step="1" value="'+st.R+'" data-pt-dim="R" aria-label="'+esc(T('빨간 공의 개수','Number of red balls'))+'"><b data-pt-val="R">'+st.R+'</b><i>'+esc(T('개',''))+'</i></label>'+
+        '<label class="pf-dim"><span>'+esc(T('파랑 B','Blue B'))+'</span><input type="range" min="1" max="6" step="1" value="'+st.B+'" data-pt-dim="B" aria-label="'+esc(T('파란 공의 개수','Number of blue balls'))+'"><b data-pt-val="B">'+st.B+'</b><i>'+esc(T('개',''))+'</i></label>'+
+        '</div>'+
+        '<div class="pf-seg"><button type="button" class="pf-segbtn'+(st.rep?'':' on')+'" data-pt-rep="0">'+esc(T('비복원 (꺼낸 공은 다시 넣지 않음)','Without replacement'))+(st.rep?'':' ✓')+'</button>'+
+        '<button type="button" class="pf-segbtn'+(st.rep?' on':'')+'" data-pt-rep="1">'+esc(T('복원 (다시 넣음)','With replacement'))+(st.rep?' ✓':'')+'</button></div>';
+    }
+    if(st.scene===2){
+      return '<div class="pf-dims">'+
+        '<label class="pf-dim"><span>p = k/6</span><input type="range" min="1" max="5" step="1" value="'+st.pk+'" data-pt-dim="pk" aria-label="'+esc(T('성공 확률 p = k/6','Success probability p = k/6'))+'"><b data-pt-val="pk">'+st.pk+'/6</b><i></i></label>'+
+        '</div>';
+    }
+    return '<div class="pf-dims">'+
+      '<label class="pf-dim"><span>'+esc(T('1,000명 중 병','Sick per 1,000'))+'</span><input type="range" min="1" max="50" step="1" value="'+st.prev+'" data-pt-dim="prev" aria-label="'+esc(T('유병률 — 1,000명 중 병이 있는 사람','Prevalence — sick people per 1,000'))+'"><b data-pt-val="prev">'+st.prev+'</b><i>'+esc(T('명',''))+'</i></label>'+
+      '<label class="pf-dim"><span>'+esc(T('민감도','Sensitivity'))+'</span><input type="range" min="50" max="100" step="1" value="'+st.sens+'" data-pt-dim="sens" aria-label="'+esc(T('민감도 — 병이 있으면 양성이 나올 확률','Sensitivity'))+'"><b data-pt-val="sens">'+st.sens+'%</b><i></i></label>'+
+      '<label class="pf-dim"><span>'+esc(T('위양성률','False positive'))+'</span><input type="range" min="1" max="20" step="1" value="'+st.fpr+'" data-pt-dim="fpr" aria-label="'+esc(T('위양성률 — 건강한데 양성이 나올 확률','False positive rate'))+'"><b data-pt-val="fpr">'+st.fpr+'%</b><i></i></label>'+
+      '</div>';
+  }
+  function ptTake(st){
+    if(st.scene===1){
+      var L=ptLeaves(st);
+      var sum=ptAdd(ptAdd(L.RR,L.RB), ptAdd(L.BR,L.BB));
+      return isEn()
+        ? 'Along a path, <b>multiply</b>; across outcomes, <b>add</b>. P(RR) = '+ptStr(L.RR)+', P(exactly one red) = '+ptStr(ptAdd(L.RB,L.BR))+' — the four leaves total '+ptStr(sum)+' (= 1)'+(st.rep?' (with replacement: the denominator stays '+(st.R+st.B)+').':' (without replacement: the second draw has one fewer ball, so the denominator becomes '+(st.R+st.B-1)+').')
+        : '가지를 따라가면 <b>곱하고</b>, 결과들을 모두 더하면 <b>1</b>이 됩니다. P(RR) = '+ptStr(L.RR)+', 정확히 빨강 1개 = '+ptStr(ptAdd(L.RB,L.BR))+' — 네 잎의 합은 '+ptStr(sum)+' (= 1)'+(st.rep?' (복원이면 분모가 그대로 '+(st.R+st.B)+').':' (비복원이면 두 번째는 공이 하나 줄어 분모가 '+(st.R+st.B-1)+').');
+    }
+    if(st.scene===2){
+      var p=st.pk/6, E=1/p;
+      return isEn()
+        ? 'Waiting time until the first success: P(X = k) = (1−p)^(k−1)·p, and the balance point is <b>E[X] = 1/p = '+ptStr(ptF(6,st.pk))+'</b>. The bars never reach zero — a long wait is still possible.'
+        : '첫 성공까지 기다리는 횟수: P(X = k) = (1−p)^(k−1)·p이고, 막대들의 무게중심이 <b>E[X] = 1/p = '+ptStr(ptF(6,st.pk))+'</b>입니다. 막대는 끝까지 0이 되지 않습니다 — 오래 기다릴 가능성도 남아 있습니다.';
+    }
+    var b=ptBayes(st);
+    return isEn()
+      ? 'Even after a positive test, <b>P(sick | positive) = '+b.ppv.toFixed(1)+'%</b>: when the disease is rare (here '+st.prev+' in 1,000), most positive results come from the large healthy group.'
+      : '양성 판정을 받아도 <b>P(병 | 양성) = '+b.ppv.toFixed(1)+'%</b>입니다 — 병이 드물면(여기서는 1,000명 중 '+st.prev+'명) 양성의 대부분이 큰 건강한 무리에서 나옵니다.';
+  }
+  function ptReadout(st){
+    if(st.scene===1){
+      var L=ptLeaves(st), N=st.R+st.B;
+      return '<div class="pf-rowline"><span>'+esc(T('P(빨강) = R ÷ (R+B)','P(red) = R ÷ (R+B)'))+'</span><b>'+st.R+'/'+N+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('P(빨강 → 빨강) = 곱','P(R → R) multiply'))+'</span><b>'+ptStr(L.pR)+' × '+ptStr(L.r_r)+' = '+ptStr(L.RR)+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('P(빨강 → 파랑)','P(R → B)'))+'</span><b>'+ptStr(L.RB)+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('P(파랑 → 빨강)','P(B → R)'))+'</span><b>'+ptStr(L.BR)+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('P(파랑 → 파랑)','P(B → B)'))+'</span><b>'+ptStr(L.BB)+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('정확히 빨강 1개 = 더하기','Exactly one red — add'))+'</span><b>'+ptStr(ptAdd(L.RB,L.BR))+'</b></div>'+
+        '<p class="pf-hint">'+(isEn()
+          ? 'The second branch is a <b>conditional</b> probability: P(second red | first red). Without replacement the bag is now one ball smaller, so the denominator drops from '+N+' to '+(N-1)+'. With replacement nothing changes. The four leaf probabilities multiply along the arrows and add to 1.'
+          : '두 번째 가지는 <b>조건부 확률</b> P(두 번째 빨강 | 첫 번째 빨강)입니다. 비복원이면 주머니가 하나 줄어 분모가 '+N+' → '+(N-1)+'로 바뀝니다. 복원이면 그대로입니다. 네 잎의 확률은 화살표를 따라 곱하고, 모두 더하면 1입니다.')+'</p>';
+    }
+    if(st.scene===2){
+      var p=st.pk/6, E=1/p, k4=4;
+      var p4=Math.pow(1-p,3)*p;
+      var n6=Math.floor(E);
+      var le=1-Math.pow(1-p,n6), gt=Math.pow(1-p,n6);
+      return '<div class="pf-rowline"><span>'+esc(T('p = k/6','p = k/6'))+'</span><b>'+st.pk+'/6 ≈ '+p.toFixed(3)+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('P(X = 4) = (1−p)³·p','P(X = 4) = (1−p)³·p'))+'</span><b>≈ '+p4.toFixed(4)+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('기대값 E[X] = 1/p','Expected value E[X] = 1/p'))+'</span><b>'+ptStr(ptF(6,st.pk))+' ≈ '+E.toFixed(2)+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('P(X ≤ '+n6+') = 1 − (1−p)^'+n6,'P(X ≤ '+n6+') = 1 − (1−p)^'+n6))+'</span><b>≈ '+(le*100).toFixed(1)+'%</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('P(X > '+n6+') — E[X]를 넘겨 기다릴 확률','P(X > '+n6+') — still waiting past E[X]'))+'</span><b>≈ '+(gt*100).toFixed(1)+'%</b></div>'+
+        '<p class="pf-hint">'+(isEn()
+          ? 'Each draw succeeds with probability p. To wait exactly k draws you must fail k−1 times — (1−p)^(k−1) — and then succeed: multiply by p. The dashed line is the balance point of the bars: E[X] = 1/p. E[X] is an average, not a promise: P(X > '+n6+') is still '+(gt*100).toFixed(1)+'%.'
+          : '한 번에 성공할 확률이 p입니다. 정확히 k번째에 처음 성공하려면 k−1번 실패 — (1−p)^(k−1) — 하고 그다음 성공해야 하므로 p를 곱합니다. 점선은 막대들의 무게중심 E[X] = 1/p입니다. E[X]는 평균이지 약속이 아닙니다: P(X > '+n6+')이 아직 '+(gt*100).toFixed(1)+'%입니다.')+'</p>';
+    }
+    var b=ptBayes(st);
+    return '<div class="pf-rowline"><span>'+esc(T('1,000명 중 병이 있는 사람 D','Sick among 1,000: D'))+'</span><b>'+b.D+'</b></div>'+
+      '<div class="pf-rowline"><span>'+esc(T('진짜 양성 TP = D × 민감도','True positive TP = D × sensitivity'))+'</span><b>'+b.TP.toFixed(1)+'</b></div>'+
+      '<div class="pf-rowline"><span>'+esc(T('위양성 FP = (1,000−D) × 위양성률','False positive FP = (1,000−D) × FP rate'))+'</span><b>'+b.FP.toFixed(1)+'</b></div>'+
+      '<div class="pf-rowline"><span>'+esc(T('양성 판정 전체 TP + FP','All positives TP + FP'))+'</span><b>'+b.pos.toFixed(1)+'</b></div>'+
+      '<div class="pf-rowline"><span>'+esc(T('P(병 | 양성) = TP ÷ (TP+FP)','P(sick | positive) = TP ÷ (TP+FP)'))+'</span><b>'+(b.ppv*100).toFixed(1)+'%</b></div>'+
+      '<p class="pf-hint">'+(isEn()
+        ? 'Read the second bar from the inside out: of all people who test positive, how many are actually sick? Sensitivity alone answers a different question — P(positive | sick). The base rate (how common the disease is) decides how many false positives a big healthy group produces.'
+        : '두 번째 막대를 안쪽부터 읽습니다: 양성 판정자 중 실제로 병이 있는 사람은 몇 명인가? 민감도만으로는 다른 질문 — P(양성 | 병) — 에만 답합니다. 기저율(병이 얼마나 흔한가)이 큰 건강한 무리에서 위양성이 몇 명 나오는지를 정합니다.')+'</p>';
+  }
+  function ptAria(st){
+    if(st.scene===1) return isEn()? 'Probability tree: two draws from a bag of '+st.R+' red and '+st.B+' blue balls.' : '빨강 '+st.R+'개, 파랑 '+st.B+'개 주머니에서 공 2개를 꺼내는 확률 트리.';
+    if(st.scene===2) return isEn()? 'Bar chart of the geometric distribution for p = '+st.pk+'/6, with the expected value 1/p marked.' : 'p = '+st.pk+'/6일 때 기하분포 막대그래프와 기대값 1/p 표시.';
+    return isEn()? 'Natural-frequency bars: 1,000 people split into sick and healthy, and positive tests split into true and false positives.' : '자연빈도 막대: 1,000명을 병·건강으로, 양성 판정을 진짜·위양성으로 나눈 그림.';
+  }
+  function ptDraw(cv, st){
+    var S=ibStage(cv); if(!S) return;
+    var ctx=S.ctx, W=S.W, H=S.H, P=ibPal();
+    ctx.textBaseline='middle';
+    if(st.scene===1){
+      var L=ptLeaves(st);
+      var lx=16, x1=W*0.30, x2=W*0.66, tx=x2+20;
+      var y1=[H*0.28, H*0.72], yl=[H*0.12, H*0.38, H*0.62, H*0.88];
+      var rootY=H*0.5;
+      function node(x,y,txt,col,fill,rad){
+        ctx.beginPath(); ctx.arc(x,y,rad||15,0,Math.PI*2);
+        ctx.fillStyle=fill; ctx.fill(); ctx.strokeStyle=col; ctx.lineWidth=1.6; ctx.stroke();
+        ctx.fillStyle=col; ctx.font=ibFnt(11,800); ctx.textAlign='center'; ctx.textBaseline='middle';
+        ctx.fillText(txt, x, y+0.5);
+      }
+      function edge(xa,ya,xb,yb,col,lab){
+        ctx.beginPath(); ctx.moveTo(xa,ya); ctx.lineTo(xb,yb); ctx.strokeStyle=col; ctx.lineWidth=1.5; ctx.stroke();
+        var mx=(xa+xb)/2, my=(ya+yb)/2;
+        ctx.font=ibFnt(10,800); ctx.textAlign='center'; ctx.textBaseline='middle';
+        var tw=ctx.measureText(lab).width;
+        ctx.fillStyle=P.card; ctx.fillRect(mx-tw/2-2, my-7, tw+4, 14);
+        ctx.fillStyle=P.ink2; ctx.fillText(lab, mx, my+0.5);
+      }
+      var N=st.R+st.B;
+      ctx.fillStyle=P.ink3; ctx.font=ibFnt(10,700); ctx.textAlign='left'; ctx.textBaseline='top';
+      ctx.fillText(T('주머니: '+st.R+' 빨강 · '+st.B+' 파랑 ('+N+'개)', 'Bag: '+st.R+' red · '+st.B+' blue ('+N+')'), 8, 5);
+      edge(lx+15, rootY, x1-15, y1[0], P.acc, ptStr(L.pR));
+      edge(lx+15, rootY, x1-15, y1[1], P.blue, ptStr(L.pB));
+      edge(x1+15, y1[0], x2-15, yl[0], P.acc, ptStr(L.r_r));
+      edge(x1+15, y1[0], x2-15, yl[1], P.blue, ptStr(L.b_r));
+      edge(x1+15, y1[1], x2-15, yl[2], P.acc, ptStr(L.r_b));
+      edge(x1+15, y1[1], x2-15, yl[3], P.blue, ptStr(L.b_b));
+      node(lx+15, rootY, T('출발','start'), P.ink2, P.box, 15);
+      node(x1, y1[0], T('빨','R'), P.acc, P.accSoft, 15);
+      node(x1, y1[1], T('파','B'), P.blue, P.blueSoft, 15);
+      var leaves=[['RR', L.RR, P.acc, P.accSoft],['RB', L.RB, P.ink2, P.box],['BR', L.BR, P.ink2, P.box],['BB', L.BB, P.blue, P.blueSoft]];
+      for(var i=0;i<4;i++){
+        node(x2, yl[i], leaves[i][0], leaves[i][2], leaves[i][3], 14);
+        ctx.fillStyle=P.ink; ctx.font=ibFnt(10.5,800); ctx.textAlign='left'; ctx.textBaseline='middle';
+        ctx.fillText('P='+ptStr(leaves[i][1]), tx, yl[i]);
+      }
+    } else if(st.scene===2){
+      var p=st.pk/6, n=12, E=1/p;
+      var L2=30, R2=12, T2=20, B2=26;
+      var w=W-L2-R2, h=H-T2-B2, bw=w/n;
+      ctx.strokeStyle=P.grid; ctx.lineWidth=1;
+      ctx.beginPath(); ctx.moveTo(L2, T2); ctx.lineTo(L2, T2+h); ctx.lineTo(L2+w, T2+h); ctx.stroke();
+      ctx.fillStyle=P.ink3; ctx.font=ibFnt(10,700); ctx.textAlign='right'; ctx.textBaseline='middle';
+      ctx.fillText('p', L2-4, T2+4); ctx.fillText('0', L2-4, T2+h);
+      for(var k=1;k<=n;k++){
+        var pk=ptGeomProb(st.pk,k), bh=(pk/p)*h;
+        var x=L2+(k-1)*bw+2, y=T2+h-bh;
+        ctx.fillStyle = k<=Math.floor(E) ? P.acc : P.blue;
+        ctx.globalAlpha = k===4 ? 1 : 0.82;
+        ctx.fillRect(x, y, bw-4, bh);
+        ctx.globalAlpha=1;
+        ctx.fillStyle=P.ink3; ctx.font=ibFnt(9.5,700); ctx.textAlign='center'; ctx.textBaseline='top';
+        ctx.fillText(String(k), L2+(k-0.5)*bw, T2+h+4);
+      }
+      var ex=L2+E*bw-2;
+      ctx.strokeStyle=P.bad; ctx.lineWidth=1.6; ctx.setLineDash([5,4]);
+      ctx.beginPath(); ctx.moveTo(ex, T2-4); ctx.lineTo(ex, T2+h); ctx.stroke();
+      ctx.setLineDash([]);
+      var elab='E[X] = '+ptStr(ptF(6,st.pk));
+      ctx.font=ibFnt(10.5,800);
+      var lw=ctx.measureText(elab).width;
+      var elx = (ex + lw + 8 < W - 2) ? (ex + 4) : (ex - 4);
+      ctx.textAlign = (elx === ex + 4) ? 'left' : 'right';
+      ctx.textBaseline='middle';
+      ctx.fillStyle=P.card; ctx.fillRect(elx - (ctx.textAlign==='left'?0:lw) - 2, T2-8, lw+4, 16);
+      ctx.fillStyle=P.bad; ctx.fillText(elab, elx, T2+1);
+      ctx.fillStyle=P.ink2; ctx.font=ibFnt(10,700); ctx.textAlign='left'; ctx.textBaseline='top';
+      ctx.fillText(T('x = 몇 번째 시도', 'x = trial number'), L2, 4);
+    } else {
+      var b=ptBayes(st);
+      var L3=14, R3=14, T3=26, w3=W-L3-R3;
+      function barRow(y, lab, parts){
+        ctx.fillStyle=P.ink3; ctx.font=ibFnt(10,800); ctx.textAlign='left'; ctx.textBaseline='bottom';
+        ctx.fillText(lab, L3, y-3);
+        var tot=0; parts.forEach(function(q){ tot+=q.v; });
+        var x=L3, bh=26;
+        ctx.strokeStyle=P.grid; ctx.lineWidth=1; ctx.strokeRect(L3+0.5, y+0.5, w3-1, bh);
+        parts.forEach(function(q){
+          if(q.v<=0) return;
+          var pw=w3*(q.v/tot);
+          ctx.fillStyle=q.c; ctx.fillRect(x, y, Math.max(1,pw), bh);
+          x+=pw;
+        });
+        ctx.textAlign='left'; ctx.textBaseline='middle'; ctx.font=ibFnt(10,800);
+        var x2=L3;
+        parts.forEach(function(q){
+          if(q.v<=0) return;
+          var pw=w3*(q.v/tot);
+          if(pw>46){ ctx.fillStyle=P.d? '#1a1916' : '#ffffff'; ctx.fillText(q.t, x2+4, y+bh/2); }
+          x2+=pw;
+        });
+      }
+      barRow(T3+10, T('1,000명: 병 '+b.D+' · 건강 '+b.H, '1,000 people: sick '+b.D+' · healthy '+b.H), [
+        {v:b.D, c:P.acc, t:T('병 '+b.D,'sick '+b.D)}, {v:b.H, c:P.grid, t:T('건강 '+b.H,'healthy '+b.H)}]);
+      barRow(T3+74, T('양성 판정 '+b.pos.toFixed(1)+'명: 진짜 '+b.TP.toFixed(1)+' · 위양성 '+b.FP.toFixed(1), 'Positive '+b.pos.toFixed(1)+': true '+b.TP.toFixed(1)+' · false '+b.FP.toFixed(1)), [
+        {v:b.TP, c:P.acc, t:T('진짜 양성','true +')}, {v:b.FP, c:P.bad, t:T('위양성','false +')}]);
+      ctx.fillStyle=P.ink; ctx.font=ibFnt(13,900); ctx.textAlign='center'; ctx.textBaseline='middle';
+      ctx.fillText(T('P(병 | 양성) = ', 'P(sick | positive) = ')+(b.ppv*100).toFixed(1)+'%', W/2, T3+138);
+      ctx.fillStyle=P.ink2; ctx.font=ibFnt(10.5,700);
+      ctx.fillText(b.TP.toFixed(1)+' ÷ ('+b.TP.toFixed(1)+' + '+b.FP.toFixed(1)+') = '+(b.ppv*100).toFixed(1)+'%', W/2, T3+158);
+    }
+  }
+  function ptBody(st){
+    return '<div class="pf-stage"><canvas role="img" aria-label="'+esc(ptAria(st))+'"></canvas></div>';
+  }
+  function ptShell(st){
+    return '<div class="pf pt"><div class="pf-take" data-pt-take>💡 '+esc(T('한 줄 요약 · ','Takeaway · '))+ptTake(st)+'</div>'+
+      ptTabs(st)+'<div data-pt-body>'+ptBody(st)+'</div>'+ptSliders(st)+'<div data-pt-read>'+ptReadout(st)+'</div></div>';
+  }
+  function ptMount(el){
+    var st=PTA.store, cv=null, ro=null, mo=null, mq=null, resizeFn=null;
+    function draw(){ if(cv) ptDraw(cv, st); }
+    function build(){ el.innerHTML=ptShell(st); cv=el.querySelector('canvas'); draw(); }
+    function sync(){
+      var tk=el.querySelector('[data-pt-take]');
+      if(tk) tk.innerHTML='💡 '+T('한 줄 요약 · ','Takeaway · ')+ptTake(st);
+      Array.prototype.forEach.call(el.querySelectorAll('[data-pt-val]'), function(b){
+        var k=b.getAttribute('data-pt-val');
+        b.textContent = (k==='pk') ? (st.pk+'/6') : (k==='sens'||k==='fpr') ? (st[k]+'%') : String(st[k]);
+      });
+      var read=el.querySelector('[data-pt-read]'); if(read) read.innerHTML=ptReadout(st);
+      draw();
+    }
+    el.addEventListener('input', function(e){
+      var t=e.target, k=t&&t.getAttribute&&t.getAttribute('data-pt-dim'); if(!k) return;
+      st[k]=parseInt(t.value,10)||0; sync();
+    });
+    el.addEventListener('click', function(e){
+      var t=e.target.closest? e.target.closest('[data-pt-scene],[data-pt-rep]') : null; if(!t) return;
+      if(t.hasAttribute('data-pt-scene')){ st.scene=parseInt(t.getAttribute('data-pt-scene'),10)||1; build(); }
+      else if(t.hasAttribute('data-pt-rep')){ st.rep=parseInt(t.getAttribute('data-pt-rep'),10)?1:0; build(); }
+    });
+    resizeFn=function(){ if(cv) ptDraw(cv, st); };
+    if(window.ResizeObserver){ ro=new ResizeObserver(resizeFn); ro.observe(el); } else window.addEventListener('resize', resizeFn);
+    if(window.MutationObserver){ mo=new MutationObserver(resizeFn); mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']}); }
+    if(window.matchMedia){ mq=window.matchMedia('(prefers-color-scheme: dark)'); if(mq.addEventListener) mq.addEventListener('change', resizeFn); else if(mq.addListener) mq.addListener(resizeFn); }
+    build();
+    if(window.requestAnimationFrame) requestAnimationFrame(function(){ if(cv) ptDraw(cv, st); });
+    return { el:el, kill:function(){ if(ro) ro.disconnect(); if(mo) mo.disconnect(); if(mq){ if(mq.removeEventListener) mq.removeEventListener('change', resizeFn); else if(mq.removeListener) mq.removeListener(resizeFn); } window.removeEventListener('resize', resizeFn); }};
+  }
+  function ptInit(root){
+    PTA.live=PTA.live.filter(function(m){ if(m.el.isConnected) return true; m.kill(); return false; });
+    var els=(root||document).querySelectorAll('[data-pt-mount]');
+    Array.prototype.forEach.call(els, function(el){
+      if(el.getAttribute('data-pt-ready')==='1') return;
+      el.setAttribute('data-pt-ready','1');
+      PTA.live.push(ptMount(el));
+    });
+  }
+
+  /* ══════════════════════════════════════════════════════════════════════
+     📐 ② 닮음 · 피타고라스 탐색기 (scalegeo)
+       Scene 1: 세 정사각형 — a² + b² = c²
+       Scene 2: 닮음 배율 k — 길이 ×k, 넓이 ×k² (단위 정사각형 격자)
+       Scene 3: 빗변의 높이 — h = ab/c, p = a²/c, q = b²/c, h² = p·q
+     ══════════════════════════════════════════════════════════════════════ */
+  var SGA = { store:{ scene:1, a:6, b:8, s:4, k:1.5 }, live:[] };
+  function sgFmt(x){ return (Math.abs(x-Math.round(x))<1e-9) ? String(Math.round(x)) : x.toFixed(2); }
+  function sgTabs(st){
+    var t=[[1, T('① a²+b²=c²','① a²+b²=c²')],[2, T('② 닮음 배율 k','② Scale k')],[3, T('③ 빗변의 높이','③ Altitude h')]];
+    return '<div class="pf-tabs">'+t.map(function(x){
+      return '<button type="button" class="pf-tab'+(st.scene===x[0]?' on':'')+'" data-sg-scene="'+x[0]+'">'+esc(x[1])+'</button>';
+    }).join('')+'</div>';
+  }
+  function sgSliders(st){
+    if(st.scene===3) return '<div class="pf-dims">'+
+      '<label class="pf-dim"><span>a</span><input type="range" min="3" max="10" step="1" value="'+st.a+'" data-sg-dim="a" aria-label="'+esc(T('직각을 낀 변 a','Leg a'))+'"><b data-sg-val="a">'+st.a+'</b><i>cm</i></label>'+
+      '<label class="pf-dim"><span>b</span><input type="range" min="3" max="10" step="1" value="'+st.b+'" data-sg-dim="b" aria-label="'+esc(T('직각을 낀 변 b','Leg b'))+'"><b data-sg-val="b">'+st.b+'</b><i>cm</i></label></div>';
+    if(st.scene===2) return '<div class="pf-dims">'+
+      '<label class="pf-dim"><span>'+esc(T('한 변 s','Side s'))+'</span><input type="range" min="2" max="6" step="1" value="'+st.s+'" data-sg-dim="s" aria-label="'+esc(T('작은 정사각형의 한 변','Side of the small square'))+'"><b data-sg-val="s">'+st.s+'</b><i>cm</i></label>'+
+      '<label class="pf-dim"><span>'+esc(T('배율 k','Scale k'))+'</span><input type="range" min="0.5" max="3" step="0.1" value="'+st.k+'" data-sg-dim="k" aria-label="'+esc(T('닮음 배율 k','Scale factor k'))+'"><b data-sg-val="k">'+st.k.toFixed(1)+'</b><i>×</i></label></div>';
+    return '<div class="pf-dims">'+
+      '<label class="pf-dim"><span>a</span><input type="range" min="3" max="10" step="1" value="'+st.a+'" data-sg-dim="a" aria-label="'+esc(T('직각을 낀 변 a','Leg a'))+'"><b data-sg-val="a">'+st.a+'</b><i>cm</i></label>'+
+      '<label class="pf-dim"><span>b</span><input type="range" min="3" max="10" step="1" value="'+st.b+'" data-sg-dim="b" aria-label="'+esc(T('직각을 낀 변 b','Leg b'))+'"><b data-sg-val="b">'+st.b+'</b><i>cm</i></label></div>';
+  }
+  function sgTake(st){
+    if(st.scene===1){
+      var c2=st.a*st.a+st.b*st.b, c=Math.sqrt(c2);
+      return isEn()
+        ? 'The big square on the hypotenuse can be cut and rearranged into the two smaller squares: <b>'+st.a+'² + '+st.b+'² = '+c2+' = c²</b>, so c = '+sgFmt(c)+'.'
+        : '빗변 위의 큰 정사각형은 두 작은 정사각형을 잘라 붙인 것과 넓이가 같습니다: <b>'+st.a+'² + '+st.b+'² = '+c2+' = c²</b>, 따라서 c = '+sgFmt(c)+'.';
+    }
+    if(st.scene===2){
+      var big=st.s*st.k;
+      return isEn()
+        ? 'Similar shapes: multiply every length by k = '+st.k.toFixed(1)+' → side '+st.s+' → '+sgFmt(big)+', perimeter ×'+st.k.toFixed(1)+', but <b>area ×k² = '+(st.k*st.k).toFixed(2)+'</b> ('+(st.s*st.s)+' → '+sgFmt(st.s*st.s*st.k*st.k)+').'
+        : '닮은 도형은 모든 길이에 k = '+st.k.toFixed(1)+'를 곱합니다 → 한 변 '+st.s+' → '+sgFmt(big)+', 둘레 ×'+st.k.toFixed(1)+', 그러나 <b>넓이는 ×k² = '+(st.k*st.k).toFixed(2)+'</b> ('+(st.s*st.s)+' → '+sgFmt(st.s*st.s*st.k*st.k)+').';
+    }
+    var c3=Math.sqrt(st.a*st.a+st.b*st.b), h=st.a*st.b/c3, p=st.a*st.a/c3, q=st.b*st.b/c3;
+    return isEn()
+      ? 'The altitude splits the hypotenuse so that <b>h² = p·q</b>: h = '+h.toFixed(2)+', p = '+p.toFixed(2)+', q = '+q.toFixed(2)+' — and both areas give the same ½ab = ½ch = '+(st.a*st.b/2).toFixed(2)+'.'
+      : '높이가 빗변을 나눈 두 조각으로 <b>h² = p·q</b>: h = '+h.toFixed(2)+', p = '+p.toFixed(2)+', q = '+q.toFixed(2)+' — 넓이도 ½ab = ½ch = '+(st.a*st.b/2).toFixed(2)+'로 같습니다.';
+  }
+  function sgReadout(st){
+    if(st.scene===1){
+      var a2=st.a*st.a, b2=st.b*st.b, c2=a2+b2, c=Math.sqrt(c2);
+      var perf = Math.abs(c-Math.round(c))<1e-9;
+      return '<div class="pf-rowline"><span>a² = '+st.a+'²</span><b>'+a2+'</b></div>'+
+        '<div class="pf-rowline"><span>b² = '+st.b+'²</span><b>'+b2+'</b></div>'+
+        '<div class="pf-rowline"><span>a² + b²</span><b>'+c2+'</b></div>'+
+        '<div class="pf-rowline"><span>c = √(a²+b²)</span><b>'+sgFmt(c)+' cm</b></div>'+
+        '<div class="pf-rowline"><span>c²</span><b>'+c2+'</b></div>'+
+        '<p class="pf-hint">'+(isEn()
+          ? 'A leg of length a has a square of area a²; b has b². Together they equal the square on the hypotenuse (c²). '+(perf? 'Here c is a whole number — a Pythagorean triple, '+st.a+'-'+st.b+'-'+Math.round(c)+'.' : 'Here c is not a whole number: √'+c2+' ≈ '+c.toFixed(3)+'.')
+          : '변 a 위의 정사각형 넓이는 a², b 위는 b². 둘을 합치면 빗변 위 정사각형 c²가 됩니다. '+(perf? '여기서는 c가 정수인 피타고라스 세 쌍 '+st.a+'-'+st.b+'-'+Math.round(c)+'입니다.' : '여기서는 c가 정수가 아닙니다: √'+c2+' ≈ '+c.toFixed(3)+'.'))+'</p>';
+    }
+    if(st.scene===2){
+      var ks=st.k, a1=st.s*st.s, a2=st.s*st.s*ks*ks;
+      return '<div class="pf-rowline"><span>'+esc(T('한 변: s → s·k','Side: s → s·k'))+'</span><b>'+st.s+' → '+sgFmt(st.s*ks)+' cm (×'+ks.toFixed(1)+')</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('둘레: 4s → 4s·k','Perimeter: 4s → 4s·k'))+'</span><b>'+(4*st.s)+' → '+sgFmt(4*st.s*ks)+' (×'+ks.toFixed(1)+')</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('넓이: s² → s²·k²','Area: s² → s²·k²'))+'</span><b>'+a1+' → '+sgFmt(a2)+' (×'+sgFmt(ks*ks)+')</b></div>'+
+        '<p class="pf-hint">'+(isEn()
+          ? 'Lengths live on one line (×k). Area fills a surface, so it grows in two directions: ×k². A common trap is to multiply an area by k instead of k².'
+          : '길이는 한 줄(×k)이라 k배. 넓이는 가로·세로 두 방향을 채우므로 ×k²로 늘어납니다. 넓이에 k를 곱하는 것이 대표적 함정입니다.')+'</p>';
+    }
+    var a=st.a, b=st.b, c=Math.sqrt(a*a+b*b), h=a*b/c, p=a*a/c, q=b*b/c;
+    return '<div class="pf-rowline"><span>c = √(a²+b²)</span><b>'+sgFmt(c)+' cm</b></div>'+
+      '<div class="pf-rowline"><span>'+esc(T('p (a 쪽 조각) = a²/c','p (piece near a) = a²/c'))+'</span><b>'+p.toFixed(2)+'</b></div>'+
+      '<div class="pf-rowline"><span>'+esc(T('q (b 쪽 조각) = b²/c','q (piece near b) = b²/c'))+'</span><b>'+q.toFixed(2)+'</b></div>'+
+      '<div class="pf-rowline"><span>h = ab/c</span><b>'+h.toFixed(2)+'</b></div>'+
+      '<div class="pf-rowline"><span>h² = p·q</span><b>'+(h*h).toFixed(2)+' = '+p.toFixed(2)+'×'+q.toFixed(2)+' = '+(p*q).toFixed(2)+'</b></div>'+
+      '<div class="pf-rowline"><span>'+esc(T('넓이 ½ab = ½ch','Area ½ab = ½ch'))+'</span><b>'+(a*b/2).toFixed(2)+' = '+(c*h/2).toFixed(2)+'</b></div>'+
+      '<p class="pf-hint">'+(isEn()
+        ? 'Dropping the altitude from the right angle makes three similar triangles. That is why the two pieces of the hypotenuse are scaled copies: p : h = h : q, so h² = p·q (the geometric mean).'
+        : '직각에서 빗변에 수선을 내리면 닮은 삼각형 세 개가 생깁니다. 그래서 빗변의 두 조각과 높이는 p : h = h : q — h² = p·q(기하평균)가 됩니다.')+'</p>';
+  }
+  function sgAria(st){
+    if(st.scene===1) return isEn()? 'Right triangle with squares on all three sides, areas a², b² and c².' : '세 변 모두에 정사각형을 세운 직각삼각형 — 넓이 a², b², c².';
+    if(st.scene===2) return isEn()? 'Two similar squares, the larger scaled by k, showing area ×k².' : '배율 k로 커진 닮은 정사각형 두 개 — 넓이 ×k².';
+    return isEn()? 'Right triangle with the altitude to the hypotenuse drawn, splitting it into p and q.' : '빗변에 높이를 내린 직각삼각형 — 빗변이 p와 q로 나뉜 그림.';
+  }
+  function sgPoly(ctx, pts, fill, stroke, lw){
+    ctx.beginPath(); ctx.moveTo(pts[0][0], pts[0][1]);
+    for(var i=1;i<pts.length;i++) ctx.lineTo(pts[i][0], pts[i][1]);
+    ctx.closePath(); if(fill){ ctx.fillStyle=fill; ctx.fill(); } if(stroke){ ctx.strokeStyle=stroke; ctx.lineWidth=lw||1.4; ctx.stroke(); }
+  }
+  function sgDraw(cv, st){
+    var S=ibStage(cv); if(!S) return;
+    var ctx=S.ctx, W=S.W, H=S.H, P=ibPal();
+    ctx.textBaseline='middle';
+    if(st.scene===1){
+      var a=st.a, b=st.b, c=Math.sqrt(a*a+b*b);
+      var polys=[
+        [[0,0],[a,0],[a,-a],[0,-a]],
+        [[0,0],[0,b],[-b,b],[-b,0]],
+        [[a,0],[0,b],[b,b+a],[a+b,a]]
+      ];
+      var tri=[[0,0],[a,0],[0,b]];
+      var xs=[-b, a+b, 0], ys=[-a, a+b, 0];
+      var minX=-b, maxX=a+b, minY=-a, maxY=a+b;
+      var pad=16;
+      var sc=Math.min((W-pad*2)/(maxX-minX), (H-pad*2)/(maxY-minY));
+      var ox=(W-(maxX-minX)*sc)/2 - minX*sc, oy=(H-(maxY-minY)*sc)/2 + maxY*sc;
+      function X(x){ return ox+x*sc; } function Y(y){ return oy-y*sc; }
+      var Pf=polys.map(function(p){ return p.map(function(q){ return [X(q[0]), Y(q[1])]; }); });
+      sgPoly(ctx, Pf[0], P.accSoft, P.acc, 1.5);
+      sgPoly(ctx, Pf[1], P.blueSoft, P.blue, 1.5);
+      sgPoly(ctx, Pf[2], P.box, P.ink, 1.6);
+      sgPoly(ctx, [[X(0),Y(0)],[X(a),Y(0)],[X(0),Y(b)]], P.card, P.ink, 1.8);
+      ctx.font=ibFnt(11,800); ctx.textAlign='center'; ctx.textBaseline='middle';
+      ctx.fillStyle=P.acc; ctx.fillText('a² = '+(a*a), X(a/2), Y(-a/2));
+      ctx.fillStyle=P.blue; ctx.fillText('b² = '+(b*b), X(-b/2), Y(b/2));
+      ctx.fillStyle=P.ink; ctx.fillText('c² = '+(a*a+b*b), X((a+b)/2), Y((b+a)/2));
+      ctx.fillStyle=P.ink2; ctx.font=ibFnt(10,800);
+      ctx.fillText('a='+a, X(a/2), Y(0)+10); ctx.fillText('b='+b, X(0)-12, Y(b/2));
+      ctx.fillText('c='+sgFmt(c), X(a/2)+10, Y(b/2)-8);
+    } else if(st.scene===2){
+      var s=st.s, k=st.k, s2=s*k, gap=16;
+      var pad2=26;
+      var maxW=W-pad2*2-gap;
+      var sc2=Math.min(maxW/(s+s2), (H-pad2*2-8)/s2);
+      var baseY=H-pad2;
+      var x0=(W-(s+s2)*sc2-gap)/2;
+      function rect(x,y,w,h,fill,stroke,lw){ ctx.beginPath(); ctx.rect(x,y,w,h); if(fill){ctx.fillStyle=fill;ctx.fill();} if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw||1.5;ctx.stroke();} }
+      var sw=s*sc2, bw=s2*sc2;
+      rect(x0, baseY-sw, sw, sw, P.accSoft, P.acc, 1.6);
+      rect(x0+sw+gap, baseY-bw, bw, bw, P.blueSoft, P.blue, 1.6);
+      ctx.strokeStyle=P.grid; ctx.lineWidth=1;
+      for(var i=1;i<s;i++){ ctx.beginPath(); ctx.moveTo(x0+i*sc2, baseY-sw); ctx.lineTo(x0+i*sc2, baseY); ctx.moveTo(x0, baseY-i*sc2); ctx.lineTo(x0+sw, baseY-i*sc2); ctx.stroke(); }
+      for(var j=1;j<s2;j++){ var gx=x0+sw+gap+j*sc2; if(gx<x0+sw+gap+bw){ ctx.beginPath(); ctx.moveTo(gx, baseY-bw); ctx.lineTo(gx, baseY); ctx.stroke(); } if(j*sc2<bw){ ctx.beginPath(); ctx.moveTo(x0+sw+gap, baseY-j*sc2); ctx.lineTo(x0+sw+gap+bw, baseY-j*sc2); ctx.stroke(); } }
+      ctx.fillStyle=P.acc; ctx.font=ibFnt(11,800); ctx.textAlign='center'; ctx.textBaseline='middle';
+      ctx.fillText('s = '+s, x0+sw/2, baseY-sw/2);
+      ctx.fillStyle=P.blue;
+      ctx.fillText('s·k = '+sgFmt(s2), x0+sw+gap+bw/2, baseY-bw/2);
+      ctx.fillStyle=P.ink2; ctx.font=ibFnt(10,800); ctx.textAlign='left'; ctx.textBaseline='top';
+      ctx.fillText(T('넓이 '+ (s*s) +' → ×k² = '+sgFmt(s*s*k*k), 'Area '+ (s*s) +' → ×k² = '+sgFmt(s*s*k*k)), 10, 6);
+      ctx.fillText('×' + k.toFixed(1) + '  →  ×' + (k*k).toFixed(2) + ' (' + T('넓이','area') + ')', 10, 22);
+    } else {
+      var A=st.a, B=st.b, c3=Math.sqrt(A*A+B*B);
+      var Hx=A*B*B/(A*A+B*B), Hy=A*A*B/(A*A+B*B);
+      var sc3=Math.min((W-76)/A, (H-64)/B);
+      var ox3=(W-A*sc3)/2 - 6, oy3=(H+B*sc3)/2 - 6;
+      function X3(x){ return ox3+x*sc3; } function Y3(y){ return oy3-y*sc3; }
+      sgPoly(ctx, [[X3(0),Y3(0)],[X3(A),Y3(0)],[X3(0),Y3(B)]], P.accSoft, P.acc, 1.8);
+      ctx.strokeStyle=P.ink; ctx.lineWidth=1.6; ctx.beginPath(); ctx.moveTo(X3(0),Y3(0)); ctx.lineTo(X3(Hx),Y3(Hy)); ctx.stroke();
+      ctx.strokeStyle=P.blue; ctx.lineWidth=1.4; ctx.beginPath(); ctx.moveTo(X3(Hx)-5, Y3(Hy)-5); ctx.lineTo(X3(Hx)+5, Y3(Hy)+5); ctx.moveTo(X3(Hx)-5, Y3(Hy)+5); ctx.lineTo(X3(Hx)+5, Y3(Hy)-5); ctx.stroke();
+      var h3=Math.sqrt(Hx*Hx+Hy*Hy), px3=-Hy/h3, py3=Hx/h3;
+      var hxm=X3(Hx/2)+px3*9, hym=Y3(Hy/2)-py3*9;
+      ctx.fillStyle=P.ink; ctx.font=ibFnt(10.5,800); ctx.textAlign='center'; ctx.textBaseline='middle';
+      ctx.fillText('a='+A, X3(A/2), Y3(0)+13);
+      ctx.fillText('b='+B, X3(0)-16, Y3(B/2));
+      ctx.fillText('c='+sgFmt(c3), X3(A/2)+B/c3*14+8, Y3(B/2)-A/c3*14-4);
+      ctx.fillStyle=P.acc; ctx.fillText('h='+(A*B/c3).toFixed(2), hxm, hym);
+      ctx.fillStyle=P.blue; ctx.font=ibFnt(10,800);
+      ctx.fillText('p='+(A*A/c3).toFixed(2), X3((A+Hx)/2)+2, Y3(Hy/2)+13);
+      ctx.fillText('q='+(B*B/c3).toFixed(2), X3(Hx/2)-12, Y3((B+Hy)/2)-8);
+      ctx.fillStyle=P.ink3; ctx.font=ibFnt(10,700); ctx.textAlign='left'; ctx.textBaseline='top';
+      ctx.fillText(T('수선의 발 H: p·q = h²', 'Foot H: p·q = h²'), 10, 6);
+    }
+  }
+  function sgBody(st){ return '<div class="pf-stage"><canvas role="img" aria-label="'+esc(sgAria(st))+'"></canvas></div>'; }
+  function sgShell(st){
+    return '<div class="pf sg"><div class="pf-take" data-sg-take>💡 '+esc(T('한 줄 요약 · ','Takeaway · '))+sgTake(st)+'</div>'+
+      sgTabs(st)+'<div data-sg-body>'+sgBody(st)+'</div>'+sgSliders(st)+'<div data-sg-read>'+sgReadout(st)+'</div></div>';
+  }
+  function sgMount(el){
+    var st=SGA.store, cv=null, ro=null, mo=null, mq=null, resizeFn=null;
+    function draw(){ if(cv) sgDraw(cv, st); }
+    function build(){ el.innerHTML=sgShell(st); cv=el.querySelector('canvas'); draw(); }
+    function sync(){
+      var tk=el.querySelector('[data-sg-take]');
+      if(tk) tk.innerHTML='💡 '+T('한 줄 요약 · ','Takeaway · ')+sgTake(st);
+      Array.prototype.forEach.call(el.querySelectorAll('[data-sg-val]'), function(b){
+        var k=b.getAttribute('data-sg-val');
+        b.textContent = (k==='k') ? st.k.toFixed(1) : String(st[k]);
+      });
+      var read=el.querySelector('[data-sg-read]'); if(read) read.innerHTML=sgReadout(st);
+      draw();
+    }
+    el.addEventListener('input', function(e){
+      var t=e.target, k=t&&t.getAttribute&&t.getAttribute('data-sg-dim'); if(!k) return;
+      st[k] = (k==='k') ? (parseFloat(t.value)||1) : (parseInt(t.value,10)||0);
+      sync();
+    });
+    el.addEventListener('click', function(e){
+      var t=e.target.closest? e.target.closest('[data-sg-scene]') : null; if(!t) return;
+      st.scene=parseInt(t.getAttribute('data-sg-scene'),10)||1; build();
+    });
+    resizeFn=function(){ if(cv) sgDraw(cv, st); };
+    if(window.ResizeObserver){ ro=new ResizeObserver(resizeFn); ro.observe(el); } else window.addEventListener('resize', resizeFn);
+    if(window.MutationObserver){ mo=new MutationObserver(resizeFn); mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']}); }
+    if(window.matchMedia){ mq=window.matchMedia('(prefers-color-scheme: dark)'); if(mq.addEventListener) mq.addEventListener('change', resizeFn); else if(mq.addListener) mq.addListener(resizeFn); }
+    build();
+    if(window.requestAnimationFrame) requestAnimationFrame(function(){ if(cv) sgDraw(cv, st); });
+    return { el:el, kill:function(){ if(ro) ro.disconnect(); if(mo) mo.disconnect(); if(mq){ if(mq.removeEventListener) mq.removeEventListener('change', resizeFn); else if(mq.removeListener) mq.removeListener(resizeFn); } window.removeEventListener('resize', resizeFn); }};
+  }
+  function sgInit(root){
+    SGA.live=SGA.live.filter(function(m){ if(m.el.isConnected) return true; m.kill(); return false; });
+    var els=(root||document).querySelectorAll('[data-sg-mount]');
+    Array.prototype.forEach.call(els, function(el){
+      if(el.getAttribute('data-sg-ready')==='1') return;
+      el.setAttribute('data-sg-ready','1');
+      SGA.live.push(sgMount(el));
+    });
+  }
+
+  /* ══════════════════════════════════════════════════════════════════════
+     🏃 ③ 운동 그래프 · 공정 실험 실험실 (motionlab)
+       Scene 1: 등속 x = v·t — x–t 기울기 = v, v–t 아래 면적 = 거리
+       Scene 2: 등가속 x = v₀t + ½at², v = v₀ + at — 곡선의 접선 기울기 = 순간 속도
+       Scene 3: F = ma 공정한 시험 — 질량 m만 바꾸기 vs 힘까지 같이 바꾸기
+     ══════════════════════════════════════════════════════════════════════ */
+  var MLA = { store:{ scene:1, v:5, t:4, a:2, v0:0, at:4, F:6, m:2, fair:1 }, live:[] };
+  var ML_RAF = null;
+  function mlPlaying(){ return ML_RAF!==null; }
+  function mlTabs(st){
+    var t=[[1, T('① 등속 v–t','① Constant v')],[2, T('② 가속도','② Accelerate')],[3, T('③ 공정한 시험','③ Fair test')]];
+    return '<div class="pf-tabs">'+t.map(function(x){
+      return '<button type="button" class="pf-tab'+(st.scene===x[0]?' on':'')+'" data-ml-scene="'+x[0]+'">'+esc(x[1])+'</button>';
+    }).join('')+'</div>';
+  }
+  function mlSliders(st){
+    if(st.scene===1) return '<div class="pf-dims">'+
+      '<label class="pf-dim"><span>'+esc(T('속도 v','Speed v'))+'</span><input type="range" min="1" max="10" step="1" value="'+st.v+'" data-ml-dim="v" aria-label="'+esc(T('속도 v (m/s)','Speed v (m/s)'))+'"><b data-ml-val="v">'+st.v+'</b><i>m/s</i></label>'+
+      '<label class="pf-dim"><span>'+esc(T('시간 t','Time t'))+'</span><input type="range" min="0" max="10" step="0.5" value="'+st.t+'" data-ml-dim="t" aria-label="'+esc(T('시간 t (s)','Time t (s)'))+'"><b data-ml-val="t">'+st.t+'</b><i>s</i></label>'+
+      '</div>';
+    if(st.scene===2) return '<div class="pf-dims">'+
+      '<label class="pf-dim"><span>'+esc(T('가속도 a','Accel. a'))+'</span><input type="range" min="0" max="4" step="0.5" value="'+st.a+'" data-ml-dim="a" aria-label="'+esc(T('가속도 a (m/s²)','Acceleration a (m/s²)'))+'"><b data-ml-val="a">'+st.a.toFixed(1)+'</b><i>m/s²</i></label>'+
+      '<label class="pf-dim"><span>'+esc(T('처음 속도 v₀','Start v₀'))+'</span><input type="range" min="0" max="5" step="1" value="'+st.v0+'" data-ml-dim="v0" aria-label="'+esc(T('처음 속도 v₀ (m/s)','Initial speed v₀ (m/s)'))+'"><b data-ml-val="v0">'+st.v0+'</b><i>m/s</i></label>'+
+      '<label class="pf-dim"><span>'+esc(T('시간 t','Time t'))+'</span><input type="range" min="1" max="8" step="0.5" value="'+st.at+'" data-ml-dim="at" aria-label="'+esc(T('시간 t (s)','Time t (s)'))+'"><b data-ml-val="at">'+st.at+'</b><i>s</i></label>'+
+      '</div>';
+    return '<div class="pf-dims">'+
+      '<label class="pf-dim"><span>'+esc(T('힘 F','Force F'))+'</span><input type="range" min="2" max="12" step="1" value="'+st.F+'" data-ml-dim="F" aria-label="'+esc(T('힘 F (N)','Force F (N)'))+'"><b data-ml-val="F">'+st.F+'</b><i>N</i></label>'+
+      '<label class="pf-dim"><span>'+esc(T('질량 m','Mass m'))+'</span><input type="range" min="1" max="6" step="1" value="'+st.m+'" data-ml-dim="m" aria-label="'+esc(T('질량 m (kg)','Mass m (kg)'))+'"><b data-ml-val="m">'+st.m+'</b><i>kg</i></label>'+
+      '</div>'+
+      '<div class="pf-seg"><button type="button" class="pf-segbtn'+(st.fair?' on':'')+'" data-ml-fair="1">'+esc(T('공정: 힘 F 고정','Fair: keep F fixed'))+(st.fair?' ✓':'')+'</button>'+
+      '<button type="button" class="pf-segbtn'+(st.fair?'':' on')+'" data-ml-fair="0">'+esc(T('부당: 힘도 같이 키움','Unfair: force grows too'))+(st.fair?'':' ✓')+'</button></div>';
+  }
+  function mlTake(st){
+    if(st.scene===1){
+      return isEn()
+        ? 'On an x–t graph the <b>slope is the speed</b> (v = '+st.v+' m/s). On a v–t graph the <b>area is the distance</b>: '+st.v+' × '+st.t+' = '+(st.v*st.t)+' m.'
+        : 'x–t 그래프의 <b>기울기가 속도</b>(v = '+st.v+' m/s)입니다. v–t 그래프의 <b>아래 면적이 이동 거리</b>: '+st.v+' × '+st.t+' = '+(st.v*st.t)+' m.';
+    }
+    if(st.scene===2){
+      var v=st.v0+st.a*st.at, x=st.v0*st.at+0.5*st.a*st.at*st.at;
+      return isEn()
+        ? 'The <b>slope of the tangent to x–t</b> is the instantaneous speed (v = v₀ + at = '+v.toFixed(1)+' m/s), and the <b>area under v–t</b> equals the displacement (x = '+x.toFixed(1)+' m).'
+        : 'x–t 곡선의 <b>접선 기울기가 순간 속도</b>(v = v₀ + at = '+v.toFixed(1)+' m/s)이고, <b>v–t 아래 면적</b>이 이동 거리(x = '+x.toFixed(1)+' m)입니다.';
+    }
+    if(st.fair){
+      return isEn()
+        ? 'Fair test: change <b>one</b> variable (mass), keep the force fixed at F = '+st.F+' N → a = F/m = '+(st.F/st.m).toFixed(2)+' m/s². The graph a vs m curves down (a = F ÷ m).'
+        : '공정한 시험: <b>질량</b> 하나만 바꾸고 힘은 F = '+st.F+' N으로 고정 → a = F/m = '+(st.F/st.m).toFixed(2)+' m/s². a–m 그래프는 아래로 휩니다(a = F ÷ m).';
+    }
+    return isEn()
+      ? 'Two variables changed at once: the force also grows with mass, so a stays at '+st.F+' m/s² — the flat line hides the real effect of mass.'
+      : '변수 두 개를 동시에 바꿨습니다: 질량이 커지면 힘도 같이 커져 a가 '+st.F+' m/s²로 평평 — 질량의 진짜 효과가 가려집니다.';
+  }
+  function mlReadout(st){
+    if(st.scene===1){
+      var x=st.v*st.t, xr1=Math.round(x*100)/100, tr1=Math.round(st.t*100)/100;
+      return '<div class="pf-rowline"><span>x = v · t</span><b>'+st.v+' × '+tr1+' = '+xr1+' m</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('x–t 기울기 = v','Slope of x–t = v'))+'</span><b>'+st.v+' m/s</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('v–t 아래 면적 = v · t','Area under v–t = v · t'))+'</span><b>'+st.v+' × '+tr1+' = '+xr1+' m</b></div>'+
+        '<p class="pf-hint">'+(isEn()
+          ? 'Both pictures answer the same question in two ways. The steepness of x(t) is the speed; the shaded rectangle under the constant v(t) is the distance travelled. Area of a rectangle = base × height = time × speed.'
+          : '두 그림이 같은 질문에 두 방식으로 답합니다. x(t)의 기울기가 속도이고, 일정한 v(t) 아래 색칠한 직사각형이 이동 거리입니다. 직사각형 넓이 = 가로 × 세로 = 시간 × 속도.')+'</p>';
+    }
+    if(st.scene===2){
+      var v=st.v0+st.a*st.at, x=st.v0*st.at+0.5*st.a*st.at*st.at;
+      var rect=st.v0*st.at, tri=0.5*st.a*st.at*st.at;
+      return '<div class="pf-rowline"><span>v = v₀ + a·t</span><b>'+st.v0+' + '+st.a+'×'+st.at+' = '+v.toFixed(1)+' m/s</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('v–t 면적 = 직사각형 + 삼각형','Area under v–t = rectangle + triangle'))+'</span><b>'+rect.toFixed(1)+' + '+tri.toFixed(1)+' = '+(rect+tri).toFixed(1)+' m</b></div>'+
+        '<div class="pf-rowline"><span>x = v₀t + ½at²</span><b>'+x.toFixed(1)+' m</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('x–t 접선 기울기 (t='+st.at+'s)','Tangent slope at t='+st.at+'s'))+'</span><b>'+v.toFixed(1)+' m/s</b></div>'+
+        '<p class="pf-hint">'+(isEn()
+          ? 'The area under the straight line v(t) is a rectangle (v₀·t) plus a triangle (½·a·t²). That is exactly where x = v₀t + ½at² comes from. A curve on x–t is not “speed” — its tangent at a point is.'
+          : '직선 v(t) 아래 면적은 직사각형(v₀·t) + 삼각형(½·a·t²)입니다. 이것이 곧 x = v₀t + ½at²이 나오는 곳입니다. x–t의 곡선 전체가 속도가 아니라, 그 점의 접선이 속도입니다.')+'</p>';
+    }
+    var aFair=st.F/st.m, aUsed=st.fair? aFair : st.F;
+    var rows='<div class="pf-rowline"><span>'+esc(T('바꾸는 것 (독립 변인)','Independent variable'))+'</span><b>'+esc(T('질량 m','mass m'))+'</b></div>'+
+      '<div class="pf-rowline"><span>'+esc(T('재는 것 (종속 변인)','Dependent variable'))+'</span><b>'+esc(T('가속도 a','acceleration a'))+'</b></div>'+
+      '<div class="pf-rowline"><span>'+esc(T('고정할 것 (통제 변인)','Controlled variables'))+'</span><b>'+esc(T('힘 F · 같은 수레 · 같은 바닥','force F · same cart · same track'))+'</b></div>'+
+      '<div class="pf-rowline"><span>'+(st.fair? 'a = F ÷ m' : 'a = (F·m) ÷ m = F')+'</span><b>'+aUsed.toFixed(2)+' m/s²</b></div>';
+    if(!st.fair && st.m>1) rows+='<div class="pf-rowline"><span>'+esc(T('실제로 준 힘 F×m','Force actually applied: F×m'))+'</span><b>'+(st.F*st.m)+' N</b></div>';
+    rows+='<p class="pf-hint">'+(isEn()
+      ? 'In this experiment the force must be the same for every mass — a spring pulled to the same mark, the same launcher. If the force grows along with the mass, the graph becomes flat (a = F) and you are not testing mass any more. That is the classic “confounded variable” mistake.'
+      : '이 실험에서 힘은 모든 질량에 똑같아야 합니다 — 같은 눈금까지 당긴 용수철, 같은 발사기. 질량과 함께 힘도 커지면 그래프가 평평해져(a = F) 더는 질량을 시험하는 것이 아닙니다. 대표적인 ‘교란 변인’ 실수입니다.')+'</p>';
+    return rows;
+  }
+  function mlAria(st){
+    if(st.scene===1) return isEn()? 'Two graphs: position against time is a straight line with slope '+st.v+'; velocity against time is flat with a shaded rectangle to t='+st.t+'.' : '위치–시간 그래프(기울기 '+st.v+')와 속도–시간 그래프(t='+st.t+'까지 색칠한 직사각형).';
+    if(st.scene===2) return isEn()? 'Two graphs: a curved position–time graph with a tangent at t='+st.at+', and a rising velocity–time line with the shaded area.' : '접선을 그은 곡선 위치–시간 그래프와 면적을 색칠한 증가하는 속도–시간 직선.';
+    return isEn()? 'Graph of acceleration against mass: a = F/m curve for a fair test, or a flat line when force also changes.' : '가속도–질량 그래프: 공정한 시험은 a = F/m 곡선, 힘이 같이 바뀌면 평평한 직선.';
+  }
+  function mlPanel(ctx, x, y, w, h, P, title, xlab, ylab){
+    ctx.strokeStyle=P.grid; ctx.lineWidth=1;
+    ctx.strokeRect(x, y, w, h);
+    ctx.fillStyle=P.ink3; ctx.font=ibFnt(9.5,800); ctx.textAlign='left'; ctx.textBaseline='top';
+    ctx.fillText(title, x, y-13);
+  }
+  function mlDraw(cv, st){
+    var S=ibStage(cv); if(!S) return;
+    var ctx=S.ctx, W=S.W, H=S.H, P=ibPal();
+    var top=22, bot=24, mid=10, pw=(W-12-mid)/2, ph=H-top-bot;
+    var xl=6, xr=xl+pw+mid;
+    ctx.textBaseline='middle';
+    if(st.scene===1){
+      var v=st.v, t=st.t, Tmax=10;
+      var ymax=Math.max(10, v*Tmax);
+      var vmax1=Math.max(2, v*1.3);
+      mlPanel(ctx, xl, top, pw, ph, P, T('x – t (위치)','x – t (position)'), '', '');
+      mlPanel(ctx, xr, top, pw, ph, P, T('v – t (속도)','v – t (velocity)'), '', '');
+      function gx(px, w, tt, maxT){ return px + (tt/maxT)*w; }
+      function gy(py, h, val, maxV){ return py + h - (val/maxV)*h; }
+      // x-t line
+      ctx.strokeStyle=P.acc; ctx.lineWidth=2;
+      ctx.beginPath(); ctx.moveTo(gx(xl,pw,0,Tmax), gy(top,ph,0,ymax)); ctx.lineTo(gx(xl,pw,Tmax,Tmax), gy(top,ph,v*Tmax,ymax)); ctx.stroke();
+      // current point
+      var cx=gx(xl,pw,t,Tmax), cy=gy(top,ph,v*t,ymax);
+      ctx.fillStyle=P.acc; ctx.beginPath(); ctx.arc(cx,cy,4,0,Math.PI*2); ctx.fill();
+      ctx.strokeStyle=P.ink3; ctx.setLineDash([3,3]); ctx.lineWidth=1;
+      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx, top+ph); ctx.moveTo(cx, cy); ctx.lineTo(xl, cy); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle=P.ink2; ctx.font=ibFnt(9.5,800); ctx.textAlign='left'; ctx.textBaseline='bottom';
+      ctx.fillText(T('기울기 = v','slope = v'), xl+4, top+12);
+      // v-t line + area
+      ctx.fillStyle=P.accSoft;
+      var rx=gx(xr,pw,t,Tmax), ry=gy(top,ph,v,vmax1);
+      ctx.fillRect(xr, ry, Math.max(0,rx-xr), top+ph-ry);
+      ctx.strokeStyle=P.acc; ctx.lineWidth=2;
+      ctx.beginPath(); ctx.moveTo(xr, ry); ctx.lineTo(xr+pw, ry); ctx.stroke();
+      ctx.fillStyle=P.ink2; ctx.font=ibFnt(9.5,800); ctx.textAlign='left'; ctx.textBaseline='bottom';
+      ctx.fillText(T('면적 = v·t','area = v·t'), xr+4, top+12);
+      ctx.fillStyle=P.ink; ctx.font=ibFnt(10.5,900); ctx.textAlign='center'; ctx.textBaseline='top';
+      ctx.fillText(T('거리 = '+ (v*t) +' m', 'distance = '+ (v*t) +' m'), xr+pw/2, top+ph+4);
+      ctx.fillText('x = '+(v*t)+' m', xl+pw/2, top+ph+4);
+    } else if(st.scene===2){
+      var a=st.a, v0=st.v0, t2=st.at, Tmax2=8;
+      var ymax2=Math.max(5, v0*Tmax2+0.5*a*Tmax2*Tmax2);
+      var vmax=Math.max(2, v0+a*Tmax2);
+      mlPanel(ctx, xl, top, pw, ph, P, T('x – t (위치)','x – t (position)'), '', '');
+      mlPanel(ctx, xr, top, pw, ph, P, T('v – t (속도)','v – t (velocity)'), '', '');
+      function gx2(px, w, tt){ return px + (tt/Tmax2)*w; }
+      function gy2(py, h, val, mx){ return py + h - (val/mx)*h; }
+      ctx.strokeStyle=P.acc; ctx.lineWidth=2; ctx.beginPath();
+      for(var i=0;i<=40;i++){ var tt=Tmax2*i/40, xx=v0*tt+0.5*a*tt*tt; var X=gx2(xl,pw,tt), Y=gy2(top,ph,xx,ymax2); if(i===0) ctx.moveTo(X,Y); else ctx.lineTo(X,Y); }
+      ctx.stroke();
+      var x2=v0*t2+0.5*a*t2*t2, v2=v0+a*t2;
+      // tangent at t2 on x-t: slope v2
+      var cX=gx2(xl,pw,t2), cY=gy2(top,ph,x2,ymax2);
+      var dl=1.2; var tA=Math.max(0,t2-dl), tB=Math.min(Tmax2,t2+dl);
+      var yA=x2-v2*(t2-tA), yB=x2+v2*(tB-t2);
+      ctx.strokeStyle=P.bad; ctx.lineWidth=1.4; ctx.setLineDash([5,3]);
+      ctx.beginPath(); ctx.moveTo(gx2(xl,pw,tA), gy2(top,ph,Math.max(0,yA),ymax2)); ctx.lineTo(gx2(xl,pw,tB), gy2(top,ph,yB,ymax2)); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle=P.acc; ctx.beginPath(); ctx.arc(cX,cY,4,0,Math.PI*2); ctx.fill();
+      ctx.fillStyle=P.ink2; ctx.font=ibFnt(9.5,800); ctx.textAlign='left'; ctx.textBaseline='bottom';
+      ctx.fillText(T('접선 기울기 = v','tangent slope = v'), xl+2, top+11);
+      // v-t line + trapezoid
+      var y0=gy2(top,ph,v0,vmax), yv=gy2(top,ph,v2,vmax), xr0=xr, xr1=gx2(xr,pw,t2);
+      ctx.fillStyle=P.accSoft; ctx.beginPath();
+      ctx.moveTo(xr0, top+ph); ctx.lineTo(xr0, y0); ctx.lineTo(xr1, yv); ctx.lineTo(xr1, top+ph); ctx.closePath(); ctx.fill();
+      ctx.strokeStyle=P.acc; ctx.lineWidth=2; ctx.beginPath(); ctx.moveTo(xr0, y0); ctx.lineTo(gx2(xr,pw,Tmax2), gy2(top,ph,v0+a*Tmax2,vmax)); ctx.stroke();
+      ctx.fillStyle=P.ink2; ctx.font=ibFnt(9.5,800); ctx.textAlign='left'; ctx.textBaseline='bottom';
+      ctx.fillText(T('면적 = 이동 거리','area = displacement'), xr+3, top+11);
+      ctx.fillStyle=P.ink; ctx.font=ibFnt(10.5,900); ctx.textAlign='center'; ctx.textBaseline='top';
+      ctx.fillText(T('x = '+x2.toFixed(1)+' m', 'x = '+x2.toFixed(1)+' m'), xl+pw/2, top+ph+4);
+      ctx.fillText(T('v = '+v2.toFixed(1)+' m/s', 'v = '+v2.toFixed(1)+' m/s'), xr+pw/2, top+ph+4);
+    } else {
+      var F=st.F, m=st.m, fair=st.fair;
+      var gx0=34, gy0=top, gw=W-44, gh=H-top-bot;
+      mlPanel(ctx, gx0, gy0, gw, gh, P, T('a – m (질량을 바꿀 때)', 'a – m (changing mass)'), '', '');
+      var amax=F+0.5;
+      function Xm(mm){ return gx0 + (mm/6)*gw; }
+      function Ya(aa){ return gy0 + gh - Math.min(1, aa/amax)*gh; }
+      ctx.strokeStyle=P.grid; ctx.lineWidth=1;
+      for(var mm=1;mm<=6;mm++){ ctx.beginPath(); ctx.moveTo(Xm(mm), gy0+gh); ctx.lineTo(Xm(mm), gy0+gh+4); ctx.stroke(); ctx.fillStyle=P.ink3; ctx.font=ibFnt(9.5,700); ctx.textAlign='center'; ctx.textBaseline='top'; ctx.fillText(String(mm), Xm(mm), gy0+gh+5); }
+      ctx.strokeStyle=P.acc; ctx.lineWidth=2.2; ctx.beginPath();
+      for(var q=0;q<=60;q++){ var mv=1+5*q/60, av=fair? F/mv : F; var XX=Xm(mv), YY=Ya(av); if(q===0) ctx.moveTo(XX,YY); else ctx.lineTo(XX,YY); }
+      ctx.stroke();
+      var ca = fair? F/m : F;
+      ctx.fillStyle=P.blue; ctx.beginPath(); ctx.arc(Xm(m), Ya(ca), 5,0,Math.PI*2); ctx.fill();
+      ctx.fillStyle=P.ink; ctx.font=ibFnt(10.5,800); ctx.textAlign='left'; ctx.textBaseline='top';
+      ctx.fillText(T('m = '+m+' kg → a = '+ca.toFixed(2)+' m/s²', 'm = '+m+' kg → a = '+ca.toFixed(2)+' m/s²'), gx0+6, gy0+20);
+      ctx.fillStyle=fair? P.acc : P.bad; ctx.font=ibFnt(10,800); ctx.textAlign='right'; ctx.textBaseline='top';
+      ctx.fillText(fair? T('a = F ÷ m (공정)', 'a = F ÷ m (fair)') : T('힘도 ×m → a = F (평평)', 'force ×m too → a = F (flat)'), gx0+gw-4, gy0+3);
+      ctx.fillStyle=P.ink3; ctx.font=ibFnt(9.5,700); ctx.textAlign='left'; ctx.textBaseline='top';
+      ctx.fillText('a (m/s²)', gx0+2, gy0+2);
+      ctx.textAlign='right'; ctx.textBaseline='bottom'; ctx.fillText('m (kg)', gx0+gw-4, gy0+gh-3);
+    }
+  }
+  function mlBody(st){
+    var anim = (st.scene===1 || st.scene===2) ? '<div class="ml-animrow"><button type="button" class="pf-btn ml-play" data-ml-play="1" aria-pressed="'+(mlPlaying()?'true':'false')+'">'+(mlPlaying()? T('⏸ 멈추기','⏸ Pause') : T('▶ 시간 흐르기','▶ Run time'))+'</button></div>' : '';
+    return '<div class="pf-stage"><canvas role="img" aria-label="'+esc(mlAria(st))+'"></canvas></div>'+anim;
+  }
+  function mlShell(st){
+    return '<div class="pf ml"><div class="pf-take" data-ml-take>💡 '+esc(T('한 줄 요약 · ','Takeaway · '))+mlTake(st)+'</div>'+
+      mlTabs(st)+'<div data-ml-body>'+mlBody(st)+'</div>'+mlSliders(st)+'<div data-ml-read>'+mlReadout(st)+'</div></div>';
+  }
+  function mlStopAnim(){
+    if(ML_RAF!==null && window.cancelAnimationFrame) window.cancelAnimationFrame(ML_RAF);
+    ML_RAF=null;
+  }
+  function mlMount(el){
+    var st=MLA.store, cv=null, ro=null, mo=null, mq=null, resizeFn=null;
+    var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    function draw(){ if(cv) mlDraw(cv, st); }
+    function build(){ el.innerHTML=mlShell(st); cv=el.querySelector('canvas'); draw(); }
+    function sync(){
+      var tk=el.querySelector('[data-ml-take]');
+      if(tk) tk.innerHTML='💡 '+T('한 줄 요약 · ','Takeaway · ')+mlTake(st);
+      Array.prototype.forEach.call(el.querySelectorAll('[data-ml-val]'), function(b){
+        var k=b.getAttribute('data-ml-val');
+        if(k==='a') b.textContent=st.a.toFixed(1);
+        else if(k==='t') b.textContent=String(st.t);
+        else if(k==='at') b.textContent=String(st.at);
+        else b.textContent=String(st[k]);
+      });
+      var read=el.querySelector('[data-ml-read]'); if(read) read.innerHTML=mlReadout(st);
+      draw();
+    }
+    el.addEventListener('input', function(e){
+      var t=e.target, k=t&&t.getAttribute&&t.getAttribute('data-ml-dim'); if(!k) return;
+      if(k==='a'||k==='t'||k==='at') st[k]=parseFloat(t.value)||0; else st[k]=parseInt(t.value,10)||0;
+      sync();
+    });
+    el.addEventListener('click', function(e){
+      var t=e.target.closest? e.target.closest('[data-ml-scene],[data-ml-fair],[data-ml-play]') : null; if(!t) return;
+      if(t.hasAttribute('data-ml-scene')){ mlStopAnim(); st.scene=parseInt(t.getAttribute('data-ml-scene'),10)||1; build(); }
+      else if(t.hasAttribute('data-ml-fair')){ st.fair=parseInt(t.getAttribute('data-ml-fair'),10)?1:0; build(); }
+      else if(t.hasAttribute('data-ml-play')){
+        if(ML_RAF!==null){ mlStopAnim(); }
+        else if(!reduce && window.requestAnimationFrame){
+          var last=null;
+          function step(ts){
+            if(last===null) last=ts;
+            var dt=(ts-last)/1000; last=ts;
+            if(st.scene===1){ st.t=Math.min(10, st.t + dt*2.5); if(st.t>=10){ mlStopAnim(); } }
+            else if(st.scene===2){ st.at=Math.min(8, st.at + dt*1.2); if(st.at>=8){ mlStopAnim(); } }
+            else { mlStopAnim(); }
+            var sliders=el.querySelectorAll('input[type=range]');
+            Array.prototype.forEach.call(sliders, function(sl){
+              var k=sl.getAttribute('data-ml-dim');
+              if((st.scene===1&&k==='t')||(st.scene===2&&k==='at')) sl.value=String(st[k]);
+            });
+            var b=el.querySelector('[data-ml-val="t"]'); if(b&&st.scene===1) b.textContent=String(st.t);
+            var b2=el.querySelector('[data-ml-val="at"]'); if(b2&&st.scene===2) b2.textContent=String(st.at);
+            var tk=el.querySelector('[data-ml-take]'); if(tk) tk.innerHTML='💡 '+T('한 줄 요약 · ','Takeaway · ')+mlTake(st);
+            var read=el.querySelector('[data-ml-read]'); if(read) read.innerHTML=mlReadout(st);
+            draw();
+            if(ML_RAF!==null) ML_RAF=window.requestAnimationFrame(step);
+          }
+          ML_RAF=window.requestAnimationFrame(step);
+        }
+        var pb=el.querySelector('[data-ml-play]'); if(pb){ pb.textContent=ML_RAF!==null? T('⏸ 멈추기','⏸ Pause') : T('▶ 시간 흐르기','▶ Run time'); pb.setAttribute('aria-pressed', ML_RAF!==null?'true':'false'); }
+      }
+    });
+    resizeFn=function(){ if(cv) mlDraw(cv, st); };
+    if(window.ResizeObserver){ ro=new ResizeObserver(resizeFn); ro.observe(el); } else window.addEventListener('resize', resizeFn);
+    if(window.MutationObserver){ mo=new MutationObserver(resizeFn); mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']}); }
+    if(window.matchMedia){ mq=window.matchMedia('(prefers-color-scheme: dark)'); if(mq.addEventListener) mq.addEventListener('change', resizeFn); else if(mq.addListener) mq.addListener(resizeFn); }
+    build();
+    if(window.requestAnimationFrame) requestAnimationFrame(function(){ if(cv) mlDraw(cv, st); });
+    return { el:el, kill:function(){ mlStopAnim(); if(ro) ro.disconnect(); if(mo) mo.disconnect(); if(mq){ if(mq.removeEventListener) mq.removeEventListener('change', resizeFn); else if(mq.removeListener) mq.removeListener(resizeFn); } window.removeEventListener('resize', resizeFn); }};
+  }
+  function mlInit(root){
+    MLA.live=MLA.live.filter(function(m){ if(m.el.isConnected) return true; m.kill(); return false; });
+    var els=(root||document).querySelectorAll('[data-ml-mount]');
+    Array.prototype.forEach.call(els, function(el){
+      if(el.getAttribute('data-ml-ready')==='1') return;
+      el.setAttribute('data-ml-ready','1');
+      MLA.live.push(mlMount(el));
+    });
+  }
+
+  /* ══════════════════════════════════════════════════════════════════════
+     🕐 ④ 모듈러 휠 · 거듭제곱 주기 · 명제 실험실 (modwheel)
+       Scene 1: n칸 시계에서 s씩 건너뛰기 — 주기 = n ÷ gcd(n,s)
+       Scene 2: a^k mod n — 나머지의 주기로 큰 지수 계산하기
+       Scene 3: 명제 p → q · 역 · 대우 · 반례 찾기
+     ══════════════════════════════════════════════════════════════════════ */
+  var MWA = { store:{ scene:1, n:8, s:3, a:3, mn:10, e:4, stmt:0, num:6 }, live:[] };
+  var MW_STMTS = [
+    { ko:'n이 짝수이면 n²도 짝수다.', en:'If n is even, then n² is even.',
+      pk:'n 짝수', pe:'n even', qk:'n² 짝수', qe:'n² even',
+      p:function(n){ return n%2===0; }, q:function(n){ return (n*n)%2===0; } },
+    { ko:'n이 6의 배수이면 3의 배수다.', en:'If n is a multiple of 6, then it is a multiple of 3.',
+      pk:'6 | n', pe:'6 | n', qk:'3 | n', qe:'3 | n',
+      p:function(n){ return n%6===0; }, q:function(n){ return n%3===0; } },
+    { ko:'n이 홀수이면 n² − 1은 8의 배수다.', en:'If n is odd, then n² − 1 is a multiple of 8.',
+      pk:'n 홀수', pe:'n odd', qk:'8 | (n²−1)', qe:'8 | (n²−1)',
+      p:function(n){ return Math.abs(n%2)===1; }, q:function(n){ return (n*n-1)%8===0; } },
+    { ko:'n이 3의 배수이면 6의 배수다.', en:'If n is a multiple of 3, then it is a multiple of 6.',
+      pk:'3 | n', pe:'3 | n', qk:'6 | n', qe:'6 | n',
+      p:function(n){ return n%3===0; }, q:function(n){ return n%6===0; } }
+  ];
+  function mwGcd(a,b){ while(b){ var t=a%b; a=b; b=t; } return a||1; }
+  function mwOrbit(n,s){
+    var seen={}, out=[], cur=0, guard=0;
+    while(!seen[cur] && guard++<200){ seen[cur]=1; out.push(cur); cur=(cur+s)%n; }
+    return out;
+  }
+  function mwPowerSeq(a,n,maxK){
+    var out=[], r=1, i;
+    for(i=1;i<=maxK;i++){ r=(r*a)%n; out.push(r); }
+    return out;
+  }
+  function mwPowerCycle(a,n){
+    var seen={}, seq=[], r=1, k=1, mu=0, lam=0, guard=0;
+    while(guard++<400){
+      r=(r*a)%n;
+      if(seen[r]!==undefined){ mu=seen[r]-1; lam=k-seen[r]; break; }
+      seen[r]=k; seq.push(r); k++;
+    }
+    return { seq:seq, mu:mu, lam:lam };
+  }
+  function mwCounter(variant){
+    var S=MW_STMTS[MWA.store.stmt];
+    for(var n=1;n<=240;n++){
+      var p=S.p(n), q=S.q(n);
+      var imp = (!p) || q;
+      if(variant==='imp' && !imp) return n;
+      if(variant==='con' && !((!q) || p)) return n;
+    }
+    return 0;
+  }
+  function mwTabs(st){
+    var t=[[1, T('① 모듈러 휠','① Mod wheel')],[2, T('② 거듭제곱','② Powers')],[3, T('③ 명제 · 반례','③ Logic')]];
+    return '<div class="pf-tabs">'+t.map(function(x){
+      return '<button type="button" class="pf-tab'+(st.scene===x[0]?' on':'')+'" data-mw-scene="'+x[0]+'">'+esc(x[1])+'</button>';
+    }).join('')+'</div>';
+  }
+  function mwSliders(st){
+    if(st.scene===1) return '<div class="pf-dims">'+
+      '<label class="pf-dim"><span>'+esc(T('바퀴 칸 n','Wheel size n'))+'</span><input type="range" min="4" max="12" step="1" value="'+st.n+'" data-mw-dim="n" aria-label="'+esc(T('모듈러 바퀴의 칸 수 n','Modulus n'))+'"><b data-mw-val="n">'+st.n+'</b><i>'+esc(T('칸',''))+'</i></label>'+
+      '<label class="pf-dim"><span>'+esc(T('한 번에 s','Step s'))+'</span><input type="range" min="1" max="11" step="1" value="'+st.s+'" data-mw-dim="s" aria-label="'+esc(T('한 번에 건너뛸 칸 수 s','Step size s'))+'"><b data-mw-val="s">'+st.s+'</b><i>'+esc(T('칸',''))+'</i></label>'+
+      '</div>';
+    if(st.scene===2) return '<div class="pf-dims">'+
+      '<label class="pf-dim"><span>'+esc(T('밑 a','Base a'))+'</span><input type="range" min="2" max="9" step="1" value="'+st.a+'" data-mw-dim="a" aria-label="'+esc(T('밑 a','Base a'))+'"><b data-mw-val="a">'+st.a+'</b><i></i></label>'+
+      '<label class="pf-dim"><span>'+esc(T('나눗수 n','Modulus n'))+'</span><input type="range" min="3" max="12" step="1" value="'+st.mn+'" data-mw-dim="mn" aria-label="'+esc(T('나눗수 n','Modulus n'))+'"><b data-mw-val="mn">'+st.mn+'</b><i></i></label>'+
+      '<label class="pf-dim"><span>'+esc(T('지수 e','Exponent e'))+'</span><input type="range" min="1" max="24" step="1" value="'+st.e+'" data-mw-dim="e" aria-label="'+esc(T('지수 e','Exponent e'))+'"><b data-mw-val="e">'+st.e+'</b><i></i></label>'+
+      '</div>';
+    return '<div class="mw-stmts">'+MW_STMTS.map(function(s,i){
+      return '<button type="button" class="pf-segbtn'+(st.stmt===i?' on':'')+'" data-mw-stmt="'+i+'">'+esc(isEn()? s.en : s.ko)+'</button>';
+    }).join('')+'</div>'+
+      '<div class="pf-dims"><label class="pf-dim"><span>n</span><input type="range" min="1" max="36" step="1" value="'+st.num+'" data-mw-dim="num" aria-label="n"><b data-mw-val="num">'+st.num+'</b><i></i></label></div>';
+  }
+  function mwTake(st){
+    if(st.scene===1){
+      var g=mwGcd(st.n, st.s), L=st.n/g;
+      return isEn()
+        ? 'Starting at 0 and stepping '+st.s+' around a '+st.n+'-hour clock visits <b>'+L+'</b> spots before returning — because '+st.n+' ÷ gcd('+st.n+','+st.s+') = '+st.n+' ÷ '+g+' = '+L+(g===1?' (full circle: every spot is hit)':'. The '+g+' spots not visited are multiples of '+g+'.')
+        : '0에서 시작해 '+st.n+'칸 시계를 '+st.s+'칸씩 건너뛰면 <b>'+L+'</b>칸을 돌고 제자리로 돌아옵니다 — '+st.n+' ÷ gcd('+st.n+','+st.s+') = '+st.n+' ÷ '+g+' = '+L+(g===1?' (한 바퀴 완주: 모든 칸을 돕니다).':'. 못 가는 '+g+'칸은 '+g+'의 배수입니다.')+'</b>';
+    }
+    if(st.scene===2){
+      var cy=mwPowerCycle(st.a, st.mn);
+      var res=mwPowerSeq(st.a, st.mn, st.e);
+      var re = cy.lam? ((st.e - cy.mu - 1) % cy.lam + cy.lam) % cy.lam : 0;
+      return isEn()
+        ? 'The remainders of '+st.a+'^k mod '+st.mn+' repeat with cycle length <b>'+cy.lam+'</b> (after '+cy.mu+' step'+(cy.mu===1?'':'s')+'). '+st.a+'^'+st.e+' mod '+st.mn+' = '+res[res.length-1]+' — a huge exponent only needs (e − start) mod '+cy.lam+'.'
+        : st.a+'^k mod '+st.mn+'의 나머지는 주기 <b>'+cy.lam+'</b>로 반복합니다('+cy.mu+'칸 뒤부터). '+st.a+'^'+st.e+' mod '+st.mn+' = '+res[res.length-1]+' — 큰 지수도 (e − 시작) mod '+cy.lam+'만 보면 됩니다.';
+    }
+    var S=MW_STMTS[st.stmt], n=st.num, p=S.p(n), q=S.q(n);
+    var imp=(!p)||q;
+    var ceI=mwCounter('imp'), ceC=mwCounter('con');
+    return isEn()
+      ? 'p → q is false only when p is true and q is false. At n = '+n+': p is '+(p?'true':'false')+', q is '+(q?'true':'false')+' → <b>p → q is '+(imp?'TRUE':'FALSE')+'</b>. '+(ceI? 'Counterexample: n = '+ceI+'.' : 'No counterexample up to n = 240 → the statement holds.')+' Its converse is '+(ceC? 'false (n = '+ceC+').' : 'also true.')
+      : 'p → q는 p가 참이고 q가 거짓일 때만 거짓입니다. n = '+n+'일 때 p는 '+(p?'참':'거짓')+', q는 '+(q?'참':'거짓')+' → <b>p → q는 '+(imp?'참':'거짓')+'</b>. '+(ceI? '반례: n = '+ceI+'.' : 'n = 240까지 반례가 없습니다 → 참.')+' 역은 '+(ceC? '거짓(반례 n = '+ceC+').' : '역도 참.')+'';
+  }
+  function mwReadout(st){
+    if(st.scene===1){
+      var orb=mwOrbit(st.n, st.s), g=mwGcd(st.n, st.s), L=st.n/g;
+      var seq=orb.concat([0]).join(' → ');
+      return '<div class="pf-rowline"><span>'+esc(T('한 바퀴 순서','Order around the wheel'))+'</span><b style="white-space:normal;text-align:right">'+seq+'</b></div>'+
+        '<div class="pf-rowline"><span>gcd(n, s) = gcd('+st.n+', '+st.s+')</span><b>'+g+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('주기 = n ÷ gcd(n, s)','Cycle length = n ÷ gcd(n, s)'))+'</span><b>'+st.n+' ÷ '+g+' = '+L+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('모든 칸을 도는가?','Visits every spot?'))+'</span><b>'+(g===1? T('예 — 서로소','Yes — coprime') : T('아니요 — '+g+'칸은 못 감','No — misses '+g+' spots'))+'</b></div>'+
+        '<p class="pf-hint">'+(isEn()
+          ? '“Today + s·k days” is just (s·k) mod n on this wheel. Add n and nothing changes. When gcd(n, s) = 1 the orbit covers everything; otherwise it closes early after n ÷ gcd steps.'
+          : '“오늘부터 s·k일 뒤”는 이 바퀴 위의 (s·k) mod n일 뿐입니다. n을 더해도 달라지지 않습니다. gcd(n, s) = 1이면 모든 칸을 돌고, 아니면 n ÷ gcd걸음에서 일찍 닫힙니다.')+'</p>';
+    }
+    if(st.scene===2){
+      var cy=mwPowerCycle(st.a, st.mn), res=mwPowerSeq(st.a, st.mn, st.e);
+      var cyc=cy.seq.slice(cy.mu);
+      var before=cy.seq.slice(0, cy.mu);
+      var tail = res.slice(Math.max(0, st.e-8)).join(', ');
+      var rnow=res[res.length-1];
+      var divQ='';
+      if(cy.lam){ var kk=st.e - cy.mu - 1; var qn=Math.floor(kk/cy.lam), rem=kk - qn*cy.lam; divQ='('+st.e+' − '+cy.mu+' − 1) mod '+cy.lam+' = '+((rem%cy.lam)+cy.lam)%cy.lam+' → '+cyc[((rem%cy.lam)+cy.lam)%cy.lam]; }
+      return '<div class="pf-rowline"><span>'+esc(T('앞부분(들어가기 전)','Pre-period'))+'</span><b>'+(before.length? before.join(', ') : '—')+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('반복되는 나머지 (주기 '+cy.lam+')','Repeating remainders (cycle '+cy.lam+')'))+'</span><b style="white-space:normal;text-align:right">'+cyc.join(', ')+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('지수 '+st.e+'까지의 나머지(끝 8개)','Last 8 remainders up to e = '+st.e))+'</span><b style="white-space:normal;text-align:right">'+tail+'</b></div>'+
+        '<div class="pf-rowline"><span>'+esc(T('a^e mod n','a^e mod n'))+'</span><b>'+st.a+'^'+st.e+' mod '+st.mn+' = '+rnow+'</b></div>'+
+        (divQ? '<div class="pf-rowline"><span>'+esc(T('주기로 줄여 계산','Reduced by the cycle'))+'</span><b>'+divQ+'</b></div>' : '')+
+        '<p class="pf-hint">'+(isEn()
+          ? 'Multiplying by a again and again wraps around the clock. Once a remainder repeats, everything from there repeats — so a giant exponent like 2027 is cut down to a small one by the cycle length.'
+          : 'a를 계속 곱하면 시계 위를 돌며 나머지가 감깁니다. 어떤 나머지가 반복되면 그때부터 전부 반복됩니다 — 그래서 2027처럼 큰 지수도 주기 길이로 작은 지수로 줄일 수 있습니다.')+'</p>';
+    }
+    var S=MW_STMTS[st.stmt], n=st.num, p=S.p(n), q=S.q(n);
+    var imp=(!p)||q, con=(!q)||p;
+    var ceI=mwCounter('imp'), ceC=mwCounter('con');
+    return '<div class="pf-rowline"><span>p — '+(isEn()? S.pe : S.pk)+' (n = '+n+')</span><b>'+(p? T('참','true') : T('거짓','false'))+'</b></div>'+
+      '<div class="pf-rowline"><span>q — '+(isEn()? S.qe : S.qk)+'</span><b>'+(q? T('참','true') : T('거짓','false'))+'</b></div>'+
+      '<div class="pf-rowline"><span>p → q ('+esc(T('이 명제','the statement'))+')</span><b>'+(imp? T('참','true') : T('거짓 — 반례!','false — counterexample!'))+'</b></div>'+
+      '<div class="pf-rowline"><span>q → p ('+esc(T('역','converse'))+')</span><b>'+(con? T('참','true') : T('거짓 (반례 n = '+ceC+')','false (n = '+ceC+')'))+'</b></div>'+
+      '<div class="pf-rowline"><span>¬q → ¬p ('+esc(T('대우 — p → q와 같은 진리값','contrapositive — same truth as p → q'))+')</span><b>'+(imp? T('참','true') : T('거짓','false'))+'</b></div>'+
+      '<div class="pf-rowline"><span>'+esc(T('반례 검색 (n = 1…240)','Search for a counterexample (n = 1…240)'))+'</span><b>'+(ceI? 'n = '+ceI : T('없음 → 참','none → true'))+'</b></div>'+
+      '<p class="pf-hint">'+(isEn()
+        ? 'An implication p → q promises nothing when p is false — it is false in exactly one case: p true, q false. The converse flips the arrow and is often false (n = 3: 3 | n but not 6 | n). The contrapositive ¬q → ¬p always has the same truth value as p → q. One counterexample kills a “for every n” statement for good.'
+        : '명제 p → q는 p가 거짓일 때는 아무것도 약속하지 않습니다 — 거짓이 되는 경우는 단 하나, p가 참이고 q가 거짓일 때입니다. 역은 화살표를 뒤집은 것으로 흔히 거짓입니다(n = 3: 3 | n이지만 6 | n은 아님). 대우 ¬q → ¬p는 p → q와 진리값이 항상 같습니다. 반례 하나가 “모든 n” 명제를 끝장냅니다.')+'</p>';
+  }
+  function mwAria(st){
+    if(st.scene===1) return isEn()? 'A clock with '+st.n+' spots; arrows show stepping by '+st.s+' from 0.' : st.n+'칸 시계에서 '+st.s+'씩 건너뛰는 화살표.';
+    if(st.scene===2) return isEn()? 'Bar chart of the remainders of '+st.a+'^k mod '+st.mn+' showing the repeating cycle.' : st.a+'^k mod '+st.mn+' 나머지의 반복 주기를 나타낸 막대그래프.';
+    return isEn()? 'Truth table for p → q with the row for n = '+st.num+' highlighted.' : 'n = '+st.num+' 행을 강조한 p → q 진리표.';
+  }
+  function mwDraw(cv, st){
+    var S=ibStage(cv); if(!S) return;
+    var ctx=S.ctx, W=S.W, H=S.H, P=ibPal();
+    ctx.textBaseline='middle';
+    if(st.scene===1){
+      var n=st.n, s=st.s, orb=mwOrbit(n,s);
+      var cx=W/2, cy=H/2+6, R=Math.min(W,H)/2-30;
+      var pos=[]; var i;
+      for(i=0;i<n;i++){ var ang=-Math.PI/2 + i*2*Math.PI/n; pos.push([cx+R*Math.cos(ang), cy+R*Math.sin(ang)]); }
+      var visited={}; orb.forEach(function(v){ visited[v]=1; });
+      var cyc=orb[orb.length-1];
+      ctx.strokeStyle=P.grid; ctx.lineWidth=1;
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI*2); ctx.stroke();
+      for(i=0;i<orb.length-1;i++){
+        var a1=pos[orb[i]], a2=pos[orb[(i+1)%orb.length]];
+        var dx=a2[0]-a1[0], dy=a2[1]-a1[1], len=Math.sqrt(dx*dx+dy*dy)||1;
+        var ux=dx/len, uy=dy/len;
+        var sx=a1[0]+ux*15, sy=a1[1]+uy*15, ex=a2[0]-ux*15, ey=a2[1]-uy*15;
+        ctx.strokeStyle=P.acc; ctx.lineWidth=1.8; ctx.beginPath(); ctx.moveTo(sx,sy); ctx.lineTo(ex,ey); ctx.stroke();
+        var ah=6; ctx.beginPath(); ctx.moveTo(ex,ey); ctx.lineTo(ex-ux*ah-uy*ah*0.6, ey-uy*ah+ux*ah*0.6); ctx.lineTo(ex-ux*ah+uy*ah*0.6, ey-uy*ah-ux*ah*0.6); ctx.closePath(); ctx.fillStyle=P.acc; ctx.fill();
+      }
+      for(i=0;i<n;i++){
+        var on=visited[i];
+        ctx.beginPath(); ctx.arc(pos[i][0], pos[i][1], 12, 0, Math.PI*2);
+        ctx.fillStyle = on? P.accSoft : P.box; ctx.fill();
+        ctx.strokeStyle = on? P.acc : P.ink3; ctx.lineWidth=1.4; ctx.stroke();
+        ctx.fillStyle = on? P.acc : P.ink3; ctx.font=ibFnt(10.5,800); ctx.textAlign='center'; ctx.textBaseline='middle';
+        ctx.fillText(String(i), pos[i][0], pos[i][1]+0.5);
+      }
+      ctx.fillStyle=P.ink2; ctx.font=ibFnt(10,800); ctx.textAlign='left'; ctx.textBaseline='top';
+      ctx.fillText(T('0에서 출발해 매번 +'+s+'칸 (mod '+n+')', 'Start at 0, add '+s+' each time (mod '+n+')'), 8, 5);
+    } else if(st.scene===2){
+      var cyc2=mwPowerCycle(st.a, st.mn), res=mwPowerSeq(st.a, st.mn, st.e);
+      var maxR=st.mn-1, nb=Math.max(st.e,1);
+      var L2=26, R2=10, T2=24, B2=24, w2=W-L2-R2, h2=H-T2-B2;
+      var step2=w2/Math.max(nb,1), bw2=Math.min(34, Math.max(4, step2-4));
+      ctx.strokeStyle=P.grid; ctx.lineWidth=1;
+      ctx.beginPath(); ctx.moveTo(L2, T2); ctx.lineTo(L2, T2+h2); ctx.lineTo(L2+w2, T2+h2); ctx.stroke();
+      ctx.fillStyle=P.ink3; ctx.font=ibFnt(9.5,700); ctx.textAlign='right';
+      ctx.fillText(String(maxR), L2-4, T2+4); ctx.fillText('0', L2-4, T2+h2);
+      for(var k=0;k<st.e;k++){
+        var v=res[k], bh=(v/maxR)*h2;
+        var inCycle = (k+1) > cyc2.mu;
+        ctx.fillStyle = inCycle? P.acc : P.blue;
+        ctx.globalAlpha=0.9;
+        ctx.fillRect(L2 + k*step2 + (step2-bw2)/2, T2+h2-bh, bw2, bh);
+        ctx.globalAlpha=1;
+        if(st.e<=14){
+          ctx.fillStyle=P.ink3; ctx.font=ibFnt(9,700); ctx.textAlign='center'; ctx.textBaseline='top';
+          ctx.fillText(String(k+1), L2 + k*step2 + step2/2, T2+h2+3);
+        }
+      }
+      ctx.fillStyle=P.ink2; ctx.font=ibFnt(10,800); ctx.textAlign='left'; ctx.textBaseline='top';
+      ctx.fillText(T('a^k mod n — k = 1 … '+st.e, 'a^k mod n — k = 1 … '+st.e), L2, 5);
+      ctx.fillStyle=P.acc; ctx.textAlign='right';
+      ctx.fillText(T('주기 '+cyc2.lam+' · 반복: '+cyc2.seq.slice(cyc2.mu).join(', '), 'cycle '+cyc2.lam+' · '+cyc2.seq.slice(cyc2.mu).join(', ')), W-8, 5);
+    } else {
+      var St=MW_STMTS[st.stmt], nn=st.num, pp=St.p(nn), qq=St.q(nn);
+      var rows=[[false,false],[false,true],[true,false],[true,true]];
+      var tx=12, ty=8, cw=(W-24)/4, rh=Math.min(30, (H-16)/4);
+      ctx.strokeStyle=P.grid; ctx.lineWidth=1;
+      var heads=['p','q','p → q', T('현재 n='+nn, 'now n='+nn)];
+      for(var c=0;c<4;c++){
+        ctx.fillStyle=P.ink2; ctx.font=ibFnt(10,800); ctx.textAlign='center'; ctx.textBaseline='middle';
+        ctx.fillText(heads[c], tx+cw*c+cw/2, ty+10);
+      }
+      for(var r=0;r<4;r++){
+        var yy=ty+22+r*rh;
+        var hp=rows[r][0], hq=rows[r][1], imp=(!hp)||hq;
+        var isNow = (pp===hp && qq===hq);
+        if(isNow){ ctx.fillStyle=P.accSoft; ctx.fillRect(tx, yy, W-24, rh-2); }
+        ctx.strokeStyle=P.grid; ctx.strokeRect(tx, yy, W-24, rh-2);
+        ctx.fillStyle=P.ink; ctx.font=ibFnt(10.5, isNow?900:700); ctx.textAlign='center'; ctx.textBaseline='middle';
+        ctx.fillText(hp?'T':'F', tx+cw*0.5, yy+rh/2-1);
+        ctx.fillText(hq?'T':'F', tx+cw*1.5, yy+rh/2-1);
+        ctx.fillStyle = imp? P.blue : P.bad; ctx.font=ibFnt(10.5,800);
+        ctx.fillText(imp?'T':'F', tx+cw*2.5, yy+rh/2-1);
+        if(isNow){ ctx.fillStyle=P.acc; ctx.font=ibFnt(9.5,800); ctx.fillText('◀', tx+cw*3.5, yy+rh/2-1); }
+      }
+      var yb=ty+22+4*rh+10;
+      var ce=mwCounter('imp');
+      ctx.fillStyle=P.ink; ctx.font=ibFnt(11,800); ctx.textAlign='left'; ctx.textBaseline='top';
+      ctx.fillText(T('n = '+nn+' → p '+(pp?'참':'거짓')+' · q '+(qq?'참':'거짓')+' · p → q '+(((!pp)||qq)?'참':'거짓'),
+                     'n = '+nn+' → p '+(pp?'T':'F')+' · q '+(qq?'T':'F')+' · p → q '+(((!pp)||qq)?'T':'F')), 12, yb);
+      ctx.fillStyle = ce? P.bad : P.blue; ctx.font=ibFnt(10,800);
+      ctx.fillText(ce? T('반례 n = '+ce+' → p → q 거짓', 'Counterexample n = '+ce+' → p → q is false')
+                     : T('n = 1…240 반례 없음 → 참', 'No counterexample n = 1…240 → true'), 12, yb+18);
+    }
+  }
+  function mwBody(st){ return '<div class="pf-stage"><canvas role="img" aria-label="'+esc(mwAria(st))+'"></canvas></div>'; }
+  function mwShell(st){
+    return '<div class="pf mw"><div class="pf-take" data-mw-take>💡 '+esc(T('한 줄 요약 · ','Takeaway · '))+mwTake(st)+'</div>'+
+      mwTabs(st)+'<div data-mw-body>'+mwBody(st)+'</div>'+mwSliders(st)+'<div data-mw-read>'+mwReadout(st)+'</div></div>';
+  }
+  function mwMount(el){
+    var st=MWA.store, cv=null, ro=null, mo=null, mq=null, resizeFn=null;
+    function draw(){ if(cv) mwDraw(cv, st); }
+    function build(){ el.innerHTML=mwShell(st); cv=el.querySelector('canvas'); draw(); }
+    function sync(){
+      var tk=el.querySelector('[data-mw-take]');
+      if(tk) tk.innerHTML='💡 '+T('한 줄 요약 · ','Takeaway · ')+mwTake(st);
+      Array.prototype.forEach.call(el.querySelectorAll('[data-mw-val]'), function(b){
+        var k=b.getAttribute('data-mw-val'); b.textContent=String(st[k]);
+      });
+      var read=el.querySelector('[data-mw-read]'); if(read) read.innerHTML=mwReadout(st);
+      draw();
+    }
+    el.addEventListener('input', function(e){
+      var t=e.target, k=t&&t.getAttribute&&t.getAttribute('data-mw-dim'); if(!k) return;
+      st[k]=parseInt(t.value,10)||0;
+      if(k==='n' && st.s>=st.n) { st.s=st.n-1; var ss=el.querySelector('[data-mw-dim="s"]'); if(ss) ss.value=String(st.s); }
+      sync();
+    });
+    el.addEventListener('click', function(e){
+      var t=e.target.closest? e.target.closest('[data-mw-scene],[data-mw-stmt]') : null; if(!t) return;
+      if(t.hasAttribute('data-mw-scene')){ st.scene=parseInt(t.getAttribute('data-mw-scene'),10)||1; build(); }
+      else if(t.hasAttribute('data-mw-stmt')){ st.stmt=parseInt(t.getAttribute('data-mw-stmt'),10)||0; build(); }
+    });
+    resizeFn=function(){ if(cv) mwDraw(cv, st); };
+    if(window.ResizeObserver){ ro=new ResizeObserver(resizeFn); ro.observe(el); } else window.addEventListener('resize', resizeFn);
+    if(window.MutationObserver){ mo=new MutationObserver(resizeFn); mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']}); }
+    if(window.matchMedia){ mq=window.matchMedia('(prefers-color-scheme: dark)'); if(mq.addEventListener) mq.addEventListener('change', resizeFn); else if(mq.addListener) mq.addListener(resizeFn); }
+    build();
+    if(window.requestAnimationFrame) requestAnimationFrame(function(){ if(cv) mwDraw(cv, st); });
+    return { el:el, kill:function(){ if(ro) ro.disconnect(); if(mo) mo.disconnect(); if(mq){ if(mq.removeEventListener) mq.removeEventListener('change', resizeFn); else if(mq.removeListener) mq.removeListener(resizeFn); } window.removeEventListener('resize', resizeFn); }};
+  }
+  function mwInit(root){
+    MWA.live=MWA.live.filter(function(m){ if(m.el.isConnected) return true; m.kill(); return false; });
+    var els=(root||document).querySelectorAll('[data-mw-mount]');
+    Array.prototype.forEach.call(els, function(el){
+      if(el.getAttribute('data-mw-ready')==='1') return;
+      el.setAttribute('data-mw-ready','1');
+      MWA.live.push(mwMount(el));
+    });
+  }
+
+  /* ⑤ 초심화 팩 — 2026-12-25 추가된 겨울방학 심화 11챕터(68문항)를 한 번에 모아 보는 퀵점프 타일.
+     · 칩을 누르면 그 챕터로 바로 점프(data-wjump), 「11챕터 한 번에 모아 보기」(data-pdeep)는 11챕터만 필터해 보여 준다. */
+  var PREP_DEEP_IDS=['eng-academic-arg-20261225','ins-source-eval-opcvl-20261225','amc8-final-sprint-a-20261225','amc8-final-sprint-b-20261225','amc8-error-clinic-geo-num-20261225','amc8-error-clinic-prob-logic-20261225','sci-crit-b-design-20261225','math-probtree-ev-20261227','math-similarity-pythag-20261227','sci-motion-graph-lab-20261227','math-modular-logic-20261227'];
   var PREP_DEEP_META={
     'eng-academic-arg-20261225':{ico:'✍️', ko:'영어 · 아카데믹 논증', en:'English · Academic argument', q:7},
     'ins-source-eval-opcvl-20261225':{ico:'🗂', ko:'I&S · OPCVL 사료 평가', en:'I&S · OPCVL sources', q:7},
@@ -11394,7 +12396,11 @@
     'amc8-final-sprint-b-20261225':{ico:'📐', ko:'수학 · AMC 8 Sprint B', en:'Math · AMC 8 Sprint B', q:8},
     'amc8-error-clinic-geo-num-20261225':{ico:'📏', ko:'수학 · AMC 8 Clinic 1 (기하·수론)', en:'Math · AMC 8 Clinic 1 (Geometry · Number Theory)', q:8},
     'amc8-error-clinic-prob-logic-20261225':{ico:'🎲', ko:'수학 · AMC 8 Clinic 2 (확률·논리)', en:'Math · AMC 8 Clinic 2 (Probability · Logic)', q:8},
-    'sci-crit-b-design-20261225':{ico:'🧪', ko:'과학 · Criterion B 설계', en:'Science · Criterion B design', q:6}
+    'sci-crit-b-design-20261225':{ico:'🧪', ko:'과학 · Criterion B 설계', en:'Science · Criterion B design', q:6},
+    'math-probtree-ev-20261227':{ico:'🎲', ko:'수학 · 확률 트리·기대값', en:'Math · Probability tree & E[X]', q:4},
+    'math-similarity-pythag-20261227':{ico:'📐', ko:'수학 · 닮음·피타고라스', en:'Math · Similarity & Pythagoras', q:4},
+    'sci-motion-graph-lab-20261227':{ico:'🏃', ko:'과학 · 운동 그래프·공정 실험', en:'Science · Motion & fair tests', q:4},
+    'math-modular-logic-20261227':{ico:'🕐', ko:'수학 · 모듈러·명제', en:'Math · Modular & logic', q:4}
   };
   function prepDeepChapters(){
     var out=[];
@@ -11409,7 +12415,7 @@
     arr.forEach(function(c){ if(prepDone(c.id)) doneN++; qN+=((PREP_DEEP_META[c.id]||{}).q)||0; });
     return '<article class="tile t-deep" id="prepDeepSec">'+
       '<div class="tile-head"><div><h2>⑤ '+T('초심화 팩','Deep Pack')+'</h2>'+
-        '<p class="h-sub">'+T('12/25 추가 · 겨울방학 자율 심화 7챕터 · '+qN+'문항','Added Dec 25 · 7 winter deep-dive chapters · '+qN+' questions')+'</p></div>'+
+        '<p class="h-sub">'+T('12/25~27 추가 · 겨울방학 자율 심화 11챕터 · '+qN+'문항','Added Dec 25–27 · 11 winter deep-dive chapters · '+qN+' questions')+'</p></div>'+
         '<span class="cnt'+(doneN===arr.length?'':' hot')+'">'+doneN+' / '+arr.length+'</span></div>'+
       '<div class="deep-chips">'+arr.map(function(c){
         var m=PREP_DEEP_META[c.id]||{}, done=prepDone(c.id);
@@ -11420,8 +12426,8 @@
           (done? '<span class="dc-ok" aria-hidden="true">✓</span>' : '')+
         '</button>';
       }).join('')+'</div>'+
-      '<div class="deep-foot"><span class="deep-note">'+T('학교 공지가 아닌 자율 심화 — 위젯 2개(Argument Tree · Combinatorics Pack) 포함','Self-study, not school notices — includes 2 widgets (Argument Tree · Combinatorics Pack)')+'</span>'+
-        '<button type="button" class="mini-btn" data-pdeep="1">'+T('7챕터 한 번에 모아 보기','Show all 7 together')+' ›</button></div>'+
+      '<div class="deep-foot"><span class="deep-note">'+T('학교 공지가 아닌 자율 심화 — 위젯 6개(논증 나무 · 경우의 수 · 확률 트리 · 닮음·피타고라스 · 운동 그래프 · 모듈러 휠) 포함','Self-study, not school notices — includes 6 widgets (Argument Tree · Combinatorics Pack · Probability Tree · Scale Geometry · Motion Lab · Modular Wheel)')+'</span>'+
+        '<button type="button" class="mini-btn" data-pdeep="1">'+T('11챕터 한 번에 모아 보기','Show all 11 together')+' ›</button></div>'+
     '</article>';
   }
   function prepSubjectsTileHTML(){
@@ -11522,7 +12528,7 @@
         ((PREP_DATA.notices && PREP_DATA.notices.length)? prepNoticesHTML() : '') +
       '</section>';
     }else{
-      if(prepState.deepOnly) html+='<div class="es-deepbar" id="esDeepBar"><b>'+T('⑤ 초심화 팩','⑤ Deep Pack')+'</b> '+T('12/25 추가 7챕터 · 52문항만 모아 보는 중입니다.','Showing only the 7 chapters · 52 questions added Dec 25.')+' <button type="button" class="p-back-subj" data-pdeep="1">'+T('전체로 돌아가기','Show all')+'</button></div>';
+      if(prepState.deepOnly) html+='<div class="es-deepbar" id="esDeepBar"><b>'+T('⑤ 초심화 팩','⑤ Deep Pack')+'</b> '+T('12/25~27 추가 11챕터 · 68문항만 모아 보는 중입니다.','Showing only the 11 chapters · 68 questions added Dec 25–27.')+' <button type="button" class="p-back-subj" data-pdeep="1">'+T('전체로 돌아가기','Show all')+'</button></div>';
       prepSubjects().forEach(function(s){
         if(prepState.subj!=='all' && s.key!==prepState.subj) return;
         var mine=all.filter(function(c){ return c.sk===s.key; });
@@ -11549,7 +12555,7 @@
     }
     var host=document.getElementById('prepContent');
     if(host) host.innerHTML=html;
-    if(host){ w3dInit(host); pfInit(host); arInit(host); soInit(host); beInit(host); imInit(host); hxInit(host); rlInit(host); dlInit(host); agInit(host); cbInit(host); }
+    if(host){ w3dInit(host); pfInit(host); arInit(host); soInit(host); beInit(host); imInit(host); hxInit(host); rlInit(host); dlInit(host); agInit(host); cbInit(host); ptInit(host); sgInit(host); mlInit(host); mwInit(host); }
     /* 완료분은 과목 안 아카이브로 옮겼으므로 페이지 맨 아래 전역 완료 목록은 비워 둔다 */
     var dw=document.getElementById('prepDoneWrap');
     if(dw) dw.innerHTML='';
